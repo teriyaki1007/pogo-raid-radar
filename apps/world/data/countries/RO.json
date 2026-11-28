@@ -1,7 +1,7 @@
 {
   "iso2": "RO",
   "name": "Romania",
-  "updatedAt": "2026-11-28T17:06:46+08:00",
+  "updatedAt": "2026-11-28T23:09:41+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,36 @@
   ],
   "headlines": [
     {
+      "title": "Revered Gerontissa icon from Mount Athos arrives in Romania, welcomed by bishop and firefighters",
+      "source": "Orthodox Times",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTTdfRlB3QkYzd1puMVFVQXpSRm54aEVVbTRyMXBqNlRSQUplTlBPTnU4dnpBamFNc1d3cm1yU200R0xzUHl3YXJuZEJsQkFBMWNTdTFGdktOa0MxRk1sRnJCb3k2VnlLU2dCS043SUdYaHd1NXg5SjRtdWF1MzRqTGZrQjFsbHVabWdDbUZncnlaWUdteVdwOXVxR1gxQm1mRENBWXFhQTd2b2xJcURCQW5JOWVIRUZqRFJUczBHRQ?oc=5",
+      "publishedAt": "2026-11-28T22:29:29+08:00"
+    },
+    {
+      "title": "Romanian FM Dan Neculescu Urges Joint NATO Action Against Russian Hybrid Attacks",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJWmk0T1V1ZjhWTGx5NnFFOG16VDdoVTY3dGJfM3R5QzNRcWcxT00zM3Y3VWxQdlR3VEJTa2tORHlGRzZrMzIzaWhiOA?oc=5",
+      "publishedAt": "2026-11-28T19:00:54+08:00"
+    },
+    {
+      "title": "APTOPIX Romania Christmas Fair",
+      "source": "Springfield News-Sun",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMGg0dEEzVHlFdW1rVmFpQ2p4emVLdlRsZFdWYldNU1Q1Njk1TTFoU2hRdmRRdnQtY09WVjM4OC1TMU1RTzJGTTM2MDFLMWxnTG9USEFoWWxINGNMZDFvQ0NZTzVzSnMtVllPNHhpd2N5b0ZFaFZhRC1iQVU5b0JvZjBlMHJnRGRGMlprc29udElnTDNWOThndkh2ZXpTZmVlLUhFbVFCU25MRTZ2d2hwR3NHTzV3R3lJcFB0YlVFNF82Rmk2?oc=5",
+      "publishedAt": "2026-11-28T18:32:47+08:00"
+    },
+    {
+      "title": "Romania Solar Ready-to-Build: Grid, Land and Storage Due Diligence - News and Statistics",
+      "source": "IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRUhObVMwSk41RVZ2WWRmNFlpVVU0OFp3QXBYbHM3T2NzQXVlZnViNW4wQmt4VU9KSjg0a19TZlViZDd2ZXZIYl92U2hNNXdxb1hRLVRxUFM1Zkg4YjFQVng3WTFUM202Wk5MNElTcnB5X0hiLW5iMkhzbW5YWVBURnFHeGRWbXJBMW14WmF2a2RlODFjamI5Wg?oc=5",
+      "publishedAt": "2026-11-28T18:21:30+08:00"
+    },
+    {
+      "title": "Romanian solar and storage: What gets financed and built?",
+      "source": "pv magazine Global",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWjQtWE1EaU5QQko1Yy1KTmFQbVotN1A4bGJUMXVNNDk2a05udlN1T19ZTzFVeDBjYms0NHFUT1p3VGk0OGNNNHVmM25vUnUtejNlajJNZ1R5ZE1ET3NpRUdGTGh3NFZUdFdzY3pRemkwa1ZEbmIwOEpWbWtSV1phOXRIQ1VDSVVRb3REUGdScndYVmVSUnl0UlY5Zw?oc=5",
+      "publishedAt": "2026-11-28T17:33:56+08:00"
+    },
+    {
       "title": "Romania Orders Lynx Combat Vehicles worth €738M",
       "source": "Defense Mirror",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSW1ybWxBNnpjeW5STngyUi16QzFqZzZ4clViMEpJbWJhaDE0TGdrcVdiY0tpWFJZN1JZR3JDUWpFcVJrMW93dkY1bldoTjExMV9ZU1JVa0c4c0YtaTlFbVgtTVJKN0FMWGtKaW83OVhzNUVjWjROQTlxMElNNHg4cW9YMFFPTVFrZHMtT2hFaw?oc=5",
@@ -46,36 +76,6 @@
       "source": "Jackson Hole News&Guide",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPTGd6TWlOZ1Y2b1YxWXdJZV9Ba1FWVmtza0lSSlM4YkJJdHpMYnFseXZlS0d6bWFGcTRUTm1ITklWNUpTZnFyandwMnNmTzZzdldyWk1yMllkYm5ITHhCX3I2Zi1QNFVjZWVJTi15WDhDMXUxNUp5aEU3ZkYyaVlFZnQyYVcxVVhabkxDd1JlaXhoZ29wZ3dsRndEVFM4ZWJYaXEzaXN0SGFNYnRYSE1PcWEyR3ZfSnNRX1ktbVhaRDhfc0E1Qnp2ekhWT2NEUHpHWWFVdERxV0VrUmpmUzNMUUU4ZmU2LXloeloxZi16QkJKMERLeEZ3ajRYbW54cDYxRlNsbUJHX3I2T3BqZWVsdEowWDMzLW5qSk82OVB3?oc=5",
       "publishedAt": "2026-11-28T15:00:00+08:00"
-    },
-    {
-      "title": "Rheinmetall Wins €738 Million Romania Order for 66 Lynx Vehicles as First Ukrainian Brigade Fields the Lynx",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX1FSeEJLc3o1WGgtc0w2YWRQRTVCVnczRXFEcHRtRUp3aGZDWm03bVhKTXpDR2RKR190MGlEcmJPa2VQaERlSWQtU2MzUGlUVkNzWWhoOVVwM05JQXFUS1pKdnZQaEtIdzNPWHAyazE0UmFzQURaWFNhUTBaZF9UTTBKajEyLUE?oc=5",
-      "publishedAt": "2026-11-28T07:28:50+08:00"
-    },
-    {
-      "title": "Romania Christmas Fair",
-      "source": "Daily News-Record",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONmpSNmxBQjRrdU9vdVFVX3JrQmtURWtYOXNyTjFvUUd4eVplNmVvRndJNnQ0dVZCMms1amhTV1l1TFEtTllkUVVfZFRFMTE0Y0RkbjBCeW4tQmFDZEp1Y1BVbUlIcGxJOW5DbU5GbThYRHItaU0zd0FHd0M2d3B1YjZXZkVKazVMczI1OV9xYkVFQTRLaWp6UW15eDg0bXRtbWZHc0hpRUotY1hRLWpRbEYtZnpla2QxZzRUV3J6WXcxa09DOHc?oc=5",
-      "publishedAt": "2026-11-28T05:42:14+08:00"
-    },
-    {
-      "title": "Romania Orders 66 More Lynx Vehicles from Rheinmetall",
-      "source": "Defensehere",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOU9XdHUwcU1GSGlpcFJsSGIxV3pNakxveEJEclNkdHNaNExKVDAyRTM2N0xBSTRSNlRBYTVqYnV1a1A3cTZfS2ZoZFlYeUtuRlVZOUpLWEVSamdRRE9kbzNPTlRBVmF6NU9jWURqdFkwQmRFeFc5WEp3SkdLSFR3bHRR?oc=5",
-      "publishedAt": "2026-11-28T03:47:28+08:00"
-    },
-    {
-      "title": "Kazakhstan-Romania trade turnover declines by 30.7% in nine months",
-      "source": "Trend News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yNThmcDg4YXFmUGVsWWczODJwLWtMZGRQOXlLRVVjcjZTV29ZQ3ExLVQ3YW9Fc2hVQ2Z5VE5rNzc2dzNjeUxMOUVwVGFmQXVjN0pKS3M5bWU0WjhfcG04?oc=5",
-      "publishedAt": "2026-11-28T03:32:00+08:00"
-    },
-    {
-      "title": "Romania called on NATO to work together to counter Russia's hybrid attacks",
-      "source": "UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXloc2Z6MHhxZjRTMm1Va1MxVXRiMWR3SlhBZVNCRUtLNGg0MkpqeXRnYm9CWmpsNEpPRE4tZ3FaSmRfanV1OVU4WjZNWWhuSWFFT2c3TGxfZWxBdjQ5dkk2ZGJsNmswMWRkOGViWmFsSWhwMENKZGZYeG5OZFJwRzIyNVBUTEpnbnN4ZnVjWUppeHVTekE?oc=5",
-      "publishedAt": "2026-11-28T03:18:15+08:00"
     }
   ]
 }
