@@ -1,7 +1,7 @@
 {
   "iso2": "LT",
   "name": "Lithuania",
-  "updatedAt": "2026-11-29T11:04:58+08:00",
+  "updatedAt": "2026-11-29T17:10:57+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,16 +30,40 @@
   ],
   "headlines": [
     {
+      "title": "German Army Tests AI-Powered Loitering Munitions in Lithuania",
+      "source": "Israel Defense",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wTDZ6Tm8yaHUtNk1BS1IzclE4MC1Eb0VQZFhYVHJKc2FfMUd2Z2NBQVBLQ1NXR1lZSnR3U1pKX1R0UE1JelBHbGk5NEFhTXhGTHZHcjVELXU?oc=5",
+      "publishedAt": "2026-11-29T16:02:07+08:00"
+    },
+    {
+      "title": "Lithuania ranks second in EU for use of Facebook as a source of news",
+      "source": "LRT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcDVmRmpDSnliOGVYRkU2elktcFI2aEItVF9oMzdIUFhqTzctMFBkVUMyelJDREVua09VRUUyaVlDMTNac3ZOS3hvR2FNanF1emRubEh5bEE3M3I3eXBNYm1jaEtDeXpZRklUalY2VUEwVk9LdUhFRGpvNW9OdFFVbnhBa3AzTGFOSXBhTXBoRl9LaXVIU2JSc0JQdi01LTlpb1RWY002NGdNbTlYbDlPSXhLak82ekZu?oc=5",
+      "publishedAt": "2026-11-29T16:00:00+08:00"
+    },
+    {
+      "title": "Vilnius architecture of the 90s: successes and eyesores",
+      "source": "LRT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmllbThrUHFTTG8zbzdGRzNLc2J5Q3hFS3JiUl9WUkJPYnRtUnpaUlpqNlMwN3pSRWlSMUR5eFlCeWlQNnQ0SGMyZnhnY0ZlNHRqVnQwSktMV2kyaVctOUhWeGh4eUx2bzh5Zm8wZ3lkTk9QazhDbEpuOXREeTROZ3B5a2FuTXFaemE0NGF0VkVRdC1MVXprcnNiR2t6WnpUZ0pDSV9n?oc=5",
+      "publishedAt": "2026-11-29T14:00:00+08:00"
+    },
+    {
       "title": "Lithuania Daily Life",
-      "source": "Daily News-Record",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdGdCMmlTOVBPMS1KZVFtRm9OQ2Z0VXJoTFNjdU5aaW03NUs2Wm5CcHZkUnBFVEVGMW5vc1Z5bmtTeS1rNTNxYmxXUTg2TGxFdGJfNFVqU0lZU0sxdnBGTmJUeTBTaW9UV3lTR1daTjd3MWZmS0VSZ01xSGNvcC1xdUFOaWtyNXhDcHNxUzRBd0g4NU03WHY5SW9NTk5iVlIySXp1bjhZTVZtS010Sy1OYXZUQmtXS2RLcW5US1kwY0t0aUE?oc=5",
+      "source": "Goshen News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdVdYME4wRUMxcHpJdER0Tzg3RC14WXVvWC1aV0s2UGlpUHRUbk4zTVZFUkxuMENDZklFdUlYeF9UWThjWVdUWEhlRDBxbDJseTJNZDFlY3JQdjBtM3piSUFaRTV1VHNYU0kzWDBfQjYwX2F2R3Ria2VnTnU1Z2Yzd0JnNmo2Z1pvUjY4NUxHRTRPeGM4b0I4NWNycFAta2czNkxHXzg1TWlmU2htSFdZUzRwcU4?oc=5",
       "publishedAt": "2026-11-29T06:38:12+08:00"
     },
     {
       "title": "Lithuania Christmas Tree",
-      "source": "Goshen News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdW82Uy1nR1Z6UmdETjl4VkVPa25YV2t4NDBQeWN3TEF5U3pqX3Y5X1F1eXktRDJXRlRibExXa2dnM2FITlZCc1Z2UzJjam5WYWNXdnkzaUR5c1R4QUJ1VjQ2M3dRWU9kLVh6bWlTTlkxVC00VW8tRlhXRzIxeVlIUmF3bGo0TlRGeU9mWXc2OVZWWHlkQVU4R3dpb3kwcElwLTB0bXE3d1NGM1ktdFpLa3lPM0didFdfeFE?oc=5",
-      "publishedAt": "2026-11-29T05:14:36+08:00"
+      "source": "WV News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOFM2QkNpNExXbkItd3poRWJnT1U3ZU1SaHQ3c3JMNkk0dUhxWlVUclRrY2pFRUVoZEVxTVpCMWdoZnZTUEUxcFhzS1Y1QWpyZktlaU82SkxvVHFQZUJlSU8tNHR0S1k4VWdaM3NJUUxITWU4U296TzkyQjFxS1gyVU5Lc1E3RWZIeml1ejUzamJyLWw0TmVKbDJUZUlodDhvREdNeEowYlBfQUlUdEpR?oc=5",
+      "publishedAt": "2026-11-29T05:14:50+08:00"
+    },
+    {
+      "title": "NATO: Surveillance aircraft operating from Lithuania",
+      "source": "Breakingthenews.net",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLW9OMXZ5TFFJSUcxUVFaRkRlRkt0VDMtZzZRZjZzTWFTN2pRbV91ay1YNXFlbGVuc3liNmM2dkxkUmk2UzMyR3VrckFrUnNlYWlMVW1GR19rRVBSMGkwN05RdjhGT291d2Npcm5NNFRsZkl5SG1XMmFPS3RPVDZPTEllUmxlTkpybkVhRktJRWdjX3pMZ0lMQnA2ZEpUZw?oc=5",
+      "publishedAt": "2026-11-29T04:06:00+08:00"
     },
     {
       "title": "Belarus Tests Combat Readiness of Armed Militias Near Lithuanian Border",
@@ -52,30 +76,6 @@
       "source": "BasketNews.com",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX1FrRHp5RW1hb2RaRUZlSlFyYTNhckt0ZU5DNVc2S24yZlUwUTVpakcxRzJDdWhVMzZmLWg2YkFjNUxRazJyQVd4OGh0RE9PMTVHczlsaFU2N2dzYnZHbUFId0R0VWt1N3ctX2VUcDd2emY2amlqbnktZk9Wc2lqMFdEaVVKU2hNbnNIRTZmWjI4UFAzbzQzVm9sbVhKQUFCV01qNkFQRzI?oc=5",
       "publishedAt": "2026-11-29T00:51:00+08:00"
-    },
-    {
-      "title": "Belarus Tests ‘People’s Militia’ Near Lithuanian Border",
-      "source": "Мілітарний",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWIwQmZwNVRDTlI5OTFhOHA4VDdVTkVfY3lqUFdsdTFka29xdGtnVWU0aF9CdEQwLVlUTDNrT0dFRDlGTzluQzkxVDlrdEJ2LS1EaXhxMVpBUDY2dXhQQUFJMUlueVk0aVoyRlJPc1EyVlF0WTdMdXN5d09oWFlnUUo1ai02R09aTU9weHhR?oc=5",
-      "publishedAt": "2026-11-28T23:10:25+08:00"
-    },
-    {
-      "title": "Lukashenko orders combat readiness check for volunteer units near Lithuania's border",
-      "source": "RBC-Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcWVmM2VrQnJPRmo3M0hIMjZwWDRYV1RiU3pBdVBwMTBydDRYRnhtU2VkOXdDaUN6WEhKY2VzcUdyMGhrcFZ5bXVxdS02QmMtVXYyRFVzbmYza2h4Z2ZrUnY2NEhual92MVgySVVycG9LVFpuYlN6ckh5WU5tMVhKS3M4aW5rUjZmR1pSQXVZcVJFUQ?oc=5",
-      "publishedAt": "2026-11-28T23:00:02+08:00"
-    },
-    {
-      "title": "In Belarus, near the border with Lithuania, the «people’s militia» is being inspected on Lukashenko’s orders",
-      "source": "UkrMedia News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sMnNQdUpoV3JNaGlCNTFEam85dVdJdG9MMGhYVEI0bVJ4RzdHVG1CdDZNRlBPSzNfRmw2eG9PcmVfeGpzYm40NkxKS0R2dDR5SXNLZGJDY1pWOUFJcW5naGJKcjN0NElLenhlbU4zOU05RTJIU0E1blJlZw?oc=5",
-      "publishedAt": "2026-11-28T22:34:27+08:00"
-    },
-    {
-      "title": "Lithuania's Goods Exports to China by Yea 2020-2025",
-      "source": "https://economy.ac/",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80LXBtU2hmcDNRYUgtU21KSUFCUFFFWGlRXzVtdG9JUDd2WE42SG1jM05nQ2hQZXNLZ1k5TjNLRE1ZckhGaTVZdl9rbEtKdTJRLWplZlNRQ3hnc2M?oc=5",
-      "publishedAt": "2026-11-28T16:25:07+08:00"
     }
   ]
 }

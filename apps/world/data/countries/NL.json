@@ -1,7 +1,7 @@
 {
   "iso2": "NL",
   "name": "Netherlands",
-  "updatedAt": "2026-11-29T11:04:58+08:00",
+  "updatedAt": "2026-11-29T17:10:57+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,34 @@
   ],
   "headlines": [
     {
+      "title": "Payment surge on Black Friday smaller than last year in Netherlands",
+      "source": "NL Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUnJHeUR0UmIxM1FUeFVpRDBITUpXaExkblNGUVZLaFB0T18yZERQUEE0UHQxZG1NZnhJZUlGQldnS3hiUzkxLWtCNWFNWWZRbnVPbHQwTXA2cDZpd2s0YXF4Z1lkUGlydU1Oek5qSU1xc016bnVrVjV0cXgzMGlNeEN4dnNiUjlvRElZWHZqaw?oc=5",
+      "publishedAt": "2026-11-29T15:45:22+08:00"
+    },
+    {
+      "title": "‘I’ve lived in the Netherlands for quite a while but I would not be proud of my Dutch’",
+      "source": "The Irish Times",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWQxS1h0NjNMSlpVZjFCT1IyZjNCVWVZM2hUSVNFQ3FEWkNGZmdoVDVUeDJScGhTVDlyODJEN19HbEozbElvRkl1bk1HZHFwZ1UtR2NIRTFsSWJISmx6c29vdklWUEZoYVVMcC1UeFNUd0I0UjZ2aFpJU1pCWWFVMEtfUkl0ZDhwa0xOWFlNWGxwUnhnUm9aQnpWajVzVFN5Mnh4TG40YjE1eXZ0WVNpNENVU093VXdxQ05aOHJ4TEhiSldo?oc=5",
+      "publishedAt": "2026-11-29T14:40:26+08:00"
+    },
+    {
+      "title": "Watch — South Africa’s most decorated Olympian now swims for the Netherlands",
+      "source": "Daily Maverick",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbFd5aDlyNkdiMlMxWndDVDEzTVB4VlhtWGg2TFFtRlJoMnJqYzk0YjBsN2lKaUpEU0FBTmhhLXFEd0JpM0lpM3JLdWNocTFoTldPMTc5US1fTUY1SWVab1lUOUtfaHRTSk5PSERDd1BERHpzU2ZwZFc4Z3FWNmNRTEc1aVd2YkdKR3ZzMERzTFN5RW9DWUJOa2VNZm9kbHhTSHNvbTFtUWY5eWNScXJWX2JCMzMwZ2pQQWRiWm92WU4?oc=5",
+      "publishedAt": "2026-11-29T14:34:53+08:00"
+    },
+    {
       "title": "Dutch FM: Optimistic on Netherlands-China cooperation",
       "source": "China Daily",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2RTZ1RTbTgyZDFjMnp1bVA1WmRQd2RHbGk1dGZ4dTJ6VHpYMEdoeU00c0FnV2FSYVpHY1FSUlY0d1d3NnM0SHBuZFIyODc5WU5nb1RDWHY1Tzd6dy1JeVl3aURibVdGaVZRMnRla3V5T21PcGV6NGh0VmRzdw?oc=5",
       "publishedAt": "2026-11-29T09:15:26+08:00"
+    },
+    {
+      "title": "Netherlands Champions League Soccer",
+      "source": "Bluefield Daily Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV1ZWMlFNcWlBamM3RmtMV2kxLTFFQVlJMWJlbUUzTFlRc2ZBb1UwTlZCQWFZVHNQZk80cGhlZm9oNzdiWjV3OXNhdGhaZkJGZ1JzTEJsX1VlcFo3NlhtME9rekFrOUY5b0dCVlBMXzllcFdSd1dySmVRRld2WVBhamsyWGZ5OVdWUVBLcEw1ZXhMWWdMWVdiMHNzWG1pTGxVTURWVElsZUFEVEtMczA1R2d5MmJQMDFtQlI3QkwwcEdMTUVCVXQ4VmZ2UHY?oc=5",
+      "publishedAt": "2026-11-29T03:44:20+08:00"
     },
     {
       "title": "Facial recognition spreads in Netherlands through smart doorbells despite ban",
@@ -42,40 +66,16 @@
       "publishedAt": "2026-11-29T01:05:00+08:00"
     },
     {
-      "title": "Einstein Telescope: Italy and the Netherlands accelerate agreement: SOS Enattos gets closer",
-      "source": "L'Unione Sarda",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd09FbkhNUWRvMmNRU2JtYi1MbjFjMl8xOU13Y00wS0xOamo3ZjBSa0xCUzIzX2l6aVdrQ2pldVQwQWhxUUxzbUtINGNGRG5VcDdGOTE5bl9HYmlINHNCNkt4UHBFWFB6VDh6cE16RllyWnBJNmEyTUZ5WFhPcjgwa2wzdTdZUmxYR19KVUEtUHdtU0h5aXVXdVNyNDE4YVdEWnhEMkMwaUdhYUNOWkJscEdsaUZBZmJNNmVQQUhVWVBBRERiSEh1b3BVTFJWRHfSAdcBQVVfeXFMTkV4UmR0TnZrZ0NEaHV2eTJSNmNvdG9kLURKejNOMkxuUW5XVHJtb01zMnZ3VUU4XzlTR0g4eUl1TGo4bEVxRFZnWHpZOGVTTGx4TVZOSHc0SzA2ZzNlV1FWTVFuSWwwRnhMSzJJZDZfOWlTMEpUWFM4NXlxOFlNR090dTA5S1ZDMzZxQm1ZQjJEcHNZNy1GMDhPdkFWNUFtRHJyNjV0NE5wZE9XZWl5bHMxclp0eWFWZUN1T2UzSkwyNThRU2prb2xtZ2pxeDljOWZHckZkdGs?oc=5",
-      "publishedAt": "2026-11-29T00:18:45+08:00"
+      "title": "Dutch Weekly - Week 48",
+      "source": "Telecompaper",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zaGNYT2RheFdhVE1nanlwMXhvcGtNQTNUa0xNa1FnUFI3UUkzcWJkLW5aTmc2QmFKOHNCUW9vb0VSc2ZseXpidV92WW9pQjhyeVF0dU9zTXJhTUFrRkFDekJVTmJwZ2Y1OHFodk5DMzBFV2VNcTNVcQ?oc=5",
+      "publishedAt": "2026-11-28T23:54:48+08:00"
     },
     {
       "title": "Plastic packaging in residual waste. In parts of the Netherlands, it is sorted at the facility",
       "source": "MojaNiderlandia.pl",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQm4zYnE1TXVQTmRuTFZ6R08yRmFDN2xPd1ZtUVNNd09JdkpVMGZxdDNycUFvX3ViajR1em1fUjBuZlF4bU1Wcm5Yb015NjhZNE1ueDVVMGFxdTlWcVhaR2RXejYtbmcwRjg5RWFVZHVLRHJRTXd6Q2ZISVY1M190S1hKQll6R2FaRkRSUnUxc1QwMTVMQzUxS2ZONWxLcVgxN2xoRmVVMlJ6ck4ta0k0ZHF6X3hXMDFvT00yVFh2c2RVcVRTMTM0bFcwcmFrNEFraXc?oc=5",
       "publishedAt": "2026-11-28T23:30:00+08:00"
-    },
-    {
-      "title": "Jordan’s Crown Prince and Princess Rajwa to Visit Netherlands...",
-      "source": "Jordan News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFQxaGgyU3B6WG9qd2xtbUJUdm1FYklHYXE4WFRZbVlQTVZZYkZLaE5KX29qTWhKc1JGODBoYnpBOFVCMDQ0NzZ2R0NYeHNISVRXMzBFNS1hN3FPbGNRS0FIVXY2RktzdmdRdzVxUEVjUHZVVG15RS1VTk9DS2pnb2ZHa0YxNW5OSWhWbElHTnJldDZ5WEJGQTEyZUVmYjJLYkZOTG51TXhwNHB4X3hF?oc=5",
-      "publishedAt": "2026-11-28T20:52:06+08:00"
-    },
-    {
-      "title": "The Netherlands is heading the wrong way on taxes, rules and policy stability, warns Jitse Groen",
-      "source": "Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd2dHOFQxd09rUU1UTjVUcGpWejlyeWM0MXpPeTN1Q2xKejQ5SkFXQnp4cXFzWjlrZ3hqWTE3QW9Hb0VHckxIZF9qNmxVQ3NKRnNFMWFqMmFPRHJGT3NhYmh3UTU4OTBCZmE4azVFTWV0UHd6a0JJWUo3eDRCMEhrYk9iVmYyWGRXbG11Z2dHU1JwN3prUjBBTi1VaHJVb0FVZWhqX1hXbWFPeG9xcTRHa0ZNNVlURTJVbVBwOV9seWg1SEMtR29B?oc=5",
-      "publishedAt": "2026-11-28T18:15:34+08:00"
-    },
-    {
-      "title": "Saturday starts frosty across the Netherlands after overnight lows of -4°C to -7°C",
-      "source": "NL Times",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdlhMaXBvVGYxbW1LQnZaalhqdlB0WUFzMkpyQnJrQWlpYXFHd2JNSWMxY1RESDhwWXR2ekYtNkJreXJXNFc5RW5RM0hhTG1oMjZoWERGZ0tYNGFJMENhaGllUGgwN2NSNEhkZS1aaEVCbHFRa3RFZFR3MjF2dVFwQ21mZm1jSDU0TE9UMjhmVUI3RmRBMm83ZjFHS0VZNWc?oc=5",
-      "publishedAt": "2026-11-28T15:45:31+08:00"
-    },
-    {
-      "title": "Dutch ice skating season begins: Could the Elfstedentocht return?",
-      "source": "IamExpat",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHlPT01lQmFkM1RxWnJfV0ZDVHctYTdEdVhFMkt4VC1tOUZXcmF4SHpRUnpjTUNfeWFqa3B0eEpCYl9IZHNHRmpRcHhiRGhvelV0Tm9MWnlxM0s0LUw0MktRZXFNTlhyOXpKeUR1aThYcXVIeDNJUG5MTEVDaFU1b1ZHcko5S3RNMmNWLWZUNjZuS2dQMlNncGZnRWRVeUJiVXM0QzE3VklfWmU2?oc=5",
-      "publishedAt": "2026-11-28T15:00:00+08:00"
     }
   ]
 }
