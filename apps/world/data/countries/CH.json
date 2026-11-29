@@ -1,7 +1,7 @@
 {
   "iso2": "CH",
   "name": "Switzerland",
-  "updatedAt": "2026-11-29T05:05:38+08:00",
+  "updatedAt": "2026-11-29T11:04:58+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,24 @@
   ],
   "headlines": [
     {
+      "title": "Switzerland's drone industry is constrained by neutrality",
+      "source": "Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeF9KQTJCRjlEdTBmS0FZYkUtMWNtV1Nnb3E0VlhwdVdrcmRHanE3UmQ3RE1OWWRMQWFYYmVLdC1Ka09MdHBnLVYzV21YMm9CeU5ZODVwSW5NTldEQ3ViY0g4UFhBNEZJS3YzdEs1aWJGZUMxNF9yb1B3Ym54MUNVUUI3Q0ZLRV9RSjBfRWVmeXpMTmIzQnRqT1A0VWc4b3ZUU3NWQXBnX1FWOVdBeWptajd4Z0F2Yl9pR3JkR1ZfeGNwVDF1?oc=5",
+      "publishedAt": "2026-11-29T07:59:58+08:00"
+    },
+    {
+      "title": "Switzerland to vote on pensions and arms exports on November 29 — Anadolu Agency",
+      "source": "UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUG1kZkNaUWdDTDk3OE1ZUUJrSkF0RVdyVC0xOGF3NnNBQVF3d2ZBRExQNTZnckxFZFY4OHYyNjM4c0hOdzJDOHZzVG5JV0VqX0hhTE9YZEhjV21maTM4OU5Oa21KY0xDeVJwUUNfM3BDeG82b29BNVptMl9OYWkxNEZndENaWXM2MGFuc0o0azdpQ1dSRnBzWUxpTmNWMHFVejNCRjNEOFg2RENwcmxGNFZuRW84Ym9ob2lpRVMxVVd0R00?oc=5",
+      "publishedAt": "2026-11-29T06:16:48+08:00"
+    },
+    {
+      "title": "Sudanese political groups agree on truce, link security and political tracks at Swiss talks",
+      "source": "Sudan Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPbUZOZ01nMl8wWkdPM0V4Y2FLSlA0Xzh3Z1Z2SlBTa1lyNHByNlBTa25zdVladjBQZkQyc0pURFgwVDZyc0ZXc01ybWtWc1lE?oc=5",
+      "publishedAt": "2026-11-29T05:30:24+08:00"
+    },
+    {
       "title": "Make Switzerland Prove Its Climate Promises Add Up -By Fransiscus Nanga Roka",
       "source": "Opinion Nigeria",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYW81a2lLZXlKcXdSSlItSGJKVTRmV0p3amg4TzNUbTFOTlN0NFBibjN4TlFfSkx5S0tSTzJKSU5Qa0d0Uk0yMGdvQXJwT2lTODVJc1o2d2xRb0RweTNiZlVMYkpfeHJOblRDdG1ZRVdTUnNDQVFqbWZscGI4U01GSU4yUTFzWkkxc1FQQ2tqN0JFSUJCZGoxUWljNHlVR2RsVDJBMG5yMFdjcms?oc=5",
@@ -54,28 +72,10 @@
       "publishedAt": "2026-11-28T22:35:54+08:00"
     },
     {
-      "title": "Vietnam’s traditional martial arts promoted in Switzerland",
-      "source": "Báo VietNamNet",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVNfaGJKUzhNdUdSQVNqaHpTSG5memVjM1lmNGJ1QURzdGJlalphbERkdGRVdHdWbVQ0QTNvWlh5bjBBSThKM3BoV1RrT3RfanNCTTBSTS0wQzVkVVlsNTYtc3Zrc2REVVNCcVBCcXpxckp0R0IzOHM1eTEwV3JQeUFlMkpNNWNKelVkUHNJa21RU3VPXzdBY1V2WUQ?oc=5",
-      "publishedAt": "2026-11-28T22:34:00+08:00"
-    },
-    {
       "title": "Switzerland Faces Arms Export Showdown as Ukraine War Exposes Risks of Its Neutrality Rules",
       "source": "Kyiv Post",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPeDBsRVZGZms1MnBPUlpBaFhYeEE5amVtV2pfdlV6UHZGTDRBUDhUYkk3X3NGM2d1c0ZwLW5JY0ZRWFAtMHpHYk9KOA?oc=5",
       "publishedAt": "2026-11-28T22:11:31+08:00"
-    },
-    {
-      "title": "Alpiq seeks approval for 1.2 GWh BESS project in Switzerland",
-      "source": "Solarbytes",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbnNBcm9tc2ZaY2RVTGxNeUxuMUd2VGdNTHNEZnJhS2loeEpnMHpnNm1obDZObzlVUmtPbVpjZUhsSUdzNkpLcXV2c0t0bkFVNENpeXlPdTZfdC1SdGlxSVNkOUF4dEJXWXJabWF1elpuTmhmNlBOWTRZUjJsUUEyT2x4WXVSMGc2SmhJSWE0ZHhVYkR1ZzBsbGNRYjYtbU9IaktBMWppNm56T2FvdUFUM0NpT3BlWkVVVktzUWFTckVfN0FfOFVtMkhqQklFTEdv?oc=5",
-      "publishedAt": "2026-11-28T21:01:48+08:00"
-    },
-    {
-      "title": "Switzerland confirms first cyberattacks using autonomous AI agents",
-      "source": "Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV3FYR1FBVkRtOEdIOHlrRF9YWG9fdDJMbWg3NDRCVnIyNlpqU2dibDVFWUFTUUw0QUFRNm51Umw0SXdrWDNUVlEwTU8xR3RQcGxWOUs0U1hhY3lkN05HanFhLUFHZlpVNTczbnM4U1RhQmV4UFVKVjFOQmNza0tBOGVreGtwblV2NUtEZUl6VlRFRmtoNHg2Zg?oc=5",
-      "publishedAt": "2026-11-28T20:29:51+08:00"
     }
   ]
 }
