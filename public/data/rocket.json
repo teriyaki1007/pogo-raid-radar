@@ -1,11 +1,11 @@
 {
   "meta": {
-    "asOf": "2026-10-17",
-    "asOfLabel": "17 Oct 2026 ~6:30 AM HKT",
-    "lineupsUpdated": "2026-10-17 morning (~6:30 AM HKT): re-checked Leek Duck rocket-lineups (Updated Oct 2, 2026) + PokeDaily / GO Hub — no lineup changes. Leaders: Cliff Cubone / Sierra Pancham / Arlo Alolan Grimer. Giovanni still inactive since Taken Over ended Mon 5 Oct 8:00 PM.",
+    "asOf": "2026-12-01",
+    "asOfLabel": "1 Dec 2026 ~10:30 PM HKT (lineups re-checked; no change)",
+    "lineupsUpdated": "2026-12-01 evening (~10:30 PM HKT): re-checked Leek Duck rocket-lineups — leaders still Cliff Cubone / Sierra Pancham / Arlo Alolan Grimer; Giovanni still listed with Shadow Persian / Kangaskhan, Rhyperior, or Machamp / Zekrom, but no new Super Rocket Radar is published on Tropical Paradise or GO Pass: December, so Giovanni stays inactive. Grunt lineups unchanged vs the October chart.",
     "sources": [
       {
-        "name": "Leek Duck Rocket Lineups (Updated Oct 2, 2026)",
+        "name": "Leek Duck Rocket Lineups (re-checked 1 Dec 2026)",
         "url": "https://leekduck.com/rocket-lineups/"
       },
       {
@@ -41,13 +41,13 @@
       "LIVE Takeover: Harvest Festival: Taken Over (Fri 2 Oct – Mon 5 Oct 2026). New Grunt Shadows confirmed on Leek Duck: Wimpod (Bug — “Go, my super bug Pokémon!”), Fomantis (Grass — “Don’t tangle with us!”), Sandygast (Ghost — “Ke…ke…ke…”); Water♂ slot 1 is Magikarp + Feebas.",
       "Leaders (GO Hub Oct 1 / Leek Duck Oct 2): Cliff Cubone; Sierra Pancham; Arlo Alolan Grimer. Giovanni reward: Shadow Zekrom.",
       "4 Oct evening: lineups unchanged vs Leek Duck (Updated Oct 2, 2026); Taken Over still LIVE through Mon 5 Oct 8:00 PM.",
-      "15 Oct morning: lineups unchanged vs Leek Duck (Updated Oct 2, 2026); Giovanni still inactive."
+      "15 Oct morning: lineups unchanged vs Leek Duck (Updated Oct 2, 2026); Giovanni still inactive.",
+      "1 Dec evening: lineups unchanged vs Leek Duck rocket-lineups (same leaders and 22 grunts as the October chart); Giovanni still inactive — no new Super Rocket Radar in Tropical Paradise or GO Pass: December."
     ]
   },
   "notes": [
     "Defeat 6 Grunts for Mysterious Components → Rocket Radar → Leaders (Arlo / Cliff / Sierra).",
-    "Giovanni is not currently active — the Taken Over Super Rocket Radar window ended Mon 5 Oct 8:00 PM local.",
-    "ENDED Mon 5 Oct 8:00 PM local: Harvest Festival: Taken Over (Shadow Zekrom from Giovanni). Lineups may shift once Leek Duck posts a post-event update."
+    "Giovanni is not currently confirmed active — no new Super Rocket Radar is listed on Tropical Paradise or GO Pass: December. The Taken Over Super Rocket Radar window ended Mon 5 Oct 8:00 PM local. Lineup below is still the Shadow Zekrom team shown on Leek Duck."
   ],
   "grunts": [
     {
@@ -3010,7 +3010,7 @@
     "name": "Giovanni",
     "quote": "I will not tolerate your interference.",
     "active": false,
-    "activeNote": "Ended Mon 5 Oct 8:00 PM local (Harvest Festival: Taken Over). Was accessed via the GO Pass Super Rocket Radar; lineup shown is the Taken Over Shadow Zekrom team until a new Giovanni window is announced.",
+    "activeNote": "Not confirmed active as of 1 Dec 2026 ~10:30 PM HKT. Leek Duck still lists the Shadow Zekrom team, but Tropical Paradise and GO Pass: December do not publish a new Super Rocket Radar. Previous window ended Mon 5 Oct 8:00 PM local (Harvest Festival: Taken Over).",
     "lineups": [
       [
         {
