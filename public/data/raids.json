@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2026-12-01",
-    "asOfLabel": "1 Dec 2026 ~10:30 PM HKT (Deoxys + Mega Metagross ended in UTC+8+; Tropical Paradise + Daydream Destinations live in most of the world; US East starts 10:00 AM local shortly after this check)",
+    "asOf": "2026-12-02",
+    "asOfLabel": "2 Dec 2026 ~6:30 AM HKT (Regidrago 5★ + Mega Slowbro + Shadow Dialga live in UTC+8+; Tropical Paradise 1★/3★ live worldwide; Deoxys + Mega Metagross still live west of UTC+0 until 10:00 PM local Tue 1 Dec)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
       "urgent": true,
-      "text": "Evening refresh 1 Dec 2026 ~10:30 PM HKT: Daydream Destinations is LIVE in Asia, Oceania, Europe, Africa, and the Americas through UTC-4 after 10:00 AM local (official season page + Leek Duck); it starts at 10:00 AM local in US East (about 30 minutes after this check), then US Central, Mountain, Pacific, Alaska, and Hawaii. Twilight Trails ended at 10:00 AM local. Tropical Paradise (official + Leek Duck) is on the same 10:00 AM split through Mon 7 Dec 8:00 PM local — 1★ Alolan Diglett, Frillish (Male/Female), and Sandygast (all shiny-eligible) and 3★ Pyukumuku debut (shiny-eligible; hundo 784 / 980 Rainy). Seasonal 1★ Staryu/Munna/Gothita/Komala and 3★ Clefable/Drampa/Wyrdeer (Leek Duck current bosses + ScrapedDuck) remain only until 10:00 AM local in US East and westward. Deoxys (Normal / Attack / Defense / Speed) 5★ and Mega Metagross have now ended in UTC+8 and ahead after 10:00 PM local Tue 1 Dec (Hong Kong, China, Taiwan, Singapore, the Philippines, Japan, Korea, much of Australia, New Zealand); they are still LIVE west of UTC+8 until 10:00 PM local tonight. After 10:00 PM local there is a gap until Wed 2 Dec 6:00 AM, when Regidrago 5★ + Mega Slowbro begin (through Tue 8 Dec 10:00 PM local; Regidrago Raid Hour Wed 2 Dec 6–7 PM). Shadow Tornadus (Incarnate) 5★ package ends Tue 1 Dec 10:00 PM local (weekends only; last weekend ended Sun 29 Nov). Shadow Dialga 5★ starts Wed 2 Dec 6:00 AM through Tue 5 Jan 2027 10:00 PM local (shiny-eligible; GO Hub: weekends; Leek Duck event page does not specify weekends-only). Twilight Wishes event raids and Clefable Super Mega Raid Day have ended worldwide. Daily Remote Raid limit 20 has ended. Eggs: Daydream Destinations pools (Leek Duck Updated Nov 30 + ScrapedDuck + official season page) — 2/5/10 km and Adventure Sync lists changed; 1 km starters unchanged except shiny Sobble now marked on the chart; 7/12 km unchanged; 5/10 km Adventure Sync lists incomplete; no Tropical Paradise event eggs published. Rocket lineups unchanged (Leek Duck still matches the October leaders/grunts; Giovanni still not confirmed active — no Super Rocket Radar in the current event pass)."
+      "text": "Morning refresh 2 Dec 2026 ~6:30 AM HKT: Regidrago 5★ and Mega Slowbro are LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec (Hong Kong, China, Taiwan, Singapore, the Philippines, Japan, Korea, Australia, New Zealand). They start at 6:00 AM local further west (UTC+7 Thailand/Vietnam/western Indonesia about 25 minutes after this check, then the rest of Asia, the Middle East, and Europe overnight). Regidrago Raid Hour is later today, Wed 2 Dec 6–7 PM local. Shadow Dialga 5★ is on the same 6:00 AM start through Tue 5 Jan 2027 10:00 PM local (shiny-eligible; GO Hub: weekends; Leek Duck event page does not specify weekends-only). Deoxys (Normal / Attack / Defense / Speed) 5★, Mega Metagross, and the Shadow Tornadus (Incarnate) package have now ended in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); they are still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones). After 10:00 PM local there is a gap until 6:00 AM Wed 2 Dec. Shadow Tornadus is weekends only — last weekend ended Sun 29 Nov, so it is not in gyms midweek even where the package is still open. Tropical Paradise 1★ Alolan Diglett, Frillish (Male/Female), and Sandygast (all shiny-eligible) and 3★ Pyukumuku debut (shiny-eligible; hundo 784 / 980 Rainy) are now LIVE worldwide through Mon 7 Dec 8:00 PM local. Seasonal 1★ Staryu/Munna/Gothita/Komala and 3★ Clefable/Drampa/Wyrdeer have ended worldwide after 10:00 AM local Tue 1 Dec. Daydream Destinations egg pools are live worldwide (Leek Duck still Updated Nov 30; no Tropical Paradise event eggs). Rocket lineups unchanged (Leek Duck still matches the October leaders/grunts; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -1182,7 +1182,7 @@
       "category": "current",
       "isShadow": true,
       "isMega": false,
-      "window": "Mon 16 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (Shadow 5★ weekends only; last weekend ENDED Sun 29 Nov; package ENDED in UTC+8 and ahead after 10:00 PM local Tue 1 Dec, still ends 10:00 PM local tonight west of UTC+8)",
+      "window": "Mon 16 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (Shadow 5★ weekends only; last weekend ENDED Sun 29 Nov; package ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still ends 10:00 PM local tonight west of UTC+0)",
       "windowStart": "2026-11-16T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -1198,7 +1198,7 @@
         "pokeapiId": 641,
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/641.png"
       },
-      "notes": "Shadow 5★ weekends only — last weekend window ENDED Sun 29 Nov, so it is not in gyms midweek. Package ends Tue 1 Dec 10:00 PM local (Leek Duck event page; current bosses page also showed an 8:00 PM end time — event page 10:00 PM used, consistent with Deoxys / Mega Metagross). Already ENDED in UTC+8 and ahead after 10:00 PM local; still ends 10:00 PM local tonight west of UTC+8. Pure Flying. Hundo CP 1911 (2389 Windy); catch range 1762–1911 / 2203–2389 Windy (Leek Duck / ScrapedDuck). Local-only; Purified Gems needed when enraged. Shadow 1★ Larvitar/Mudkip/Makuhita/Cranidos + Shadow 3★ Prinplup/Piloswine/Poliwhirl still listed as current (Leek Duck current bosses + ScrapedDuck). Upcoming: Shadow Dialga from Wed 2 Dec 6:00 AM local.",
+      "notes": "Shadow 5★ weekends only — last weekend window ENDED Sun 29 Nov, so it is not in gyms midweek. Package ends Tue 1 Dec 10:00 PM local (Leek Duck event page; current bosses page also showed an 8:00 PM end time — event page 10:00 PM used, consistent with Deoxys / Mega Metagross). Already ENDED in UTC+0 and ahead after 10:00 PM local; still ends 10:00 PM local tonight west of UTC+0. Not in gyms midweek anywhere (weekends only; last weekend ended Sun 29 Nov). Pure Flying. Hundo CP 1911 (2389 Windy); catch range 1762–1911 / 2203–2389 Windy (Leek Duck / ScrapedDuck). Local-only; Purified Gems needed when enraged. Shadow 1★ Larvitar/Mudkip/Makuhita/Cranidos + Shadow 3★ Prinplup/Piloswine/Poliwhirl still listed as current (Leek Duck current bosses + ScrapedDuck). Upcoming: Shadow Dialga from Wed 2 Dec 6:00 AM local.",
       "types": [
         "Flying"
       ],
@@ -1234,7 +1234,7 @@
         }
       ],
       "countersSource": "GO Hub Shadow Tornadus Incarnate counters (Nov 2026)",
-      "highlight": true
+      "highlight": false
     },
     {
       "id": "zacian-crowned-sword-nov9",
@@ -3272,7 +3272,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+8 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+8 until 10:00 PM local tonight)",
+      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+0 until 10:00 PM local tonight)",
       "windowStart": "2026-11-25T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -3288,7 +3288,7 @@
         "pokeapiId": 386,
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/386.png"
       },
-      "notes": "ENDED in UTC+8 and ahead after 10:00 PM local Tue 1 Dec (Hong Kong, China, Taiwan, Singapore, the Philippines, Japan, Korea, much of Australia, New Zealand); still LIVE west of UTC+8 until 10:00 PM local tonight (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Hundo Normal 1806 (2257 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
+      "notes": "ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones) (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Hundo Normal 1806 (2257 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
       "types": [
         "Psychic"
       ],
@@ -3337,7 +3337,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+8 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+8 until 10:00 PM local tonight)",
+      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+0 until 10:00 PM local tonight)",
       "windowStart": "2026-11-25T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -3353,7 +3353,7 @@
         "pokeapiId": 10001,
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10001.png"
       },
-      "notes": "ENDED in UTC+8 and ahead after 10:00 PM local Tue 1 Dec (Hong Kong, China, Taiwan, Singapore, the Philippines, Japan, Korea, much of Australia, New Zealand); still LIVE west of UTC+8 until 10:00 PM local tonight (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Attack Forme — easy solo. Hundo 1474 (1842 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
+      "notes": "ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones) (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Attack Forme — easy solo. Hundo 1474 (1842 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
       "types": [
         "Psychic"
       ],
@@ -3402,7 +3402,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+8 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+8 until 10:00 PM local tonight)",
+      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+0 until 10:00 PM local tonight)",
       "windowStart": "2026-11-25T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -3418,7 +3418,7 @@
         "pokeapiId": 10002,
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10002.png"
       },
-      "notes": "ENDED in UTC+8 and ahead after 10:00 PM local Tue 1 Dec (Hong Kong, China, Taiwan, Singapore, the Philippines, Japan, Korea, much of Australia, New Zealand); still LIVE west of UTC+8 until 10:00 PM local tonight (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Defense Forme — hardest of the four (trio). Hundo 1299 (1624 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
+      "notes": "ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones) (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Defense Forme — hardest of the four (trio). Hundo 1299 (1624 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
       "types": [
         "Psychic"
       ],
@@ -3467,7 +3467,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+8 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+8 until 10:00 PM local tonight)",
+      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+0 until 10:00 PM local tonight)",
       "windowStart": "2026-11-25T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -3483,7 +3483,7 @@
         "pokeapiId": 10003,
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10003.png"
       },
-      "notes": "ENDED in UTC+8 and ahead after 10:00 PM local Tue 1 Dec (Hong Kong, China, Taiwan, Singapore, the Philippines, Japan, Korea, much of Australia, New Zealand); still LIVE west of UTC+8 until 10:00 PM local tonight (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Speed Forme. Hundo 1645 (2056 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
+      "notes": "ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones) (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Speed Forme. Hundo 1645 (2056 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
       "types": [
         "Psychic"
       ],
@@ -3532,7 +3532,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": true,
-      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (confirmed LIVE after Twilight Wishes Megas ended Mon 30 Nov 8:00 PM local; ENDED in UTC+8 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+8 until 10:00 PM local tonight)",
+      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (confirmed LIVE after Twilight Wishes Megas ended Mon 30 Nov 8:00 PM local; ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+0 until 10:00 PM local tonight)",
       "windowStart": "2026-11-25T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -3549,7 +3549,7 @@
         "pokeapiId": 376,
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/376.png"
       },
-      "notes": "Confirmed LIVE on Leek Duck current raid-bosses + ScrapedDuck after Twilight Wishes Megas ended Mon 30 Nov 8:00 PM local. ENDED in UTC+8 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+8 until 10:00 PM local tonight (Leek Duck Mega Metagross event page). Catch form: Metagross. Steel/Psychic. Hundo 2166 (2708 Snow/Windy). Shiny-eligible. Elite Charged TM Meteor Mash recommended. Duo.",
+      "notes": "Confirmed LIVE on Leek Duck current raid-bosses + ScrapedDuck after Twilight Wishes Megas ended Mon 30 Nov 8:00 PM local. ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones; Leek Duck Mega Metagross event page). Catch form: Metagross. Steel/Psychic. Hundo 2166 (2708 Snow/Windy). Shiny-eligible. Elite Charged TM Meteor Mash recommended. Duo.",
       "types": [
         "Steel",
         "Psychic"
@@ -3666,10 +3666,10 @@
       "catchForm": null,
       "tier": "1",
       "tierLabel": "1★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED after 10:00 AM local in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; still LIVE in US East until 10:00 AM local shortly after this check, then US Central, Mountain, Pacific, Alaska, and Hawaii)",
+      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED worldwide after 10:00 AM local Tue 1 Dec)",
       "windowStart": "2026-11-30T20:00:00",
       "windowEnd": "2026-12-01T10:00:00",
       "shiny": true,
@@ -3686,7 +3686,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/120.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/120.png",
-      "notes": "Daydream Destinations seasonal 1★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. Still LIVE only in US East until 10:00 AM local shortly after this check, then US Central-Hawaii. Shiny-eligible. Hundo 661 (826 Rainy). Easy solo.",
+      "notes": "Daydream Destinations seasonal 1★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. ENDED worldwide after 10:00 AM local Tue 1 Dec. Shiny-eligible. Hundo 661 (826 Rainy). Easy solo.",
       "types": [
         "Water"
       ],
@@ -3731,10 +3731,10 @@
       "catchForm": null,
       "tier": "1",
       "tierLabel": "1★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED after 10:00 AM local in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; still LIVE in US East until 10:00 AM local shortly after this check, then US Central, Mountain, Pacific, Alaska, and Hawaii)",
+      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED worldwide after 10:00 AM local Tue 1 Dec)",
       "windowStart": "2026-11-30T20:00:00",
       "windowEnd": "2026-12-01T10:00:00",
       "shiny": true,
@@ -3751,7 +3751,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/517.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/517.png",
-      "notes": "Daydream Destinations seasonal 1★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. Still LIVE only in US East until 10:00 AM local shortly after this check, then US Central-Hawaii. Shiny-eligible. Hundo 654 (818 Windy). Easy solo.",
+      "notes": "Daydream Destinations seasonal 1★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. ENDED worldwide after 10:00 AM local Tue 1 Dec. Shiny-eligible. Hundo 654 (818 Windy). Easy solo.",
       "types": [
         "Psychic"
       ],
@@ -3789,10 +3789,10 @@
       "catchForm": null,
       "tier": "1",
       "tierLabel": "1★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED after 10:00 AM local in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; still LIVE in US East until 10:00 AM local shortly after this check, then US Central, Mountain, Pacific, Alaska, and Hawaii)",
+      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED worldwide after 10:00 AM local Tue 1 Dec)",
       "windowStart": "2026-11-30T20:00:00",
       "windowEnd": "2026-12-01T10:00:00",
       "shiny": true,
@@ -3809,7 +3809,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/574.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/574.png",
-      "notes": "Daydream Destinations seasonal 1★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. Still LIVE only in US East until 10:00 AM local shortly after this check, then US Central-Hawaii. Shiny-eligible. Hundo 543 (679 Windy). Easy solo.",
+      "notes": "Daydream Destinations seasonal 1★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. ENDED worldwide after 10:00 AM local Tue 1 Dec. Shiny-eligible. Hundo 543 (679 Windy). Easy solo.",
       "types": [
         "Psychic"
       ],
@@ -3847,10 +3847,10 @@
       "catchForm": null,
       "tier": "1",
       "tierLabel": "1★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED after 10:00 AM local in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; still LIVE in US East until 10:00 AM local shortly after this check, then US Central, Mountain, Pacific, Alaska, and Hawaii)",
+      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED worldwide after 10:00 AM local Tue 1 Dec)",
       "windowStart": "2026-11-30T20:00:00",
       "windowEnd": "2026-12-01T10:00:00",
       "shiny": true,
@@ -3867,7 +3867,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/775.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/775.png",
-      "notes": "Daydream Destinations seasonal 1★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. Still LIVE only in US East until 10:00 AM local shortly after this check, then US Central-Hawaii. Shiny-eligible. Hundo 1475 (1844 Partly Cloudy). Easy solo.",
+      "notes": "Daydream Destinations seasonal 1★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. ENDED worldwide after 10:00 AM local Tue 1 Dec. Shiny-eligible. Hundo 1475 (1844 Partly Cloudy). Easy solo.",
       "types": [
         "Normal"
       ],
@@ -3903,10 +3903,10 @@
       "catchForm": null,
       "tier": "3",
       "tierLabel": "3★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED after 10:00 AM local in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; still LIVE in US East until 10:00 AM local shortly after this check, then US Central, Mountain, Pacific, Alaska, and Hawaii)",
+      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED worldwide after 10:00 AM local Tue 1 Dec)",
       "windowStart": "2026-11-30T20:00:00",
       "windowEnd": "2026-12-01T10:00:00",
       "shiny": true,
@@ -3923,7 +3923,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/36.png",
-      "notes": "Daydream Destinations seasonal 3★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. Still LIVE only in US East until 10:00 AM local shortly after this check, then US Central-Hawaii. Shiny-eligible. Hundo 1392 (1741 Cloudy). Easy trio/duo.",
+      "notes": "Daydream Destinations seasonal 3★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. ENDED worldwide after 10:00 AM local Tue 1 Dec. Shiny-eligible. Hundo 1392 (1741 Cloudy). Easy trio/duo.",
       "types": [
         "Fairy"
       ],
@@ -3964,10 +3964,10 @@
       "catchForm": null,
       "tier": "3",
       "tierLabel": "3★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED after 10:00 AM local in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; still LIVE in US East until 10:00 AM local shortly after this check, then US Central, Mountain, Pacific, Alaska, and Hawaii)",
+      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED worldwide after 10:00 AM local Tue 1 Dec)",
       "windowStart": "2026-11-30T20:00:00",
       "windowEnd": "2026-12-01T10:00:00",
       "shiny": true,
@@ -3985,7 +3985,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/780.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/780.png",
-      "notes": "Daydream Destinations seasonal 3★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. Still LIVE only in US East until 10:00 AM local shortly after this check, then US Central-Hawaii. Shiny-eligible. Hundo 1665 (2081 Partly Cloudy/Windy). No double weakness. Easy trio/duo.",
+      "notes": "Daydream Destinations seasonal 3★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. ENDED worldwide after 10:00 AM local Tue 1 Dec. Shiny-eligible. Hundo 1665 (2081 Partly Cloudy/Windy). No double weakness. Easy trio/duo.",
       "types": [
         "Normal",
         "Dragon"
@@ -4029,10 +4029,10 @@
       "catchForm": null,
       "tier": "3",
       "tierLabel": "3★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED after 10:00 AM local in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; still LIVE in US East until 10:00 AM local shortly after this check, then US Central, Mountain, Pacific, Alaska, and Hawaii)",
+      "window": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED worldwide after 10:00 AM local Tue 1 Dec)",
       "windowStart": "2026-11-30T20:00:00",
       "windowEnd": "2026-12-01T10:00:00",
       "shiny": true,
@@ -4050,7 +4050,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/899.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/899.png",
-      "notes": "Daydream Destinations seasonal 3★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. Still LIVE only in US East until 10:00 AM local shortly after this check, then US Central-Hawaii. Shiny-eligible. Hundo 1561 (1952 Partly Cloudy/Windy). Normal/Psychic — Fighting is neutralized (2× vs Normal, 0.5× vs Psychic). Weak to Bug, Ghost, and Dark. Easy trio/duo.",
+      "notes": "Daydream Destinations seasonal 3★ (Leek Duck current raid-bosses + ScrapedDuck). Replaced by Tropical Paradise after 10:00 AM local Tue 1 Dec. ENDED worldwide after 10:00 AM local Tue 1 Dec. Shiny-eligible. Hundo 1561 (1952 Partly Cloudy/Windy). Normal/Psychic — Fighting is neutralized (2× vs Normal, 0.5× vs Psychic). Weak to Bug, Ghost, and Dark. Easy trio/duo.",
       "types": [
         "Normal",
         "Psychic"
@@ -4096,7 +4096,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 1 Dec 10:00 AM – Mon 7 Dec 8:00 PM local (LIVE in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; starts 10:00 AM local in US East shortly after this check, then US Central, Mountain, Pacific, Alaska, and Hawaii)",
+      "window": "Tue 1 Dec 10:00 AM – Mon 7 Dec 8:00 PM local (LIVE worldwide)",
       "windowStart": "2026-12-01T10:00:00",
       "windowEnd": "2026-12-07T20:00:00",
       "shiny": true,
@@ -4114,7 +4114,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10105.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10105.png",
-      "notes": "Tropical Paradise (official + Leek Duck event page). LIVE after 10:00 AM local Tue 1 Dec in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; starts 10:00 AM local in US East shortly after this check, then US Central-Hawaii, through Mon 7 Dec 8:00 PM local. All shiny-eligible. Ground/Steel 1★. Hundo 389 (486 Sunny/Snow). No double weakness — Fire, Fighting, and Ground are 2× (Steel); Water/Grass/Ice are neutralized. Easy solo.",
+      "notes": "Tropical Paradise (official + Leek Duck event page). Now LIVE worldwide through Mon 7 Dec 8:00 PM local. All shiny-eligible. Ground/Steel 1★. Hundo 389 (486 Sunny/Snow). No double weakness — Fire, Fighting, and Ground are 2× (Steel); Water/Grass/Ice are neutralized. Easy solo.",
       "types": [
         "Ground",
         "Steel"
@@ -4160,7 +4160,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 1 Dec 10:00 AM – Mon 7 Dec 8:00 PM local (LIVE in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; starts 10:00 AM local in US East shortly after this check, then US Central, Mountain, Pacific, Alaska, and Hawaii)",
+      "window": "Tue 1 Dec 10:00 AM – Mon 7 Dec 8:00 PM local (LIVE worldwide)",
       "windowStart": "2026-12-01T10:00:00",
       "windowEnd": "2026-12-07T20:00:00",
       "shiny": true,
@@ -4178,7 +4178,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/592.png",
-      "notes": "Tropical Paradise (official + Leek Duck event page). LIVE after 10:00 AM local Tue 1 Dec in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; starts 10:00 AM local in US East shortly after this check, then US Central-Hawaii, through Mon 7 Dec 8:00 PM local. All shiny-eligible. Water/Ghost 1★ (Male). Hundo 718 (898 Rainy/Fog). Official lists Male and Female Frillish separately. Easy solo.",
+      "notes": "Tropical Paradise (official + Leek Duck event page). Now LIVE worldwide through Mon 7 Dec 8:00 PM local. All shiny-eligible. Water/Ghost 1★ (Male). Hundo 718 (898 Rainy/Fog). Official lists Male and Female Frillish separately. Easy solo.",
       "types": [
         "Water",
         "Ghost"
@@ -4229,7 +4229,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 1 Dec 10:00 AM – Mon 7 Dec 8:00 PM local (LIVE in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; starts 10:00 AM local in US East shortly after this check, then US Central, Mountain, Pacific, Alaska, and Hawaii)",
+      "window": "Tue 1 Dec 10:00 AM – Mon 7 Dec 8:00 PM local (LIVE worldwide)",
       "windowStart": "2026-12-01T10:00:00",
       "windowEnd": "2026-12-07T20:00:00",
       "shiny": true,
@@ -4247,7 +4247,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592-female.png"
       },
       "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.fFEMALE.icon.png",
-      "notes": "Tropical Paradise (official + Leek Duck event page). LIVE after 10:00 AM local Tue 1 Dec in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; starts 10:00 AM local in US East shortly after this check, then US Central-Hawaii, through Mon 7 Dec 8:00 PM local. All shiny-eligible. Water/Ghost 1★ (Female). Hundo 718 (898 Rainy/Fog). Official lists Male and Female Frillish separately. Easy solo.",
+      "notes": "Tropical Paradise (official + Leek Duck event page). Now LIVE worldwide through Mon 7 Dec 8:00 PM local. All shiny-eligible. Water/Ghost 1★ (Female). Hundo 718 (898 Rainy/Fog). Official lists Male and Female Frillish separately. Easy solo.",
       "types": [
         "Water",
         "Ghost"
@@ -4298,7 +4298,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 1 Dec 10:00 AM – Mon 7 Dec 8:00 PM local (LIVE in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; starts 10:00 AM local in US East shortly after this check, then US Central, Mountain, Pacific, Alaska, and Hawaii)",
+      "window": "Tue 1 Dec 10:00 AM – Mon 7 Dec 8:00 PM local (LIVE worldwide)",
       "windowStart": "2026-12-01T10:00:00",
       "windowEnd": "2026-12-07T20:00:00",
       "shiny": true,
@@ -4316,7 +4316,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/769.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/769.png",
-      "notes": "Tropical Paradise (official + Leek Duck event page). LIVE after 10:00 AM local Tue 1 Dec in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; starts 10:00 AM local in US East shortly after this check, then US Central-Hawaii, through Mon 7 Dec 8:00 PM local. All shiny-eligible. Ghost/Ground 1★. Hundo 705 (881 Fog/Sunny). Immune to Normal and Electric. No double weakness. Easy solo.",
+      "notes": "Tropical Paradise (official + Leek Duck event page). Now LIVE worldwide through Mon 7 Dec 8:00 PM local. All shiny-eligible. Ghost/Ground 1★. Hundo 705 (881 Fog/Sunny). Immune to Normal and Electric. No double weakness. Easy solo.",
       "types": [
         "Ghost",
         "Ground"
@@ -4364,7 +4364,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 1 Dec 10:00 AM – Mon 7 Dec 8:00 PM local (LIVE in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; starts 10:00 AM local in US East shortly after this check, then US Central, Mountain, Pacific, Alaska, and Hawaii)",
+      "window": "Tue 1 Dec 10:00 AM – Mon 7 Dec 8:00 PM local (LIVE worldwide)",
       "windowStart": "2026-12-01T10:00:00",
       "windowEnd": "2026-12-07T20:00:00",
       "shiny": true,
@@ -4381,7 +4381,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/771.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/771.png",
-      "notes": "Pokémon GO debut in Tropical Paradise 3★ raids and the event GO Pass (official + Leek Duck). Shiny available from debut. Tropical Paradise (official + Leek Duck event page). LIVE after 10:00 AM local Tue 1 Dec in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; starts 10:00 AM local in US East shortly after this check, then US Central-Hawaii, through Mon 7 Dec 8:00 PM local. All shiny-eligible. Hundo 784 (980 Rainy) — Leek Duck event page. Can learn Soak starting with this event (official). Easy solo/duo.",
+      "notes": "Pokémon GO debut in Tropical Paradise 3★ raids and the event GO Pass (official + Leek Duck). Shiny available from debut. Tropical Paradise (official + Leek Duck event page). Now LIVE worldwide through Mon 7 Dec 8:00 PM local. All shiny-eligible. Hundo 784 (980 Rainy) — Leek Duck event page. Can learn Soak starting with this event (official). Easy solo/duo.",
       "types": [
         "Water"
       ],
@@ -4426,10 +4426,10 @@
       "catchForm": null,
       "tier": "5",
       "tierLabel": "5★",
-      "category": "upcoming",
+      "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (upcoming — starts 6:00 AM local Wed 2 Dec)",
+      "window": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west)",
       "windowStart": "2026-12-02T06:00:00",
       "windowEnd": "2026-12-08T22:00:00",
       "shiny": true,
@@ -4446,7 +4446,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/895.png",
-      "notes": "Upcoming 5★ from Wed 2 Dec 6:00 AM through Tue 8 Dec 10:00 PM local (Leek Duck event page). Shiny-eligible. Raid Hour Wed 2 Dec 6:00–7:00 PM local. Hundo 1699 (2124 Windy) — GBL Note + PogoTools. Catch floor cited 1614 unboosted (GBL Note). Pure Dragon.",
+      "notes": "LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec (Hong Kong, China, Taiwan, Singapore, the Philippines, Japan, Korea, Australia, New Zealand); starts 6:00 AM local further west (UTC+7 in about 25 minutes at this check, then the rest of Asia, the Middle East, Europe overnight, and the Americas after tonight's Deoxys close plus the gap until 6:00 AM). Through Tue 8 Dec 10:00 PM local (Leek Duck event page). Shiny-eligible. Raid Hour Wed 2 Dec 6:00–7:00 PM local. Hundo 1699 (2124 Windy) — GBL Note + PogoTools. Catch floor cited 1614 unboosted (GBL Note). Pure Dragon.",
       "types": [
         "Dragon"
       ],
@@ -4482,7 +4482,7 @@
         }
       ],
       "countersSource": "GBL Note Regidrago Raid Guide (26 Nov 2026)",
-      "highlight": false
+      "highlight": true
     },
     {
       "id": "mega-slowbro-dec2",
@@ -4492,10 +4492,10 @@
       "catchForm": "Slowbro",
       "tier": "mega",
       "tierLabel": "Mega",
-      "category": "upcoming",
+      "category": "current",
       "isShadow": false,
       "isMega": true,
-      "window": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (upcoming — starts 6:00 AM local Wed 2 Dec)",
+      "window": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west)",
       "windowStart": "2026-12-02T06:00:00",
       "windowEnd": "2026-12-08T22:00:00",
       "shiny": true,
@@ -4513,7 +4513,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/80.png",
-      "notes": "Upcoming Mega from Wed 2 Dec 6:00 AM through Tue 8 Dec 10:00 PM local (Leek Duck event page; also listed on Tropical Paradise raids). Catch form: Slowbro. Shiny-eligible. Hundo 1454 (1817 Rainy/Windy) — Leek Duck Tropical Paradise page. Super Max Level for Mega Slowbro unlocks starting with Tropical Paradise (official); Chilling Water+ while Mega Evolved. Plan 2–3 trainers (GO Hub).",
+      "notes": "LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west, through Tue 8 Dec 10:00 PM local (Leek Duck event page; also listed on Tropical Paradise raids). Catch form: Slowbro. Shiny-eligible. Hundo 1454 (1817 Rainy/Windy) — Leek Duck Tropical Paradise page. Super Max Level for Mega Slowbro unlocks starting with Tropical Paradise (official); Chilling Water+ while Mega Evolved. Plan 2–3 trainers (GO Hub).",
       "types": [
         "Water",
         "Psychic"
@@ -4552,7 +4552,7 @@
         }
       ],
       "countersSource": "GO Hub Mega Slowbro counters + Pokebattler (Dec 2026 window)",
-      "highlight": false
+      "highlight": true
     },
     {
       "id": "shadow-dialga-dec2",
@@ -4562,10 +4562,10 @@
       "catchForm": "Dialga",
       "tier": "shadow-5",
       "tierLabel": "Shadow 5★",
-      "category": "upcoming",
+      "category": "current",
       "isShadow": true,
       "isMega": false,
-      "window": "Wed 2 Dec 6:00 AM – Tue 5 Jan 2027 10:00 PM local (upcoming — starts 6:00 AM local Wed 2 Dec; GO Hub: weekend Shadow Raids; Leek Duck event page does not specify weekends-only)",
+      "window": "Wed 2 Dec 6:00 AM – Tue 5 Jan 2027 10:00 PM local (LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west; GO Hub: weekend Shadow Raids; Leek Duck event page does not specify weekends-only)",
       "windowStart": "2026-12-02T06:00:00",
       "windowEnd": "2027-01-05T22:00:00",
       "shiny": true,
@@ -4583,15 +4583,15 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/483.png",
-      "notes": "Upcoming Shadow 5★ from Wed 2 Dec 6:00 AM through Tue 5 Jan 2027 10:00 PM local (Leek Duck event page). Shiny Shadow Dialga is available (Leek Duck + GO Hub). GO Hub describes this as weekend Shadow Raids; the Leek Duck event page does not specify weekends-only — marked with that caveat. Hundo 2307 (2884 Snow/Windy); catch range 2145–2307 / 2682–2884 (GO Hub Shadow Dialga Raid Guide / The Click). IV floor 6/6/6, hundo 1/1000. Local-only; Purified Gems when enraged. Plan 4–5 trainers (GO Hub). Steel/Dragon: Fighting, Ground, and Fire are 2×; Dragon/Fairy/Ice are neutralized by Steel.",
+      "notes": "Window is open in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west, through Tue 5 Jan 2027 10:00 PM local (Leek Duck event page). Shiny Shadow Dialga is available (Leek Duck + GO Hub). GO Hub describes this as weekend Shadow Raids; the Leek Duck event page does not specify weekends-only — marked with that caveat. If weekends-only holds, the first gyms may be this coming weekend (5–6 Dec), not Wednesday morning. Hundo 2307 (2884 Snow/Windy); catch range 2145–2307 / 2682–2884 (GO Hub Shadow Dialga Raid Guide / The Click). IV floor 6/6/6, hundo 1/1000. Local-only; Purified Gems when enraged. Plan 4–5 trainers (GO Hub). Steel/Dragon: Fighting, Ground, and Fire are 2×; Dragon/Fairy/Ice are neutralized by Steel.",
       "types": [
         "Steel",
         "Dragon"
       ],
       "weakTo": [
-        "Fighting",
-        "Ground",
-        "Fire"
+        "Fighting 2×",
+        "Ground 2×",
+        "Fire 2×"
       ],
       "counters": [
         {
@@ -4620,36 +4620,36 @@
         }
       ],
       "countersSource": "GO Hub Shadow Dialga counters + Pokebattler (Nov/Dec 2026)",
-      "highlight": false
+      "highlight": true
     }
   ],
   "events": [
     {
       "id": "seasonal-1-3-star-nov30",
-      "when": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (mostly ended; still LIVE in US East and westward until 10:00 AM local)",
-      "title": "Seasonal 1★ / 3★ (Staryu, Munna, Gothita, Komala / Clefable, Drampa, Wyrdeer)",
-      "impact": "Appeared after Twilight Wishes ended Mon 30 Nov 8:00 PM local (Leek Duck current bosses + ScrapedDuck). Already replaced by Tropical Paradise 1★/3★ after 10:00 AM local Tue 1 Dec in most of the world. Still LIVE until 10:00 AM local in US East (shortly after this check) and westward.",
+      "when": "Mon 30 Nov 8:00 PM – Tue 1 Dec 10:00 AM local (ENDED worldwide after 10:00 AM local Tue 1 Dec)",
+      "title": "Seasonal 1★ / 3★ (Staryu, Munna, Gothita, Komala / Clefable, Drampa, Wyrdeer) (ENDED worldwide)",
+      "impact": "ENDED worldwide after 10:00 AM local Tue 1 Dec, including the Americas, Alaska, and Hawaii. Replaced by Tropical Paradise 1★/3★ (Leek Duck current bosses + official event page).",
       "urgent": false
     },
     {
       "id": "shadow-dialga-dec2",
-      "when": "Wed 2 Dec 6:00 AM – Tue 5 Jan 2027 10:00 PM local (upcoming)",
-      "title": "Shadow Dialga 5★ (upcoming)",
-      "impact": "Starts Wed 2 Dec 6:00 AM local through Tue 5 Jan 2027 10:00 PM local (Leek Duck event page). Shiny Shadow Dialga available. Hundo 2307 / 2884 Snow/Windy (GO Hub). GO Hub describes weekend Shadow Raids; Leek Duck event page does not specify weekends-only. IV floor 6/6/6. Local-only; Purified Gems when enraged.",
-      "urgent": false
+      "when": "Wed 2 Dec 6:00 AM – Tue 5 Jan 2027 10:00 PM local (LIVE in UTC+8+ after 6:00 AM local; starts 6:00 AM local further west)",
+      "title": "Shadow Dialga 5★ (LIVE in UTC+8+)",
+      "impact": "Window is open in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west, through Tue 5 Jan 2027 10:00 PM local (Leek Duck event page). Shiny Shadow Dialga available. Hundo 2307 / 2884 Snow/Windy (GO Hub). GO Hub describes weekend Shadow Raids; Leek Duck event page does not specify weekends-only — if weekends-only holds, first gyms may be 5–6 Dec. IV floor 6/6/6. Local-only; Purified Gems when enraged.",
+      "urgent": true
     },
     {
       "id": "tropical-paradise-2026",
-      "when": "Tue 1 Dec 10:00 AM – Mon 7 Dec 8:00 PM local (LIVE in most of the world; starts 10:00 AM local in US East and westward)",
-      "title": "Tropical Paradise (LIVE)",
-      "impact": "Pyukumuku debuts in 3★ raids (shiny-eligible; hundo 784 / 980 Rainy) plus 1★ Alolan Diglett, Frillish (Male/Female), and Sandygast — official + Leek Duck. Already LIVE after 10:00 AM local in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; starts 10:00 AM local in US East shortly after this check, then US Central–Hawaii. No event egg override published. Mega Slowbro (and its first Super Max Level) starts in Mega Raids Wed 2 Dec 6:00 AM, after this event’s 10:00 AM start.",
+      "when": "Tue 1 Dec 10:00 AM – Mon 7 Dec 8:00 PM local (LIVE worldwide)",
+      "title": "Tropical Paradise (LIVE worldwide)",
+      "impact": "Now LIVE worldwide through Mon 7 Dec 8:00 PM local. Pyukumuku debuts in 3★ raids (shiny-eligible; hundo 784 / 980 Rainy) plus 1★ Alolan Diglett, Frillish (Male/Female), and Sandygast — official + Leek Duck. No event egg override published. Mega Slowbro (and its first Super Max Level) is now in Mega Raids in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west.",
       "urgent": true
     },
     {
       "id": "daydream-destinations-2026",
-      "when": "Tue 1 Dec 2026 10:00 AM – Mon 1 Mar 2027 10:00 AM local (LIVE in most of the world; starts 10:00 AM local in US East and westward)",
-      "title": "Season: Daydream Destinations (LIVE)",
-      "impact": "New season started Tue 1 Dec 10:00 AM local (official season page + Leek Duck). Already LIVE in Asia, Oceania, Europe, Africa, and the Americas through UTC-4; starts 10:00 AM local in US East shortly after this check, then US Central–Hawaii. Egg pools have rotated (see Eggs tab). Twilight Trails ended at the same 10:00 AM local boundary.",
+      "when": "Tue 1 Dec 2026 10:00 AM – Mon 1 Mar 2027 10:00 AM local (LIVE worldwide)",
+      "title": "Season: Daydream Destinations (LIVE worldwide)",
+      "impact": "Now LIVE worldwide after 10:00 AM local Tue 1 Dec (official season page + Leek Duck). Egg pools have rotated (see Eggs tab). Twilight Trails ended at the same 10:00 AM local boundary. Eggs obtained before that local start still hatch the previous Twilight Trails pool.",
       "urgent": true
     },
     {
@@ -4738,10 +4738,10 @@
     },
     {
       "id": "shadow-tornadus-resume-nov16",
-      "when": "Mon 16 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (weekends only; package ending tonight)",
-      "title": "Shadow Tornadus (Incarnate) weekend window (package ending tonight)",
-      "impact": "Last weekend window ENDED Sun 29 Nov — not in gyms midweek. Package ends Tue 1 Dec 10:00 PM local (Leek Duck event page). Already ended in UTC+8 and ahead after 10:00 PM local; still ends 10:00 PM local tonight west of UTC+8. Shadow Dialga starts Wed 2 Dec 6:00 AM local.",
-      "urgent": true
+      "when": "Mon 16 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (weekends only; last weekend ended Sun 29 Nov; package ENDED in UTC+0+; still ends tonight west of UTC+0)",
+      "title": "Shadow Tornadus (Incarnate) weekend window (package ending tonight west of UTC+0)",
+      "impact": "Last weekend window ENDED Sun 29 Nov — not in gyms midweek anywhere. Package ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still ends 10:00 PM local tonight west of UTC+0 (the Americas, Alaska, Hawaii, and remaining western zones). Shadow Dialga starts Wed 2 Dec 6:00 AM local (GO Hub: weekends; Leek Duck event page does not specify weekends-only).",
+      "urgent": false
     },
     {
       "id": "dynamax-trails-nov16",
@@ -4794,16 +4794,16 @@
     },
     {
       "id": "deoxys-formes-nov25",
-      "when": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+8+; still LIVE west of UTC+8 until 10:00 PM local tonight)",
-      "title": "Deoxys (Normal / Attack / Defense / Speed) 5★ (ending tonight)",
-      "impact": "ENDED in UTC+8 and ahead after 10:00 PM local Tue 1 Dec (Hong Kong, China, Taiwan, Singapore, the Philippines, Japan, Korea, much of Australia, New Zealand). Still LIVE west of UTC+8 until 10:00 PM local tonight (Leek Duck event page). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM. All four formes shiny-eligible. Hundos: Normal 1806 / 2257 Windy, Attack 1474 / 1842, Defense 1299 / 1624, Speed 1645 / 2056.",
+      "when": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+0 and ahead; still LIVE west of UTC+0 until 10:00 PM local tonight)",
+      "title": "Deoxys (all formes) 5★ (ending tonight west of UTC+0)",
+      "impact": "ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania). Still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible.",
       "urgent": true
     },
     {
       "id": "mega-metagross-nov25",
-      "when": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (confirmed live after TW ended; ending tonight)",
-      "title": "Mega Metagross in Mega Raids (ending tonight)",
-      "impact": "Confirmed live on Leek Duck current raid-bosses + ScrapedDuck after Twilight Wishes Megas ended Mon 30 Nov 8:00 PM local. ENDED in UTC+8 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+8 until 10:00 PM local tonight. Hundo 2166 / 2708 Snow/Windy. Catch Metagross. Replaced by Mega Slowbro from Wed 2 Dec 6:00 AM local.",
+      "when": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+0 and ahead; still LIVE west of UTC+0 until 10:00 PM local tonight)",
+      "title": "Mega Metagross (ending tonight west of UTC+0)",
+      "impact": "ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania). Still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones). After 10:00 PM local there is a gap until Mega Slowbro starts Wed 2 Dec 6:00 AM local. Catch form: Metagross. Shiny-eligible.",
       "urgent": true
     },
     {
@@ -4836,24 +4836,24 @@
     },
     {
       "id": "regidrago-dec2",
-      "when": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (upcoming)",
-      "title": "Regidrago 5★ (upcoming)",
-      "impact": "Starts Wed 2 Dec 6:00 AM local after tonight’s Deoxys package ends 10:00 PM local (Leek Duck). Shiny-eligible. Hundo 1699 / 2124 Windy (GBL Note + PogoTools). Raid Hour Wed 2 Dec 6–7 PM local.",
-      "urgent": false
+      "when": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (LIVE in UTC+8+ after 6:00 AM local; starts 6:00 AM local further west)",
+      "title": "Regidrago 5★ (LIVE in UTC+8+)",
+      "impact": "LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west, through Tue 8 Dec 10:00 PM local (Leek Duck). Shiny-eligible. Hundo 1699 / 2124 Windy (GBL Note + PogoTools). Raid Hour later today, Wed 2 Dec 6–7 PM local. Deoxys 5★ has ended in UTC+0 and ahead; still live west of UTC+0 until 10:00 PM local tonight, then a gap until 6:00 AM.",
+      "urgent": true
     },
     {
       "id": "raid-hour-regidrago-dec2",
-      "when": "Wed 2 Dec 6:00–7:00 PM local (upcoming)",
-      "title": "Raid Hour: Regidrago (upcoming)",
+      "when": "Wed 2 Dec 6:00–7:00 PM local (later today)",
+      "title": "Raid Hour: Regidrago (later today)",
       "impact": "Increased 5★ Regidrago raids Wed 2 Dec 6:00–7:00 PM local (Leek Duck Raid Hour page).",
-      "urgent": false
+      "urgent": true
     },
     {
       "id": "mega-slowbro-dec2",
-      "when": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (upcoming)",
-      "title": "Mega Slowbro in Mega Raids (upcoming)",
-      "impact": "Starts Wed 2 Dec 6:00 AM local (Leek Duck + Tropical Paradise raids section). Catch Slowbro, hundo 1454 / 1817 Rainy/Windy. Super Max Level unlocks starting with Tropical Paradise (official). Shiny-eligible. Plan 2–3 trainers (GO Hub).",
-      "urgent": false
+      "when": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (LIVE in UTC+8+ after 6:00 AM local; starts 6:00 AM local further west)",
+      "title": "Mega Slowbro in Mega Raids (LIVE in UTC+8+)",
+      "impact": "LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west (Leek Duck + Tropical Paradise raids section). Catch Slowbro, hundo 1454 / 1817 Rainy/Windy. Super Max Level unlocks starting with Tropical Paradise (official). Shiny-eligible. Plan 2–3 trainers (GO Hub).",
+      "urgent": true
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "asOf": "2026-12-01",
-    "asOfLabel": "1 Dec 2026 ~10:30 PM HKT (Daydream Destinations egg pools LIVE in most of the world; US East and westward start 10:00 AM local)",
+    "asOf": "2026-12-02",
+    "asOfLabel": "2 Dec 2026 ~6:30 AM HKT (Daydream Destinations egg pools now LIVE worldwide after 10:00 AM local Tue 1 Dec)",
     "season": "Daydream Destinations",
     "seasonWindow": "Tue 1 Dec 2026 10:00 AM – Mon 1 Mar 2027 10:00 AM local",
     "sources": [
@@ -35,7 +35,7 @@
       "1 km starter pool is unchanged from the prior season except shiny Sobble is now marked on the chart.",
       "7 km Friend Gift, 7 km Route / Mateo, and 12 km Strange Egg species are unchanged versus the late Twilight Trails lists.",
       "New or moved species this season: 2 km adds Yamper, Swablu, Vulpix and drops Pichu, Togepi, Tadbulb; 5 km adds Flittle and Lickitung and drops Fidough, Sizzlipede, Maschiff (Maschiff moves to 5 km AS), and regional Mime Jr.; 10 km adds Goomy and drops Impidimp and Frigibax (Frigibax moves to 10 km AS); 10 km AS now Gible, Drampa, Frigibax (incomplete).",
-      "In time zones that have not yet reached 10:00 AM local Tue 1 Dec (US East and westward at this check), newly obtained eggs may still use the Twilight Trails pool until the season starts."
+      "Daydream Destinations pools are now live worldwide after 10:00 AM local Tue 1 Dec. Eggs obtained before that local start still hatch the previous Twilight Trails pool."
     ]
   },
   "eggs": [
@@ -44,7 +44,7 @@
       "distanceKm": 1,
       "label": "1 km Eggs",
       "source": "PokéStops / Gyms (seasonal)",
-      "window": "Daydream Destinations season (LIVE after 10:00 AM local Tue 1 Dec in most of the world; starts 10:00 AM local in US East and westward). Eggs picked up before the season start still hatch the Twilight Trails pool.",
+      "window": "Daydream Destinations season (LIVE worldwide after 10:00 AM local Tue 1 Dec). Eggs picked up before the season start still hatch the Twilight Trails pool.",
       "incomplete": false,
       "pokemon": [
         {
@@ -325,7 +325,7 @@
       "distanceKm": 2,
       "label": "2 km Eggs",
       "source": "PokéStops / Gyms",
-      "window": "Daydream Destinations season (LIVE after 10:00 AM local Tue 1 Dec in most of the world; starts 10:00 AM local in US East and westward). Eggs picked up before the season start still hatch the Twilight Trails pool.",
+      "window": "Daydream Destinations season (LIVE worldwide after 10:00 AM local Tue 1 Dec). Eggs picked up before the season start still hatch the Twilight Trails pool.",
       "incomplete": false,
       "pokemon": [
         {
@@ -405,7 +405,7 @@
       "distanceKm": 5,
       "label": "5 km Eggs",
       "source": "PokéStops / Gyms",
-      "window": "Daydream Destinations season (LIVE after 10:00 AM local Tue 1 Dec in most of the world; starts 10:00 AM local in US East and westward). Eggs picked up before the season start still hatch the Twilight Trails pool.",
+      "window": "Daydream Destinations season (LIVE worldwide after 10:00 AM local Tue 1 Dec). Eggs picked up before the season start still hatch the Twilight Trails pool.",
       "incomplete": false,
       "pokemon": [
         {
@@ -487,7 +487,7 @@
       "distanceKm": 5,
       "label": "5 km Adventure Sync",
       "source": "Weekly Adventure Sync (25 km milestone)",
-      "window": "Daydream Destinations season (LIVE after 10:00 AM local Tue 1 Dec in most of the world; starts 10:00 AM local in US East and westward). Eggs picked up before the season start still hatch the Twilight Trails pool.",
+      "window": "Daydream Destinations season (LIVE worldwide after 10:00 AM local Tue 1 Dec). Eggs picked up before the season start still hatch the Twilight Trails pool.",
       "incomplete": true,
       "pokemon": [
         {
@@ -528,7 +528,7 @@
       "distanceKm": 7,
       "label": "7 km Eggs (Friend Gifts)",
       "source": "Opening Gifts from friends",
-      "window": "Daydream Destinations season (LIVE after 10:00 AM local Tue 1 Dec in most of the world; starts 10:00 AM local in US East and westward). Eggs picked up before the season start still hatch the Twilight Trails pool.",
+      "window": "Daydream Destinations season (LIVE worldwide after 10:00 AM local Tue 1 Dec). Eggs picked up before the season start still hatch the Twilight Trails pool.",
       "incomplete": false,
       "pokemon": [
         {
@@ -615,7 +615,7 @@
       "distanceKm": 7,
       "label": "7 km Eggs (Route / Mateo)",
       "source": "Mateo's Gift Exchange at end of a Route",
-      "window": "Daydream Destinations season (LIVE after 10:00 AM local Tue 1 Dec in most of the world; starts 10:00 AM local in US East and westward). Eggs picked up before the season start still hatch the Twilight Trails pool.",
+      "window": "Daydream Destinations season (LIVE worldwide after 10:00 AM local Tue 1 Dec). Eggs picked up before the season start still hatch the Twilight Trails pool.",
       "incomplete": false,
       "pokemon": [
         {
@@ -680,7 +680,7 @@
       "distanceKm": 10,
       "label": "10 km Eggs",
       "source": "PokéStops / Gyms",
-      "window": "Daydream Destinations season (LIVE after 10:00 AM local Tue 1 Dec in most of the world; starts 10:00 AM local in US East and westward). Eggs picked up before the season start still hatch the Twilight Trails pool.",
+      "window": "Daydream Destinations season (LIVE worldwide after 10:00 AM local Tue 1 Dec). Eggs picked up before the season start still hatch the Twilight Trails pool.",
       "incomplete": false,
       "pokemon": [
         {
@@ -750,7 +750,7 @@
       "distanceKm": 10,
       "label": "10 km Adventure Sync",
       "source": "Weekly Adventure Sync (50 km milestone)",
-      "window": "Daydream Destinations season (LIVE after 10:00 AM local Tue 1 Dec in most of the world; starts 10:00 AM local in US East and westward). Eggs picked up before the season start still hatch the Twilight Trails pool.",
+      "window": "Daydream Destinations season (LIVE worldwide after 10:00 AM local Tue 1 Dec). Eggs picked up before the season start still hatch the Twilight Trails pool.",
       "incomplete": true,
       "pokemon": [
         {
@@ -791,7 +791,7 @@
       "distanceKm": 12,
       "label": "12 km Strange Eggs",
       "source": "Defeating Team GO Rocket Leaders",
-      "window": "Daydream Destinations season (LIVE after 10:00 AM local Tue 1 Dec in most of the world; starts 10:00 AM local in US East and westward). Eggs picked up before the season start still hatch the Twilight Trails pool.",
+      "window": "Daydream Destinations season (LIVE worldwide after 10:00 AM local Tue 1 Dec). Eggs picked up before the season start still hatch the Twilight Trails pool.",
       "incomplete": false,
       "pokemon": [
         {
@@ -859,5 +859,5 @@
     }
   ],
   "eventEggs": [],
-  "eventEggsNote": "No event egg override is published for Tropical Paradise (official event page + Leek Duck). Daydream Destinations seasonal distance pools apply to eggs obtained after 10:00 AM local Tue 1 Dec. Egg contents are fixed at pickup — eggs obtained before the season start still hatch the previous Twilight Trails pool."
+  "eventEggsNote": "No event egg override is published for Tropical Paradise (official event page + Leek Duck). Daydream Destinations seasonal distance pools apply to eggs obtained after 10:00 AM local Tue 1 Dec and are now live worldwide. Egg contents are fixed at pickup — eggs obtained before the season start still hatch the previous Twilight Trails pool."
 }
