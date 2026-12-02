@@ -1,12 +1,12 @@
 {
   "meta": {
     "asOf": "2026-12-02",
-    "asOfLabel": "2 Dec 2026 ~6:30 AM HKT (Regidrago 5★ + Mega Slowbro + Shadow Dialga live in UTC+8+; Tropical Paradise 1★/3★ live worldwide; Deoxys + Mega Metagross still live west of UTC+0 until 10:00 PM local Tue 1 Dec)",
+    "asOfLabel": "2 Dec 2026 ~10:30 PM HKT (Regidrago 5★ + Mega Slowbro + Shadow Dialga + new Shadow 1★/3★ live in UTC-8+ including US Pacific; Raid Hour ended in UTC+0+, later today in the Americas; Deoxys + Mega Metagross ended worldwide; Tropical Paradise 1★/3★ live worldwide)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
       "urgent": true,
-      "text": "Morning refresh 2 Dec 2026 ~6:30 AM HKT: Regidrago 5★ and Mega Slowbro are LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec (Hong Kong, China, Taiwan, Singapore, the Philippines, Japan, Korea, Australia, New Zealand). They start at 6:00 AM local further west (UTC+7 Thailand/Vietnam/western Indonesia about 25 minutes after this check, then the rest of Asia, the Middle East, and Europe overnight). Regidrago Raid Hour is later today, Wed 2 Dec 6–7 PM local. Shadow Dialga 5★ is on the same 6:00 AM start through Tue 5 Jan 2027 10:00 PM local (shiny-eligible; GO Hub: weekends; Leek Duck event page does not specify weekends-only). Deoxys (Normal / Attack / Defense / Speed) 5★, Mega Metagross, and the Shadow Tornadus (Incarnate) package have now ended in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); they are still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones). After 10:00 PM local there is a gap until 6:00 AM Wed 2 Dec. Shadow Tornadus is weekends only — last weekend ended Sun 29 Nov, so it is not in gyms midweek even where the package is still open. Tropical Paradise 1★ Alolan Diglett, Frillish (Male/Female), and Sandygast (all shiny-eligible) and 3★ Pyukumuku debut (shiny-eligible; hundo 784 / 980 Rainy) are now LIVE worldwide through Mon 7 Dec 8:00 PM local. Seasonal 1★ Staryu/Munna/Gothita/Komala and 3★ Clefable/Drampa/Wyrdeer have ended worldwide after 10:00 AM local Tue 1 Dec. Daydream Destinations egg pools are live worldwide (Leek Duck still Updated Nov 30; no Tropical Paradise event eggs). Rocket lineups unchanged (Leek Duck still matches the October leaders/grunts; Giovanni still not confirmed active)."
+      "text": "Evening refresh 2 Dec 2026 ~10:30 PM HKT: Deoxys (Normal / Attack / Defense / Speed) 5★, Mega Metagross, and the Shadow Tornadus (Incarnate) package have now ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Regidrago 5★ and Mega Slowbro are LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec (Asia, Oceania, Europe, Africa, and the Americas through US Pacific, which started shortly before this check). They start at 6:00 AM local in Alaska, Hawaii, and remaining western zones, and run through Tue 8 Dec 10:00 PM local. Regidrago Raid Hour (Wed 2 Dec 6–7 PM local) has ended in UTC+0 and ahead (Europe, Africa, Asia, Oceania); it is later today in the Americas, Alaska, Hawaii, and remaining western zones. Shadow Dialga 5★ is on the same 6:00 AM start through Tue 5 Jan 2027 10:00 PM local (shiny-eligible; GO Hub: weekends; Leek Duck event page does not specify weekends-only). New Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler are listed with the Dialga rotation (Leek Duck current bosses + ScrapedDuck + GO Hub) and follow the same 6:00 AM start. The previous Shadow 1★/3★ (Larvitar, Mudkip, Makuhita, Cranidos / Prinplup, Piloswine, Poliwhirl) have ended worldwide after 10:00 PM local Tue 1 Dec. Tropical Paradise 1★ Alolan Diglett, Frillish (Male/Female), and Sandygast and 3★ Pyukumuku debut remain LIVE worldwide through Mon 7 Dec 8:00 PM local. Leek Duck’s current raid-bosses list and ScrapedDuck are stale on 5★/Mega (still showing Deoxys and Mega Metagross); 5★/Mega windows follow Leek Duck event pages + GO Hub. Egg pools unchanged (Leek Duck still Updated Nov 30; no Tropical Paradise event eggs). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -732,10 +732,10 @@
       "catchForm": null,
       "tier": "shadow-1",
       "tierLabel": "Shadow 1★",
-      "category": "current",
+      "category": "ended",
       "isShadow": true,
       "isMega": false,
-      "window": "Since Wed 4 Nov 6:00 AM local (GO Hub still listing as current; continues past first Tornadus weekend)",
+      "window": "Wed 4 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ended with the Shadow Tornadus package; ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-11-04T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -753,7 +753,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png"
       },
       "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm246.icon.png",
-      "notes": "Shadow Larvitar — LIVE in Shadow 1★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Rock/Ground — Water/Grass double weakness. Leek Duck/ScrapedDuck/PoGoPit still stale on prior Gastly set + Landorus 5★ header. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. CP 513–594 (642–743 Partly Cloudy/Sunny). Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
+      "notes": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shadow Larvitar — LIVE in Shadow 1★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Rock/Ground — Water/Grass double weakness. Leek Duck/ScrapedDuck/PoGoPit still stale on prior Gastly set + Landorus 5★ header. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. CP 513–594 (642–743 Partly Cloudy/Sunny). Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
       "types": [
         "Rock",
         "Ground"
@@ -788,7 +788,8 @@
           "moves": "Razor Leaf / Leaf Blade"
         }
       ],
-      "countersSource": "GO Hub Larvitar counters (db.pokemongohub.net/pokemon/246/counters)"
+      "countersSource": "GO Hub Larvitar counters (db.pokemongohub.net/pokemon/246/counters)",
+      "highlight": false
     },
     {
       "id": "shadow-mudkip",
@@ -798,10 +799,10 @@
       "catchForm": null,
       "tier": "shadow-1",
       "tierLabel": "Shadow 1★",
-      "category": "current",
+      "category": "ended",
       "isShadow": true,
       "isMega": false,
-      "window": "Since Wed 4 Nov 6:00 AM local (GO Hub still listing as current; continues past first Tornadus weekend)",
+      "window": "Wed 4 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ended with the Shadow Tornadus package; ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-11-04T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -818,7 +819,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png"
       },
       "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm258.icon.png",
-      "notes": "Shadow Mudkip — LIVE in Shadow 1★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Water — Electric/Grass weak. Leek Duck/ScrapedDuck/PoGoPit still stale on prior Totodile set. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. CP 560–644 (700–805 Rainy). Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
+      "notes": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shadow Mudkip — LIVE in Shadow 1★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Water — Electric/Grass weak. Leek Duck/ScrapedDuck/PoGoPit still stale on prior Totodile set. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. CP 560–644 (700–805 Rainy). Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
       "types": [
         "Water"
       ],
@@ -848,7 +849,8 @@
           "moves": "Thunder Fang / Discharge"
         }
       ],
-      "countersSource": "GO Hub Mudkip counters (db.pokemongohub.net/pokemon/258/counters)"
+      "countersSource": "GO Hub Mudkip counters (db.pokemongohub.net/pokemon/258/counters)",
+      "highlight": false
     },
     {
       "id": "shadow-makuhita",
@@ -858,10 +860,10 @@
       "catchForm": null,
       "tier": "shadow-1",
       "tierLabel": "Shadow 1★",
-      "category": "current",
+      "category": "ended",
       "isShadow": true,
       "isMega": false,
-      "window": "Since Wed 4 Nov 6:00 AM local (GO Hub still listing as current; continues past first Tornadus weekend)",
+      "window": "Wed 4 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ended with the Shadow Tornadus package; ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-11-04T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -878,7 +880,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/296.png"
       },
       "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm296.icon.png",
-      "notes": "Shadow Makuhita — LIVE in Shadow 1★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Fighting — Flying/Psychic/Fairy weak. Easy solo. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. CP 391–467 (489–583 Cloudy). Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
+      "notes": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shadow Makuhita — LIVE in Shadow 1★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Fighting — Flying/Psychic/Fairy weak. Easy solo. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. CP 391–467 (489–583 Cloudy). Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
       "types": [
         "Fighting"
       ],
@@ -909,7 +911,8 @@
           "moves": "Charm / Dazzling Gleam"
         }
       ],
-      "countersSource": "type meta (Fighting weaknesses)"
+      "countersSource": "type meta (Fighting weaknesses)",
+      "highlight": false
     },
     {
       "id": "shadow-cranidos",
@@ -919,10 +922,10 @@
       "catchForm": null,
       "tier": "shadow-1",
       "tierLabel": "Shadow 1★",
-      "category": "current",
+      "category": "ended",
       "isShadow": true,
       "isMega": false,
-      "window": "Since Wed 4 Nov 6:00 AM local (GO Hub still listing as current; continues past first Tornadus weekend)",
+      "window": "Wed 4 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ended with the Shadow Tornadus package; ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-11-04T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -939,7 +942,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/408.png"
       },
       "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm408.icon.png",
-      "notes": "Shadow Cranidos — LIVE in Shadow 1★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Rock — Water/Grass/Fighting/Ground/Steel weak. Higher CP than other Shadow 1★. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. CP 922–1040 (1153–1300 Partly Cloudy). Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
+      "notes": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shadow Cranidos — LIVE in Shadow 1★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Rock — Water/Grass/Fighting/Ground/Steel weak. Higher CP than other Shadow 1★. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. CP 922–1040 (1153–1300 Partly Cloudy). Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
       "types": [
         "Rock"
       ],
@@ -972,7 +975,8 @@
           "moves": "Double Kick / Sacred Sword"
         }
       ],
-      "countersSource": "type meta (Rock weaknesses)"
+      "countersSource": "type meta (Rock weaknesses)",
+      "highlight": false
     },
     {
       "id": "shadow-prinplup",
@@ -982,10 +986,10 @@
       "catchForm": null,
       "tier": "shadow-3",
       "tierLabel": "Shadow 3★",
-      "category": "current",
+      "category": "ended",
       "isShadow": true,
       "isMega": false,
-      "window": "Since Wed 4 Nov 6:00 AM local (GO Hub still listing as current; continues past first Tornadus weekend)",
+      "window": "Wed 4 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ended with the Shadow Tornadus package; ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-11-04T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -1002,7 +1006,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/394.png"
       },
       "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm394.icon.png",
-      "notes": "Shadow Prinplup — LIVE in Shadow 3★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Water — Electric/Grass weak. CP max 972 / 1215 Rainy (Dexerto + GO Hub Prinplup guide; Snack Nap 868–972 / 1086–1215). GO Hub current page weather figure 1515 looks stale/typo — using 1215. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
+      "notes": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shadow Prinplup — LIVE in Shadow 3★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Water — Electric/Grass weak. CP max 972 / 1215 Rainy (Dexerto + GO Hub Prinplup guide; Snack Nap 868–972 / 1086–1215). GO Hub current page weather figure 1515 looks stale/typo — using 1215. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
       "types": [
         "Water"
       ],
@@ -1036,7 +1040,8 @@
           "moves": "Thunder Fang / Wild Charge"
         }
       ],
-      "countersSource": "GO Hub Prinplup raid counters guide"
+      "countersSource": "GO Hub Prinplup raid counters guide",
+      "highlight": false
     },
     {
       "id": "shadow-piloswine",
@@ -1046,10 +1051,10 @@
       "catchForm": null,
       "tier": "shadow-3",
       "tierLabel": "Shadow 3★",
-      "category": "current",
+      "category": "ended",
       "isShadow": true,
       "isMega": false,
-      "window": "Since Wed 4 Nov 6:00 AM local (GO Hub still listing as current; continues past first Tornadus weekend)",
+      "window": "Wed 4 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ended with the Shadow Tornadus package; ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-11-04T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -1067,7 +1072,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/221.png"
       },
       "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm221.icon.png",
-      "notes": "Shadow Piloswine — LIVE in Shadow 3★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Ice/Ground — Fighting/Steel/Fire/Water/Grass weak. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. CP 1217–1340 (1521–1675 Snow/Sunny). Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
+      "notes": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shadow Piloswine — LIVE in Shadow 3★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Ice/Ground — Fighting/Steel/Fire/Water/Grass weak. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. CP 1217–1340 (1521–1675 Snow/Sunny). Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
       "types": [
         "Ice",
         "Ground"
@@ -1105,7 +1110,8 @@
           "moves": "Waterfall / Origin Pulse"
         }
       ],
-      "countersSource": "GO Hub Shadow Piloswine counters (db.pokemongohub.net/pokemon/221-Shadow/counters)"
+      "countersSource": "GO Hub Shadow Piloswine counters (db.pokemongohub.net/pokemon/221-Shadow/counters)",
+      "highlight": false
     },
     {
       "id": "shadow-poliwhirl",
@@ -1115,10 +1121,10 @@
       "catchForm": null,
       "tier": "shadow-3",
       "tierLabel": "Shadow 3★",
-      "category": "current",
+      "category": "ended",
       "isShadow": true,
       "isMega": false,
-      "window": "Since Wed 4 Nov 6:00 AM local (GO Hub still listing as current; continues past first Tornadus weekend)",
+      "window": "Wed 4 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ended with the Shadow Tornadus package; ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-11-04T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -1135,7 +1141,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/61.png"
       },
       "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm61.icon.png",
-      "notes": "Shadow Poliwhirl — LIVE in Shadow 3★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Water — Electric/Grass weak. Easy duo/solo for prepared teams. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. CP 716–811 (895–1013 Rainy). Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
+      "notes": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shadow Poliwhirl — LIVE in Shadow 3★ since Wed 4 Nov with Tornadus rotation (Snack Nap Updated Nov 7 + GO Hub current + Dexerto Nov 4 + DoctorPokeGoGo Nov 4). Water — Electric/Grass weak. Easy duo/solo for prepared teams. Shiny-eligible. Hundo 1/1000; IV floor 6/6/6. CP 716–811 (895–1013 Rainy). Morning 9 Nov: still listed current by GO Hub after first Tornadus weekend ended; no published replacement.",
       "types": [
         "Water"
       ],
@@ -1169,7 +1175,8 @@
           "moves": "Charge Beam / Fusion Bolt"
         }
       ],
-      "countersSource": "type meta (Water weaknesses) + GO Hub ranking cues"
+      "countersSource": "type meta (Water weaknesses) + GO Hub ranking cues",
+      "highlight": false
     },
     {
       "id": "shadow-tornadus-incarnate-nov4",
@@ -1179,10 +1186,10 @@
       "catchForm": null,
       "tier": "shadow-5",
       "tierLabel": "Shadow 5★",
-      "category": "current",
+      "category": "ended",
       "isShadow": true,
       "isMega": false,
-      "window": "Mon 16 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (Shadow 5★ weekends only; last weekend ENDED Sun 29 Nov; package ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still ends 10:00 PM local tonight west of UTC+0)",
+      "window": "Mon 16 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (Shadow 5★ weekends only; last weekend ENDED Sun 29 Nov; ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-11-16T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -1198,7 +1205,7 @@
         "pokeapiId": 641,
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/641.png"
       },
-      "notes": "Shadow 5★ weekends only — last weekend window ENDED Sun 29 Nov, so it is not in gyms midweek. Package ends Tue 1 Dec 10:00 PM local (Leek Duck event page; current bosses page also showed an 8:00 PM end time — event page 10:00 PM used, consistent with Deoxys / Mega Metagross). Already ENDED in UTC+0 and ahead after 10:00 PM local; still ends 10:00 PM local tonight west of UTC+0. Not in gyms midweek anywhere (weekends only; last weekend ended Sun 29 Nov). Pure Flying. Hundo CP 1911 (2389 Windy); catch range 1762–1911 / 2203–2389 Windy (Leek Duck / ScrapedDuck). Local-only; Purified Gems needed when enraged. Shadow 1★ Larvitar/Mudkip/Makuhita/Cranidos + Shadow 3★ Prinplup/Piloswine/Poliwhirl still listed as current (Leek Duck current bosses + ScrapedDuck). Upcoming: Shadow Dialga from Wed 2 Dec 6:00 AM local.",
+      "notes": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shadow 5★ weekends only — last weekend window ENDED Sun 29 Nov, so it is not in gyms midweek. Package ends Tue 1 Dec 10:00 PM local (Leek Duck event page; current bosses page also showed an 8:00 PM end time — event page 10:00 PM used, consistent with Deoxys / Mega Metagross). Already ENDED in UTC+0 and ahead after 10:00 PM local; still ends 10:00 PM local tonight west of UTC+0. Not in gyms midweek anywhere (weekends only; last weekend ended Sun 29 Nov). Pure Flying. Hundo CP 1911 (2389 Windy); catch range 1762–1911 / 2203–2389 Windy (Leek Duck / ScrapedDuck). Local-only; Purified Gems needed when enraged. Shadow 1★ Larvitar/Mudkip/Makuhita/Cranidos + Shadow 3★ Prinplup/Piloswine/Poliwhirl still listed as current (Leek Duck current bosses + ScrapedDuck). Upcoming: Shadow Dialga from Wed 2 Dec 6:00 AM local.",
       "types": [
         "Flying"
       ],
@@ -3269,10 +3276,10 @@
       "catchForm": null,
       "tier": "5",
       "tierLabel": "5★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+0 until 10:00 PM local tonight)",
+      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-11-25T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -3288,7 +3295,7 @@
         "pokeapiId": 386,
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/386.png"
       },
-      "notes": "ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones) (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Hundo Normal 1806 (2257 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
+      "notes": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones) (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Hundo Normal 1806 (2257 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
       "types": [
         "Psychic"
       ],
@@ -3324,7 +3331,7 @@
         }
       ],
       "countersSource": "type + MattSimplified Deoxys notes",
-      "highlight": true
+      "highlight": false
     },
     {
       "id": "deoxys-attack-nov25",
@@ -3334,10 +3341,10 @@
       "catchForm": null,
       "tier": "5",
       "tierLabel": "5★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+0 until 10:00 PM local tonight)",
+      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-11-25T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -3353,7 +3360,7 @@
         "pokeapiId": 10001,
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10001.png"
       },
-      "notes": "ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones) (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Attack Forme — easy solo. Hundo 1474 (1842 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
+      "notes": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones) (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Attack Forme — easy solo. Hundo 1474 (1842 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
       "types": [
         "Psychic"
       ],
@@ -3389,7 +3396,7 @@
         }
       ],
       "countersSource": "type + MattSimplified Deoxys Attack",
-      "highlight": true
+      "highlight": false
     },
     {
       "id": "deoxys-defense-nov25",
@@ -3399,10 +3406,10 @@
       "catchForm": null,
       "tier": "5",
       "tierLabel": "5★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+0 until 10:00 PM local tonight)",
+      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-11-25T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -3418,7 +3425,7 @@
         "pokeapiId": 10002,
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10002.png"
       },
-      "notes": "ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones) (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Defense Forme — hardest of the four (trio). Hundo 1299 (1624 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
+      "notes": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones) (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Defense Forme — hardest of the four (trio). Hundo 1299 (1624 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
       "types": [
         "Psychic"
       ],
@@ -3454,7 +3461,7 @@
         }
       ],
       "countersSource": "type + MattSimplified Deoxys Defense",
-      "highlight": true
+      "highlight": false
     },
     {
       "id": "deoxys-speed-nov25",
@@ -3464,10 +3471,10 @@
       "catchForm": null,
       "tier": "5",
       "tierLabel": "5★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+0 until 10:00 PM local tonight)",
+      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-11-25T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -3483,7 +3490,7 @@
         "pokeapiId": 10003,
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10003.png"
       },
-      "notes": "ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones) (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Speed Forme. Hundo 1645 (2056 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
+      "notes": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones) (Leek Duck Deoxys event page + events list). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible. LIVE worldwide after 6:00 AM local Wed 25 Nov, through Tue 1 Dec 10:00 PM local (Leek Duck Deoxys event page + GO Hub current bosses / November schedule). Speed Forme. Hundo 1645 (2056 Windy). Shiny-eligible. Raid Hour Wed 25 Nov 6–7 PM has now ENDED worldwide, including the Americas and remaining western time zones.",
       "types": [
         "Psychic"
       ],
@@ -3519,7 +3526,7 @@
         }
       ],
       "countersSource": "type + MattSimplified Deoxys Speed",
-      "highlight": true
+      "highlight": false
     },
     {
       "id": "mega-metagross-nov25",
@@ -3529,10 +3536,10 @@
       "catchForm": "Metagross",
       "tier": "mega",
       "tierLabel": "Mega",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": true,
-      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (confirmed LIVE after Twilight Wishes Megas ended Mon 30 Nov 8:00 PM local; ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still LIVE west of UTC+0 until 10:00 PM local tonight)",
+      "window": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (confirmed LIVE after Twilight Wishes Megas ended Mon 30 Nov 8:00 PM local; ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-11-25T06:00:00",
       "windowEnd": "2026-12-01T22:00:00",
       "shiny": true,
@@ -3549,7 +3556,7 @@
         "pokeapiId": 376,
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/376.png"
       },
-      "notes": "Confirmed LIVE on Leek Duck current raid-bosses + ScrapedDuck after Twilight Wishes Megas ended Mon 30 Nov 8:00 PM local. ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones; Leek Duck Mega Metagross event page). Catch form: Metagross. Steel/Psychic. Hundo 2166 (2708 Snow/Windy). Shiny-eligible. Elite Charged TM Meteor Mash recommended. Duo.",
+      "notes": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Confirmed LIVE on Leek Duck current raid-bosses + ScrapedDuck after Twilight Wishes Megas ended Mon 30 Nov 8:00 PM local. ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania); still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones; Leek Duck Mega Metagross event page). Catch form: Metagross. Steel/Psychic. Hundo 2166 (2708 Snow/Windy). Shiny-eligible. Elite Charged TM Meteor Mash recommended. Duo.",
       "types": [
         "Steel",
         "Psychic"
@@ -3587,7 +3594,7 @@
         }
       ],
       "countersSource": "type + MattSimplified Mega Metagross",
-      "highlight": true
+      "highlight": false
     },
     {
       "id": "mega-clefable-smrd-nov28",
@@ -4429,7 +4436,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west)",
+      "window": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones)",
       "windowStart": "2026-12-02T06:00:00",
       "windowEnd": "2026-12-08T22:00:00",
       "shiny": true,
@@ -4446,7 +4453,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/895.png",
-      "notes": "LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec (Hong Kong, China, Taiwan, Singapore, the Philippines, Japan, Korea, Australia, New Zealand); starts 6:00 AM local further west (UTC+7 in about 25 minutes at this check, then the rest of Asia, the Middle East, Europe overnight, and the Americas after tonight's Deoxys close plus the gap until 6:00 AM). Through Tue 8 Dec 10:00 PM local (Leek Duck event page). Shiny-eligible. Raid Hour Wed 2 Dec 6:00–7:00 PM local. Hundo 1699 (2124 Windy) — GBL Note + PogoTools. Catch floor cited 1614 unboosted (GBL Note). Pure Dragon.",
+      "notes": "LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific, which started shortly before this check; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones, through Tue 8 Dec 10:00 PM local (Leek Duck event page). Shiny-eligible. Raid Hour Wed 2 Dec 6:00–7:00 PM local has ended in UTC+0 and ahead; it is later today in the Americas, Alaska, Hawaii, and remaining western zones. Hundo 1699 (2124 Windy) — GBL Note + PogoTools. Deoxys 5★ has now ended worldwide after 10:00 PM local Tue 1 Dec.",
       "types": [
         "Dragon"
       ],
@@ -4495,7 +4502,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": true,
-      "window": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west)",
+      "window": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones)",
       "windowStart": "2026-12-02T06:00:00",
       "windowEnd": "2026-12-08T22:00:00",
       "shiny": true,
@@ -4513,7 +4520,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/80.png",
-      "notes": "LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west, through Tue 8 Dec 10:00 PM local (Leek Duck event page; also listed on Tropical Paradise raids). Catch form: Slowbro. Shiny-eligible. Hundo 1454 (1817 Rainy/Windy) — Leek Duck Tropical Paradise page. Super Max Level for Mega Slowbro unlocks starting with Tropical Paradise (official); Chilling Water+ while Mega Evolved. Plan 2–3 trainers (GO Hub).",
+      "notes": "LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific, which started shortly before this check; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones, through Tue 8 Dec 10:00 PM local (Leek Duck event page; also listed on Tropical Paradise raids). Catch form: Slowbro. Shiny-eligible. Hundo 1454 (1817 Rainy/Windy) — Leek Duck Tropical Paradise page. Super Max Level for Mega Slowbro unlocks starting with Tropical Paradise (official); Chilling Water+ while Mega Evolved. Plan 2–3 trainers (GO Hub).",
       "types": [
         "Water",
         "Psychic"
@@ -4565,7 +4572,7 @@
       "category": "current",
       "isShadow": true,
       "isMega": false,
-      "window": "Wed 2 Dec 6:00 AM – Tue 5 Jan 2027 10:00 PM local (LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west; GO Hub: weekend Shadow Raids; Leek Duck event page does not specify weekends-only)",
+      "window": "Wed 2 Dec 6:00 AM – Tue 5 Jan 2027 10:00 PM local (LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones; GO Hub: weekend Shadow Raids; Leek Duck event page does not specify weekends-only)",
       "windowStart": "2026-12-02T06:00:00",
       "windowEnd": "2027-01-05T22:00:00",
       "shiny": true,
@@ -4583,7 +4590,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/483.png",
-      "notes": "Window is open in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west, through Tue 5 Jan 2027 10:00 PM local (Leek Duck event page). Shiny Shadow Dialga is available (Leek Duck + GO Hub). GO Hub describes this as weekend Shadow Raids; the Leek Duck event page does not specify weekends-only — marked with that caveat. If weekends-only holds, the first gyms may be this coming weekend (5–6 Dec), not Wednesday morning. Hundo 2307 (2884 Snow/Windy); catch range 2145–2307 / 2682–2884 (GO Hub Shadow Dialga Raid Guide / The Click). IV floor 6/6/6, hundo 1/1000. Local-only; Purified Gems when enraged. Plan 4–5 trainers (GO Hub). Steel/Dragon: Fighting, Ground, and Fire are 2×; Dragon/Fairy/Ice are neutralized by Steel.",
+      "notes": "LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific, which started shortly before this check; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones, through Tue 5 Jan 2027 10:00 PM local (Leek Duck event page). Shiny Shadow Dialga is available (Leek Duck + GO Hub). GO Hub describes this as weekend Shadow Raids; the Leek Duck event page does not specify weekends-only — marked with that caveat. If weekends-only holds, first gyms may be 5–6 Dec. IV floor 6/6/6. Local-only; Purified Gems when enraged. Hundo 2307 / 2884 Snow/Windy (GO Hub).",
       "types": [
         "Steel",
         "Dragon"
@@ -4621,6 +4628,389 @@
       ],
       "countersSource": "GO Hub Shadow Dialga counters + Pokebattler (Nov/Dec 2026)",
       "highlight": true
+    },
+    {
+      "id": "shadow-dratini-dec2",
+      "name": "Shadow Dratini",
+      "form": "Shadow",
+      "species": "Dratini",
+      "catchForm": null,
+      "tier": "shadow-1",
+      "tierLabel": "Shadow 1★",
+      "category": "current",
+      "isShadow": true,
+      "isMega": false,
+      "window": "Since Wed 2 Dec 6:00 AM local, listed with the Shadow Dialga rotation (LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones; no separate end date published — Dialga package through Tue 5 Jan 2027 10:00 PM local)",
+      "windowStart": "2026-12-02T06:00:00",
+      "windowEnd": "2027-01-05T22:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/1000",
+      "ivFloor": "6/6/6",
+      "cpL20": 574,
+      "cpL25": 717,
+      "weather": [
+        "Windy"
+      ],
+      "sprite": {
+        "pokeapiId": 147,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png"
+      },
+      "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm147.icon.png",
+      "notes": "New Shadow 1★ with the Shadow Dialga rotation (Leek Duck current bosses + ScrapedDuck + GO Hub). LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific, which started shortly before this check; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones. Shiny-eligible (Leek Duck / ScrapedDuck). Hundo 1/1000; IV floor 6/6/6. Dragon — weak to Ice, Dragon, and Fairy. Hundo 574 (717 Windy); catch range 495–574 / 618–717 Windy. Easy solo.",
+      "types": [
+        "Dragon"
+      ],
+      "weakTo": [
+        "Ice",
+        "Dragon",
+        "Fairy"
+      ],
+      "counters": [
+        {
+          "name": "Eternatus",
+          "moves": "Dragon Tail / Dynamax Cannon"
+        },
+        {
+          "name": "Mega Rayquaza",
+          "moves": "Dragon Tail / Breaking Swipe"
+        },
+        {
+          "name": "Black Kyurem",
+          "moves": "Dragon Tail / Freeze Shock"
+        },
+        {
+          "name": "Shadow Haxorus",
+          "moves": "Dragon Tail / Breaking Swipe"
+        },
+        {
+          "name": "Mega Garchomp",
+          "moves": "Dragon Tail / Breaking Swipe"
+        }
+      ],
+      "countersSource": "GO Hub Shadow Dratini counters (db.pokemongohub.net/pokemon/147-Shadow/counters)",
+      "highlight": true
+    },
+    {
+      "id": "shadow-cacnea-dec2",
+      "name": "Shadow Cacnea",
+      "form": "Shadow",
+      "species": "Cacnea",
+      "catchForm": null,
+      "tier": "shadow-1",
+      "tierLabel": "Shadow 1★",
+      "category": "current",
+      "isShadow": true,
+      "isMega": false,
+      "window": "Since Wed 2 Dec 6:00 AM local, listed with the Shadow Dialga rotation (LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones; no separate end date published — Dialga package through Tue 5 Jan 2027 10:00 PM local)",
+      "windowStart": "2026-12-02T06:00:00",
+      "windowEnd": "2027-01-05T22:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/1000",
+      "ivFloor": "6/6/6",
+      "cpL20": 709,
+      "cpL25": 887,
+      "weather": [
+        "Sunny"
+      ],
+      "sprite": {
+        "pokeapiId": 331,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/331.png"
+      },
+      "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm331.icon.png",
+      "notes": "New Shadow 1★ with the Shadow Dialga rotation (Leek Duck current bosses + ScrapedDuck + GO Hub). LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific, which started shortly before this check; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones. Shiny-eligible (Leek Duck / ScrapedDuck). Hundo 1/1000; IV floor 6/6/6. Grass — weak to Fire, Ice, Poison, Flying, and Bug. Hundo 709 (887 Sunny); catch range 618–709 / 773–887 Sunny. Easy solo.",
+      "types": [
+        "Grass"
+      ],
+      "weakTo": [
+        "Fire",
+        "Ice",
+        "Poison",
+        "Flying",
+        "Bug"
+      ],
+      "counters": [
+        {
+          "name": "Mega Rayquaza",
+          "moves": "Air Slash / Dragon Ascent"
+        },
+        {
+          "name": "Shadow Reshiram",
+          "moves": "Fire Fang / Fusion Flare"
+        },
+        {
+          "name": "Mega Blaziken",
+          "moves": "Fire Spin / Blast Burn"
+        },
+        {
+          "name": "Reshiram",
+          "moves": "Fire Fang / Fusion Flare"
+        },
+        {
+          "name": "Mega Charizard Y",
+          "moves": "Fire Spin / Blast Burn"
+        }
+      ],
+      "countersSource": "GO Hub Shadow Cacnea counters (db.pokemongohub.net/pokemon/331-Shadow/counters); Fire Spin / Blast Burn and Fusion Flare are standard STAB moves where the db page prose did not list them",
+      "highlight": true
+    },
+    {
+      "id": "shadow-inkay-dec2",
+      "name": "Shadow Inkay",
+      "form": "Shadow",
+      "species": "Inkay",
+      "catchForm": null,
+      "tier": "shadow-1",
+      "tierLabel": "Shadow 1★",
+      "category": "current",
+      "isShadow": true,
+      "isMega": false,
+      "window": "Since Wed 2 Dec 6:00 AM local, listed with the Shadow Dialga rotation (LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones; no separate end date published — Dialga package through Tue 5 Jan 2027 10:00 PM local)",
+      "windowStart": "2026-12-02T06:00:00",
+      "windowEnd": "2027-01-05T22:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/1000",
+      "ivFloor": "6/6/6",
+      "cpL20": 529,
+      "cpL25": 662,
+      "weather": [
+        "Fog",
+        "Windy"
+      ],
+      "sprite": {
+        "pokeapiId": 686,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/686.png"
+      },
+      "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm686.icon.png",
+      "notes": "New Shadow 1★ with the Shadow Dialga rotation (Leek Duck current bosses + ScrapedDuck + GO Hub). LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific, which started shortly before this check; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones. Shiny-eligible (Leek Duck / ScrapedDuck). Hundo 1/1000; IV floor 6/6/6. Dark/Psychic — Bug is a double weakness; also weak to Fairy. Hundo 529 (662 Fog/Windy); catch range 453–529 / 567–662 Fog/Windy. Easy solo.",
+      "types": [
+        "Dark",
+        "Psychic"
+      ],
+      "weakTo": [
+        "Bug 2×",
+        "Fairy"
+      ],
+      "counters": [
+        {
+          "name": "Mega Beedrill",
+          "moves": "Bug Bite / Fell Stinger"
+        },
+        {
+          "name": "Mega Heracross",
+          "moves": "Struggle Bug / Megahorn"
+        },
+        {
+          "name": "Pheromosa",
+          "moves": "Bug Bite / Lunge"
+        },
+        {
+          "name": "Mega Pinsir",
+          "moves": "Fury Cutter / X-Scissor"
+        },
+        {
+          "name": "Volcarona",
+          "moves": "Bug Bite / Bug Buzz"
+        }
+      ],
+      "countersSource": "GO Hub Shadow Inkay counters (db.pokemongohub.net/pokemon/686-Shadow/counters) for Mega Beedrill / Mega Heracross / Pheromosa; additional Bug attackers are type-based",
+      "highlight": true
+    },
+    {
+      "id": "shadow-onix-dec2",
+      "name": "Shadow Onix",
+      "form": "Shadow",
+      "species": "Onix",
+      "catchForm": null,
+      "tier": "shadow-3",
+      "tierLabel": "Shadow 3★",
+      "category": "current",
+      "isShadow": true,
+      "isMega": false,
+      "window": "Since Wed 2 Dec 6:00 AM local, listed with the Shadow Dialga rotation (LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones; no separate end date published — Dialga package through Tue 5 Jan 2027 10:00 PM local)",
+      "windowStart": "2026-12-02T06:00:00",
+      "windowEnd": "2027-01-05T22:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/1000",
+      "ivFloor": "6/6/6",
+      "cpL20": 629,
+      "cpL25": 787,
+      "weather": [
+        "Partly Cloudy",
+        "Sunny"
+      ],
+      "sprite": {
+        "pokeapiId": 95,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png"
+      },
+      "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm95.icon.png",
+      "notes": "New Shadow 3★ with the Shadow Dialga rotation (Leek Duck current bosses + ScrapedDuck + GO Hub). LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific, which started shortly before this check; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones. Shiny-eligible (Leek Duck / ScrapedDuck). Hundo 1/1000; IV floor 6/6/6. Rock/Ground — Water and Grass are double weaknesses. Hundo 629 (787 Partly Cloudy/Sunny); catch range 541–629 / 677–787 Partly Cloudy/Sunny. Easy duo/solo for prepared teams.",
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "weakTo": [
+        "Water 2×",
+        "Grass 2×",
+        "Fighting",
+        "Ground",
+        "Steel",
+        "Ice"
+      ],
+      "counters": [
+        {
+          "name": "Mega Greninja",
+          "moves": "Water Shuriken / Surf"
+        },
+        {
+          "name": "Mega Starmie",
+          "moves": "Water Gun / Liquidation"
+        },
+        {
+          "name": "Primal Kyogre",
+          "moves": "Waterfall / Origin Pulse"
+        },
+        {
+          "name": "Mega Sceptile",
+          "moves": "Bullet Seed / Frenzy Plant"
+        },
+        {
+          "name": "Mega Swampert",
+          "moves": "Water Gun / Hydro Cannon"
+        }
+      ],
+      "countersSource": "GO Hub Shadow Onix counters (db.pokemongohub.net/pokemon/95-Shadow/counters)",
+      "highlight": true
+    },
+    {
+      "id": "shadow-lapras-dec2",
+      "name": "Shadow Lapras",
+      "form": "Shadow",
+      "species": "Lapras",
+      "catchForm": null,
+      "tier": "shadow-3",
+      "tierLabel": "Shadow 3★",
+      "category": "current",
+      "isShadow": true,
+      "isMega": false,
+      "window": "Since Wed 2 Dec 6:00 AM local, listed with the Shadow Dialga rotation (LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones; no separate end date published — Dialga package through Tue 5 Jan 2027 10:00 PM local)",
+      "windowStart": "2026-12-02T06:00:00",
+      "windowEnd": "2027-01-05T22:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/1000",
+      "ivFloor": "6/6/6",
+      "cpL20": 1509,
+      "cpL25": 1886,
+      "weather": [
+        "Rainy",
+        "Snow"
+      ],
+      "sprite": {
+        "pokeapiId": 131,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png"
+      },
+      "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm131.icon.png",
+      "notes": "New Shadow 3★ with the Shadow Dialga rotation (Leek Duck current bosses + ScrapedDuck + GO Hub). LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific, which started shortly before this check; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones. Shiny-eligible (Leek Duck / ScrapedDuck). Hundo 1/1000; IV floor 6/6/6. Water/Ice — Grass is a double weakness; also weak to Electric, Fighting, and Rock. Hundo 1509 (1886 Rainy/Snow); catch range 1377–1509 / 1721–1886 Rainy/Snow. Easy duo/solo for prepared teams.",
+      "types": [
+        "Water",
+        "Ice"
+      ],
+      "weakTo": [
+        "Grass 2×",
+        "Electric",
+        "Fighting",
+        "Rock"
+      ],
+      "counters": [
+        {
+          "name": "Mega Mewtwo X",
+          "moves": "Counter / Dynamic Punch"
+        },
+        {
+          "name": "Mega Lucario",
+          "moves": "Force Palm / Aura Sphere"
+        },
+        {
+          "name": "Keldeo",
+          "moves": "Low Kick / Secret Sword",
+          "notes": "Resolute Forme"
+        },
+        {
+          "name": "Kartana",
+          "moves": "Razor Leaf / Leaf Blade"
+        },
+        {
+          "name": "Xurkitree",
+          "moves": "Thunder Shock / Discharge"
+        }
+      ],
+      "countersSource": "GO Hub Shadow Lapras counters (db.pokemongohub.net/pokemon/131-Shadow/counters) for Mega Mewtwo X / Mega Lucario / Keldeo; Kartana and Xurkitree are type-based (Grass 4× / Electric)",
+      "highlight": true
+    },
+    {
+      "id": "shadow-stantler-dec2",
+      "name": "Shadow Stantler",
+      "form": "Shadow",
+      "species": "Stantler",
+      "catchForm": null,
+      "tier": "shadow-3",
+      "tierLabel": "Shadow 3★",
+      "category": "current",
+      "isShadow": true,
+      "isMega": false,
+      "window": "Since Wed 2 Dec 6:00 AM local, listed with the Shadow Dialga rotation (LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones; no separate end date published — Dialga package through Tue 5 Jan 2027 10:00 PM local)",
+      "windowStart": "2026-12-02T06:00:00",
+      "windowEnd": "2027-01-05T22:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/1000",
+      "ivFloor": "6/6/6",
+      "cpL20": 1236,
+      "cpL25": 1546,
+      "weather": [
+        "Partly Cloudy"
+      ],
+      "sprite": {
+        "pokeapiId": 234,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/234.png"
+      },
+      "fallbackSprite": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm234.icon.png",
+      "notes": "New Shadow 3★ with the Shadow Dialga rotation (Leek Duck current bosses + ScrapedDuck + GO Hub). LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific, which started shortly before this check; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones. Shiny-eligible (Leek Duck / ScrapedDuck). Hundo 1/1000; IV floor 6/6/6. Normal — weak only to Fighting. Hundo 1236 (1546 Partly Cloudy); catch range 1118–1236 / 1398–1546 Partly Cloudy. Easy duo/solo for prepared teams.",
+      "types": [
+        "Normal"
+      ],
+      "weakTo": [
+        "Fighting"
+      ],
+      "counters": [
+        {
+          "name": "Mega Lucario",
+          "moves": "Force Palm / Aura Sphere"
+        },
+        {
+          "name": "Mega Mewtwo X",
+          "moves": "Counter / Dynamic Punch"
+        },
+        {
+          "name": "Mega Blaziken",
+          "moves": "Counter / Aura Sphere"
+        },
+        {
+          "name": "Keldeo",
+          "moves": "Low Kick / Secret Sword",
+          "notes": "Resolute Forme"
+        },
+        {
+          "name": "Terrakion",
+          "moves": "Double Kick / Sacred Sword"
+        }
+      ],
+      "countersSource": "GO Hub Stantler / Fighting-type counters (db.pokemongohub.net/pokemon/234/counters), applied to Shadow Stantler (same typing)",
+      "highlight": true
     }
   ],
   "events": [
@@ -4633,9 +5023,9 @@
     },
     {
       "id": "shadow-dialga-dec2",
-      "when": "Wed 2 Dec 6:00 AM – Tue 5 Jan 2027 10:00 PM local (LIVE in UTC+8+ after 6:00 AM local; starts 6:00 AM local further west)",
-      "title": "Shadow Dialga 5★ (LIVE in UTC+8+)",
-      "impact": "Window is open in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west, through Tue 5 Jan 2027 10:00 PM local (Leek Duck event page). Shiny Shadow Dialga available. Hundo 2307 / 2884 Snow/Windy (GO Hub). GO Hub describes weekend Shadow Raids; Leek Duck event page does not specify weekends-only — if weekends-only holds, first gyms may be 5–6 Dec. IV floor 6/6/6. Local-only; Purified Gems when enraged.",
+      "when": "Wed 2 Dec 6:00 AM – Tue 5 Jan 2027 10:00 PM local (LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones; GO Hub: weekend Shadow Raids; Leek Duck event page does not specify weekends-only)",
+      "title": "Shadow Dialga 5★ (LIVE in UTC-8+)",
+      "impact": "LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific, which started shortly before this check; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones, through Tue 5 Jan 2027 10:00 PM local (Leek Duck event page). Shiny Shadow Dialga available. Hundo 2307 / 2884 Snow/Windy (GO Hub). GO Hub describes weekend Shadow Raids; Leek Duck event page does not specify weekends-only — if weekends-only holds, first gyms may be 5–6 Dec. IV floor 6/6/6. Local-only; Purified Gems when enraged.",
       "urgent": true
     },
     {
@@ -4738,9 +5128,9 @@
     },
     {
       "id": "shadow-tornadus-resume-nov16",
-      "when": "Mon 16 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (weekends only; last weekend ended Sun 29 Nov; package ENDED in UTC+0+; still ends tonight west of UTC+0)",
-      "title": "Shadow Tornadus (Incarnate) weekend window (package ending tonight west of UTC+0)",
-      "impact": "Last weekend window ENDED Sun 29 Nov — not in gyms midweek anywhere. Package ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec; still ends 10:00 PM local tonight west of UTC+0 (the Americas, Alaska, Hawaii, and remaining western zones). Shadow Dialga starts Wed 2 Dec 6:00 AM local (GO Hub: weekends; Leek Duck event page does not specify weekends-only).",
+      "when": "Mon 16 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (weekends only; last weekend ended Sun 29 Nov; ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "title": "Shadow Tornadus (Incarnate) weekend window (ENDED worldwide)",
+      "impact": "Last weekend window ENDED Sun 29 Nov — it was not in gyms midweek. The package has now eNDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shadow Dialga started Wed 2 Dec 6:00 AM local (GO Hub: weekends; Leek Duck event page does not specify weekends-only).",
       "urgent": false
     },
     {
@@ -4794,17 +5184,17 @@
     },
     {
       "id": "deoxys-formes-nov25",
-      "when": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+0 and ahead; still LIVE west of UTC+0 until 10:00 PM local tonight)",
-      "title": "Deoxys (all formes) 5★ (ending tonight west of UTC+0)",
-      "impact": "ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania). Still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones). After 10:00 PM local there is a gap until Regidrago 5★ starts Wed 2 Dec 6:00 AM local. Shiny-eligible.",
-      "urgent": true
+      "when": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "title": "Deoxys (all formes) 5★ (ENDED worldwide)",
+      "impact": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. There was a gap until Regidrago 5★ started Wed 2 Dec 6:00 AM local. Shiny-eligible.",
+      "urgent": false
     },
     {
       "id": "mega-metagross-nov25",
-      "when": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED in UTC+0 and ahead; still LIVE west of UTC+0 until 10:00 PM local tonight)",
-      "title": "Mega Metagross (ending tonight west of UTC+0)",
-      "impact": "ENDED in UTC+0 and ahead after 10:00 PM local Tue 1 Dec (Europe, Africa, Asia, Oceania). Still LIVE west of UTC+0 until 10:00 PM local tonight (the Americas, Alaska, Hawaii, and remaining western zones). After 10:00 PM local there is a gap until Mega Slowbro starts Wed 2 Dec 6:00 AM local. Catch form: Metagross. Shiny-eligible.",
-      "urgent": true
+      "when": "Wed 25 Nov 6:00 AM – Tue 1 Dec 10:00 PM local (ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "title": "Mega Metagross (ENDED worldwide)",
+      "impact": "ENDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. There was a gap until Mega Slowbro started Wed 2 Dec 6:00 AM local. Catch form: Metagross. Shiny-eligible.",
+      "urgent": false
     },
     {
       "id": "raid-hour-deoxys-nov25",
@@ -4836,24 +5226,52 @@
     },
     {
       "id": "regidrago-dec2",
-      "when": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (LIVE in UTC+8+ after 6:00 AM local; starts 6:00 AM local further west)",
-      "title": "Regidrago 5★ (LIVE in UTC+8+)",
-      "impact": "LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west, through Tue 8 Dec 10:00 PM local (Leek Duck). Shiny-eligible. Hundo 1699 / 2124 Windy (GBL Note + PogoTools). Raid Hour later today, Wed 2 Dec 6–7 PM local. Deoxys 5★ has ended in UTC+0 and ahead; still live west of UTC+0 until 10:00 PM local tonight, then a gap until 6:00 AM.",
+      "when": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones)",
+      "title": "Regidrago 5★ (LIVE in UTC-8+)",
+      "impact": "LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific, which started shortly before this check; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones, through Tue 8 Dec 10:00 PM local (Leek Duck). Shiny-eligible. Hundo 1699 / 2124 Windy (GBL Note + PogoTools). Raid Hour has ended in UTC+0 and ahead; it is later today in the Americas, Alaska, Hawaii, and remaining western zones.",
       "urgent": true
     },
     {
       "id": "raid-hour-regidrago-dec2",
-      "when": "Wed 2 Dec 6:00–7:00 PM local (later today)",
-      "title": "Raid Hour: Regidrago (later today)",
-      "impact": "Increased 5★ Regidrago raids Wed 2 Dec 6:00–7:00 PM local (Leek Duck Raid Hour page).",
+      "when": "Wed 2 Dec 6:00–7:00 PM local (ENDED in UTC+0 and ahead; later today in the Americas, Alaska, Hawaii, and remaining western zones)",
+      "title": "Raid Hour: Regidrago (later today in the Americas)",
+      "impact": "Increased 5★ Regidrago raids Wed 2 Dec 6:00–7:00 PM local (Leek Duck Raid Hour page). ENDED after 7:00 PM local in UTC+0 and ahead (Europe, Africa, Asia, Oceania). Later today in the Americas, Alaska, Hawaii, and remaining western zones.",
       "urgent": true
     },
     {
       "id": "mega-slowbro-dec2",
-      "when": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (LIVE in UTC+8+ after 6:00 AM local; starts 6:00 AM local further west)",
-      "title": "Mega Slowbro in Mega Raids (LIVE in UTC+8+)",
-      "impact": "LIVE in UTC+8 and ahead after 6:00 AM local Wed 2 Dec; starts 6:00 AM local further west (Leek Duck + Tropical Paradise raids section). Catch Slowbro, hundo 1454 / 1817 Rainy/Windy. Super Max Level unlocks starting with Tropical Paradise (official). Shiny-eligible. Plan 2–3 trainers (GO Hub).",
+      "when": "Wed 2 Dec 6:00 AM – Tue 8 Dec 10:00 PM local (LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones)",
+      "title": "Mega Slowbro in Mega Raids (LIVE in UTC-8+)",
+      "impact": "LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific, which started shortly before this check; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones, through Tue 8 Dec 10:00 PM local (Leek Duck + Tropical Paradise raids section). Catch Slowbro, hundo 1454 / 1817 Rainy/Windy. Super Max Level unlocks starting with Tropical Paradise (official). Shiny-eligible. Plan 2–3 trainers (GO Hub).",
       "urgent": true
+    },
+    {
+      "id": "shadow-1-3-dec2",
+      "when": "Since Wed 2 Dec 6:00 AM local, listed with the Shadow Dialga rotation (LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones; no separate end date published — Dialga package through Tue 5 Jan 2027 10:00 PM local)",
+      "title": "Shadow 1★ / 3★ rotation (LIVE in UTC-8+)",
+      "impact": "New Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler are listed with the Shadow Dialga rotation (Leek Duck current bosses + ScrapedDuck + GO Hub). LIVE in UTC-8 and ahead after 6:00 AM local Wed 2 Dec, including US Pacific, which started shortly before this check; starts 6:00 AM local in Alaska, Hawaii, and remaining western zones. No separate end date published — the Dialga package runs through Tue 5 Jan 2027 10:00 PM local. Previous Shadow 1★/3★ (Larvitar, Mudkip, Makuhita, Cranidos / Prinplup, Piloswine, Poliwhirl) eNDED worldwide after 10:00 PM local Tue 1 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones.",
+      "urgent": true
+    },
+    {
+      "id": "gmax-inteleon-dec5",
+      "when": "Sat 5 Dec 2:00–5:00 PM local (upcoming)",
+      "title": "Gigantamax Inteleon Max Battle Day (upcoming)",
+      "impact": "Six-star Max Battles featuring Gigantamax Inteleon, Sat 5 Dec 2:00–5:00 PM local (official + Leek Duck). Shiny Gigantamax Inteleon is available for the first time (official). Leek Duck also lists a Max Particle collection limit of 1,600 during the event.",
+      "urgent": false
+    },
+    {
+      "id": "max-monday-deino-dec7",
+      "when": "Mon 7 Dec 6:00 AM – 9:00 PM local (upcoming)",
+      "title": "Max Monday: Dynamax Deino (upcoming)",
+      "impact": "Featured Dynamax Deino in Max Battles Mon 7 Dec 6:00 AM–9:00 PM local (Leek Duck events). Power Spots typically refresh more frequently on Max Mondays.",
+      "urgent": false
+    },
+    {
+      "id": "dec9-raid-rotation",
+      "when": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (upcoming)",
+      "title": "Upcoming gym rotation from Wed 9 Dec (Mega Gengar + Champions 5★)",
+      "impact": "After Regidrago / Mega Slowbro end Tue 8 Dec 10:00 PM local: Mega Gengar in Mega Raids and Pokémon Champions Celebration 5★ from Wed 9 Dec 6:00 AM through Tue 15 Dec 10:00 PM local (Leek Duck + GO Hub). GO Hub and official Champions pages list Latias, Latios, Heatran, Cobalion, Virizion, Terrakion, Regieleki, and Regidrago in that 5★ window. Unannounced Raid Hour Wed 9 Dec 6:00–7:00 PM local (Leek Duck).",
+      "urgent": false
     }
   ]
 }
