@@ -1,7 +1,7 @@
 {
   "iso2": "GM",
   "name": "Gambia",
-  "updatedAt": "2026-12-02T05:11:13+08:00",
+  "updatedAt": "2026-12-02T11:02:56+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,18 @@
   ],
   "headlines": [
     {
+      "title": "Joint statement on the need to preserve peace and stability in The Gambia ahead of the general elections",
+      "source": "Commonwealth Secretariat",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSDN5RFE4X2dVOFpabDEwalBEM3NSQ0poZFdYbENySC1MUDc5NEV1c2o0bVZqY0RXVW9OX08tb2cxZXRSRDJvLUwtTEJYcnZCOGF0Rzg0RjhzQUt3YnRZczBXV1hkcUNIak9LUjlHWWMweXJqci1lS0kzSWlfX1hnS2dLRFJ0QlRSRHljWDduQlJVYTF3OHZmZVF0YnV3TElqLUJuaGJzTDBwbWgwMzE4b205aw?oc=5",
+      "publishedAt": "2026-12-02T07:29:26+08:00"
+    },
+    {
+      "title": "Jonathan urges citizens’ peaceful participation in Gambia’s election",
+      "source": "Peoples Gazette Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ3JRT25PNmQ5Mlc1elFJZlA2VFVGVVpxY0tNZ1VUTlZBOF8yTUtxeTRWdHVqeHRUeXA1TEhNeU9MMC1saVRKZncyVmE3UVJlZFB6RmdvZDF2WFgtQ2hrY1o1b3pLbEJTTVVqQXFXMnB0bXA1a2lGa3VpdkRMQ0lpQTJCMmJLbnJoZE9IQ0RZOVdwZTRK?oc=5",
+      "publishedAt": "2026-12-02T05:22:29+08:00"
+    },
+    {
       "title": "Who is Ousman Sonko? Gambia's former interior minister, jailed for life in Switzerland",
       "source": "Nacionale",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1ZmaXphemNwYkdaRnk1RWZBSTNtVmd5aEVQT1NCUXNsdi15MVdhMlVsS3hBcTQzenRjTnhnZU5xZnBYQ1NCY2ZIVm5wVHVVQ3N2TmY5MnRJb3lXc3lPMm5DTVMxblZ2dHYtUVdFXzEyY0V0OTN5UDdBN0oyTUtTX0xEN244cEFwT0JZUUxtRThNcHRUQmhfN3c3YklHdG5qUnN4RDJJVllseXFPcHFPUnF1elRNdw?oc=5",
@@ -48,34 +60,22 @@
       "publishedAt": "2026-12-02T03:29:04+08:00"
     },
     {
-      "title": "Ex-Gambian minister Ousman Sonko's 20-year jail term increased to life over crimes against humanity",
-      "source": "The Eastleigh Voice",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzBkd2N5RmN0Y2hlZVBleXJZeXpVbmwwa0JDbDFXV1ppNXNwQzdTcnEtQjhmYVNrbDFEZlA1eGZVRV9DSmdHZndjRGNlNXRQZnhaU2lxSGo2Y3RNTkJxUXNuU3dkcXBYVlhQT3dyQ19MMnNyUXVJYkl4cG5xMlVERllSUVNodTVVbVIyMUcwMDhDUnJQbVp3dkhYaVhGVHZveWNtWmZDSk9UMDFBMVd3bktaX3FMeGt5TUlxamNOMVdfSkJCRFBBOGlDMTZzNTlMSlRfeDdXbm8?oc=5",
-      "publishedAt": "2026-12-02T03:21:24+08:00"
-    },
-    {
-      "title": "Jonathan urges citizens’ peaceful participation in Gambia’s election",
-      "source": "Peoples Gazette Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ3JRT25PNmQ5Mlc1elFJZlA2VFVGVVpxY0tNZ1VUTlZBOF8yTUtxeTRWdHVqeHRUeXA1TEhNeU9MMC1saVRKZncyVmE3UVJlZFB6RmdvZDF2WFgtQ2hrY1o1b3pLbEJTTVVqQXFXMnB0bXA1a2lGa3VpdkRMQ0lpQTJCMmJLbnJoZE9IQ0RZOVdwZTRK?oc=5",
-      "publishedAt": "2026-12-02T02:43:53+08:00"
-    },
-    {
       "title": "Switzerland jails Gambian ex-minister for life for crimes against humanity",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUnFhNmp3VHFReWotRmE4bW5IckF6R2R1VlZhbXR6NlJxeEZDYkxvQnBRaTg3a294dW00RTR1SGlNcDgyUXhZeU1DT1VmblFRclZOUC1rM01xaWlNY014S2lhRDU4VF9reUNWSENKcDhOYWNzcE92UzUtOWtoMmRaUEJzLU40aVZycVJPa2k2TmtqYVNxendOUTE4VEJUbkhGb3NIY0lGRFBCZmprS3fSAbMBQVVfeXFMTkxiMG9YSm5hSmV6R0tWLXpud3pReWZaQjE0cU5ad2cwSEZ6VVp6ZUhnT3c5eUVEcExWRjJGT20zM3ZINm9LQ1hFWVROV29LbnpGbFFuTlZhQ1c5LWpIZmpYbC1Md084ZzVZWExVRi12dURBRHFVLVFwWi1qdzVnMm95b2tDNmZBR0RrbFNVR3p4Q2ZaNDdFM3EyOFhOWkNBbkZtZVBQd2ViOGIyTGZFeHRuUDA?oc=5",
       "publishedAt": "2026-12-02T02:00:50+08:00"
     },
     {
-      "title": "Joint statement on the need to preserve peace and stability in The Gambia ahead of the general elections",
-      "source": "Commonwealth Secretariat",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSDN5RFE4X2dVOFpabDEwalBEM3NSQ0poZFdYbENySC1MUDc5NEV1c2o0bVZqY0RXVW9OX08tb2cxZXRSRDJvLUwtTEJYcnZCOGF0Rzg0RjhzQUt3YnRZczBXV1hkcUNIak9LUjlHWWMweXJqci1lS0kzSWlfX1hnS2dLRFJ0QlRSRHljWDduQlJVYTF3OHZmZVF0YnV3TElqLUJuaGJzTDBwbWgwMzE4b205aw?oc=5",
-      "publishedAt": "2026-12-02T01:55:36+08:00"
-    },
-    {
       "title": "Former Gambian minister jailed for life by Swiss court for crimes against humanity",
       "source": "Internazionale",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd1lUQjFCZk9KNzNHSVVMOEVyTUJVcGw5N0RFTUhVNW1ISTlsOEt2TGFoTTdvTW1qR2psQVVtckxrTXZRU3FHcXp0Y0hweExhYXhCQ201RDlGd1Q1YlFaR3g5NmRGMThTME91ZEIwdUp3ekJHWTRnLVNGWDkwTUxhY2FBVEVHdGdWaXlNLWtkMXVNV0lFSVh5N0hlSU5KQXczNS04Z2dBNVIxaUFiZ2xsa3RQMnNaMFlLaVZxdjNSRkxzcVZnME00d3lrU01keUlnNUVabGhCZUdjUHJESnJN?oc=5",
       "publishedAt": "2026-12-02T01:18:27+08:00"
+    },
+    {
+      "title": "ECOWAS deploys 66-member mission to observe December 5 presidential election in The Gambia",
+      "source": "Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcWZkRFJZd1A1aUF1Y0Q0RXpRR05nZ3JlYmFfWWZ0N3pHSFJkcGVKd3p6OHpVUUtlaGRHZ21jWXhkVGhJekQxSWp0U0FMVm1WVkFscmE5dGlTQ3RrekpwX1FPdHltUEEtVnR1R1loLUFmcUxvS3hXbVo2N3pNdG82eWJjcE1uSTlTaWphdEk2RUpCYWkxd0VrLU50NEnSAZsBQVVfeXFMTmJpN3ZPMktETHlLVHJNZEt5TFFCODlHMmRhZU5Kd1JkVkdkS01CSUlaNXhxUnFpSlduS3pVenQ1dGRvcm5tNnlsd3NPN0JocE55WTlGY2pjM05CWHR5YU5VMG1fd3NQS1QxZHd6NWZDTlB1ZlIzR2J0LU5NWERDaHRYM205Y0k4N2liYkloXzZPV2VhRmRxcnFSOTg?oc=5",
+      "publishedAt": "2026-12-02T01:05:00+08:00"
     }
   ]
 }
