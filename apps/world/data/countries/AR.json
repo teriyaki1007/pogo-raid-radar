@@ -1,7 +1,7 @@
 {
   "iso2": "AR",
   "name": "Argentina",
-  "updatedAt": "2026-12-02T11:02:56+08:00",
+  "updatedAt": "2026-12-02T17:04:33+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,30 @@
   ],
   "headlines": [
     {
+      "title": "South Korea Launches First Smart Farming Roadshow in Argentina to Boost Agritech Exports",
+      "source": "hellokpop",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVHdLbmpDS2gwbUp5dVJfOGNETTYzUklyMWRFWF9TeWV4a1U0N1FreElNaWwwQXVwUm9paVlaSVIyVkppS0xEZm5adHBPSkVIM0ZHajJiTDFKVU9qTllxM1U2NDFtdmxWekJmNGU2OWQ2blpiMDlia182emh5VHNQUUtMR0c4UmktRl85eklRdDZRbE05X1hQNnlkRWE2NXYwbUFuMGhzcHNFUUNINGtwekxvRDhlcUstd0JROQ?oc=5",
+      "publishedAt": "2026-12-02T14:30:31+08:00"
+    },
+    {
+      "title": "South Korea takes smart farming export push to Argentina",
+      "source": "The Korea Herald",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80UWRTTF90Sl9UdV9zckdPMnVUZ2J1dWt0Wjdjd2c4Nm1fekN6SDNkV2Vqa3hGVzZ2TWRKWS1KdWNPVHdWalRRSmVMLU5GOFFUX0tlcGhFbw?oc=5",
+      "publishedAt": "2026-12-02T13:44:56+08:00"
+    },
+    {
+      "title": "Argentina's sovereignty bill returns to the lower house on December 16, still without full agreement",
+      "source": "MercoPress",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOFl3VDcwUWlmVGNYQnptd0xWX1VMWlN5UXFKaDZ6Z1d4aC1KMGJJOVdsSEU2X01OYm1fMERCZTdJN3VFX0prbTJJQVdZLXFSVDBscGZBT3M3Vjl3U1JLWTEtbEt1dGRFd3pHUlZyT1p5TGxiZXh2VkdXLUktQlFFeFkzdWhSOWl2U1FpZnVNVXJqS3dSbEFTUU14bWxXQmtJanBuTUNkb1VhWkhHQzBqRnlSZ19POVFPeDlZRi0xRzZXekRXNFBsdWZaNGRkejVOR1E?oc=5",
+      "publishedAt": "2026-12-02T11:06:00+08:00"
+    },
+    {
+      "title": "Argentina’s Route 7 Upgrade Supports Future Copper Exports, but Winter Access Remains a Constraint",
+      "source": "Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdGRhUjUtZ09aSmVCZzI3ZlFJME1sSVBPeWFMcXJ5bDYyTWZDWjQzX212YmlfX19LcmtnTVJQNTFwTXFxcTdJdVpTNEo5YVBLdG95d2R1dk9jLWNCV3B4dm9uMlNhQmh4UzNGRzhZODVEMnUtNXFXX01FV2l3ZWtHYlhfbG0tRU1VcGZ2YUhtY05UU245Z3A0UXdBUmRtSGtvLW9VR2NXVU5id2pIeWRYUm9nN0l6TGFBRnUxeXJJX3dPOW1OWXVpbFRiUzgwX0dJSGFfZ0cwNnRNenotZmhNZC0xbE9nOTRtS1dpZ0REX3B6SmpGc18xY1gyUEJGVDlW?oc=5",
+      "publishedAt": "2026-12-02T09:33:00+08:00"
+    },
+    {
       "title": "MercadoLibre's fintech unit wins banking license in Argentina",
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRmlWWGlSdmIySUNONk5KcVpUaXBKa3lUcnZRT3gtcDFwLW81cG11cTBrbExxem1LZXZKS0hJYUlYZGlRUnYxNzV4b3JXMENaTlEzWmNER1ZSYUxXZ3VTSnU0SkdkU2RncUJJUzc0SWtUeExfdUI0WnFUWUNoakN2V0pndFdodjNXWHVOVklROHVlazE2SkpoN1EyS2NWQjhSRS1rRUVOT1hXZzdyMzRFN19LRHNENVY2OVVUNTMxWFVoamVialp2Y282Zw?oc=5",
@@ -48,34 +72,10 @@
       "publishedAt": "2026-12-02T09:00:00+08:00"
     },
     {
-      "title": "U.S. tariffs on ASEAN present an opportunity for Mercosur and expose the cost of Argentina’s visa requirements",
-      "source": "Reporte Asia",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMDNaSjJ2b3lJSks4REw1c3llek04OGNPc2MwZEROSXVoUE1lSFZ6SS1WWk9WSnFhTUZ1dDZ5eVB2VF85dzRvU0hoVkFEdEJNLUJrbnktMDZ0bVpQYUpCN0ptOGhydXhOa2cwN2tMQXZWQjY0M3lDcHVBaXVIUlRsb09wOGNXbFdTbERJSkFubVFTaG5XRGN3M3pYeG0zNHJNRi10ZXdfM0xfSnJfZW1SbkxGbkVXcW16VVFTT1pvcmRBenFySmRkSGxURzdzWk1CTDJVQWxTNHQ?oc=5",
-      "publishedAt": "2026-12-02T08:54:40+08:00"
-    },
-    {
       "title": "Argentina LNG: Engineering, Financing Challenges Remain for $51B Project",
       "source": "Energy Intelligence",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zWW52XzZkUTZhQndNLWw3SHFWLWZYSzg3dUt3d2Nodll1bDRBMlR4THRFaVVRZmlURk1pbnF4WDQ1cHZ1b1dJLUxDa0haRWxpcmFMbGJZV1B4czJrdkxFYW1EMzJHeVVORFNQbjZvQ2pnQQ?oc=5",
       "publishedAt": "2026-12-02T08:54:11+08:00"
-    },
-    {
-      "title": "Mercado Pago Secures Approval for Banking License in Argentina",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTDc2bkt3aFhQWWp5V2pMUzBmSXBjQUZCcnlJMTEtWEJkT0U2M1BHNHZzXzRZdlRBVFFmUnpJNjE3UURuQ2xwcmpfT1ZMZE4wbnJRR2pEWDhjc3BPWlhhazA0TG5mTlBKUHFldmdEcUlSbUpFc2tuVlUxZDhRZHdUZTE5THNfbDVLRGZESzRzbWl3UXdMOUxFQ1Fva2tqTVlBVDhRSThvcFFjamEtcFFud1NLZw?oc=5",
-      "publishedAt": "2026-12-02T08:28:00+08:00"
-    },
-    {
-      "title": "Argentina snares $6 bln from IDB",
-      "source": "LatinFinance",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdDJoZE1PY2xmMG9DbVFaaUVCczI3Njh6ZzFELTF1NXpmYXpubkRQVGpUMVVYQmwtYjVNUU53amNCNFZldkpRcGcwX3R3ZUhkSzFGbEQ4U1o4UkM3YWJrbWhPdjEyOUlydzAtNjBvRVEybThBY1FtNWM2T2JtQWo2MU4xMDVnSWM?oc=5",
-      "publishedAt": "2026-12-02T08:08:14+08:00"
-    },
-    {
-      "title": "Argentina shrugs off US$5 billion China swap, says it has no plans to use it",
-      "source": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSWg3YWRWUjZuX0ZwRVdlLXMtendMQ0JDNFZ6dnZYSDVRODNwcWxhN0VhU0JOWDV5Mi02YXhaeVpEaXpMbDhYNmFXTUdzRUJPTGd4MnpWTEpHRzE2NFFlWllteFNkOTFGcFRONGVfc0dKZzByelZWWlcwNnVxXzZEaWsyVW04YVVvLVVpRHZPaXctQU9FaVREMjFOUWlPajJlY0hMay1oZ3Zwd2lHVHFOdkFydXJLd9IBtgFBVV95cUxOWUFUaVRPWjd3WmN4WDFlOFBsd3diZVluT0hLT2dxZ1dQUEJfcC1FNE15eERESWtHbG1xVlZSN0liMFR2NkVndTBuNFZWQl91cU8yT3NKMDNvbjBfWXpHU1FseWk3UFRfM1JRckNKV1dxWmw4VmpOVFVLVWRrNkxfbHZtZmx3azNLakpZT0F4WmdMUjB5TVdLNENMdzFWNjF6ZXd1dFhCZjY2UDE4T2pzVlh6aFE4QQ?oc=5",
-      "publishedAt": "2026-12-02T06:44:38+08:00"
     }
   ]
 }
