@@ -1,7 +1,7 @@
 {
   "iso2": "IS",
   "name": "Iceland",
-  "updatedAt": "2026-12-03T05:12:02+08:00",
+  "updatedAt": "2026-12-03T11:04:26+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,16 +30,16 @@
   ],
   "headlines": [
     {
+      "title": "Iceland opens first Falkland Islands store with ban on Argentine wine and free mince pies for British troops",
+      "source": "LBC",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DV2QxdVFyWGZJWGtKUnVYMk1MYTUzOGNwSVAwMDhfM2w0VVpYdDU4cEJaWGlNWDY3UUprZVh4Wk5UQjQtUWVnenR6MnFpUjJfa2ZHRjRBdmVZZm1LNy1VQTVlSXF2V053NkZrdmlsalI2ZDA2?oc=5",
+      "publishedAt": "2026-12-03T09:49:49+08:00"
+    },
+    {
       "title": "Iceland's President asking Apple to add native language to iPhone",
       "source": "KTVU",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zaTRIZUpxMlc5WndkR3Y3dkFHMWZjeUV3bnhOVTdCNXg5dm8ydExqRTBIRDkwNjk4TFI3QnY4MFVHdFIyMzJvMTFZd0hyLWkzaUlzTXh6bGxiOUHSAWBBVV95cUxQd1B4bEtDeTlPeVl1aGJxaUF2VzZnNXc5emt1cmMya2J6LVlfVFVzc3J6MDdwQVMwcXFjY3hQa21aUk1LUFEtNnFJYWZ2U2JSQVB6ZEhweWhNOWVYUFU5OVQ?oc=5",
       "publishedAt": "2026-12-03T03:55:28+08:00"
-    },
-    {
-      "title": "That's Cold: Lufthansa Boeing 747 Bound For Miami Ends Up Stranded In Iceland For 30 Hours",
-      "source": "One Mile at a Time",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ211aWNEbmtDOF95T2l3NS1XQUw4T0MzMV92UnMyc2cwcEZQX2dSSnRMOGFzWWpBRjZUT0NiVkEwVm1Kcm5BZ21PTnBWY0ZWdEgtV1ducFF1ZHFBZVJoOURJeS1UaXY2RG9ZUzRTSThuU2pQNkpGbWZXekZjSjAxVHd3MmM5blRNa0E?oc=5",
-      "publishedAt": "2026-12-03T03:13:34+08:00"
     },
     {
       "title": "I Went to Iceland on Vacation. Now I’m Married to My Tour Guide, Running a Horse Farm and Ignoring Comments About My Age-Gap Relationship",
@@ -54,6 +54,18 @@
       "publishedAt": "2026-12-03T03:00:42+08:00"
     },
     {
+      "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb281ZXBIdkhPOVcxRlMwZTU0RWdscXFvTlNQeGpHZXpBSkE3VjlPYUFFWVJYU2I5TFN2aFBfYVJ4Sm1nd00wMzVqS0h3SXp3Y2t4MC1BZ0pUS3pFNFo5RkE2SGQwZmJiSnBGeFFGUnBGMlNEb3pSNzQ0QUNKbnNfWnhJN3IyVE0?oc=5",
+      "publishedAt": "2026-12-03T02:56:34+08:00"
+    },
+    {
+      "title": "That's Cold: Lufthansa Boeing 747 Bound For Miami Ends Up Stranded In Iceland For 30 Hours",
+      "source": "One Mile at a Time",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ211aWNEbmtDOF95T2l3NS1XQUw4T0MzMV92UnMyc2cwcEZQX2dSSnRMOGFzWWpBRjZUT0NiVkEwVm1Kcm5BZ21PTnBWY0ZWdEgtV1ducFF1ZHFBZVJoOURJeS1UaXY2RG9ZUzRTSThuU2pQNkpGbWZXekZjSjAxVHd3MmM5blRNa0E?oc=5",
+      "publishedAt": "2026-12-03T02:28:03+08:00"
+    },
+    {
       "title": "All Airlines Must Now Share Passenger Data With Iceland",
       "source": "Iceland Review",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZmJxbFVpdno1U2RQRlRRanl4akxGLW5GaHRrYmtUX3NMaXp4UlpySnJUTXM5Mm50LWZnQzRZel9OUW9mQTZLenk3ZGhCYll5TUlUeVdYcFdwaXdJeFdqYlcydU8wZzlQWFFFbmpZYnRRaHlucFF3VEphcUtFa1JUVA?oc=5",
@@ -64,18 +76,6 @@
       "source": "The Manila Times",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORGVHQUJuOHpvN21jUlViX3RTQUpBS2t6dGlIS0RMbl9ZaHNSSWxNUFJvWlY0X2lGS09LcXFtTUhtRDA4OXBBVW5vY3JtSGpMeHVJRzd2NnJtd2dhWWpCaUl1b1VNcmRJOG9DZDdfOFZDaGdTTTdxTFRmOUlVN3NvTkoweDhrcDdZSGpYTjlWMXNUd2hXUFJ5XzNGWnhmZWdSV3hLUmlyU3RwNFpnWU83NkVra0hseHNfS3pXcEZlcFk0TFJYal9VQk0ySXVnWW9lM1UxQUVzb3FQaUdr0gHiAUFVX3lxTE96YkVSZDR6cHNOUXd6U2dHQkVzck4yS0VnUG1ybzVHMjFpT1VwQ2UzRVBWeEdneUJUcEhKcGppTkRGbExMVnZuVjRjLVpVOFpabHJzMDczSXhNUlJ2UE1pdVVVVDgydmZnZ1I2S3FRUUNNQWVtQ2tvdTBZNEpxMkQtWm1DcjMzV1RLTHBpb25GajlpdHNZdzE2WFBCOXdnV2plVGpCdEpHREJydktCbGF5THlacTJPM09qY3ZUMmtPNmJQTUVYcjBfekRtMHU4QmM2RWl3Vkt6SWk1X0tZWmd1dUE?oc=5",
       "publishedAt": "2026-12-03T00:54:35+08:00"
-    },
-    {
-      "title": "Iceland Seafood International hf: Completes auction of bills",
-      "source": "The Manila Times",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWkhrbWZjdkpLMzNGSTM4UVJ0Vk5Od3NKa0xLOF9NNXBsOHYyWG1MZEM0SjVGckI4ZkVUSWplNUhoQU1rd1Q0VDlSY2sxdnVEblpMdlo4T3I4eVBnd2JtdTNjc0hIQmdELWttMHljSlR1b1V6QTB6VTg2cmVubzBlWVNRSkRYbEhQN1JzNS05WHlEUG1ESVVGeFc1bkpyelpfWEo5bGUyLUZVaEltcGM4VlRsLWIwclh6OTdSYVdHMEF0ZkxsRWZJUjh4UWs4QQ?oc=5",
-      "publishedAt": "2026-12-03T00:34:24+08:00"
-    },
-    {
-      "title": "EU passenger data agreements with Iceland and Switzerland take effect",
-      "source": "Digital Watch Observatory",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wampidUtHNEVTOHpRSnpySFhqa0FRRVpYZVdHMHk2dklCMG9uSGQtLTR0MlFFQnZOcURaaVh2UXBQaWtZb1M5akVGdXZQRlluV2Y2Y0UxUDlWTDZ3Q25ZNVozeFU4dGI1eVpxSEFKdnFNRUF4QVF3Uw?oc=5",
-      "publishedAt": "2026-12-02T22:53:43+08:00"
     }
   ]
 }
