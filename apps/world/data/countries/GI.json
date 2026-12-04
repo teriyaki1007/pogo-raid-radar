@@ -1,7 +1,7 @@
 {
   "iso2": "GI",
   "name": "Gibraltar",
-  "updatedAt": "2026-12-04T11:10:54+08:00",
+  "updatedAt": "2026-12-04T17:08:08+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,28 +30,10 @@
   ],
   "headlines": [
     {
-      "title": "Sagar Badwe Receives Second National Award After Swimming Gibraltar, Representing India At Three Deaflympics",
-      "source": "ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaEFBSzY1LXlwc2x3MllyY2JBOVY5V2F4eHRiOFVHVExoUXNwYTVRVGJvSWNtYldIZDhzZXk5RUJINDYwVDVkTVhaZnlmUjhxbjQwVkFWeWlqaXh5T18zN3VxX05jTEpieFZfYnJ1TVdCSkZ4eUhqWmEweV9PNjdncUp4WFZ0TE5iUWZxNWJWdVU3SmpqR01NM1ltNmNxaDRNOUNieExxWGowVDA3bXgyMFRDVjR4SGhTdXlIME51SE52R0IzMVFvMlpIbVVTMkdYZ3Rxa0pEdjHSAd4BQVVfeXFMTmQ3WnFCZXF1SkhtVUNqV3U3N3lkQzg3X1FBTUdfOWJVMnZrME94b2otdnNxREZaUklka0poY3hNczQzTjlBUTJ1OHFEeG5iakpoU01Lc0RqRmVBZVFVRzRWYmhKclpkNGFGX01BbVp1VU1CUk5SMmotZTRuSGo4RFRBTkh4VHFjUG55RXFETWFTenZweF9rZ2M1UHI1eGk5RTRQckhwcEMwN2twTGJYaUw2QTA2Q0M2eXRiUEdzSElFVVBsUDhmVnVLN1BKUndWaktLQjVTVjMzaG1oczdR?oc=5",
-      "publishedAt": "2026-12-04T09:19:36+08:00"
-    },
-    {
       "title": "Planning for the future of education in Gibraltar",
       "source": "Gibraltar Broadcasting Corporation",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rdUdJYUhjcEhVZDJWUkpaQml6bkJiVVl5Z3VOcEdjeWpnVFRTaExEWE1MNm51ZHpRNFAwbGhCd3JUbGFYZDFWeWwtTVBZUlg4aEJNUWR3Ri1Vc0k1ekdZWmJsek1yUHNGMzRWZGRsNHB1VHpzZjh6Sm00c2RlZw?oc=5",
       "publishedAt": "2026-12-04T03:06:50+08:00"
-    },
-    {
-      "title": "Crossing the Border: Getting to Gibraltar for the 2027 Eclipse",
-      "source": "https://www.thetraveler.org/",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzFUc2RyZVlXSndYcm9ZMGVvWll1NllSbW4tbkRZUmJ0aVBRTG5XR25jVXVOblJrSS1yS2h4emEtMUNDQ0k5NjExYngzaG90Rkw4Tk1kcFE4Nk9XRTBja1pfRndyU19ldnVoQ0JNRXdZVHI0RURBS0tiRUE1T3NGc0o1YlZqeGJjaVZLNTRPV0Q5MVRk?oc=5",
-      "publishedAt": "2026-12-04T03:00:01+08:00"
-    },
-    {
-      "title": "Where to Stay for the 2027 Gibraltar Solar Eclipse",
-      "source": "https://www.thetraveler.org/",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOFloZFV4TTZ2T09VODBibVdDdkx0TmdrUzdSSjNYZkFHZjUweVlBQ0x6em1Fb1d0WC1SUDd2UXJpUE1hMUVLenJJTnJDRHhrWC1zM01ZM1FJM1ZlWkhESWZLNnlzWnVfUU5RamtSSGdTNTdNbUZaWi1BWEdaVEFIWGw4cmllUQ?oc=5",
-      "publishedAt": "2026-12-03T23:25:01+08:00"
     },
     {
       "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Gibraltar Industries, Inc. - ROCK",
@@ -60,22 +42,40 @@
       "publishedAt": "2026-12-03T23:00:00+08:00"
     },
     {
-      "title": "Almería Andalucía will take to the Parliament of Andalusia the Gibraltar fillings in the eastern area of the Rock",
-      "source": "Demócrata",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNW5NNUFoN205MW9QUGRkalZZZ2lTeTJaRDl6Q1FUdWdEZDRQMngyaWVSbmxJT01ydl9IMkFyQVNVd3JSaEp4OS05ZkJDckc0bEMxOEdfRkgwYWt1cHNJZ01CSVZRcmRsejBDYzFEa1Baek5mVGpzUkxIS1ViRnk2VzJBNEpCR0IyNDRjUG1XWjRreWozb0F0MkNYeEVRdGljNDhPS0RBemk5WnV0NkpsTWV6Nnd0R0w4Um9IVzY3Qm5LY3NOd0hWRFZ5ZUtfN2Jwc1RrSnZSM3VDX01jN1V1MmNhb0kzbXPSAewBQVVfeXFMTm1kV0NVcjdqWkdTS3lNaDM2Q19FSlFCNUxDLWhoU2c4QWxRLUVQUFlwQWpxc05vc2VCdUE2OWxzMDNtakVremhCR2Z4a2d4c3hHZHZ6OC16aGM0Vi1QLXJVLWtXRGZXN1ppTGpGME5oSlZKb0pUMHVFMjFSTWFUNU9PUGJBTDlpbW54Tnp1d1dEUE02clAxd291VVAwbVNtSTRVYlhyQ0RQZ2l2ME1NLV9NQmR6alFxRkczY1FwMUl6ZEpPb00ySXEtbFRQdVJ4aW1LTTVlX09FZ08xa3JzMTVtbndyTzlrVzRMejM?oc=5",
-      "publishedAt": "2026-12-03T22:54:28+08:00"
-    },
-    {
       "title": "Turbulent times ahead for Gibraltar as incoming Spain PM Feijoo raises dreaded 'sovereignty' as he bids to stall treaty vote",
       "source": "Olive Press News Spain",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUFLa3l0THlMZFJPY0JGdXBOOVRlNjhreE1oZVlxZ3RBZmUyS3VlMlRjV1ZfNzFXNUl1dGhZd3VwV1hnenlBT251LTRrMlFlRjdkeGxsLTQtZk8zRzRKemJLcFoxM0pKalp4MU51QU1rRjlDTUhDeDZCQVQ0WFJ2MlI5VnloSFNaOGY3WmxDZ0ZhY2F2anV2X3ZDcjVLV2pKZ2Nz?oc=5",
       "publishedAt": "2026-12-03T22:28:00+08:00"
     },
     {
-      "title": "Gibraltar tells online gambling firms to act on signs of player harm",
-      "source": "Casino.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlRpQ294cVdrSVhoQm1RVDY5TTduMWhWWUNmOE5ENG9ZMEV2elAxeDY2R0tadDMtTVJZVUNWbV9nQkxseW5FUW55OWFCQlo3eU1RclZpWWZBNWt6UmVvd292SmEzNmVJeTVnR2lSTXY4LXNJVm44Y1ctWTVBQU1nTWlqM1p6Q1FlVUxtSE54TlA2eGNhZTBWdHNVZGVHcWtmc21haUdsVmFFdw?oc=5",
-      "publishedAt": "2026-12-03T21:09:39+08:00"
+      "title": "Gibraltar introduces sweeping safer gambling code for operators",
+      "source": "Focus Gaming News",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TMHZ5T2s0aC1FSXpVU0tCRWtrSmp5aVNvbl9JT19HdzBwVWVnS0ItXzl6WlVqc2w1YldfMmRCYVVmSTR5OUlleU1oLUk4YUtPMVRuT0tzVUlkdURuSHc?oc=5",
+      "publishedAt": "2026-12-03T19:44:28+08:00"
+    },
+    {
+      "title": "Disability inclusion cannot remain an aspiration: Gibraltar must turn its commitments into action",
+      "source": "Gibraltar Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nUGlEdVhJckdWRGtTOUN1bmhEXzl0azNzc01fY0EzTGpMVXlqd19ObzRoSkNMYjRPSk51aTVEN2E5WUtzYlpWUkEyX2ltZ2JmN0t1V2FMcGR1dw?oc=5",
+      "publishedAt": "2026-12-03T18:38:47+08:00"
+    },
+    {
+      "title": "Gibraltar Marks International Day Of Persons With Disabilities",
+      "source": "Your Gibraltar TV",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQjc3ZUEtUWxrQ2RFemtud3Zyb3N0NGRMODNuNVVVX0NicE1QMk03b2tzVGFHaHhxeGtYZ0N4bnpCU1ZadVh5ODdPblhSbFpBcTVxSF9CY0F2TVBmNUVJQkJvRS03QVNsSDZ1aFBvSW1TVXFnRE03SjZuQW8tdGxmSGFBNnZsakJBUTNpNmczVDZ5Q3VXOWFyLU13bXMwQWxDcEE?oc=5",
+      "publishedAt": "2026-12-03T17:49:38+08:00"
+    },
+    {
+      "title": "Think you know Gibraltar? Here’s what's new to help you sell it in 2027",
+      "source": "TTG Media",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTnV0bWxzTEM1RmFOZk5Ca0NiVHZfbjdoVURtSWJnTHBrQlJpQzlBb2JkM2NTWm41cHBnTVFpc1BzVkxGMElSeHktX0doUGx6bFRlZURjSjBtRUxjMUJHaFZiY0duM0RHRkQwcTFoaUI2S1FEeEE4V1FkMi1fLUJ1am1SWUo1bDRYV3hTaTZRWWlNdE0yamMtcEdlTUZmSW1JblIyNGxkakItZw?oc=5",
+      "publishedAt": "2026-12-03T15:47:09+08:00"
+    },
+    {
+      "title": "Gibraltar’s new safer gambling code puts greater responsibility on remote operators",
+      "source": "CDC Gaming",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOWRER2FTeGhIZFlZdVZLS0lrTHpYOVJ3TUhiMzBvNnFkSmxxSnVoeFZ0YUo1bklvMlk1TjY3Tmd2bkRUbkc4Y1hXRUJGSEtaQlV0Q3VhR1BoZVFKX09qUjJtVG9tVzBfNGctTV9NcnlILW9veFpTWVpnc2g1VUtvc0szMkx5YUFoSUIzb3VCd0I0cDNpZkotNHdQVGhtUW9NVkVUeG43OHRFd01zZ0ZNZg?oc=5",
+      "publishedAt": "2026-12-03T07:27:46+08:00"
     }
   ]
 }

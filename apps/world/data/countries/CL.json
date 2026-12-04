@@ -1,7 +1,7 @@
 {
   "iso2": "CL",
   "name": "Chile",
-  "updatedAt": "2026-12-04T11:10:54+08:00",
+  "updatedAt": "2026-12-04T17:08:08+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,36 @@
   ],
   "headlines": [
     {
+      "title": "Angel Diaz: How Chilean 'wonderkid' went from training with Alexis Sanchez to non-league Wimborne",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEdU1jWWhacVJWbHdLM3hxbXVUSS15WnlIcGxtdjZHdUtOQmFNTTVwMnNNTUptNmpMYWpGNGpUaTF1ZjRsVlRHZHpRTUZQcURaZVgxeVhucFV2cTJxV3JGcEFMaFdsU29l?oc=5",
+      "publishedAt": "2026-12-04T15:47:08+08:00"
+    },
+    {
+      "title": "J.P. Morgan Sees US$4500 Gold & US$56 Silver as Chile Explorer Advances Drill Targets",
+      "source": "Streetwise Reports",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRXlBUE5VVmEtMk9XRnBZSVdsM2JtRXVkazR6ZHJjYUh3QTZ0eUJ1MHhrc2t2REpwc1hSYlVFR1BjclhCWllVSUZYWUpsVUpZYTNHRUIzUzU4ZUxsVzQtWWhkT1YzNVp6QlJpd2lJTU1mMHJYZ1c1NWtuakc3NUdMSFBCYlJVMVVqTHJnSFowb0wzYVNiSjI0Vk95cElqYlBpbks0S2NuSUlDbGV0cnpTWVpKVUpubEtVTllLSjJOdlRWX0dfOENJVjFOSkUzdURZUm9UeWh0Y2EySjFMeFE?oc=5",
+      "publishedAt": "2026-12-04T14:33:45+08:00"
+    },
+    {
+      "title": "Coquimbo 0-2 U de Chile (3 Dec, 2026) Team Stats",
+      "source": "ESPN",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnFEYzBoWXc1bDhVZmJSWTM1MjdLUnp6d09HS0ZMMTB2ZWNyeXlfMHRVTHZLa2xnbHJGbmw0Umw2UmQ5MUR5QnM5NnFpN3kwVmhGazktUXctS29PbzloTGZiNTZPRjNHWVNXelRGM2llNlN6dUhWMnlUVWRTR0pzVUhqbzdnYkJEb2c?oc=5",
+      "publishedAt": "2026-12-04T11:14:58+08:00"
+    },
+    {
+      "title": "New French-Chilean collaboration to develop unmanned naval systems",
+      "source": "Baird Maritime",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQenpwUndZZHRNTkQ3dzI2QXpBR0hHb0JmcXN6Zng0VzZRMVF0OGR5S3V3Rmw0elNpbndyMXpoMmFnZ1BzeHJFdmhyZHM3VnRack8tVTM5R1RwSFIwM280b2RHY05YN1cySFRXdl9FSlR6bUM4QzNvQ2trNVlwcndoMUw4UFczV3BwS1F3X2s2VWwwTDdHZlY1cl9ES0hpcTUycDU1S9IBsgFBVV95cUxOY1RQYUFzcE95ejVNbHJXWnRjY3ZsQlN2ek5RbGt2dElNZW5FdE9aRWdmN2ZBeGxqVm9Fa2JBMmtDSWMxNDg3TEhQQVQ1bFIwY21LNWdkeWhGRlQxZXVZZjhFRmRKWnk0eWM3X2tBYkF2MGhHak9QSW4wVllGMjBqYy1BZndHTWJuZkY3aTJFdTVHUXI4WV9TU0otVnFNaXdra3lZMnJkSklLNWQwMWllMlp3?oc=5",
+      "publishedAt": "2026-12-04T11:02:41+08:00"
+    },
+    {
+      "title": "Chile reinstates key permit for $3.5B Collahuasi expansion",
+      "source": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcFBtM1dhTXktcEJrTU1nRHJkNjJhaGdZMkJnMkhmdWRjTTg0cTRuUjU3VVA2WjZHZ0RrdEtoN3l6Zk0zcklQNkwxNW01d2kzbV9LRFpPOTF1a1Vfazh5Nnp2Z2JDSGc2Y05xT0wxNXNyamRUckdZT3ppTlk0ZlM4X1FPUzZmTXhS?oc=5",
+      "publishedAt": "2026-12-04T11:02:19+08:00"
+    },
+    {
       "title": "Los Bronces under environmental scrutiny: what's at risk for Anglo American's copper in Chile",
       "source": "BNamericas",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcHVvZnV3U1FtLVVDbVJsZ2dXS0VRdDBBdEVWV0xoZkVLSXV4QlJjUlF2X0Nnb055QnF5WUV6djI5SUoyeVRrNDNMVnpNbTFITGVQWGk1WWkydVVzcE1ScnZsekdUbFg4WmRGbVBJdkppNlJQRWlnTnlHWE5sNGNxbTI2MEtubnFpWDVRY19ZQm9QYko5SHVFSG1IQzVyNkNtRDhKa1ljRFFIcnF3Y2JTNVhiaDlPX0U?oc=5",
@@ -46,36 +76,6 @@
       "source": "KKTV",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMGFlcVhMd2d5ZFNEWW1TcHJMUGFTb3VjZ3NETXZTUlgxWkxFRHEwQU5PdTBFVGVUaTRWZGNiZm5TOEx6MkdwLTJHTGpSR29ETGtMVGNWYUJQYmYyeThmNkczaUl6WjdrTGNVN014d2ZLV3FWWnd0amM0RU9NMUJFcW9McUtNRlNySnhiVEFn?oc=5",
       "publishedAt": "2026-12-04T09:38:36+08:00"
-    },
-    {
-      "title": "This recipe for Chile Crisp Fettuccine Alfredo With Spinach comes together in less than 30 minutes but tastes like you ordered it at a restaurant.",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQXJqQkVSQnhhT3NJMnNmQUltZWJweGprRThQMjZtVVRTWUVXT2s4c1B4Q3pLZ3lxQ0ZKblhjc09KUTFXZEJQVDlnMDNzMnBoa0c2UDBBZTNiVVBIaGlORnl4Sk9sd3d2NkMxNk55STFwVzJBcmF4NzdhRl8zeWhfUXIwZ213RzYwT3VqQklDLXV3R3E0Nno0anZRb0Mwd1hRdFNhZ0dLQzdOX0JVRmxJb0IyeE43bUctcDUxaDFwNWY5QUxQQk9CZlRjbkdDWGtuZ21V?oc=5",
-      "publishedAt": "2026-12-04T09:29:19+08:00"
-    },
-    {
-      "title": "Soccer America’s USYNT Women’s Guide & Scoreboard: U-23s beat Chile in Spain",
-      "source": "Soccer America",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZkpKWGNPNVhHUVVSTncxbUtGTUNtcXdRNjJubmsyVlEybXV5eUFnMGEzekdjM0t4YXBBWDYycENpbGlRdEpCQmp4QjY3UGU1UjRqaFBtWjZQV1BMLURnb3J3ZGZ1RWdhNzFFbW9keUVqZk5WenE0YnQwUmh2RTc2Sk9qR1ZrMTg?oc=5",
-      "publishedAt": "2026-12-04T08:56:18+08:00"
-    },
-    {
-      "title": "Chile environmental regulator issues charges against BHP’s Cerro Colorado mine",
-      "source": "Mining.com.au",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGRSUkFBUk84WTJpZHY4dklST2pYVXhUREp2Y3B4dEw3eFYxTkNjeWc4ZVVlQjE1VFVuSDBRSWRKM2hvYk94b096bEhnQVpRc24xQkJpOUp2TWZtNEVfQXhGQ19fT3dCZzJ6VDFMcmRKZkpOaFExTWZ4RnhaYy14VnpXYlphSHNxMzhRUDhkUGNZMUlMVVhGMlVycnFxZ3NseHc?oc=5",
-      "publishedAt": "2026-12-04T06:39:10+08:00"
-    },
-    {
-      "title": "Chile’s environmental regulator files five charges against BHP’s Cerro Colorado",
-      "source": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMHhQLVhtWS1pVHlDcUk0cFo5MkpDMVdLcW9VaVhnd2xMUzlCczV3Yzk1SUROZ1ZiVVh0VTQxMmh0U2F0MXc5Y3B6ZFpfRVVZSktIYzhzR0l5V3FEaDN5cXR4a3JTc3FUdEc1ZHF4TDVRUHBvaTBicmdRaG5NS0swWUJtV3lWbEZoc2FHZVMxcFVPOHZERXRNTFdnUnl3emVqYUU0?oc=5",
-      "publishedAt": "2026-12-04T06:20:55+08:00"
-    },
-    {
-      "title": "Coquimbo vs. U de Chile (4 Dec, 2026) Team Stats",
-      "source": "ESPN",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX011M3Q4MWMyc3BXYW9qRWxPbXlMaDVEdTk1eHhDSmtlNHcxN1FjdDE3dEhNXzdXTGkxRW5JNFBWNzlTM2tnSi1TN2JPamtVRWJDRVA1NkhyQnh1V2k0Y3BCT2EwbWlMcEhGaTFkVS1qUGtDV25VYjV6dlJRa2RKMUxuMk1TMUFSelE?oc=5",
-      "publishedAt": "2026-12-04T05:41:51+08:00"
     }
   ]
 }
