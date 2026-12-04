@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2026-12-03",
-    "asOfLabel": "3 Dec 2026 ~10:30 PM HKT (Regidrago Raid Hour (Wed 2 Dec 6–7 PM local) has now ended worldwide, including the Americas; gym rotation unchanged)",
+    "asOf": "2026-12-04",
+    "asOfLabel": "4 Dec 2026 ~10:30 PM HKT (gym rotation unchanged; upcoming Champions 1★/3★, later December raid windows, and Clone Special Raid Day added)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
       "urgent": true,
-      "text": "Evening refresh 3 Dec 2026 ~10:30 PM HKT: Regidrago Raid Hour (Wed 2 Dec 6–7 PM local) has now ENDED worldwide, including North America and remaining western time zones. Gym rotation unchanged — Regidrago 5★ and Mega Slowbro still LIVE worldwide through Tue 8 Dec 10:00 PM local; Shadow Dialga 5★ and the new Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler still LIVE worldwide through Tue 5 Jan 2027 10:00 PM local (Leek Duck current bosses + event pages + GO Hub). Tropical Paradise 1★ Alolan Diglett, Frillish (Male/Female), and Sandygast and 3★ Pyukumuku debut remain LIVE worldwide through Mon 7 Dec 8:00 PM local. Eggs unchanged (Leek Duck still Updated Nov 30; no Tropical Paradise event eggs). Rocket unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
+      "text": "Evening refresh 4 Dec 2026 ~10:30 PM HKT: Gym rotation unchanged — Regidrago 5★ and Mega Slowbro still LIVE worldwide through Tue 8 Dec 10:00 PM local; Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler still LIVE worldwide through Tue 5 Jan 2027 10:00 PM local (Leek Duck current bosses + event pages + ScrapedDuck). Tropical Paradise 1★ Alolan Diglett, Frillish (Male/Female), and Sandygast and 3★ Pyukumuku remain LIVE worldwide through Mon 7 Dec 8:00 PM local. Tomorrow: Gigantamax Inteleon Max Battle Day, Sat 5 Dec 2:00–5:00 PM local (first-time shiny G-Max Inteleon; Max Particle cap 1,600 — official + Leek Duck). Upcoming: Pokémon Champions Celebration 1★ Bagon, Litten, and Frigibax and 3★ Raichu, Garchomp, and Rillaboom from Tue 8 Dec 10:00 AM through Mon 14 Dec 8:00 PM local (official + Leek Duck). Mega Gengar and Champions 5★ Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago from Wed 9 Dec 6:00 AM through Tue 15 Dec 10:00 PM local (5★ daily order not announced; Raid Hour Wed 9 Dec 6:00–7:00 PM still unannounced). Later windows: Ho-Oh + Mega Skarmory Wed 16–Tue 22 Dec (Ho-Oh Raid Hour Wed 16 Dec 6:00–7:00 PM); Lugia + Mega Glalie Wed 23–Tue 29 Dec (Lugia Raid Hour Wed 23 Dec); Therian Tornadus, Thundurus, and Landorus + Mega Falinks Wed 30 Dec–Tue 5 Jan 2027 (Therian Raid Hour Wed 30 Dec). Clone Special Raid Day Sat 19 Dec — Clone 1★ Pikachu and 3★ Venusaur, Charizard, and Blastoise ~6:00 AM–2:00 PM and 5:00–9:00 PM local; Armored Mewtwo 5★ 2:00–5:00 PM local (knows Psystrike; official says no shiny Armored Mewtwo or Clone Pokémon). Eggs unchanged (Leek Duck still Updated Nov 30; no Tropical Paradise event eggs). Rocket unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -111,6 +111,74 @@
       {
         "name": "GO Hub",
         "url": "https://pokemongohub.net/post/guide/current-go-raids/"
+      },
+      {
+        "name": "Pokémon GO — Pokémon Champions Celebration Event",
+        "url": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026"
+      },
+      {
+        "name": "Leek Duck — Pokémon Champions Celebration Event 2026",
+        "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+      },
+      {
+        "name": "Leek Duck — Champions Celebration 5★ (Dec 2026)",
+        "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
+      },
+      {
+        "name": "Leek Duck — Mega Gengar (Dec 2026)",
+        "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
+      },
+      {
+        "name": "Leek Duck — Raid Hour (9 Dec, unannounced)",
+        "url": "https://leekduck.com/events/raidhour20261209/"
+      },
+      {
+        "name": "Leek Duck — Gigantamax Inteleon Max Battle Day",
+        "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
+      },
+      {
+        "name": "Leek Duck — Ho-Oh 5★ (Dec 2026)",
+        "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
+      },
+      {
+        "name": "Leek Duck — Mega Skarmory (Dec 2026)",
+        "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
+      },
+      {
+        "name": "Leek Duck — Ho-Oh Raid Hour (16 Dec)",
+        "url": "https://leekduck.com/events/raidhour20261216/"
+      },
+      {
+        "name": "Leek Duck — Lugia 5★ (Dec 2026)",
+        "url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
+      },
+      {
+        "name": "Leek Duck — Mega Glalie (Dec 2026)",
+        "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
+      },
+      {
+        "name": "Leek Duck — Lugia Raid Hour (23 Dec)",
+        "url": "https://leekduck.com/events/raidhour20261223/"
+      },
+      {
+        "name": "Leek Duck — Therian Tornadus, Thundurus, and Landorus 5★ (Dec 2026–Jan 2027)",
+        "url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/"
+      },
+      {
+        "name": "Leek Duck — Mega Falinks (Dec 2026–Jan 2027)",
+        "url": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/"
+      },
+      {
+        "name": "Leek Duck — Therian Raid Hour (30 Dec)",
+        "url": "https://leekduck.com/events/raidhour20261230/"
+      },
+      {
+        "name": "Pokémon GO — Clone Special Raid Day",
+        "url": "https://pokemongo.com/news/clone-special-raid-day-2026"
+      },
+      {
+        "name": "Leek Duck — Clone Special Raid Day 2026",
+        "url": "https://leekduck.com/events/clone-special-raid-day-2026/"
       }
     ],
     "disclaimer": "Raid Radar is an unofficial fan project and is not affiliated with Niantic, The Pokémon Company, or Nintendo. Data compiled from community and official sources as of the as-of date. Egg hatch rates and many shiny odds are unpublished."
@@ -5254,7 +5322,7 @@
     },
     {
       "id": "gmax-inteleon-dec5",
-      "when": "Sat 5 Dec 2:00–5:00 PM local (upcoming)",
+      "when": "Sat 5 Dec 2:00–5:00 PM local (upcoming — tomorrow)",
       "title": "Gigantamax Inteleon Max Battle Day (upcoming)",
       "impact": "Six-star Max Battles featuring Gigantamax Inteleon, Sat 5 Dec 2:00–5:00 PM local (official + Leek Duck). Shiny Gigantamax Inteleon is available for the first time (official). Leek Duck also lists a Max Particle collection limit of 1,600 during the event.",
       "urgent": false
@@ -5270,7 +5338,84 @@
       "id": "dec9-raid-rotation",
       "when": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (upcoming)",
       "title": "Upcoming gym rotation from Wed 9 Dec (Mega Gengar + Champions 5★)",
-      "impact": "After Regidrago / Mega Slowbro end Tue 8 Dec 10:00 PM local: Mega Gengar in Mega Raids and Pokémon Champions Celebration 5★ from Wed 9 Dec 6:00 AM through Tue 15 Dec 10:00 PM local (Leek Duck + GO Hub). GO Hub and official Champions pages list Latias, Latios, Heatran, Cobalion, Virizion, Terrakion, Regieleki, and Regidrago in that 5★ window. Unannounced Raid Hour Wed 9 Dec 6:00–7:00 PM local (Leek Duck).",
+      "impact": "After Regidrago / Mega Slowbro end Tue 8 Dec 10:00 PM local: Mega Gengar in Mega Raids and Pokémon Champions Celebration 5★ (Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago) from Wed 9 Dec 6:00 AM through Tue 15 Dec 10:00 PM local (official + Leek Duck + GO Hub). The 5★ bosses are a seasonal rotation with scheduled appearances; the daily order has not been announced (Leek Duck). Raid Hour Wed 9 Dec 6:00–7:00 PM local is still unannounced (Leek Duck). Event 1★/3★ (Bagon, Litten, Frigibax / Raichu, Garchomp, Rillaboom) start earlier, with the Celebration event itself, Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local. Special Backgrounds on raid encounters are only during the Celebration event window through Mon 14 Dec 8:00 PM local, not the extra 5★/Mega day through Tue 15 Dec.",
+      "urgent": false
+    },
+    {
+      "id": "pokemon-champions-celebration-2026",
+      "when": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (upcoming)",
+      "title": "Pokémon Champions Celebration Event (upcoming)",
+      "impact": "Official + Leek Duck: event 1★ Bagon, Litten, and Frigibax and 3★ Raichu, Garchomp, and Rillaboom from Tue 8 Dec 10:00 AM through Mon 14 Dec 8:00 PM local. Shiny-eligible; raid encounters may have a Special Background during this event window only. Champions 5★ and Mega Gengar are a separate gym rotation starting Wed 9 Dec 6:00 AM (see that event). Not inventing the 1★/3★ pool between Tropical Paradise ending Mon 7 Dec 8:00 PM and this event start.",
+      "urgent": false
+    },
+    {
+      "id": "max-monday-eevee-dec14",
+      "when": "Mon 14 Dec 6:00 AM – 9:00 PM local (upcoming)",
+      "title": "Max Monday: Dynamax Eevee (upcoming)",
+      "impact": "Featured Dynamax Eevee in Max Battles Mon 14 Dec 6:00 AM–9:00 PM local (Leek Duck events).",
+      "urgent": false
+    },
+    {
+      "id": "ho-oh-mega-skarmory-dec16",
+      "when": "Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local (upcoming)",
+      "title": "Ho-Oh 5★ and Mega Skarmory (upcoming)",
+      "impact": "Ho-Oh in five-star raids and Mega Skarmory in Mega Raids, Wed 16 Dec 6:00 AM through Tue 22 Dec 10:00 PM local (Leek Duck event pages). Both shiny-eligible. Ho-Oh Raid Hour is Wed 16 Dec 6:00–7:00 PM local.",
+      "urgent": false
+    },
+    {
+      "id": "raid-hour-ho-oh-dec16",
+      "when": "Wed 16 Dec 6:00–7:00 PM local (upcoming)",
+      "title": "Raid Hour: Ho-Oh (upcoming)",
+      "impact": "Denser 5★ Ho-Oh raids Wed 16 Dec 6:00–7:00 PM local (Leek Duck). Ho-Oh remains in five-star raids through Tue 22 Dec 10:00 PM local.",
+      "urgent": false
+    },
+    {
+      "id": "clone-special-raid-day-dec19",
+      "when": "Sat 19 Dec (all day local; clone raids ~6:00 AM–2:00 PM and 5:00–9:00 PM; Armored Mewtwo 2:00–5:00 PM) (upcoming)",
+      "title": "Clone Special Raid Day (upcoming)",
+      "impact": "Official + Leek Duck: Clone 1★ Pikachu and Clone 3★ Venusaur, Charizard, and Blastoise approximately 6:00 AM–2:00 PM and 5:00–9:00 PM local; Armored Mewtwo in 5★ raids 2:00–5:00 PM local, caught knowing Psystrike. Official says Shiny Armored Mewtwo and Shiny Clone Pokémon are not available. Up to six free Raid Passes from Gym Photo Discs midnight–11:59 PM local. Daily Remote Raid limit 20 from Fri 18 Dec 2:00 AM to Sun 20 Dec 1:59 AM PST (Leek Duck). Optional ticket listed at US$4.99 (or local equivalent).",
+      "urgent": false
+    },
+    {
+      "id": "max-monday-alolan-sandshrew-dec21",
+      "when": "Mon 21 Dec 6:00 AM – 9:00 PM local (upcoming)",
+      "title": "Max Monday: Dynamax Alolan Sandshrew (upcoming)",
+      "impact": "Featured Dynamax Alolan Sandshrew in Max Battles Mon 21 Dec 6:00 AM–9:00 PM local (Leek Duck events).",
+      "urgent": false
+    },
+    {
+      "id": "lugia-mega-glalie-dec23",
+      "when": "Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (upcoming)",
+      "title": "Lugia 5★ and Mega Glalie (upcoming)",
+      "impact": "Lugia in five-star raids and Mega Glalie in Mega Raids, Wed 23 Dec 6:00 AM through Tue 29 Dec 10:00 PM local (Leek Duck event pages). Both shiny-eligible. Lugia Raid Hour is Wed 23 Dec 6:00–7:00 PM local.",
+      "urgent": false
+    },
+    {
+      "id": "raid-hour-lugia-dec23",
+      "when": "Wed 23 Dec 6:00–7:00 PM local (upcoming)",
+      "title": "Raid Hour: Lugia (upcoming)",
+      "impact": "Denser 5★ Lugia raids Wed 23 Dec 6:00–7:00 PM local (Leek Duck). Lugia remains in five-star raids through Tue 29 Dec 10:00 PM local.",
+      "urgent": false
+    },
+    {
+      "id": "max-monday-magikarp-dec28",
+      "when": "Mon 28 Dec 6:00 AM – 9:00 PM local (upcoming)",
+      "title": "Max Monday: Dynamax Magikarp (upcoming)",
+      "impact": "Featured Dynamax Magikarp in Max Battles Mon 28 Dec 6:00 AM–9:00 PM local (Leek Duck events).",
+      "urgent": false
+    },
+    {
+      "id": "therian-mega-falinks-dec30",
+      "when": "Wed 30 Dec 6:00 AM – Tue 5 Jan 2027 10:00 PM local (upcoming)",
+      "title": "Therian Tornadus, Thundurus, and Landorus 5★ and Mega Falinks (upcoming)",
+      "impact": "Therian Forme Tornadus, Thundurus, and Landorus in five-star raids and Mega Falinks in Mega Raids, Wed 30 Dec 6:00 AM through Tue 5 Jan 2027 10:00 PM local (Leek Duck event pages). Therian Raid Hour is Wed 30 Dec 6:00–7:00 PM local. Shadow Dialga’s listed window also ends Tue 5 Jan 2027 10:00 PM local.",
+      "urgent": false
+    },
+    {
+      "id": "raid-hour-therians-dec30",
+      "when": "Wed 30 Dec 6:00–7:00 PM local (upcoming)",
+      "title": "Raid Hour: Therian Tornadus, Thundurus, and Landorus (upcoming)",
+      "impact": "Denser 5★ Therian Tornadus, Thundurus, and Landorus raids Wed 30 Dec 6:00–7:00 PM local (Leek Duck). The Therian 5★ window runs through Tue 5 Jan 2027 10:00 PM local.",
       "urgent": false
     }
   ]
