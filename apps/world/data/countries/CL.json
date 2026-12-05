@@ -1,7 +1,7 @@
 {
   "iso2": "CL",
   "name": "Chile",
-  "updatedAt": "2026-12-05T17:02:46+08:00",
+  "updatedAt": "2026-12-05T23:07:47+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,36 @@
   ],
   "headlines": [
     {
+      "title": "Chile’s Valle Nevado Concludes Longest Ski Season in Its History",
+      "source": "SnowBrains",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWpSSkp3dmg0UmpqdUF5ZGU1a3pEMWNkdUJlMWZTYXktamVjUnFFdDdFeU96UnMxZlZSUC1iQzlmdnNKc0dDOHV4aHJZa0R0UTV5MHdnSUI1djlqZWV1eE5kOVVJV2hPWlFVOWN6a0RyZm1saWxYRlhDSUV3MHJVVWtYVFNmZG1uRzZrT05aYVA?oc=5",
+      "publishedAt": "2026-12-05T22:56:16+08:00"
+    },
+    {
+      "title": "Great Southern Copper – Advancing Mostaza and Unlocking Chile’s Copper Potential",
+      "source": "Share Talk",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORlNWVjlxaWxFLXRYWUx2dmlCQzdGd2lUYVNBbVkxSDAyUUtEaUFDbGNaUWIxWE1oRU15RElfSkU5ejNkWWQxVU1FanItSUNZQ0xWaWJIYUV1MDdVOHhWSGFncjQ4OEFtbXZhd3VoRjFjaWFiV3drQjVhbWZZcjhuN0R3YW91S2l6blN0c2pyYk4yMTJTM3hLa0F1N0EzODFNOHRrTzJ3cjc?oc=5",
+      "publishedAt": "2026-12-05T20:51:34+08:00"
+    },
+    {
+      "title": "Chile’s First CES Pavilion Features SeQure Quantum",
+      "source": "Quantum Zeitgeist",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJbFp3VXpKQjBEdGpZaC1ESHlSQlBnaEJLSVctd1RqQ2k4bE5wbW5SdTNNb3JOVWpYNWY5Wk14VThiMkNXb3NZbEJTeFM5eWRtSndRTmdvUy1Wc05zUTFMd1Y1dGV3cHJJOEpNdXUtNms5SEU1SnRNYQ?oc=5",
+      "publishedAt": "2026-12-05T19:06:41+08:00"
+    },
+    {
+      "title": "Exports of bleached hardwood kraft pulp from Chile decrease 34.2% in November",
+      "source": "Lesprom Network",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNODRYLVROc3M5eHZyWFVtanduUTdSQmxac0ZWTFhYV3lRdm00QjVHMTZnWGNYRHZySzBXSEpUUUdfY1U0MU5qTnFpeDFBaE9BenNMWjRCOUx3bVNScU5vRUpHMXZtRzZDZDRTRkx4b3JHY0VJb1hJR1dxSEYydmRSdDVSRy1JMi02R3I1VUlWTFptY0NzMzc2V0ZmdXIyU0tweUdrbnBodmpRNUxPWldZTi1BUndRSmc?oc=5",
+      "publishedAt": "2026-12-05T17:57:06+08:00"
+    },
+    {
+      "title": "Exports of lumber from Chile lose 24.8% in November",
+      "source": "Lesprom Network",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObmM5THh1WDc5UXRQc2Rwa1ZiRDhrUWMyS0drWmJrdC1IbjJ4SC0yLU1LM1RCX3AwTDJHVThzSkMwcjQyZWowYk1YSERzX1FRbHA1MGtJSUk5Tk9pajdJNTlRSDNtSHVsTnFiNXFJR1B6eXJaNDlvTklPblNLVXpEdkhERlBxd3VhcjVEekJZcHRLSXhp?oc=5",
+      "publishedAt": "2026-12-05T17:18:20+08:00"
+    },
+    {
       "title": "Chile to supply Japan with synthetic gasoline produced from green hydrogen",
       "source": "pv magazine Global",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeVBqRGYyR1ZiUWI5cG9oSzQ0N09KckttZGlDd1hIdW1mRlc1VVl5YnRJZXk3WVRsUWgzYWpSNHh1eHNfTTl4RW9Gd3k0dGFtS0cybmg0aVB1YTNmSWdBRXdTb01aa3NyNktlc1BoR0U3Szg3b2M5VlJRSDdSbVV6WEt0RmFKaW9DWDRKMU1XSURlLUppN3YySXNBOW9QUXFHcmY4QWppZ3FIbGtMZS1OR2ZtbE0?oc=5",
@@ -44,38 +74,8 @@
     {
       "title": "Chile's Copper Exports to China Reach 17,465 mt in November, Data Shows",
       "source": "Shanghai Metals Market",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSWExcXN1VENBVUQwWkVETmcwUzRiUlI4aFRRVTlaOXhOVm03SUZVcjVEaklqcjFiQVZNeTJ3ZnJMQzlyODZidTd2UEtwVlZfNHdCSHJqNWY0Z0lWQTV6cE9INk5QN2h4Y0JCRmpRTEtpU3lqZ0FYMGhTYS1oOXhkc0NwQlhyNWNDWkJZWXhfNlRHeUNiWkRaTnFnOVQtM1BSR1FrV0JRa2h0RVZKMThmVTM2Mmxxemx6c1hEb2JIRVRaTkEwTTlYZXdBZHluVk41OC1mT1BVdTRMYUpVdl8w?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb2ZGRG93di16RHBUWk5FZVk3LTI4a00weXdsamlBT2hNcFBIZzhQQ0gwVzdnWXZSQUFjeUV0TzQyMU13Mk5pMGJjdzZoT2J4Tjd6SmlCTG5rQXlNLUh6cTRBeGlkVzV4REtLS2Yxc3FaUkZnODVGZVRVV3JUOUNuSWw5a2dsR1dxcFdJY1pkdWdsQlVOd3l5RmRZZVJJYkRNbTNkeDZaZTBreGNOU0hqcURrd1hjRm1CbGxZZHdFWTQ5dDh1dlJ1WVI1TTZydXM5by1temFnaHVqLTQ?oc=5",
       "publishedAt": "2026-12-05T14:49:00+08:00"
-    },
-    {
-      "title": "Chile Instant Payments Consultation Misses Q3 Goal as Fraud Liability and Fintech Access Stay Open",
-      "source": "Tech Times",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeTc0ZncxWmpLbzdxNExqQl8wU2U3SGQ2UzVSb3dxcUdhOXJGb1pRSGpabV85MWkzMEJqbVYyZ3BROHFvdlFtUVhCNUdIa1Y5UHU3eXNMTUxPYXpGZWduZjg1OVVRZ3kzT3JydW9ROEY3QUl0RXNwNm5rXzE1RUQ3VUU3OFRpU3R3Y3Y4bHRDcVRaQ0dWVklfb2xpX3JuajRyTUpoMWxBdTRZNFBLTG5UNloxRk1NbDhKUHdJSG1MZVJnLXhGZTBXNDMtb3FNOXJSMkpiUUhVWlRZRks0eFV3?oc=5",
-      "publishedAt": "2026-12-05T14:41:25+08:00"
-    },
-    {
-      "title": "Chile confirms permit for Collahuasi expansion plans",
-      "source": "www.mining-journal.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcmVLU3Z3UWI2V0c4OU9JcEJCNWlMUExpU2lIelNPX3RNa1E3UXlvdHVxbE9hem56N3kzcWJ3UEJvZVE5SlpKR0ZDOTgzUGRfWUkxZlIycE9ESDc5TGpIeHZTbGNCS0dVZzZmOEpVaVpiZGg3cjN5V3NJTGNLM1Z6LWdYN3lpQmF5cmZTeUlVVmNYNUxBNGV3VmpoSnJxRjU0TV9lYWxFbDNnS2FrSjBwS2x3?oc=5",
-      "publishedAt": "2026-12-05T11:13:23+08:00"
-    },
-    {
-      "title": "A teacher’s self-immolation and the betrayal of the Chilean working class",
-      "source": "World Socialist Web Site",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxSUtZZkQ0VENyeXJPUnYxblczY19wZklYT2VUaldaaF81eExZQzY5b0V1MG5EQ3ZuWjN4b1Z2YmRHV01xOVU1VEp2cklHTzU5TlFJZ25GUmpESWJYXzlCd0ZMdWFvYnpp?oc=5",
-      "publishedAt": "2026-12-05T10:40:59+08:00"
-    },
-    {
-      "title": "A Fed rate hike could send Chile's dollar exchange rate toward 1,100 pesos if the central bank stays out of the market",
-      "source": "Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xc09YTXR5ZzZ1a2lXRG5LNzVLemgzTHRIa0JNMHZ0c05WRzVyaV9ubEprRlRRekxQb0I0YWRrRWVQZXZralVDMjJCMGplbWx1UzhVRF9xN2RUbFZjR1ZjVkI3ZEhtekl3Qk5HdFV0eHlCTllEZ2RSeUZBclNKUQ?oc=5",
-      "publishedAt": "2026-12-05T10:30:04+08:00"
-    },
-    {
-      "title": "Chile’s Ruta 68 Closes Both Ways for Lo Vásquez Dec. 7 and 8",
-      "source": "deeparrival.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT1Q0UW9IVXgzM2RXTnlMWWwxT1Y3bTY0NU9mTUFfNldKd1BROGVOaXRHSVN0azFrUzE3dFdtckJYUXFXTnZxQzI1NHZ4dWJFT25mTXNBUzVvbGlsOWYxZEctVnZkRDZBU1l0UUZZVmM5MEhXMGNpMlVEY2xINmdpWVFYOVQ1QlhKdm8tX29rOU9fNWlCd0tpbC1UeWo5bURWUUE?oc=5",
-      "publishedAt": "2026-12-05T10:24:53+08:00"
     }
   ]
 }

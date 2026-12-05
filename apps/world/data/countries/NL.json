@@ -1,7 +1,7 @@
 {
   "iso2": "NL",
   "name": "Netherlands",
-  "updatedAt": "2026-12-05T17:02:46+08:00",
+  "updatedAt": "2026-12-05T23:07:47+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,9 +30,27 @@
   ],
   "headlines": [
     {
+      "title": "EU backs Netherlands in fight over US curbs on ASML’s China business: ‘agreed not imposed’",
+      "source": "The Star",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVjhHci12a2U2RHo0ckpJUG1KbUlxekJIdHhxZnBQUG42V1RqeHl1Y09NbExwc0l1eURaSjNHS0ZSWEpodFdYZy0wdENLR3hhODctM3FYMFFEUUhkVVZkYi1xNU5WUVF4TnBJNWpZeDFIVm9zY3otb20ySDg0dWVGWnJmVU5zcW5LTVpQS0RkeWxRSXJyWDRVeEJmZERHQ29rbC1vaVFRVU5CMU1oSzAyR1VIS3RsOUU1Q2xSSm93VkluOGtKazZYMmhJV09yR0dBZmxhR2pSVHVKemlkaDZqekc2bw?oc=5",
+      "publishedAt": "2026-12-05T20:30:00+08:00"
+    },
+    {
+      "title": "Dutch envoy calls for stronger India-Netherlands ties at GTS",
+      "source": "Inshorts",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObHFjai1DaWlsUUZBVmNnX0FzYnpYcEdUZUgyYUplQXY5dTZMV29xOXZmSVp0djh4MXd5cy1HYklyUFpEUHdOTE10SUNEVUZUUEJyWk5wcDZtRExNWnJ4cmhFZGdXZ3h0ZUxzVTVfY3J0dVZ2X21ma2JsRTlXMnhDSi1kVmZEOWNBVDlZRGFWSHVrSHRFMFBDaUF1dDQxc3IxRXZDS05B?oc=5",
+      "publishedAt": "2026-12-05T18:11:49+08:00"
+    },
+    {
+      "title": "A touch of the Netherlands comes to Spring Lake",
+      "source": "Grand Haven Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ1VjcjlZZDUyemtxTXNOZXY4c042NVE2Q3FDSGQzZ2d2MzJLcmtIUjNfOXg3SlJDUGNmYy1YWTg5NmVTQ3VCUGNMRXFrUjdSNXFEcUhXYXJRaURxQXhxbDkzd1k0NGUxUTRHZWFOUHpIS0N5OFFCZ0w1TnV6TGRuWTVDcEZkOUdQcTlWckFjMmFveWs1R0ZDWWpCZ2pFRmcwME1oSm9ENm5yanBnNklCRzI1UFBRYVF6cVM1SHV1a1dUZjJsRG9pZFN4S0xnUExEX2JrZnA0SVVSemVlZjVLSXh3eEsxeVU?oc=5",
+      "publishedAt": "2026-12-05T18:00:00+08:00"
+    },
+    {
       "title": "Princess Amalia of the Netherlands is the epitome of ladylike in £480 Self-Portrait dress",
-      "source": "HELLO!",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZnoxamtrWmhhYmdJUFNQclNsWF9BeW5vTHNIMUg2LXN2UkNmTGFzbnEtQnJibWozN3p6ZXpqYk1TRkhWYkgxR1hJejE3VGYyWkFlYWUxX0NyUmpNVWxpeXRvV1BrRks4VHhwdzJILWJLdy1iYmctQV9OdFFkM1lOWFpGeURSelg4eXFtX01ibkwzSmpWZ0ZmdU1JYXJfUm1oMkU4N0ZOa0pFc1oySGFSd1ctTzhuUjhfeE5TODlHOWxqTlAxX0E?oc=5",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRHdyLUpYRzVTQTNVZzVUbUU1TC1IU3NDT0h4ZDdXZEpIdXVkWDJ3bDVKWjdpUFU1NlQtM09MNUlHQklyZzJqZzQtdFhRNUtHQmFwcFJGQ3FuUFRZc25uUXF3QjJYVHNKQmNTRnZ2cWZBTjhKTXJQYVRFOEtEOXdYWGFTVjBaRW5kU19ZdWxjR0xsdjlIY2dWR0RsczNEcWs3SWRBUVB3U3prUzR2eTVnekpXWVFrZjc0eTVIa3J3?oc=5",
       "publishedAt": "2026-12-05T17:00:00+08:00"
     },
     {
@@ -42,40 +60,22 @@
       "publishedAt": "2026-12-05T16:43:46+08:00"
     },
     {
+      "title": "Has Black Pete lost his luster in the Netherlands?",
+      "source": "The Christian Science Monitor",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbFJCcDhsT0FUWWF4YlFOYzZ6bmU3N1NvU1k0eXhETTNObzByUzZCRlZyajdMNHM0LWlKUm9Xb0EzQjN3anFodURESjFyWlhMNVJTMDVhVnNSU0hUc2RaZU5sOWVNbVd6VVRGVHFvRU0zWERYazJZblNXQ3RzOEg0QlFVeUxqazdVemFScmk0SEZhTHhJcy04cjhfZGp2RHJQT3l1UkpxRDlFajRRZFhGN1F3?oc=5",
+      "publishedAt": "2026-12-05T13:00:00+08:00"
+    },
+    {
       "title": "The Netherlands: Are Vacation Day Accrual Rights Awake During a Dormant Employment Relationship?",
       "source": "JD Supra",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZllsakxWMXVPYXVIRzdYR21QY3ZHZlV3NkRsdDZoWTN2SktCRjZ2SHhHN3pFUDhYQkpRRTNkV3RlOW5VdUktWEpydThZTEhyUWNMLWxhRVRDZWtLQ2YzckJtVUJvX0EtYVhxWFJGTlREZGZBdmtWSzBIbmg2UE81Zg?oc=5",
       "publishedAt": "2026-12-05T12:40:58+08:00"
     },
     {
-      "title": "PUBG Creator's PlayerUnknown Productions Declared Bankrupt in the Netherlands; Artemis Metaverse Dream Ends at 30%",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GMlV0dFUtYXlVMEkxWUtxV2MtU2Zrd0hKN0ZCNHJKZTA4LTRPdWhqSGx3QXo3NjJoM25ka3owSC02d2NPLV9wYXMyTG9pamJvMTNaeEFwNF84TERIRHBnOUF5aUpiTEROQmJPd2pITkZxcmZaaGc?oc=5",
-      "publishedAt": "2026-12-05T12:05:00+08:00"
-    },
-    {
       "title": "Why the Netherlands Has Sinterklaas and Zwarte Piet, and How the Tradition Is Changing",
       "source": "Yahoo",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFBydDJ5NUp5dnRrcHFsSkl4N2NJdExBakxJMXR2RUwzNkVYMXRhZ3JOYjR0ek44TEdnZXIyT2tuR1l5eGQ1a1lIRUtLS3VEUWRmLTlyWmpUWDg0clVCR0E4dTRZdFBSUW5OUDVjV1h2aG1wQW9QSjVsMm9faWJ4cXdmU210NUJFZHhKc1FoQUU5THNBR3RZSHBONFI?oc=5",
       "publishedAt": "2026-12-05T11:31:00+08:00"
-    },
-    {
-      "title": "Cashew Price Netherlands, 5 Dec 2026: EUR 5.40/kg FCA",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSlVyVUkyN3hPOTI5YVpGelBHZEtINVRRQzRJTHFUQkF2YWNkVnZyWktmZ1NuZkJnZHBzTmZjQS1TNDJCWXZzclhqUW81a1RHVG9OcENmV3liWW92LVNCNVJVZ25md01Va1dvaEd0YWx6VGFWem5mNThwaHU0S0RBNUdrUE9YdHlE?oc=5",
-      "publishedAt": "2026-12-05T10:00:07+08:00"
-    },
-    {
-      "title": "Netherlands stocks higher at close of trade; AEX up 0.11%",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOURRal9rWVZBTGxsNEc3NURFb1dBaDIxa2luckpTMmRiQmN5X0dqdzNRNmpra1hSeG9uMS1uSTFjZHlfMUlQZ0N3WWNQRTdxWFY1RWRidjdqMnFzUTNORHFaUDZZRFBBVklvX0xiWkxWYWoxLThOVVdIcHFWMnUxTTZyb2MzT3FKWmdsZnFxeEE4SWpJdVZDZDZKNFFfbWFyQlJKZTNLWGZlVlRSMU95Sg?oc=5",
-      "publishedAt": "2026-12-05T06:55:04+08:00"
-    },
-    {
-      "title": "GMA News. . Princess Mabel of the Netherlands, a member of the Dutch royal family and an internationally recognized human rights advocate, described the International Criminal Court (ICC) trial of former President Rodrigo Duterte as incredibly important in e",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNWxUSjFOeHRJQTV0M045NmRvQ2ZhY3UxdWtSUWtoS3RPQThjY0lMbFhuTDBXU0wxY1NoaE9FMS16QzB4NXpJQkVyWWxZdHNLR1pzY2UtRkhZd2YzWlpyWnUyQ1FiR1lCVHNpVnNsX3VlZGJORkozbEoyOU1sVVNUUjBCUEs5TTZNR1dqS3U2MFhlZ1RIQm91dDJSZ09WRkFTSHRuM1pQVlJWM0xUbzR1akRGb2l1VGRmSy13ZW9WZ0N5UHlNYnlwcUdoeEt5SXZDRkt0aA?oc=5",
-      "publishedAt": "2026-12-05T06:15:08+08:00"
     }
   ]
 }
