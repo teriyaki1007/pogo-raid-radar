@@ -1,7 +1,7 @@
 {
   "iso2": "SD",
   "name": "Sudan",
-  "updatedAt": "2026-12-05T11:06:00+08:00",
+  "updatedAt": "2026-12-05T17:02:46+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,30 @@
   ],
   "headlines": [
     {
+      "title": "Yemen’s war is once again reshaping the balance of power in Sudan",
+      "source": "The Arab Weekly",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd25VM0c5MDVUTlNfcHBqYURsTjBka2d2dDVna1RldnpISHM3UmhZb3dBOHlxR0VfdWN0Xy1QdFl2UHEwZkQ5V2d5LVRaTXdYeDRad0xFZWNNczNGdi1TRFRpS2hVVnQzSUxnb0h6VlRsY3hxWWNEckxYR2wyV1c1eW9Pcw?oc=5",
+      "publishedAt": "2026-12-05T16:49:25+08:00"
+    },
+    {
+      "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVTFxeGhXQ01mYUxtSE4tTHV5Q0lSRFNuSURSaUJPSjBGRDg3cldQR3hiNEk0LWFDbXdYQ0dIM0VIYUxSc1BnMFllUFFud2pzYmNybUJXMkN5Q2xrZkxNdkhpY2VTN3dROU56cHUwU1VDUDFka0VIcjNaS2NCWi1JZC1fTkkybVozZVZXOGRzQWt2OG8?oc=5",
+      "publishedAt": "2026-12-05T13:01:18+08:00"
+    },
+    {
+      "title": "World Vision staff survive drone strike on Sudan compound",
+      "source": "Premier Christian News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc016aFhlQTA5YVpwSDUySzlpbnVHM0tXdE9aQUE1S0l0dkphZ2JsNnc0b0s5b3h1b1BFUE5RQmtzcndUaVN1MkFjWkNmUV9henFPc1NlY1NDcXBkbzUzXzc4OVdWcXYza3hwZHp4QTdQRXduX2tmSHJlcGw3S0lub2g0dmRuUEppdWNTdjdlZ1NFYzczSkNISDFUeXBsYS1UaW9BT3dn?oc=5",
+      "publishedAt": "2026-12-05T12:17:07+08:00"
+    },
+    {
+      "title": "Drone strike hits humanitarian compound in Sudan, raising fears for aid workers",
+      "source": "The EastAfrican",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHNONE5fbFF3U2t2LXAwWW1aNnAyLWJLMWs0QWppZy1hX1ExOWJlRjl3eWFDdDV0dUxLd0Ntbk9rZ1hvUnF3cnBDX1Y4OXU4enM2aHZSdnExOENxNzg1U1BGVGZvSlhaYU9sd1VjYzNjUXVKUU94MkRQZDJySFVzVlV4eS1BTm9yQlVpbUVyYU5sSHA3NjdLZWdtSWlJN1RMQklBTUozNWlYRmMzVC0waGxB?oc=5",
+      "publishedAt": "2026-12-05T12:00:00+08:00"
+    },
+    {
       "title": "Sudan’s Drone War Harms Civilians",
       "source": "Eurasia Review",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tMlVFNzFodGI5WVk5Tk1NbFEyM0c4MkRqRjJfZnlNcVJZV1BoNThuVTZhazEtSnFEUDBsUjZKTzZFd2NXUzhONUVSRnpxQjd5bm5RbzIwVEdMUFJIaDhVamxiRkNsYlRFTWc5UU5oMlFLQlFxcW00TUdiaHo?oc=5",
@@ -42,40 +66,16 @@
       "publishedAt": "2026-12-05T09:42:34+08:00"
     },
     {
-      "title": "World Vision staff survive drone strike on Sudan compound",
-      "source": "Premier Christian News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc016aFhlQTA5YVpwSDUySzlpbnVHM0tXdE9aQUE1S0l0dkphZ2JsNnc0b0s5b3h1b1BFUE5RQmtzcndUaVN1MkFjWkNmUV9henFPc1NlY1NDcXBkbzUzXzc4OVdWcXYza3hwZHp4QTdQRXduX2tmSHJlcGw3S0lub2g0dmRuUEppdWNTdjdlZ1NFYzczSkNISDFUeXBsYS1UaW9BT3dn?oc=5",
-      "publishedAt": "2026-12-05T06:19:12+08:00"
+      "title": "Sudan’s Army Warns of Attack on Gedaref From Ethiopia’s Amhara Region: 6 outlets compared",
+      "source": "NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWg4b1JfeWJRQVNfeHZUQVZhX0hCYjIyZ0JKZVlsZWVJVWFTZVhqQmNQNDlSN25KZjlPMHRUN24zek84Uy00TnFsOHE1NzA2VDNTMVZhb2xXX2hyTXZUX3FvN3hwWXAyaWt4T2pMQlN0S2NtMVVkU2JtN0lIaXktR1M0SlhkU0RYc0xsUnhhdmducV9nS2k3ZUFpYVd3VVEyQ1R3OXdGeTk3bFM0OUViQWlIOXdqTU1aekxneHZJS3c5aTZMbHRucm13SVdSY1U?oc=5",
+      "publishedAt": "2026-12-05T07:22:46+08:00"
     },
     {
-      "title": "Opinion | Lana Nusseibeh wants to run the U.N. First she must answer for Sudan.",
-      "source": "The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWxoTVBBWnpzVnNJZXNlUGJyM0lWWU5YUW1sbVUycnZVR05HTVVFMlJQQVJOTTJYSnJSdVBmTGxjekRKNHEtUV8tR1N3d0ZZZjdXb1p4VlJpTk5aYWVWZjk0NTJ0UXZRa0RpdWs3ODBqVHQ1dmhJSjBKRGFMT2VlSE9LdGZqeTI5ME9XWkhQOFFrcmZHQ0FIa2xZTUJ0MUNEOUxPRGRITzE1UzQ?oc=5",
-      "publishedAt": "2026-12-05T06:08:05+08:00"
-    },
-    {
-      "title": "International Calls in Brussels Urge an End to Violations in Sudan and Warn of the Muslim Brotherhood’s Growing Influence",
-      "source": "Yemen Online",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FWFQxS2F0TEZocXdYUFhnei1xMVFXYU9SV1Jpd1ZKRGR6QkN0c2NWU2Jpb1VYSUthaWJHX1NmS0Uyekh4NUgyNDhiYkFpOEY4dWVOb0JfZTU?oc=5",
-      "publishedAt": "2026-12-05T05:46:13+08:00"
-    },
-    {
-      "title": "SOUTH SUDAN: South Sudan’s Catholic Church Welcomes New Apostolic Nuncio, Pledges Collaboration and Prayers",
-      "source": "AMECEA",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdkU1eF9WLXhBcWt6SUZidjFYYWdNenNCYUpEMl9hNlRmX2lRMkhlcmMzMUFKaEI2NXp6WEhjRV8yTG5UZWVwcEhZQjZPdmpfUmZnZWg1OWVydHF0YzdLR0szeUlZb3VJMmxNYXNDaktzVU10VzlVWDNEcDR4UlkxR0RHQ01LVTk3c0hMcEQtYjc5emo4VnVUbktKS3RhYm04em1xdmc2ZzM2cGVsejhPQWdHVW1wRHN0NDZlZHRGQTZvWjNkckU5VnhqaVRxdmotT3NsR1dMdlVxSzlKUmJUOW02dEpRZTVTd2E4RDVxWlNxZw?oc=5",
-      "publishedAt": "2026-12-05T04:56:53+08:00"
-    },
-    {
-      "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFJWTkZRY3NqTm41Zmx1MjIzTEdvT1NWemhrWVhuSGw1eHJ1d1dwdmgtNXdIeTJRVFpjYXN3T3hMUFFyTzE3eFhNa3lMSFlJbm5VektIS2NFSjRnaWV4a3NjNC1jbllmUlBENjRpSHZEUFNvcGF2YkRLRlVyWTBsY1FlblpnV3NkQ3NXNU5CVE5tVzJHSkFRRlpKcEVac1UtMTBKRmZIZ1JWYzDSAbABQVVfeXFMTmxVbHU1SzdYWjRuQlNQWDRBTC10bVM2LUNJcnRKYUt4eEpkaHVERm1IbUVFbjBpNE80czI0VUc0dUFLUkNaQXplZjRBd2t5SzlKXzY0VlRlTFlYalpxcmlqbU0tSEM5LUc3TEtLWlNEMTczdWJMX25oZURRQXRyV0FTeG5PM3VDc0VpOFFaaF9fSi12UV96eTZJMUZMWkxkQU9QX3IwM3NfeUYxblFUMVU?oc=5",
-      "publishedAt": "2026-12-05T04:36:20+08:00"
-    },
-    {
-      "title": "Sudan’s army and allies seize Blue Nile area west of Ed Damazin, sources say",
-      "source": "Sudan Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wWmFBRnJtTzI0RUgzUG95T1B5ZldMd1JKN2sxLUdpRElsNklRcDRFSW9WZUdkMW1rSDBZRHJodHlMaG81V2RFaDRENUJTaTc1?oc=5",
-      "publishedAt": "2026-12-05T02:59:49+08:00"
+      "title": "UAE exits Sudan alliance amid hopes of securing UN secretary-general nomination",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNanl6Z0tnVi05cnRJQmw5am5jbHhGR3dyQjJSaHViRmwtNjQ1aE1CYmdVYzlWUjVBZDhsRjVsbXh0d1lVMnFTLTlTNjM5aUFpcE8wUjBBTHVvS0Vkb0ZEd3o5TWo5aUljSHc0VlBHek9vQ2Y3TVVJQjlKV1hIME9ENXJ2NXJWcnp1UllMckVqV21QWnlhX2wzUjRkNUFXSTNNWlJMQUVzaXhxTzNBUzFlci0xWTVwUGhtWjJvWXJSdkxMdw?oc=5",
+      "publishedAt": "2026-12-05T07:12:45+08:00"
     }
   ]
 }
