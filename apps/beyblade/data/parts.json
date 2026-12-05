@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-04",
-    "source": "beyblade-x-parts-reference.md + BEYWATCH.GG /parts/__data.json usage (2026-12-04 refresh, parts payload md5 1bba49ca4afaacd4588283a0c7436654 ADVANCED vs 2026-12-03 d8c95756ccdde4baf766f878afcf80ea; beywatch dataUpdatedAt 2026-12-03T12:26:45.169Z, was 2026-12-02T11:05:30.979Z; scope 4,292 tournaments / 12,531 top-three / 40,446 combo slots; lastDate 2026-12-02; direct curl HTTP 200, size 96427 vs 96443. No new catalog or CX parts. Catalog-mapped tier moves: Unicorn Delta A→B and CX Main Delta A→B (beywatch S→A; usage flat 1.6, rank 13); 1-70 A→S (beywatch S→X; usage flat 18.1, rank 3); lock Sol C→D (beywatch B→C; usage flat 0.9, rank 9). Top-order: blade Sieg Superion ahead of Blast (#4/#5); bit Level ahead of Unite (#9/#10). Usage only ±0.1pt: Sieg Superion 1.9→2.0, Narrow 6.1→6.2, Free Ball 25.5→25.6, 0-70 0.5→0.6, Phoenix Wing 24.4→24.3, Low Rush 43.4→43.3, 1-60 73.9→73.8, Scorpio Spear 3.7→3.6, Orb 2.4→2.3, Tyranno Roar 1.2→1.1; Force main 0 games→1 game (usagePct null→0.0). TT lineup md5 3be91b2ef385a86bf19950d953465466 identical vs Dec 3; individual TT product pages identical. BX-55 / UX-22 still HTTP 200, launch 2026-12-26 — not added; BX-58 / CX-21 / BX-59 / CX-22 / UX-23 still 404; BX-57 is 3on3 deck case (tool) not a part. Wiki List of Beyblade X products (Takara Tomy) revid still 654085 / 2026-11-22T08:43:03Z, wikitext md5 68fc13ecfd9b3a9122287bed1e1facc7 identical vs Dec 3. HK shop-confirmed 2026-12-04 HKT: no in-stock sealed price or stock moves vs Dec 3 among first-party confirmations. Unchanged in-stock anchors: HobbyDigi BX-54/52/CX-20 110/140/459.90 InStock; MayToys BX-52/CX-20 149/498 InStock (BX-54 listing still HTTP 404); GCS BX-52 130 / BX-54 120 / CX-20 499 InStock; The Club BX-52 140 InStock; BMT BX-52 145 / BX-23 145 / CX-15 75 / CX-19 79 / 3-pack 235 / CX-14 125 / CX-17 115 / BX-56 85 InStock, BX-54 260 PreOrder / CX-20 750 InStock / CX-11 250 PreOrder / UX-03 99 InStock. Moonroad / Battleground / Incubase / UP-NEXT / AnimesPro / www.tclub.com.hk not reconfirmed first-party today (HTTP 403). Last shop-confirmed: Moonroad BX-52 130 InStock on 2026-12-03; Battleground 2026-12-02 BX-53 OOS and BX-52/54/CX-20/BX-56 198/168/598/98 InStock; Incubase BX-52 140 預購 on 2026-12-03; UP-NEXT parallel BX-52 229 InStock on 2026-12-03. Carousell HK HTML 200, loose prices not systematically parsed.",
+    "updated": "2026-12-05",
+    "source": "beyblade-x-parts-reference.md + BEYWATCH.GG /parts/__data.json usage (2026-12-05 refresh, parts payload md5 cb91a920b03e7d7dc1143f590c30c657 ADVANCED vs 2026-12-04 1bba49ca4afaacd4588283a0c7436654; beywatch dataUpdatedAt 2026-12-04T21:06:45.226Z, was 2026-12-03T12:26:45.169Z; scope 4,296 tournaments / 12,543 top-three / 40,494 combo slots; lastDate 2026-12-03; direct curl HTTP 200, size 96461 vs 96427. No new catalog or CX parts. Catalog-mapped tier move: Golem Rock B→C (beywatch A→B; usage flat 5.3, rank 24, 667 games). Top-order: ratchet 9-70 ahead of 5-60 (#8/#9); bit Unite ahead of Low Orb and Level (#8/#9/#10). Usage only ±0.1pt: Shark Scale 47.1→47.2, 1-60 73.8→73.9, Kick 27.0→27.1, Hells Nether 1.9→2.0, Mummy Curse 1.9→1.8, Wedge 4.7→4.6, 4-55 2.1→2.0. TT lineup md5 3be91b2ef385a86bf19950d953465466 identical vs Dec 4; individual TT product pages identical. BX-55 / UX-22 still HTTP 200, launch 2026-12-26 — not added; BX-58 / CX-21 / BX-59 / CX-22 / UX-23 still 404; BX-57 is 3on3 deck case (tool) not a part. Wiki List of Beyblade X products (Takara Tomy) revid still 654085 / 2026-11-22T08:43:03Z, wikitext md5 68fc13ecfd9b3a9122287bed1e1facc7 identical vs Dec 4. HK shop-confirmed 2026-12-05 HKT: HobbyDigi CX-20 still HK$459.90 but InStock→OutOfStock (存貨狀態: 缺貨); The Club BX-52 still HK$140 but 有貨→售罄 / OutOfStock. Unchanged in-stock anchors: HobbyDigi BX-54/52 still 110/140 InStock; MayToys BX-52/CX-20 149/498 InStock (BX-54 listing still HTTP 404); GCS BX-52 130 / BX-54 120 / CX-20 499 InStock (PDP LD+JSON; products.json returned HTML today, not used); The Club BX-52 listed 140 but OOS; BMT BX-52 145 / BX-23 145 / CX-15 75 / CX-19 79 / 3-pack 235 / CX-14 125 / BX-56 85 InStock, BX-54 260 PreOrder / CX-20 750 InStock / CX-11 250 PreOrder / UX-03 99 InStock. BMT CX-17 PDP not reconfirmed today (HTTP 403 / site busy); category still lists HK$115. Moonroad / Battleground / Incubase / UP-NEXT / AnimesPro / www.tclub.com.hk not reconfirmed first-party today (HTTP 403). Last shop-confirmed: Moonroad BX-52 130 InStock on 2026-12-03; Battleground 2026-12-02 BX-53 OOS and BX-52/54/CX-20/BX-56 198/168/598/98 InStock; Incubase BX-52 140 預購 on 2026-12-03; UP-NEXT parallel BX-52 229 InStock on 2026-12-03. Carousell HK HTML 200, loose prices not systematically parsed.",
     "currency": "HKD",
     "priceDisclaimer": "All HKD values are estimates (sealed retail anchors, MSRP-derived, or unknown ranges). Never treat as verified live listings. Meta shifts.",
     "viabilityNote": "Tiers mapped from BEYWATCH.GG: beywatch X→S, S→A, A→B, B→C, C→D, sparse/?→Unranked. usagePct = BEYWATCH pickRate × 100.",
@@ -25,8 +25,8 @@
       "3-60",
       "7-60",
       "5-50",
-      "5-60",
       "9-70",
+      "5-60",
       "7-70"
     ],
     "topBits": [
@@ -37,14 +37,14 @@
       "Kick",
       "Elevate",
       "Free Ball",
+      "Unite",
       "Low Orb",
-      "Level",
-      "Unite"
+      "Level"
     ],
-    "updatedAt": "2026-12-04",
-    "metaAsOf": "2026-12-04",
+    "updatedAt": "2026-12-05",
+    "metaAsOf": "2026-12-05",
     "usageSource": "BEYWATCH.GG /parts/__data.json pickRate",
-    "usageScope": "4292 tournaments / 12531 top-three / 40446 combo slots; lastDate 2026-12-02 (ADVANCED vs 2026-12-03 refresh 4285/12510/40381 lastDate 2026-11-30; dataUpdatedAt 2026-12-03T12:26:45.169Z, was 2026-12-02T11:05:30.979Z; MD5 1bba49ca4afaacd4588283a0c7436654 vs d8c95756ccdde4baf766f878afcf80ea; size 96427 vs 96443; direct curl HTTP 200)",
+    "usageScope": "4296 tournaments / 12543 top-three / 40494 combo slots; lastDate 2026-12-03 (ADVANCED vs 2026-12-04 refresh 4292/12531/40446 lastDate 2026-12-02; dataUpdatedAt 2026-12-04T21:06:45.226Z, was 2026-12-03T12:26:45.169Z; MD5 cb91a920b03e7d7dc1143f590c30c657 vs 1bba49ca4afaacd4588283a0c7436654; size 96461 vs 96427; direct curl HTTP 200)",
     "topLockChips": [
       "Valkyrie",
       "Emperor",
@@ -103,9 +103,9 @@
       "code": "UX-15",
       "notes": "#1 blade by top cuts; under-scoop attack + stamina to spin-finish",
       "shorthand": "Scale / SS",
-      "usagePct": 47.1,
-      "usageNote": "BEYWATCH pickRate 47.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usagePct": 47.2,
+      "usageNote": "BEYWATCH pickRate 47.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/shark-scale.webp"
     },
     {
@@ -131,13 +131,13 @@
         "Wizard Rod 9-60 B"
       ],
       "scoreBase": 95,
-      "priceNote": "estimate — T CLUB UX-03 last listed HK$74.90 OutOfStock on 2026-12-03 (www.tclub.com.hk HTTP 403 today, not reconfirmed); BuyMarketToy UX-03 still HK$99 InStock (schema.org/InStock, 2026-12-04); used/loose unknown (meta premium likely)",
+      "priceNote": "estimate — T CLUB UX-03 last listed HK$74.90 OutOfStock on 2026-12-03 (www.tclub.com.hk HTTP 403 today, not reconfirmed); BuyMarketToy UX-03 still HK$99 InStock (schema.org/InStock, 2026-12-05); used/loose unknown (meta premium likely)",
       "code": "UX-03",
       "notes": "Highest win share; default 3v3 stamina anchor",
       "shorthand": "Rod / WR",
       "usagePct": 59.7,
-      "usageNote": "BEYWATCH pickRate 59.7% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 59.7% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/wizard-rod.webp"
     },
     {
@@ -167,8 +167,8 @@
       "notes": "Consistent #3 meta attack",
       "shorthand": "Aero / AP",
       "usagePct": 20.4,
-      "usageNote": "BEYWATCH pickRate 20.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 20.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/aero-pegasus.webp"
     },
     {
@@ -196,8 +196,8 @@
       "notes": "Top CX stack by beywatch; often Emperor + Blast + Heavy",
       "shorthand": "Blast",
       "usagePct": 11.3,
-      "usageNote": "BEYWATCH pickRate 11.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 11.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/blast.webp"
     },
     {
@@ -226,8 +226,8 @@
       "notes": "Premier left-spin counter",
       "shorthand": "CD / Dragoon",
       "usagePct": 21.5,
-      "usageNote": "BEYWATCH pickRate 21.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 21.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/cobalt-dragoon.webp"
     },
     {
@@ -256,8 +256,8 @@
       "notes": "Expand Blade (ratchet integrated); climbed WBO Aug 2026; bit-only (no separate ratchet).",
       "shorthand": "GV / Glory",
       "usagePct": 5.0,
-      "usageNote": "BEYWATCH pickRate 5.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 5.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "ratchetIntegrated": true,
       "image": "img/blades/glory-valkyrie.webp"
     },
@@ -287,8 +287,8 @@
       "notes": "Left-spin defense/balance",
       "shorthand": "MD / Meteor",
       "usagePct": 7.3,
-      "usageNote": "BEYWATCH pickRate 7.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 7.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/meteor-dragoon.webp"
     },
     {
@@ -317,8 +317,8 @@
       "notes": "Also called Hover Wyvern; lighter ~35g class",
       "shorthand": "Hover / WH",
       "usagePct": 17.3,
-      "usageNote": "BEYWATCH pickRate 17.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 17.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/wyvern-hover.webp"
     },
     {
@@ -345,8 +345,8 @@
       "notes": "X on beywatch (rank 4; 129 games / 1.1%) — high viability, still a small usage share",
       "shorthand": "Shield / KS",
       "usagePct": 1.6,
-      "usageNote": "BEYWATCH pickRate 1.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/knight-shield.webp"
     },
     {
@@ -375,8 +375,8 @@
       "notes": "Stamina alternative to Rod",
       "shorthand": "Wolf / SW",
       "usagePct": 14.6,
-      "usageNote": "BEYWATCH pickRate 14.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 14.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/silver-wolf.webp"
     },
     {
@@ -399,13 +399,13 @@
         "Phoenix Wing 3-60 LR"
       ],
       "scoreBase": 82,
-      "priceNote": "estimate — BuyMarketToy BX-23 sealed still HK$145 InStock on 2026-12-04 (was HK$195 InStock on 29 Nov; older scarce listing HK$379 no longer used); T CLUB listed HK$129 OutOfStock (not reconfirmed today, www.tclub.com.hk HTTP 403); loose unknown",
+      "priceNote": "estimate — BuyMarketToy BX-23 sealed still HK$145 InStock on 2026-12-05 (was HK$195 InStock on 29 Nov; older scarce listing HK$379 no longer used); T CLUB listed HK$129 OutOfStock (not reconfirmed today, www.tclub.com.hk HTTP 403); loose unknown",
       "code": "BX-23",
       "notes": "Former meta staple; still competitive",
       "shorthand": "PW / Wing",
       "usagePct": 24.3,
-      "usageNote": "BEYWATCH pickRate 24.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 24.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/phoenix-wing.webp"
     },
     {
@@ -432,8 +432,8 @@
       "notes": "Rising (WBO #5 mid-Aug 2026)",
       "shorthand": "Strike / DS",
       "usagePct": 3.5,
-      "usageNote": "BEYWATCH pickRate 3.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 3.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/dran-strike.webp"
     },
     {
@@ -458,8 +458,8 @@
       "notes": "CX Main Blade Blitz",
       "shorthand": "Blitz",
       "usagePct": 1.0,
-      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/bahamut-blitz.webp"
     },
     {
@@ -487,8 +487,8 @@
       "notes": "Expand Blade Apr 2026; bit-only (no separate ratchet).",
       "shorthand": "Griffon",
       "usagePct": 2.5,
-      "usageNote": "BEYWATCH pickRate 2.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "ratchetIntegrated": true,
       "image": "img/blades/bullet-griffon.webp"
     },
@@ -515,8 +515,8 @@
       "notes": "",
       "shorthand": "TB",
       "usagePct": 8.9,
-      "usageNote": "BEYWATCH pickRate 8.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 8.9% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/tyranno-beat.webp"
     },
     {
@@ -541,8 +541,8 @@
       "notes": "",
       "shorthand": "ID",
       "usagePct": 2.5,
-      "usageNote": "BEYWATCH pickRate 2.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/impact-drake.webp"
     },
     {
@@ -567,8 +567,8 @@
       "notes": "Stamina/Balance",
       "shorthand": "Spear",
       "usagePct": 3.6,
-      "usageNote": "BEYWATCH pickRate 3.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 3.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/scorpio-spear.webp"
     },
     {
@@ -593,8 +593,8 @@
       "notes": "",
       "shorthand": "Clock",
       "usagePct": 2.6,
-      "usageNote": "BEYWATCH pickRate 2.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/clock-mirage.webp"
     },
     {
@@ -614,20 +614,20 @@
         "Ragna Rage Flow Heavy 1-60 R"
       ],
       "scoreBase": 68,
-      "priceNote": "estimate — BuyMarketToy CX-15 sealed still HK$75 InStock on 2026-12-04 (was HK$79 InStock on 29 Nov); loose unknown",
+      "priceNote": "estimate — BuyMarketToy CX-15 sealed still HK$75 InStock on 2026-12-05 (was HK$79 InStock on 29 Nov); loose unknown",
       "code": "CX-15",
       "notes": "CX Main Blade Rage",
       "shorthand": "Rage",
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/ragna-rage.webp"
     },
     {
       "id": "golem-rock",
       "name": "Golem Rock",
       "type": "Defense",
-      "tier": "B",
+      "tier": "C",
       "hkdMin": 109,
       "hkdMax": 179,
       "pros": [
@@ -646,8 +646,8 @@
       "notes": "",
       "shorthand": "Golem",
       "usagePct": 5.3,
-      "usageNote": "BEYWATCH pickRate 5.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 5.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/golem-rock.webp"
     },
     {
@@ -672,8 +672,8 @@
       "notes": "",
       "shorthand": "Arrow",
       "usagePct": 1.0,
-      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/wizard-arrow.webp"
     },
     {
@@ -697,9 +697,9 @@
       "code": "UX-18",
       "notes": "",
       "shorthand": "Mummy",
-      "usagePct": 1.9,
-      "usageNote": "BEYWATCH pickRate 1.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usagePct": 1.8,
+      "usageNote": "BEYWATCH pickRate 1.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/mummy-curse.webp"
     },
     {
@@ -724,8 +724,8 @@
       "notes": "CX Main Delta",
       "shorthand": "Delta",
       "usagePct": 1.6,
-      "usageNote": "BEYWATCH pickRate 1.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/unicorn-delta.webp"
     },
     {
@@ -750,8 +750,8 @@
       "notes": "Defense/Stamina",
       "shorthand": "Scythe",
       "usagePct": 2.9,
-      "usageNote": "BEYWATCH pickRate 2.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.9% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/hells-scythe.webp"
     },
     {
@@ -776,8 +776,8 @@
       "notes": "",
       "shorthand": "Eclipse",
       "usagePct": 0.8,
-      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/sol-eclipse.webp"
     },
     {
@@ -802,8 +802,8 @@
       "notes": "",
       "shorthand": "Hammer",
       "usagePct": 0.9,
-      "usageNote": "BEYWATCH pickRate 0.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.9% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/hells-hammer.webp"
     },
     {
@@ -828,8 +828,8 @@
       "notes": "",
       "shorthand": "Drake",
       "usagePct": 0.9,
-      "usageNote": "BEYWATCH pickRate 0.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.9% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/cobalt-drake.webp"
     },
     {
@@ -854,8 +854,8 @@
       "notes": "",
       "shorthand": "Sword",
       "usagePct": 1.9,
-      "usageNote": "BEYWATCH pickRate 1.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.9% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/dran-sword.webp"
     },
     {
@@ -880,8 +880,8 @@
       "notes": "",
       "shorthand": "Dagger",
       "usagePct": 0.8,
-      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/dran-dagger.webp"
     },
     {
@@ -906,8 +906,8 @@
       "notes": "Also Roar Tyranno",
       "shorthand": "Roar",
       "usagePct": 1.1,
-      "usageNote": "BEYWATCH pickRate 1.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/tyranno-roar.webp"
     },
     {
@@ -932,8 +932,8 @@
       "notes": "",
       "shorthand": "Calibur",
       "usagePct": 1.6,
-      "usageNote": "BEYWATCH pickRate 1.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/samurai-calibur.webp"
     },
     {
@@ -958,8 +958,8 @@
       "notes": "",
       "shorthand": "Buster",
       "usagePct": 3.8,
-      "usageNote": "BEYWATCH pickRate 3.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 3.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/dran-buster.webp"
     },
     {
@@ -984,8 +984,8 @@
       "notes": "",
       "shorthand": "Mail",
       "usagePct": 4.3,
-      "usageNote": "BEYWATCH pickRate 4.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 4.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/knight-mail.webp"
     },
     {
@@ -1010,8 +1010,8 @@
       "notes": "",
       "shorthand": "Edge",
       "usagePct": 3.6,
-      "usageNote": "BEYWATCH pickRate 3.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 3.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/shark-edge.webp"
     },
     {
@@ -1036,8 +1036,8 @@
       "notes": "",
       "shorthand": "Saber",
       "usagePct": 1.8,
-      "usageNote": "BEYWATCH pickRate 1.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/samurai-saber.webp"
     },
     {
@@ -1062,8 +1062,8 @@
       "notes": "CX Main Brave",
       "shorthand": "Brave",
       "usagePct": 0.9,
-      "usageNote": "BEYWATCH pickRate 0.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.9% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/dran-brave.webp"
     },
     {
@@ -1088,8 +1088,8 @@
       "notes": "",
       "shorthand": "Garuda",
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/crimson-garuda.webp"
     },
     {
@@ -1114,8 +1114,8 @@
       "notes": "",
       "shorthand": "Whale",
       "usagePct": 2.1,
-      "usageNote": "BEYWATCH pickRate 2.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/whale-wave.webp"
     },
     {
@@ -1140,8 +1140,8 @@
       "notes": "",
       "shorthand": "Chain",
       "usagePct": 1.0,
-      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/hells-chain.webp"
     },
     {
@@ -1166,8 +1166,8 @@
       "notes": "",
       "shorthand": "Sting",
       "usagePct": 1.8,
-      "usageNote": "BEYWATCH pickRate 1.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/unicorn-sting.webp"
     },
     {
@@ -1190,8 +1190,8 @@
       "notes": "",
       "shorthand": "Spiral",
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/dranzer-spiral.webp"
     },
     {
@@ -1214,8 +1214,8 @@
       "notes": "",
       "shorthand": "Feather",
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/phoenix-feather.webp"
     },
     {
@@ -1238,8 +1238,8 @@
       "notes": "",
       "shorthand": "",
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/samurai-steel.webp"
     },
     {
@@ -1262,8 +1262,8 @@
       "notes": "",
       "shorthand": "",
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/mammoth-tusk.webp"
     },
     {
@@ -1286,8 +1286,8 @@
       "notes": "",
       "shorthand": "Lance",
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/knight-lance.webp"
     },
     {
@@ -1310,8 +1310,8 @@
       "notes": "",
       "shorthand": "Claw",
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/leon-claw.webp"
     },
     {
@@ -1334,8 +1334,8 @@
       "notes": "",
       "shorthand": "Viper",
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/viper-tail.webp"
     },
     {
@@ -1358,8 +1358,8 @@
       "notes": "",
       "shorthand": "Rhino",
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/rhino-horn.webp"
     },
     {
@@ -1382,8 +1382,8 @@
       "notes": "",
       "shorthand": "Gale",
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/wyvern-gale.webp"
     },
     {
@@ -1406,8 +1406,8 @@
       "notes": "",
       "shorthand": "Sphinx",
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/sphinx-cowl.webp"
     },
     {
@@ -1430,8 +1430,8 @@
       "notes": "",
       "shorthand": "Tiger",
       "usagePct": 0.5,
-      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/weiss-tiger.webp"
     },
     {
@@ -1454,8 +1454,8 @@
       "notes": "",
       "shorthand": "Shell",
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/black-shell.webp"
     },
     {
@@ -1478,8 +1478,8 @@
       "notes": "",
       "shorthand": "Tricera",
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/tricera-press.webp"
     },
     {
@@ -1502,8 +1502,8 @@
       "notes": "",
       "shorthand": "Shelter",
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/shelter-drake.webp"
     },
     {
@@ -1526,8 +1526,8 @@
       "notes": "",
       "shorthand": "Heavens",
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/heavens-ring.webp"
     },
     {
@@ -1550,8 +1550,8 @@
       "notes": "",
       "shorthand": "Shinobi",
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/shinobi-shadow.webp"
     },
     {
@@ -1576,8 +1576,8 @@
       "notes": "",
       "shorthand": "Crest",
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/leon-crest.webp"
     },
     {
@@ -1602,8 +1602,8 @@
       "notes": "",
       "shorthand": "Rudder",
       "usagePct": 0.5,
-      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/phoenix-rudder.webp"
     },
     {
@@ -1628,8 +1628,8 @@
       "notes": "",
       "shorthand": "Ghost",
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/ghost-circle.webp"
     },
     {
@@ -1654,8 +1654,8 @@
       "notes": "",
       "shorthand": "Orochi",
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/orochi-cluster.webp"
     },
     {
@@ -1678,8 +1678,8 @@
       "notes": "CX Main Arc",
       "shorthand": "Arc",
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/wizard-arc.webp"
     },
     {
@@ -1702,8 +1702,8 @@
       "notes": "CX Main Dark",
       "shorthand": "Dark",
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/perseus-dark.webp"
     },
     {
@@ -1726,8 +1726,8 @@
       "notes": "CX Main Fortress",
       "shorthand": "Fortress",
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/knight-fortress.webp"
     },
     {
@@ -1749,9 +1749,9 @@
       "code": "UX-21",
       "notes": "Deck Set Aug 2026",
       "shorthand": "Nether",
-      "usagePct": 1.9,
-      "usageNote": "BEYWATCH pickRate 1.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usagePct": 2.0,
+      "usageNote": "BEYWATCH pickRate 2.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/blades/hells-nether.webp"
     },
     {
@@ -1773,13 +1773,13 @@
         "Luster Dragoon 6-60 LC"
       ],
       "scoreBase": 40,
-      "priceNote": "Japan streeted 2026-10-10 (TT bx52.html). HK sealed 2026-12-04 HKT shop-confirmed: GCS still HK$130 InStock (LD+JSON price=130, schema.org/InStock); The Club still HK$140 有貨 (schema.org/InStock); BuyMarketToy local in-stock listing still HK$145 InStock; HobbyDigi still HK$140 InStock (LD+JSON/itemprop/og price=140, schema.org/InStock). Moonroad last shop-confirmed 2026-12-03 at HK$130 有貨 (products.json/product pages HTTP 403 today). Battleground last shop-confirmed 2026-12-02 at HK$198 有貨 (bgtcg collection/search/product.js HTTP 403 today). Incubase last shop-confirmed 2026-12-03 at HK$140 預購 (HTTP 403 today). UP-NEXT last shop-confirmed 2026-12-03: parallel HK$229 有貨, official listing not reconfirmed (HTTP 403 today). Loose unknown.",
+      "priceNote": "Japan streeted 2026-10-10 (TT bx52.html). HK sealed 2026-12-05 HKT shop-confirmed: GCS still HK$130 InStock (LD+JSON price=130, schema.org/InStock); The Club still listed HK$140 but now 售罄 / OutOfStock (schema.org/OutOfStock, stock_status_parent Out of Stock; was 有貨 / InStock on 2026-12-04); BuyMarketToy local in-stock listing still HK$145 InStock; HobbyDigi still HK$140 InStock (LD+JSON/itemprop/og price=140, schema.org/InStock). Moonroad last shop-confirmed 2026-12-03 at HK$130 有貨 (products.json/product pages HTTP 403 today). Battleground last shop-confirmed 2026-12-02 at HK$198 有貨 (bgtcg collection/search/product.js HTTP 403 today). Incubase last shop-confirmed 2026-12-03 at HK$140 預購 (HTTP 403 today). UP-NEXT last shop-confirmed 2026-12-03: parallel HK$229 有貨, official listing not reconfirmed (HTTP 403 today). Loose unknown.",
       "code": "BX-52",
       "notes": "Takara Tomy left-spin BX Expand Blade (Japan street 2026-10-10). Uses a separate 6-60 ratchet; not ratchet-integrated. First BEYWATCH sample: 12 games / 0.1%, still Unranked.",
       "shorthand": "Luster / LD",
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (30 games, as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh); still Unranked",
-      "usageAsOf": "2026-12-04"
+      "usageNote": "BEYWATCH pickRate 0.2% (31 games, as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh); still Unranked",
+      "usageAsOf": "2026-12-05"
     },
     {
       "id": "sieg-superion",
@@ -1802,13 +1802,13 @@
         "Sieg Superion 0-70 LP"
       ],
       "scoreBase": 68,
-      "priceNote": "Japan streeted 2026-11-21 (TT bx54.html 2026.11.21 release; official manual live). HK sealed 2026-12-04 HKT shop-confirmed: HobbyDigi still HK$110 InStock (itemprop/og/LD+JSON price=110, schema.org/InStock); MayToys previous HK$119 listing still HTTP 404 (此產品不存在). GeneralCardShop still HK$120 InStock (LD+JSON price=120, schema.org/InStock); BuyMarketToy still HK$260 PreOrder (schema.org/PreOrder). Battleground last shop-confirmed 2026-12-02 at HK$168 InStock (bgtcg collection/search/product.js HTTP 403 today). Moonroad last seen 2026-12-03 listed HK$180 available=false (product pages HTTP 403 today). AnimesPro not reconfirmed (HTTP 403; last seen 2026-12-02: HK$107 available=false, not used for hkdMin). Loose unknown.",
+      "priceNote": "Japan streeted 2026-11-21 (TT bx54.html 2026.11.21 release; official manual live). HK sealed 2026-12-05 HKT shop-confirmed: HobbyDigi still HK$110 InStock (itemprop/og/LD+JSON price=110, schema.org/InStock); MayToys previous HK$119 listing still HTTP 404 (此產品不存在). GeneralCardShop still HK$120 InStock (LD+JSON price=120, schema.org/InStock); BuyMarketToy still HK$260 PreOrder (schema.org/PreOrder). Battleground last shop-confirmed 2026-12-02 at HK$168 InStock (bgtcg collection/search/product.js HTTP 403 today). Moonroad last seen 2026-12-03 listed HK$180 available=false (product pages HTTP 403 today). AnimesPro not reconfirmed (HTTP 403; last seen 2026-12-02: HK$107 available=false, not used for hkdMin). Loose unknown.",
       "code": "BX-54",
       "notes": "Takara Tomy right-spin BX Expand Blade (Japan street 2026-11-21). Hasbro name: Suppress Superion (G2745, Aug 2026). Uses a separate 0-70 ratchet; not ratchet-integrated. Wiki weight 40.0g. Stock bit Low Point (LP).",
       "shorthand": "Sieg / Superion",
       "usagePct": 2.0,
-      "usageNote": "BEYWATCH pickRate 2.0% (251 games, as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh); beywatch tier S to catalog A, rank 5",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.0% (255 games, as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh); beywatch X to catalog S, rank 4",
+      "usageAsOf": "2026-12-05",
       "image": null
     }
   ],
@@ -1836,9 +1836,9 @@
       "priceNote": "estimate — stock on UX-01 etc.; loose competitive premium likely; portion of HK$74.90–119 bey",
       "height": 60,
       "protrusions": 1,
-      "usagePct": 73.8,
-      "usageNote": "BEYWATCH pickRate 73.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usagePct": 73.9,
+      "usageNote": "BEYWATCH pickRate 73.9% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/1-60.webp"
     },
     {
@@ -1867,8 +1867,8 @@
       "height": 60,
       "protrusions": 9,
       "usagePct": 64.6,
-      "usageNote": "BEYWATCH pickRate 64.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 64.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/9-60.webp"
     },
     {
@@ -1896,8 +1896,8 @@
       "height": 60,
       "protrusions": 3,
       "usagePct": 43.7,
-      "usageNote": "BEYWATCH pickRate 43.7% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 43.7% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/3-60.webp"
     },
     {
@@ -1922,8 +1922,8 @@
       "height": 70,
       "protrusions": 1,
       "usagePct": 18.1,
-      "usageNote": "BEYWATCH pickRate 18.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 18.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/1-70.webp"
     },
     {
@@ -1949,8 +1949,8 @@
       "height": 50,
       "protrusions": 1,
       "usagePct": 10.2,
-      "usageNote": "BEYWATCH pickRate 10.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 10.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/1-50.webp"
     },
     {
@@ -1977,8 +1977,8 @@
       "height": 60,
       "protrusions": 7,
       "usagePct": 22.4,
-      "usageNote": "BEYWATCH pickRate 22.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 22.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/7-60.webp"
     },
     {
@@ -2003,8 +2003,8 @@
       "height": 60,
       "protrusions": 5,
       "usagePct": 22.6,
-      "usageNote": "BEYWATCH pickRate 22.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 22.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/5-60.webp"
     },
     {
@@ -2029,8 +2029,8 @@
       "height": 50,
       "protrusions": 4,
       "usagePct": 4.9,
-      "usageNote": "BEYWATCH pickRate 4.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 4.9% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/4-50.webp"
     },
     {
@@ -2056,8 +2056,8 @@
       "height": 60,
       "protrusions": 6,
       "usagePct": 5.8,
-      "usageNote": "BEYWATCH pickRate 5.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 5.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/6-60.webp"
     },
     {
@@ -2083,8 +2083,8 @@
       "height": 70,
       "protrusions": 9,
       "usagePct": 6.0,
-      "usageNote": "BEYWATCH pickRate 6.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 6.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/9-70.webp"
     },
     {
@@ -2109,8 +2109,8 @@
       "height": 60,
       "protrusions": 0,
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/0-60.webp"
     },
     {
@@ -2135,8 +2135,8 @@
       "height": 70,
       "protrusions": 0,
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/0-70.webp"
     },
     {
@@ -2161,8 +2161,8 @@
       "height": 80,
       "protrusions": 0,
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/0-80.webp"
     },
     {
@@ -2187,8 +2187,8 @@
       "height": 60,
       "protrusions": 2,
       "usagePct": 0.5,
-      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/2-60.webp"
     },
     {
@@ -2213,8 +2213,8 @@
       "height": 70,
       "protrusions": 2,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/2-70.webp"
     },
     {
@@ -2237,8 +2237,8 @@
       "height": 80,
       "protrusions": 2,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/2-80.webp"
     },
     {
@@ -2263,8 +2263,8 @@
       "height": 70,
       "protrusions": 3,
       "usagePct": 2.6,
-      "usageNote": "BEYWATCH pickRate 2.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/3-70.webp"
     },
     {
@@ -2289,8 +2289,8 @@
       "height": 80,
       "protrusions": 3,
       "usagePct": 1.7,
-      "usageNote": "BEYWATCH pickRate 1.7% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.7% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/3-80.webp"
     },
     {
@@ -2315,8 +2315,8 @@
       "height": 85,
       "protrusions": 3,
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/3-85.webp"
     },
     {
@@ -2340,9 +2340,9 @@
       "priceNote": "estimate — CX sealed HK$199",
       "height": 55,
       "protrusions": 4,
-      "usagePct": 2.1,
-      "usageNote": "BEYWATCH pickRate 2.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usagePct": 2.0,
+      "usageNote": "BEYWATCH pickRate 2.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/4-55.webp"
     },
     {
@@ -2367,8 +2367,8 @@
       "height": 60,
       "protrusions": 4,
       "usagePct": 2.6,
-      "usageNote": "BEYWATCH pickRate 2.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/4-60.webp"
     },
     {
@@ -2393,8 +2393,8 @@
       "height": 70,
       "protrusions": 4,
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/4-70.webp"
     },
     {
@@ -2417,8 +2417,8 @@
       "height": 80,
       "protrusions": 4,
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/4-80.webp"
     },
     {
@@ -2444,8 +2444,8 @@
       "height": 50,
       "protrusions": 5,
       "usagePct": 1.2,
-      "usageNote": "BEYWATCH pickRate 1.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/5-50.webp"
     },
     {
@@ -2470,8 +2470,8 @@
       "height": 70,
       "protrusions": 5,
       "usagePct": 2.1,
-      "usageNote": "BEYWATCH pickRate 2.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/5-70.webp"
     },
     {
@@ -2494,8 +2494,8 @@
       "height": 80,
       "protrusions": 5,
       "usagePct": 0.8,
-      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/5-80.webp"
     },
     {
@@ -2518,8 +2518,8 @@
       "height": 70,
       "protrusions": 6,
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/6-70.webp"
     },
     {
@@ -2542,8 +2542,8 @@
       "height": 80,
       "protrusions": 6,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/6-80.webp"
     },
     {
@@ -2566,8 +2566,8 @@
       "height": 55,
       "protrusions": 7,
       "usagePct": 1.0,
-      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/7-55.webp"
     },
     {
@@ -2593,8 +2593,8 @@
       "height": 70,
       "protrusions": 7,
       "usagePct": 6.3,
-      "usageNote": "BEYWATCH pickRate 6.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 6.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/7-70.webp"
     },
     {
@@ -2619,8 +2619,8 @@
       "height": 70,
       "protrusions": 8,
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/8-70.webp"
     },
     {
@@ -2643,8 +2643,8 @@
       "height": 80,
       "protrusions": 8,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/8-80.webp"
     },
     {
@@ -2667,8 +2667,8 @@
       "height": 65,
       "protrusions": 9,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/9-65.webp"
     },
     {
@@ -2691,8 +2691,8 @@
       "height": 80,
       "protrusions": 9,
       "usagePct": 1.4,
-      "usageNote": "BEYWATCH pickRate 1.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/9-80.webp"
     },
     {
@@ -2717,8 +2717,8 @@
       "height": 85,
       "protrusions": "M",
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/ratchets/m-85.webp"
     },
     {
@@ -2745,8 +2745,8 @@
       "height": 80,
       "protrusions": 1,
       "usagePct": 2.1,
-      "usageNote": "BEYWATCH pickRate 2.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "code": "BX/UX ratchet",
       "notes": "Gap-fill 2026-09-21 — on BEYWATCH, was missing from catalog",
       "image": "img/ratchets/1-80.webp"
@@ -2771,8 +2771,8 @@
       "height": 80,
       "protrusions": 7,
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "code": "BX/UX ratchet",
       "notes": "Gap-fill 2026-09-21 — on BEYWATCH, was missing from catalog",
       "image": "img/ratchets/7-80.webp"
@@ -2800,12 +2800,12 @@
         "Force + Heavy"
       ],
       "scoreBase": 52,
-      "priceNote": "unknown loose — included in CX-20 Customize Set C. HK sealed set 2026-12-04 HKT shop-confirmed: HobbyDigi still HK$459.90 InStock (itemprop/og/LD+JSON price=459.9, schema.org/InStock; was HK$440 InStock on 2026-12-02); MayToys still HK$498 InStock (itemprop price=498, 庫存狀態：有現貨 / InStock); GeneralCardShop still HK$499 InStock (LD+JSON price=499, schema.org/InStock); BuyMarketToy still HK$750 InStock (schema.org/InStock). Battleground last shop-confirmed 2026-12-02 at HK$598 InStock (bgtcg product.js/search HTTP 403 today). AnimesPro not reconfirmed (products.json/product pages HTTP 403; last seen 2026-12-02: HK$467 available=false). Loose unknown.",
+      "priceNote": "unknown loose — included in CX-20 Customize Set C. HK sealed set 2026-12-05 HKT shop-confirmed: HobbyDigi still HK$459.90 but now OutOfStock (存貨狀態: 缺貨; itemprop/og/LD+JSON price=459.9, schema.org/OutOfStock; was InStock on 2026-12-04); MayToys still HK$498 InStock (itemprop price=498, 庫存狀態：有現貨 / InStock); GeneralCardShop still HK$499 InStock (LD+JSON price=499, schema.org/InStock); BuyMarketToy still HK$750 InStock (schema.org/InStock). Battleground last shop-confirmed 2026-12-02 at HK$598 InStock (bgtcg product.js/search/collection HTTP 403 today). AnimesPro not reconfirmed (products.json/product pages HTTP 403; last seen 2026-12-02: HK$467 available=false). Loose unknown.",
       "height": 65,
       "protrusions": 3,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": null
     }
   ],
@@ -2833,8 +2833,8 @@
       "priceNote": "estimate — UX-02 stock; loose premium likely — listing check",
       "mech": "Hexagonal tip; high burst resist",
       "usagePct": 46.0,
-      "usageNote": "BEYWATCH pickRate 46.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 46.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/hexa.webp"
     },
     {
@@ -2861,8 +2861,8 @@
       "priceNote": "estimate — UX-08 stock; listing check",
       "mech": "Free-spinning axle ball",
       "usagePct": 25.6,
-      "usageNote": "BEYWATCH pickRate 25.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 25.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/free-ball.webp"
     },
     {
@@ -2888,8 +2888,8 @@
       "priceNote": "estimate — UX-11 stock",
       "mech": "Lower Rush flat",
       "usagePct": 43.3,
-      "usageNote": "BEYWATCH pickRate 43.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 43.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/low-rush.webp"
     },
     {
@@ -2915,8 +2915,8 @@
       "priceNote": "estimate — BX-20 stock",
       "mech": "Flat rush tip",
       "usagePct": 43.7,
-      "usageNote": "BEYWATCH pickRate 43.7% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 43.7% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/rush.webp"
     },
     {
@@ -2941,8 +2941,8 @@
       "priceNote": "estimate — UX-09",
       "mech": "Leveling tip behavior",
       "usagePct": 20.3,
-      "usageNote": "BEYWATCH pickRate 20.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 20.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/level.webp"
     },
     {
@@ -2968,9 +2968,9 @@
       "scoreBase": 82,
       "priceNote": "estimate — CX-05",
       "mech": "Kick/pocket oriented",
-      "usagePct": 27.0,
-      "usageNote": "BEYWATCH pickRate 27.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usagePct": 27.1,
+      "usageNote": "BEYWATCH pickRate 27.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/kick.webp"
     },
     {
@@ -2995,8 +2995,8 @@
       "priceNote": "estimate — BX-36 Whale Wave stock historically",
       "mech": "Height-changing / elevate motion",
       "usagePct": 21.5,
-      "usageNote": "BEYWATCH pickRate 21.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 21.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/elevate.webp"
     },
     {
@@ -3020,8 +3020,8 @@
       "priceNote": "estimate — CX-18",
       "mech": "Newer CX tip",
       "usagePct": 6.2,
-      "usageNote": "BEYWATCH pickRate 6.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 6.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/narrow.webp"
     },
     {
@@ -3045,8 +3045,8 @@
       "priceNote": "estimate — UX-17",
       "mech": "Aggressive attack tip",
       "usagePct": 5.5,
-      "usageNote": "BEYWATCH pickRate 5.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 5.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/jolt.webp"
     },
     {
@@ -3070,8 +3070,8 @@
       "priceNote": "estimate — BX-03 common",
       "mech": "Classic ball tip",
       "usagePct": 15.5,
-      "usageNote": "BEYWATCH pickRate 15.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 15.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/ball.webp"
     },
     {
@@ -3095,8 +3095,8 @@
       "priceNote": "estimate — common BX-01",
       "mech": "Flat tip",
       "usagePct": 2.9,
-      "usageNote": "BEYWATCH pickRate 2.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.9% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/flat.webp"
     },
     {
@@ -3121,8 +3121,8 @@
       "priceNote": "estimate — BX-14",
       "mech": "Shorter Flat",
       "usagePct": 4.4,
-      "usageNote": "BEYWATCH pickRate 4.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 4.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/low-flat.webp"
     },
     {
@@ -3146,8 +3146,8 @@
       "priceNote": "estimate — UX-01",
       "mech": "Accel flat variant",
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/accel.webp"
     },
     {
@@ -3171,8 +3171,8 @@
       "priceNote": "estimate — BX-23",
       "mech": "Geared flat",
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/gear-flat.webp"
     },
     {
@@ -3196,8 +3196,8 @@
       "priceNote": "estimate — CX-06",
       "mech": "Geared Rush",
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/gear-rush.webp"
     },
     {
@@ -3221,8 +3221,8 @@
       "priceNote": "estimate — UX-15",
       "mech": "Under-profile flat",
       "usagePct": 0.8,
-      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/under-flat.webp"
     },
     {
@@ -3246,8 +3246,8 @@
       "priceNote": "estimate — BX-49",
       "mech": "Free-spinning Flat",
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/free-flat.webp"
     },
     {
@@ -3271,8 +3271,8 @@
       "priceNote": "estimate — listing check",
       "mech": "Rubber Accel",
       "usagePct": 2.6,
-      "usageNote": "BEYWATCH pickRate 2.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/rubber-accel.webp"
     },
     {
@@ -3296,8 +3296,8 @@
       "priceNote": "estimate — CX-07",
       "mech": "CX turbo tip",
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/turbo.webp"
     },
     {
@@ -3321,8 +3321,8 @@
       "priceNote": "estimate — UX-14",
       "mech": "Unique attack tip",
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/zap.webp"
     },
     {
@@ -3346,8 +3346,8 @@
       "priceNote": "estimate — BX-31",
       "mech": "Oscillating attack",
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/quake.webp"
     },
     {
@@ -3371,8 +3371,8 @@
       "priceNote": "estimate — BX-34",
       "mech": "Left-spin cyclone",
       "usagePct": 0.8,
-      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/cyclone.webp"
     },
     {
@@ -3397,8 +3397,8 @@
       "priceNote": "estimate — BX-45",
       "mech": "Merge tip",
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/merge.webp"
     },
     {
@@ -3422,8 +3422,8 @@
       "priceNote": "estimate — CX-13",
       "mech": "CX Bahamut tip",
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/ignition.webp"
     },
     {
@@ -3447,8 +3447,8 @@
       "priceNote": "estimate — UX-10",
       "mech": "Bound spike",
       "usagePct": 0.5,
-      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/bound-spike.webp"
     },
     {
@@ -3472,8 +3472,8 @@
       "priceNote": "estimate — BX-02",
       "mech": "Tapered tip",
       "usagePct": 5.9,
-      "usageNote": "BEYWATCH pickRate 5.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 5.9% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/taper.webp"
     },
     {
@@ -3497,8 +3497,8 @@
       "priceNote": "estimate — BX-21",
       "mech": "Taller taper",
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/high-taper.webp"
     },
     {
@@ -3522,8 +3522,8 @@
       "priceNote": "estimate — BX-04",
       "mech": "Sharp needle",
       "usagePct": 0.7,
-      "usageNote": "BEYWATCH pickRate 0.7% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.7% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/needle.webp"
     },
     {
@@ -3547,8 +3547,8 @@
       "priceNote": "estimate — BX-13",
       "mech": "Tall needle",
       "usagePct": 0.8,
-      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/high-needle.webp"
     },
     {
@@ -3573,8 +3573,8 @@
       "priceNote": "estimate — BX-15",
       "mech": "Point tip",
       "usagePct": 10.4,
-      "usageNote": "BEYWATCH pickRate 10.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 10.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/point.webp"
     },
     {
@@ -3598,8 +3598,8 @@
       "priceNote": "estimate — BX-16",
       "mech": "Orb tip",
       "usagePct": 2.3,
-      "usageNote": "BEYWATCH pickRate 2.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/orb.webp"
     },
     {
@@ -3624,8 +3624,8 @@
       "priceNote": "estimate — CX-02",
       "mech": "Lower Orb",
       "usagePct": 8.3,
-      "usageNote": "BEYWATCH pickRate 8.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 8.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/low-orb.webp"
     },
     {
@@ -3649,8 +3649,8 @@
       "priceNote": "estimate — BX-19",
       "mech": "Spike tip",
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/spike.webp"
     },
     {
@@ -3674,8 +3674,8 @@
       "priceNote": "estimate — UX-12",
       "mech": "Geared ball",
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/gear-ball.webp"
     },
     {
@@ -3699,8 +3699,8 @@
       "priceNote": "estimate — BX-26",
       "mech": "Geared point",
       "usagePct": 0.8,
-      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/gear-point.webp"
     },
     {
@@ -3725,8 +3725,8 @@
       "priceNote": "estimate — CX-19 stock GN; sealed CX-19 The Club HK$99; loose unknown / needs listing check",
       "mech": "Geared needle",
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/gear-needle.webp"
     },
     {
@@ -3750,8 +3750,8 @@
       "priceNote": "estimate — UX-03",
       "mech": "Disc + ball",
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/disc-ball.webp"
     },
     {
@@ -3775,8 +3775,8 @@
       "priceNote": "estimate — UX-05",
       "mech": "Metal needle",
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/metal-needle.webp"
     },
     {
@@ -3800,8 +3800,8 @@
       "priceNote": "estimate — BX-33",
       "mech": "Unite tip",
       "usagePct": 2.6,
-      "usageNote": "BEYWATCH pickRate 2.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/unite.webp"
     },
     {
@@ -3825,8 +3825,8 @@
       "priceNote": "estimate — UX-07",
       "mech": "Glide stamina",
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/glide.webp"
     },
     {
@@ -3851,8 +3851,8 @@
       "priceNote": "estimate — UX-13 / CX-14",
       "mech": "Under needle",
       "usagePct": 2.8,
-      "usageNote": "BEYWATCH pickRate 2.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/under-needle.webp"
     },
     {
@@ -3876,9 +3876,9 @@
       "scoreBase": 45,
       "priceNote": "estimate — CX-03",
       "mech": "Wedge tip",
-      "usagePct": 4.7,
-      "usageNote": "BEYWATCH pickRate 4.7% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usagePct": 4.6,
+      "usageNote": "BEYWATCH pickRate 4.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/wedge.webp"
     },
     {
@@ -3902,8 +3902,8 @@
       "priceNote": "estimate — CX-01",
       "mech": "Vortex tip",
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/vortex.webp"
     },
     {
@@ -3927,8 +3927,8 @@
       "priceNote": "estimate — CX-08",
       "mech": "Wall ball",
       "usagePct": 1.0,
-      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/wall-ball.webp"
     },
     {
@@ -3952,8 +3952,8 @@
       "priceNote": "estimate — CX-09",
       "mech": "Transform kick",
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/trans-kick.webp"
     },
     {
@@ -3977,8 +3977,8 @@
       "priceNote": "estimate — BX-38",
       "mech": "Transform point",
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/trans-point.webp"
     },
     {
@@ -4002,8 +4002,8 @@
       "priceNote": "estimate — CX-11",
       "mech": "Operate tip",
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/operate.webp"
     },
     {
@@ -4027,8 +4027,8 @@
       "priceNote": "estimate — CX-15",
       "mech": "Yielding tip",
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/yielding.webp"
     },
     {
@@ -4052,8 +4052,8 @@
       "priceNote": "estimate — BX-35",
       "mech": "Dot tip",
       "usagePct": 0.5,
-      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/dot.webp"
     },
     {
@@ -4077,8 +4077,8 @@
       "hkdMax": null,
       "scoreBase": 45,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/disk-spike.webp"
     },
     {
@@ -4101,8 +4101,8 @@
       "hkdMax": null,
       "scoreBase": 45,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/wall-wedge.webp"
     },
     {
@@ -4125,8 +4125,8 @@
       "hkdMax": null,
       "scoreBase": 45,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": "img/bits/gear-unite.webp"
     },
     {
@@ -4148,12 +4148,12 @@
         "Luster Dragoon 6-60"
       ],
       "scoreBase": 40,
-      "priceNote": "acquisition via BX-52 starter — HK sealed 2026-12-04 HKT shop-confirmed: GCS still HK$130 InStock; The Club still HK$140 有貨 (InStock); BuyMarketToy local listing still HK$145 InStock; HobbyDigi still HK$140 InStock. Moonroad last shop-confirmed 2026-12-03 at HK$130 有貨 (HTTP 403 today). Battleground last shop-confirmed 2026-12-02 at HK$198 有貨 (bgtcg HTTP 403 today). Incubase last shop-confirmed 2026-12-03 at HK$140 預購 (HTTP 403 today); UP-NEXT last shop-confirmed 2026-12-03 parallel HK$229 有貨 (official not reconfirmed, HTTP 403 today). Loose unknown.",
+      "priceNote": "acquisition via BX-52 starter — HK sealed 2026-12-05 HKT shop-confirmed: GCS still HK$130 InStock; The Club still listed HK$140 but now 售罄 / OutOfStock (was 有貨 / InStock on 2026-12-04); BuyMarketToy local listing still HK$145 InStock; HobbyDigi still HK$140 InStock. Moonroad last shop-confirmed 2026-12-03 at HK$130 有貨 (HTTP 403 today). Battleground last shop-confirmed 2026-12-02 at HK$198 有貨 (bgtcg HTTP 403 today). Incubase last shop-confirmed 2026-12-03 at HK$140 預購 (HTTP 403 today); UP-NEXT last shop-confirmed 2026-12-03 parallel HK$229 有貨 (official not reconfirmed, HTTP 403 today). Loose unknown.",
       "mech": "Low Cyclone (LC); official stock Bit for BX-52 Luster Dragoon",
       "notes": "BX-52 stock bit (Japan street 2026-10-10). BEYWATCH games=0; Unranked / usagePct null.",
       "usagePct": null,
       "usageNote": "no released-product tournament sample yet (BEYWATCH games=0); usagePct null",
-      "usageAsOf": "2026-12-04"
+      "usageAsOf": "2026-12-05"
     },
     {
       "id": "low-point",
@@ -4177,12 +4177,12 @@
         "Suppress Superion 0-70"
       ],
       "scoreBase": 40,
-      "priceNote": "unknown loose — included in BX-54 Sieg Superion booster. Japan streeted 2026-11-21. HK sealed booster 2026-12-04 HKT shop-confirmed: HobbyDigi still HK$110 InStock; MayToys previous HK$119 listing is HTTP 404; GCS still HK$120 InStock; BMT still HK$260 PreOrder. Battleground last shop-confirmed 2026-12-02 at HK$168 InStock (bgtcg HTTP 403 today).",
+      "priceNote": "unknown loose — included in BX-54 Sieg Superion booster. Japan streeted 2026-11-21. HK sealed booster 2026-12-05 HKT shop-confirmed: HobbyDigi still HK$110 InStock; MayToys previous HK$119 listing is HTTP 404; GCS still HK$120 InStock; BMT still HK$260 PreOrder. Battleground last shop-confirmed 2026-12-02 at HK$168 InStock (bgtcg HTTP 403 today).",
       "mech": "Low Point (LP); detailed public mechanics not yet established",
       "notes": "Takara Tomy BX-54 stock Bit (Japan 2026-11-21); also Hasbro G2745. Detailed public mechanics not yet established.",
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04"
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05"
     },
     {
       "id": "metal-taper",
@@ -4206,12 +4206,12 @@
         "Sieg Superion 0-70"
       ],
       "scoreBase": 42,
-      "priceNote": "unknown loose — included in CX-20 Customize Set C. HK sealed set 2026-12-04 HKT shop-confirmed: HobbyDigi still HK$459.90 InStock (itemprop/og/LD+JSON price=459.9, schema.org/InStock; was HK$440 InStock on 2026-12-02); MayToys still HK$498 InStock (itemprop price=498, 庫存狀態：有現貨 / InStock); GeneralCardShop still HK$499 InStock (LD+JSON price=499, schema.org/InStock); BuyMarketToy still HK$750 InStock (schema.org/InStock). Battleground last shop-confirmed 2026-12-02 at HK$598 InStock (bgtcg product.js/search HTTP 403 today). AnimesPro not reconfirmed (products.json/product pages HTTP 403; last seen 2026-12-02: HK$467 available=false). Loose unknown.",
+      "priceNote": "unknown loose — included in CX-20 Customize Set C. HK sealed set 2026-12-05 HKT shop-confirmed: HobbyDigi still HK$459.90 but now OutOfStock (存貨狀態: 缺貨; itemprop/og/LD+JSON price=459.9, schema.org/OutOfStock; was InStock on 2026-12-04); MayToys still HK$498 InStock (itemprop price=498, 庫存狀態：有現貨 / InStock); GeneralCardShop still HK$499 InStock (LD+JSON price=499, schema.org/InStock); BuyMarketToy still HK$750 InStock (schema.org/InStock). Battleground last shop-confirmed 2026-12-02 at HK$598 InStock (bgtcg product.js/search/collection HTTP 403 today). AnimesPro not reconfirmed (products.json/product pages HTTP 403; last seen 2026-12-02: HK$467 available=false). Loose unknown.",
       "mech": "Metal Taper (MT); official in-depth mechanics not yet published",
       "notes": "Takara Tomy Custom Line bit; Japan debut CX-20 2026-11-21. Counterpart of Taper.",
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "image": null
     }
   ],
@@ -4238,8 +4238,8 @@
       "notes": "Metal competitive lock chip",
       "scoreBase": 95,
       "usagePct": 5.9,
-      "usageNote": "BEYWATCH pickRate 5.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 5.9% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": true,
       "image": "img/lockChips/emperor.webp"
@@ -4266,8 +4266,8 @@
       "notes": "Stock on Pegasus Blast",
       "scoreBase": 68,
       "usagePct": 3.8,
-      "usageNote": "BEYWATCH pickRate 3.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 3.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/pegasus.webp"
@@ -4294,8 +4294,8 @@
       "notes": "Metal lock; high 1st-rate when used",
       "scoreBase": 95,
       "usagePct": 2.2,
-      "usageNote": "BEYWATCH pickRate 2.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 2.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": true,
       "image": "img/lockChips/valkyrie.webp"
@@ -4320,8 +4320,8 @@
       "notes": "Sol Eclipse stock",
       "scoreBase": 42,
       "usagePct": 0.9,
-      "usageNote": "BEYWATCH pickRate 0.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.9% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/sol.webp"
@@ -4348,8 +4348,8 @@
       "notes": "Dran Brave stock",
       "scoreBase": 68,
       "usagePct": 0.7,
-      "usageNote": "BEYWATCH pickRate 0.7% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.7% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/dran.webp"
@@ -4374,8 +4374,8 @@
       "notes": "CX Lock Chip — Hells",
       "scoreBase": 55,
       "usagePct": 0.7,
-      "usageNote": "BEYWATCH pickRate 0.7% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.7% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/hells.webp"
@@ -4400,8 +4400,8 @@
       "notes": "Bahamut Blitz",
       "scoreBase": 42,
       "usagePct": 0.8,
-      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/bahamut.webp"
@@ -4426,8 +4426,8 @@
       "notes": "CX Lock Chip — Fox",
       "scoreBase": 42,
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/fox.webp"
@@ -4452,8 +4452,8 @@
       "notes": "CX Lock Chip — Unicorn",
       "scoreBase": 68,
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/unicorn.webp"
@@ -4478,8 +4478,8 @@
       "notes": "Wolf Hunt stock",
       "scoreBase": 55,
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/wolf.webp"
@@ -4504,8 +4504,8 @@
       "notes": "CX Lock Chip — Cerberus",
       "scoreBase": 40,
       "usagePct": 0.5,
-      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/cerberus.webp"
@@ -4530,8 +4530,8 @@
       "notes": "CX Lock Chip — Perseus",
       "scoreBase": 40,
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/perseus.webp"
@@ -4556,8 +4556,8 @@
       "notes": "CX Lock Chip — Phoenix",
       "scoreBase": 40,
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/phoenix.webp"
@@ -4583,8 +4583,8 @@
       "notes": "Wizard Arc stock",
       "scoreBase": 40,
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/wizard.webp"
@@ -4611,8 +4611,8 @@
       "notes": "Standard CX Lock Chip",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/hornet.webp"
@@ -4637,8 +4637,8 @@
       "notes": "CX Lock Chip — Knight",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/knight.webp"
@@ -4665,8 +4665,8 @@
       "notes": "Standard CX Lock Chip",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/kraken.webp"
@@ -4691,8 +4691,8 @@
       "notes": "Ragna Rage",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/ragna.webp"
@@ -4719,8 +4719,8 @@
       "notes": "Standard CX Lock Chip",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/rhino.webp"
@@ -4747,8 +4747,8 @@
       "notes": "Standard CX Lock Chip",
       "scoreBase": 40,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/whale.webp"
@@ -4775,8 +4775,8 @@
       "notes": "Standard CX Lock Chip",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/brachio.webp"
@@ -4803,8 +4803,8 @@
       "notes": "Standard CX Lock Chip",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/leon.webp"
@@ -4831,8 +4831,8 @@
       "notes": "Standard CX Lock Chip",
       "scoreBase": 40,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": null
@@ -4859,8 +4859,8 @@
       "notes": "CX-19 Croco Tread Select Lock Chip (JP 2026-09-12). Sparse BEYWATCH (1 cut).",
       "scoreBase": 40,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/croco.webp"
@@ -4887,8 +4887,8 @@
       "notes": "Standard CX Lock Chip",
       "scoreBase": 40,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/drake.webp"
@@ -4915,8 +4915,8 @@
       "notes": "Standard CX Lock Chip",
       "scoreBase": 40,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/enlil.webp"
@@ -4944,7 +4944,7 @@
       "scoreBase": 40,
       "usagePct": null,
       "usageNote": "no released-product tournament sample yet (BEYWATCH games=0); usagePct null",
-      "usageAsOf": "2026-12-04",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": null
@@ -4971,8 +4971,8 @@
       "notes": "Alt spelling of Croco Lock (Hasbro-style); prefer croco for CX-19 stock.",
       "scoreBase": 40,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/croc.webp"
@@ -4999,8 +4999,8 @@
       "notes": "Standard CX Lock Chip",
       "scoreBase": 40,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/eva.webp"
@@ -5027,8 +5027,8 @@
       "notes": "Standard CX Lock Chip",
       "scoreBase": 40,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": null
@@ -5055,8 +5055,8 @@
       "notes": "CX-00 Ultraman Tiga collab Lock Chip (JP 2026-09-12 starter Tiga Rage FT3-60T). Plastic; no BEYWATCH top cuts yet.",
       "scoreBase": 40,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip",
       "metal": false,
       "image": "img/lockChips/tiga.webp"
@@ -5084,7 +5084,7 @@
       "scoreBase": 40,
       "usagePct": null,
       "usageNote": "no tournament sample yet (BEYWATCH games=0); usagePct null",
-      "usageAsOf": "2026-12-04",
+      "usageAsOf": "2026-12-05",
       "kind": "lockChip"
     }
   ],
@@ -5116,8 +5116,8 @@
       "notes": "Top CX Main by BEYWATCH (Emperor Blast Heavy meta)",
       "scoreBase": 95,
       "usagePct": 11.3,
-      "usageNote": "BEYWATCH pickRate 11.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 11.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/blast.webp"
     },
@@ -5147,8 +5147,8 @@
       "notes": "Tracked on BEYWATCH as Delta main",
       "scoreBase": 55,
       "usagePct": 1.6,
-      "usageNote": "BEYWATCH pickRate 1.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/delta.webp"
     },
@@ -5178,8 +5178,8 @@
       "notes": "Dran Brave stock main",
       "scoreBase": 42,
       "usagePct": 0.9,
-      "usageNote": "BEYWATCH pickRate 0.9% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.9% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/brave.webp"
     },
@@ -5209,8 +5209,8 @@
       "notes": "Bahamut Blitz CX main; rising A-tier on BEYWATCH",
       "scoreBase": 68,
       "usagePct": 1.0,
-      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/blitz.webp"
     },
@@ -5240,8 +5240,8 @@
       "notes": "Sol Eclipse main",
       "scoreBase": 55,
       "usagePct": 0.8,
-      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.8% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/eclipse.webp"
     },
@@ -5273,8 +5273,8 @@
       "notes": "Ragna Rage (CX-15) Metal Blade; also stock on CX-00 Tiga Rage with Flow Over Blade + Turn Assist (FT=Flow+Turn).",
       "scoreBase": 55,
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/rage.webp"
     },
@@ -5304,8 +5304,8 @@
       "notes": "Wizard Arc stock main",
       "scoreBase": 40,
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/arc.webp"
     },
@@ -5335,8 +5335,8 @@
       "notes": "Phoenix Flare main",
       "scoreBase": 40,
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/flare.webp"
     },
@@ -5366,8 +5366,8 @@
       "notes": "Emperor Might stock main — mass anchor",
       "scoreBase": 40,
       "usagePct": 0.5,
-      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.5% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/might.webp"
     },
@@ -5397,8 +5397,8 @@
       "notes": "Fox Brush main",
       "scoreBase": 40,
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/brush.webp"
     },
@@ -5428,8 +5428,8 @@
       "notes": "Knight Fortress Infinity main",
       "scoreBase": 40,
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/fortress.webp"
     },
@@ -5459,8 +5459,8 @@
       "notes": "Wolf Hunt stock main",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/hunt.webp"
     },
@@ -5490,8 +5490,8 @@
       "notes": "Perseus Dark stock main",
       "scoreBase": 40,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/dark.webp"
     },
@@ -5521,8 +5521,8 @@
       "notes": "Hells Reaper main",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/reaper.webp"
     },
@@ -5552,8 +5552,8 @@
       "notes": "Valkyrie Volt special",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/volt.webp"
     },
@@ -5583,8 +5583,8 @@
       "notes": "Hells Antler main",
       "scoreBase": 40,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/antler.webp"
     },
@@ -5614,8 +5614,8 @@
       "notes": "Leon Fang main",
       "scoreBase": 40,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/fang.webp"
     },
@@ -5645,8 +5645,8 @@
       "notes": "Cerberus Flame main",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/flame.webp"
     },
@@ -5676,8 +5676,8 @@
       "notes": "Kraken Wriggle main",
       "scoreBase": 40,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/wriggle.webp"
     },
@@ -5707,8 +5707,8 @@
       "notes": "Hornet Fort / similar CX defense main",
       "scoreBase": 40,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/fort.webp"
     },
@@ -5738,8 +5738,8 @@
       "notes": "CX-19 Croco Tread TQ5-50GN Metal Blade (Expand: Tough Over Blade + Quell Assist). TQ = Tough+Quell, not a single Assist id.",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/tread.webp"
     },
@@ -5769,8 +5769,8 @@
       "notes": "CX-18 Brachio Whip Main Blade",
       "scoreBase": 42,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": "img/mainBlades/whip.webp"
     },
@@ -5784,7 +5784,7 @@
       "shorthand": "Force",
       "hkdMin": null,
       "hkdMax": null,
-      "priceNote": "unknown loose — CX Metal Blade in CX-20 Customize Set C. HK sealed set 2026-12-04 HKT shop-confirmed: HobbyDigi still HK$459.90 InStock (itemprop/og/LD+JSON price=459.9, schema.org/InStock; was HK$440 InStock on 2026-12-02); MayToys still HK$498 InStock (itemprop price=498, 庫存狀態：有現貨 / InStock); GeneralCardShop still HK$499 InStock (LD+JSON price=499, schema.org/InStock); BuyMarketToy still HK$750 InStock (schema.org/InStock). Battleground last shop-confirmed 2026-12-02 at HK$598 InStock (bgtcg product.js/search HTTP 403 today). AnimesPro not reconfirmed (products.json/product pages HTTP 403; last seen 2026-12-02: HK$467 available=false). Loose unknown.",
+      "priceNote": "unknown loose — CX Metal Blade in CX-20 Customize Set C. HK sealed set 2026-12-05 HKT shop-confirmed: HobbyDigi still HK$459.90 but now OutOfStock (存貨狀態: 缺貨; itemprop/og/LD+JSON price=459.9, schema.org/OutOfStock; was InStock on 2026-12-04); MayToys still HK$498 InStock (itemprop price=498, 庫存狀態：有現貨 / InStock); GeneralCardShop still HK$499 InStock (LD+JSON price=499, schema.org/InStock); BuyMarketToy still HK$750 InStock (schema.org/InStock). Battleground last shop-confirmed 2026-12-02 at HK$598 InStock (bgtcg product.js/search/collection HTTP 403 today). AnimesPro not reconfirmed (products.json/product pages HTTP 403; last seen 2026-12-02: HK$467 available=false). Loose unknown.",
       "pros": [
         "Official CX Metal Blade (wiki 27.5g) from Customize Set C",
         "Stock PhoenixForce WHM-65MT is official Balance; TT copy highlights metal on blade, ratchet, and bit for heavy attack and defense"
@@ -5801,8 +5801,8 @@
       "notes": "CX Metal Blade (Expand) from CX-20. Stock combo: Phoenix (Lock) + Weight (Over, not in builder) + Force + Heavy (Assist) + M-65 + Metal Taper. Isolated Metal Blade has no separate official Type in the wiki infobox; Balance is the official type of the stock stack. Recolors in the same set (Wizard Rod Metal Coat: Blue, Hells Scythe 2.0, Shark Scale reprint) were not added as new catalog parts.",
       "scoreBase": 42,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "mainBlade",
       "image": null
     }
@@ -5830,8 +5830,8 @@
       "notes": "Top Assist by usage",
       "scoreBase": 95,
       "usagePct": 9.7,
-      "usageNote": "BEYWATCH pickRate 9.7% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 9.7% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/heavy.webp"
     },
@@ -5856,8 +5856,8 @@
       "notes": "CX Assist Blade — Wheel",
       "scoreBase": 68,
       "usagePct": 3.7,
-      "usageNote": "BEYWATCH pickRate 3.7% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 3.7% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/wheel.webp"
     },
@@ -5881,8 +5881,8 @@
       "notes": "CX Assist Blade — Jaggy",
       "scoreBase": 55,
       "usagePct": 1.4,
-      "usageNote": "BEYWATCH pickRate 1.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/jaggy.webp"
     },
@@ -5907,8 +5907,8 @@
       "notes": "CX-01",
       "scoreBase": 55,
       "usagePct": 1.0,
-      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 1.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/slash.webp"
     },
@@ -5933,8 +5933,8 @@
       "notes": "Strong conversion",
       "scoreBase": 82,
       "usagePct": 0.6,
-      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.6% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/free.webp"
     },
@@ -5958,8 +5958,8 @@
       "notes": "CX-07",
       "scoreBase": 40,
       "usagePct": 0.4,
-      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.4% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/assault.webp"
     },
@@ -5983,8 +5983,8 @@
       "notes": "CX Assist Blade — Turn | Stock Assist on CX-00 Tiga Rage FT3-60T (FT = Flow Over + Turn).",
       "scoreBase": 40,
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/turn.webp"
     },
@@ -6008,8 +6008,8 @@
       "notes": "CX Assist Blade — Bumper",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/bumper.webp"
     },
@@ -6033,8 +6033,8 @@
       "notes": "CX Assist Blade — Dual",
       "scoreBase": 40,
       "usagePct": 0.3,
-      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.3% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/dual.webp"
     },
@@ -6058,8 +6058,8 @@
       "notes": "CX-13",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/knuckle.webp"
     },
@@ -6083,8 +6083,8 @@
       "notes": "CX Assist Blade — Massive",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/massive.webp"
     },
@@ -6108,8 +6108,8 @@
       "notes": "CX-02",
       "scoreBase": 40,
       "usagePct": 0.2,
-      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.2% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/round.webp"
     },
@@ -6133,8 +6133,8 @@
       "notes": "CX Assist Blade — Charge",
       "scoreBase": 40,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/charge.webp"
     },
@@ -6158,8 +6158,8 @@
       "notes": "CX-15",
       "scoreBase": 40,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/erase.webp"
     },
@@ -6183,8 +6183,8 @@
       "notes": "CX-14",
       "scoreBase": 40,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/vertical.webp"
     },
@@ -6208,8 +6208,8 @@
       "notes": "CX Assist Blade — Gravity",
       "scoreBase": 40,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/gravity.webp"
     },
@@ -6233,8 +6233,8 @@
       "notes": "CX Assist Blade — Odd",
       "scoreBase": 40,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/odd.webp"
     },
@@ -6258,8 +6258,8 @@
       "notes": "CX Assist Blade — Zillion",
       "scoreBase": 40,
       "usagePct": 0.1,
-      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.1% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/zillion.webp"
     },
@@ -6283,8 +6283,8 @@
       "notes": "CX Assist Blade — Quell | Stock Assist on CX-19 Croco Tread TQ5-50GN (TQ = Tough Over + Quell). No BEYWATCH top cuts yet.",
       "scoreBase": 40,
       "usagePct": 0.0,
-      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-03T12:26:45.169Z / 2026-12-04 refresh)",
-      "usageAsOf": "2026-12-04",
+      "usageNote": "BEYWATCH pickRate 0.0% (as of 2026-12-04T21:06:45.226Z / 2026-12-05 refresh)",
+      "usageAsOf": "2026-12-05",
       "kind": "assistBlade",
       "image": "img/assistBlades/quell.webp"
     }
