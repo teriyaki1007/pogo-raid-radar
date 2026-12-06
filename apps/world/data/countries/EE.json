@@ -1,7 +1,7 @@
 {
   "iso2": "EE",
   "name": "Estonia",
-  "updatedAt": "2026-12-06T17:10:23+08:00",
+  "updatedAt": "2026-12-06T23:10:31+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,42 @@
   ],
   "headlines": [
     {
+      "title": "Estonia leads Nordic-Baltic push for deeper defence co-operation with Gulf",
+      "source": "www.thenationalnews.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOUlDRFdXSHRtSHBMNGVCWUdBLU40WWE5d3BqdEE4Z2tvUHg3Y0RoMFZEY3lxdmNTa1JEUmtDLUEwdWhtelc0bThUcHdGRzFaT0lzY2syUFlrd0hKOGNWazl6djRKYTVrbUVQZ0lBT1pyRkZQS195RXYtUzZseWl1bXRZQUViLUpjOXN3MEhTR2Y5RkR6SEdmS29sRDM3VUtPbHJFTWMzaTJINFRYQ3RDRGtoZExmVkQ3dGdiazNCblJ3WWZBVWg0?oc=5",
+      "publishedAt": "2026-12-06T23:10:38+08:00"
+    },
+    {
+      "title": "The Baltics’ most powerful hybrid energy park completed in Estonia",
+      "source": "Estonian World",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS09Bc0xoTzdJOWZzaG9YRXk5aG1QR05hTzg4Z3oyeTFBdDVXSVM0ZXFnRlljb1pPLVRzQ2thREZzYTZRWFRXRzBJcUlPclppQW8zX1NRN3F2N0RTZnpTbVo5WUFqZHNHMk9YNktVXzZ3d3M3bW1BSHRsY0wtVUJFb3kxYms5aTlTVGo3OFRRR0ZndWxzaWZJU2x0VXdscGMwcEdZ?oc=5",
+      "publishedAt": "2026-12-06T23:05:10+08:00"
+    },
+    {
+      "title": "In pictures: the secret lives of Estonia’s hedgehogs",
+      "source": "Estonian World",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdk9OOXZBTWlHbHZHdVh6bFBDV3I0Y1JYVGstcFlkc0ZzYWJsa1BLQXFNWkZLYWYzRExlc0RNZWtvcW83VTNtdDZONENLQ0p2RTY2VnZFeGl0NlVMRFp2eENoOHNnVDlFMWV1T3FnQTN4a2VLay1TU1dJYVAzcTdzTldyRUViUkZrS3c?oc=5",
+      "publishedAt": "2026-12-06T23:05:08+08:00"
+    },
+    {
+      "title": "Estonia wants a 'more professional tweet' on Europe's encryption scare",
+      "source": "The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWVhtUzdtNXgybVphYzRVb0JVRE5PNjBnUnRuOWp4MFpFcm9IOGx3LUlqejF6R0FwcmUxRkJ6RnNSWTJIQzVRMEQzbzVvRXZvRDdPVDZ2dHFfRjFKb0tYU0dDWkxrNEpQVUNRZm4yTDd2SC1EVVQ2Z3VPSFVEd19SS01mMFh3dHdoN2xr?oc=5",
+      "publishedAt": "2026-12-06T22:02:54+08:00"
+    },
+    {
+      "title": "Estonia vs Japan, Preliminary Round, 2027 IIHF WM20 IB",
+      "source": "IIHF",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ycjhxLV80V1VyYTk2Z2VQV3JlZ3VUT0xsTjhpTkFiQmJLdDI3MmJlVklueW5PeHJvdDJTVFMxcElydk1wRzJQMldJdFZIa3lJU2FsWmtEOVJZRXlLQTNYem1lamdiUkEwaHJ1TU1aaDJ2ZlppVGFfYzFNdw?oc=5",
+      "publishedAt": "2026-12-06T19:30:00+08:00"
+    },
+    {
+      "title": "Estonia’s Mumming Traditions Added to UNESCO Intangible Heritage List",
+      "source": "The Baltic Review",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTjZYcm5RTDhJdHpfblpjalNoNHVWU3A0Nl9ib2ZubFFDNlNmaWNhUDE5LWdUaFVua0FCZUtmVk5PYzFRWUZVeWZ1NWc5Y25xbnh5RVVkTGVOdWktbHYyM3RhS3FDS2pLeS1UZ0x4MHdsT1hCYUpkVHROTEZacDNlUkxqckFBQQ?oc=5",
+      "publishedAt": "2026-12-06T19:15:44+08:00"
+    },
+    {
       "title": "NATO held the largest cyber exercise in the Alliance’s history in Estonia - FT",
       "source": "Українські Національні Новини (УНН)",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeEtNQlBlSWpzTFZEUzBlQkdVSWx6WW03bkhXdFNEWGU3MzdZMXFxN18wSWZQb3EydVZUMnYyWXE0ZEhWWGFYOTVrbEc1RzYzSUE2aUI4SktiTWt1RnkxeURTSTdhRkppek5CaW9kSTZoUmJLTFBld2FTeGpQeUJJdXZzenF2NkRlcTVXaDlJYnc4dUxnbnN3Tm9VUnBrWVnSAZ4BQVVfeXFMTmN5Q2VZMzVVYnRrWWVPSHdiZUU5NWlJS241QnlRZ3NVRXNrSHJTTVJRSFdiWEY2R1RpRWRwOWw0VG1qUkNEQmt1OVBZU2RlQ3V5ZU1aMjBINWdSSGJwUERZTXVyWXBmV2h4S3QyaEFnWndFcjdGbXduYUtTOXY1Qm1zOFpSVzduM1VITmNRZ2l1Mjh1R05aazZyeXpjdlE?oc=5",
@@ -40,42 +76,6 @@
       "source": "The Times",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdnpUYmRXeVFwRldUUDk0SFFLWEV2bUJOLTJwUlpnRFpXcVI0Y3VpUXhIYUNRUnlfLThDbHhtV1hwSWhBNlIxNXhHX1htQmNiRjNoU2ZFWWhHYmlwYnpvZlMwZ2JLSDJ5V1NzTE4wNHBzb05jWXBac250RlFpWFVRcVJvRHdzXzQyajY0dkt3QjUwblhw?oc=5",
       "publishedAt": "2026-12-06T05:00:00+08:00"
-    },
-    {
-      "title": "Russia rules out reciprocal border closures in response to Estonia",
-      "source": "Военное дело",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaGZmeWZVTmg0VHFtU0VxRHcxOHBfRTVycm50ZmZUWEUteWg4VHhIaGJ3SlI1Q2c3TGFOMnNPWkkyM3U1eGgyekY5TEtJRGNJVzZGTEtmWVVveEdpOExPTkhjTkZrUHpHSzBGWnpTQ2pwYkJZLXdVRWswQzlqT3duc1VoSTNDbzZjSlRNWGJMRDhsTUF0MW55UVBranZRai1KSnlFUk83OUZMb1k?oc=5",
-      "publishedAt": "2026-12-06T04:03:02+08:00"
-    },
-    {
-      "title": "Estonia E s t o n i a",
-      "source": "IIHF",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SYmFWSVV0RG5RQUhvM0FQcTF3WG1EeDM4NzEzQnVuWnBSOXBzYVFyQnprNHZ6aDBfS0ZVYnpHdEgyTmRrV3lDbDI1Zzlsand5aWx6Mjl5eUtySk5oMFdXQzQ0S3JCcDF2ZVVCZFhKU2hQcU0?oc=5",
-      "publishedAt": "2026-12-06T01:56:11+08:00"
-    },
-    {
-      "title": "Russia’s Military Infrastructure Near Estonia: Strategic Warning - Border Security and NATO’s Northeastern Flank",
-      "source": "https://debuglies.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWi1uQi1IUW5pdTRaVkRrd3ZGcWt0UWUybFlzMDdmNF9ScHFDUGtabFlZbVdQRmwxdksxYWFIMHZoeUFoNTBBTkgtWHJVUC1oUm5qMVI4c2twX3RsVzcwdW9DM09OOEQxSTE1RnY0N1haWExoNHlWOTFGNzhvLTI4anhKOFV3a0t3WTYzS01fdFk1WXp6TGExTTBiaUM0eVBYaDJDNi1hek5KdjJWSzlJYWg3cTd5YW92X2JOZjQzNFZ4VjRJZi1DbzlnT0tFMS05RFBaZ3hKMU8?oc=5",
-      "publishedAt": "2026-12-06T01:13:51+08:00"
-    },
-    {
-      "title": "Russia expanding its network of military facilities near border with Estonia and intensifying its information pressure on country - CCD",
-      "source": "Ukranews",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ3JnTjNaS2huWm90bTczZ2txMlN4WlRNTGJnWjhWZXlFekpLUzNTdWRSS01wY0x3MER4TlFlUko0bkdubmdmb05xYnl2N2RlZUdGaFdBUjJtc19NcHpkZU1zR1g1NHd1TWdxaDFpSk95LXhZRE1SU0ZsaFdXNXRwM1lzOUpxaFcxamlmMlVUdy1ycG5qWDNEaUxUczNsUjdsYW1XREFwZmlLSFp0R3l4OWRjTFpuQnFkLW5kdUxSbmpheXF1QzRfc3R2WVNMdzjSAdQBQVVfeXFMTzNfWlZ1RDZ1ejZ6Mk1yYWtxRVQ2RlgyS0F5RzVBRUY4QUNhb3R0RGhWNkktZjNDV3hCaEFYOXFocDZzU3BpaTlEWVV0V3UxSDU5WDVYdUZIa1ZVQUlQWEtMdzc5QWk0N0lZSl9KTk5pbUxyRmE4Q05SMGxENjg4QUFDbWpUdnNKOExHLW9YcWZIa0duWDdCU2FBQ3V4SW5ZQ2RUa1Z4ZVhqbjZGWEE3ZnNTX1pEaTREYUloZDNqQ0VoY0l5ZnpoNGUtRi1LUVVYald3cDA?oc=5",
-      "publishedAt": "2026-12-06T00:09:59+08:00"
-    },
-    {
-      "title": "Poland vs Estonia, Preliminary Round, 2027 IIHF WM20 IB",
-      "source": "IIHF",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xU2R4T0ZKeERyQUE3VU9LUGExTVJnRnR6UHgwMENkRWgwOTlOSjRuT3V4SndNVmNEMGZkOTF0MkNDbTBtZnlyMkVrUHdVUWdNR0JSdDdSMUppN1BWRjM2RV9Ib2o5YmdOSDhrV2JLMlA2dFNwdDVhSE9rdw?oc=5",
-      "publishedAt": "2026-12-05T23:00:00+08:00"
-    },
-    {
-      "title": "Estonian foreign minister says Russian strike on people near Zaporizhzhia Christmas tree is absolutely horrific",
-      "source": "Українська правда",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BOXZ3bmFObV9RcjhEWlpldlducXQwdUg0V1R0cE1CU3NXX25VbmhXRjJZdmZESElzSjJsdUpBRzR4OGVYel9BNnlnM2Zoa0E4WjRkbmFRYm9LLTkzcVRGNGNBZ3HSAXBBVV95cUxNaUpFZlNHOHRtcUNaUUhUWmtneU56Y05qOWs2NWRUZmpSSG14blJpZGZZTnFUTXV1Ukt3NFJEUzhETmJ5aXJxUHk5WU1LdmN2VmV2V1BCRmo2eU9mN2RuU2dyeDBkOWlLNzBSNy1rUGxX?oc=5",
-      "publishedAt": "2026-12-05T22:13:00+08:00"
     }
   ]
 }
