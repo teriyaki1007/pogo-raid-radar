@@ -1,7 +1,7 @@
 {
   "iso2": "SS",
   "name": "South Sudan",
-  "updatedAt": "2026-12-07T11:05:34+08:00",
+  "updatedAt": "2026-12-07T17:02:41+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,36 @@
   ],
   "headlines": [
     {
+      "title": "Gen. Buay returns to Juba, years after taking up arms against Kiir",
+      "source": "Sudans Post",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcmZCRFlPLVYzel9YaW5tWkp3NDV6SHgyOEttTEVBODBKZmFCZXFOVUFldDFrTjNTS29QRi1JZmF5d2c4UmhyYjR1Z3lYbmFIZDdtRVZTd0tyUnFnLTZvX2d5S19yQWJQQkdENmQ3QmMyV0x1MnhIQXJjdTJGTWNYdEZkQXlrdEpYbEY3Y1NCV2dCUDJWdWdB?oc=5",
+      "publishedAt": "2026-12-07T15:24:59+08:00"
+    },
+    {
+      "title": "South Sudan validates roadmap for International Maritime Organization membership",
+      "source": "Eye Radio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZE1yYXd4bTZXMEo0bXlNUXh0MkY0d0NSZy1QUXd4QzVHMHg2RmJ3SExadTcwZ0lfRHBFcVpBTkVWaFNCS3FCVnotUEg0SEpKdGtUQW05dEp5bmFOcDREc0lJV3RKUGJ2N010Znp4d0Y3cWoyVFNKOUttSVkzUFNObFVxblZMcEUtblBfRldlSTRwaVdrZEx4R2Q1QjJOOC1YVmIxS9IBqgFBVV95cUxPUnhqODh0bm5aUThGeFF6NzRrNzl1b2ZqQ2RNdGFMT1lZLV92ZG9xcWsxZXdiS2poa2JheU9nOG02dVJEVklTdHVyaFBQR2dOeXY3Rk5QUEVWYjJkcVVfYlVuMjI0bFNZbEVpWUxEdy1iV2hsVTVTX0RHaXVRM2YyQUNQbkl6ZnhITWMwVFUzRURuWklER1NhcEVPWjJRSk1IUUFkZFVpOUIxUQ?oc=5",
+      "publishedAt": "2026-12-07T15:13:41+08:00"
+    },
+    {
+      "title": "Opposition Stephen Buay’s advance team arrives in Juba after deal with government.",
+      "source": "Eye Radio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUlwLTU0WENHT2laVXpGcWxreVNBT1hWZlhXUjFZYUY5NU5FYWo5ODhEMEc3NEQ3a21PSVItdGkyVTdWWUlZbkk1WnRjRWRaaWVBRVBZSDF4WUs0MUpCdTVZMGRhOXdDT2JmNEFPa1N4czZYU0hVVXREOHBiQ0FsTU5ncGV4bFNZbnItaWZ3VWd5V2xBX3FhSkJ0ZXpYenpvTmVfdNIBqgFBVV95cUxNTlprR0RadzVVTWNpWV92MkdNMEFGOTdaRVRPX3JTaDdnQW1NenowMWZSSUFjZ2RtUVRsQWpIek1wekNGRHg4cFFQUkdWNHNRZmtsa1A0dy1xR2Rqb09sUFRoLTZndE1rWkpzT3Y3N3p6THFCRWVjMGV5d3hEelphOFpjbTZTWktVdmJ2c1VjLTZwUWxlYUpRZHJfcHItU1Q4NHFJQjF3Umhydw?oc=5",
+      "publishedAt": "2026-12-07T14:01:41+08:00"
+    },
+    {
+      "title": "South Sudan • Juba pushes back against UN-backed review as famine fears grow",
+      "source": "Africa Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcmdZM3Zxa3dsMXJCUnpCaDJXb1VQcUZRcTZOYnNMbXhVMUxHajVWVlFtc1FDOUdXTEJiZFZnMW4tR2NFR3Zzb0tTRGNGbnlfSjAzMTkzMEpJbVRReGJfOVNrY1pLZDdLd2NBWTNmbkM5ZF9adG5jcW1haGtFN1ZiWWtsLXVmalRJMTVUUTNrekxCSmRHRDJXb09jV0wyNjZEQ0F6a1NYa2xnc1pjZlRJbzA1V1hHcGt4VmJiYzQ0cWpBTUpsek92anlfay1ydDY5MmlUbzN1dUJxMDJDZ2s0LTlibkU?oc=5",
+      "publishedAt": "2026-12-07T13:40:15+08:00"
+    },
+    {
+      "title": "RWANDAN PEACEKEEPERS HONOURED WITH UN MEDALS FOR DISTINGUISHED SERVICE IN SOUTH SUDAN",
+      "source": "mod.gov.rw",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX3B0UWJFZEJZeHk0WU5kaDNYYzlTNl9nSUxlY1BjblVzNmlyaHM0MlNiVGlxZnE4dEpqNFd2QmxsQkdNZEtBQ3U0WV9kd3dMSWJzLVlGUVpnbVlzQnlGaUZsMnNaUlZaWjlJdXZrcTBING02azNacWhsYkxKQWNHZFJxQUdEZDJZWExrbnd0S2pETFZvaXhJSU1SQWItMlVrY3hra3ZkSEFTWW1ZaWVScmx5aERWOUZBSC1CcjFZZjRHZnZsTkNLSGpRUQ?oc=5",
+      "publishedAt": "2026-12-07T12:01:41+08:00"
+    },
+    {
       "title": "The Capacity of South Sudan’s Health Facilities: Findings from the 2025 State of Health Service Provision Institutions Assessment (December 2026)",
       "source": "ReliefWeb",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNUVGNDRDanB2czBVWGpzSE56THpvN0h5N21Rdl9zRFlpaDU5YTN1N203RmNVN2t1d3V6MWRDODZQckVqM19WSXBkN2VHLWxleGJzcms2ZG1oY1pxNzV3Y1hoajBBRzNubjJMaHlZM2Q1dXBtcVVrMGd5U3JVVkJ0OVZOM0ZGX2pNbzJ6XzhIaDgxWWc5RjM3bHJtNGpSY1ppSkR5cFFKQlBKMUREYmdMZDd1eDhpVEdIcDlJWk9sLVZvb0NsMm4tSlZOUGsyT1pfSDFCLU9zS3NwRkJXQTVDR1VSTEJlMk9DU3ZJSXJvQmdhUWxVb3c?oc=5",
@@ -46,36 +76,6 @@
       "source": "The Catholic Weekly",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTkROR2dhcktIbHdoMHdXVHBSUEJXelBDMFZtcXdfQk9aTnNONDhKR09wNmtGNHdoYUo4ZkVDcmwwNWRZNG42a0JzX1AxU1c1Xy1YUzM3Z2NvakYtS2U1SnBkc19pOHNyLUU5Q0g1U1drMjBRQ01fVkV6UnY3ck5sSnh4UlptbXNf?oc=5",
       "publishedAt": "2026-12-07T07:43:25+08:00"
-    },
-    {
-      "title": "Top opposition general returns to Juba after deal",
-      "source": "Radio Tamazuj",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdTV2SE1EMWNGVk5qaVZ4dHc4T09wMnE5V2VYZDdjRnVmWGZyZHJKdDhORnRicmZoYzdwYzU2ZkE3MUJRQW9NOFYwYzJZa0ZWSEpQNW8tYnhINElCSFFpY0ZLbXd0U1ExVGxxZWRaZDd4LUQwSmF2RW1yNEx2WkV0U0lPY1pjTGxGYTlkamJBbUJaRE9tN2ZKNWlRMTMxSnJ6YWlaRA?oc=5",
-      "publishedAt": "2026-12-07T05:04:13+08:00"
-    },
-    {
-      "title": "Can wheelchair basketball bring healing to war-torn Afghanistan and South Sudan? One Boulder resident gave it a try",
-      "source": "Colorado Public Radio",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTGs3SU5SdVR4NHU1cV9YcHJVTk9pZW1VeUdGOWx3Tjl6c3lKakhwLWZaLTdzSWVBTUt6QTJob3ZyV05vbDB6cWZjdUp3anp2MmFUaVQ2bHl5NVptN3RyNDZPcFBPVTJDcG9vTkdjaFRVR2dPS3djc1NXMXFLbFBOQ1pfOA?oc=5",
-      "publishedAt": "2026-12-06T19:02:13+08:00"
-    },
-    {
-      "title": "South Sudan joins international leaders as Doha Forum tackles global uncertainty",
-      "source": "Eye Radio",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcS1fZ2xHeWtjdlQxd0xXTTZTVUc2YlVTSXVvTmJDVEc3RVgwOVB2U0ljVU1KbEJmeVpOQ3U2S29VTEV0dUVnZE5hUEVzNW52N3hBMkNCeHhfY1N2ZzQ2U21uUk04UUdtNnc0OXlJM0NzbnkwTy1mbVEteDNZVUNKU0VVWVI0Qml0UHEtZDdvb0tRWVFNSjFOaHpnZUxVdTRxN1ZletIBqgFBVV95cUxQTTh6Ny0tZjdveWhkWWplR0hjMldRRGlVbXZlMnZlVFlmaG1ZWFd4YVNoSFVYa1lVd01tTHh3V2FaaDdVaTlPSDJDeWwwNG9QcTZmNnZjRmN3ZVVaLU8taldSalNUSkJ1bkNKMVZrbXgtdzJCbWFyR3VkYXhHNkxkUGRqcmxxem9pOVRiSXY1a3AwMXpLRXZNdmUxNDlyQlF0eUQwVzBISjJZUQ?oc=5",
-      "publishedAt": "2026-12-06T18:09:57+08:00"
-    },
-    {
-      "title": "“Civilians are not your enemies”: South Sudan Bishop Tells Armed Opposition in Advent Appeal",
-      "source": "ACI Africa",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNFNlaFlDejVYbEdGbnliVXRGNzNtUEZZZG02SjF5VEpzMlR6UzRrVnBmeHdhUGFqVUdOUWREX3VWeXhBZm9ranZTV1F0NFY3b1p2R1MyLVpQRHh5RXRSd194aGppaTktTFREbENqaXZPVVpJQ0QtNjE0NWp1bnVNWEFuLVBNbW5uLXZsV1JqSlJNN0hOdkRIVl9GSThKdEtPNWtLRnlUZlYzZkpNV1o0eTRTYTl5STktOFY3NmRFY2dRdFhN0gHKAUFVX3lxTE9YNVVHdVl6Y2kzaEZXaUJWeGpjVlJvdE9ubmdPdHp2T1pzYUFWbG04NElpYU9OODkyT1BJc2pqSC0wUlVubnFhWEo1Q3BWZ21mR3psQk01aHRndDZwT3VYRjdvaW9fWXVPb0lyUlg0Ujd0QkU5V2xsaDZ4b2Mtamh5YkQtQWdDMnpDZ0RJN3E2YXRvNkJBd2xySVVjNVA1c0tDVHd2dHNzZGI3eFNrb29LWmNBTXZrYlBCRmdFRXAyQVJlWHRRUUd2V0E?oc=5",
-      "publishedAt": "2026-12-06T16:56:04+08:00"
-    },
-    {
-      "title": "South Sudan closes voter registration centres as election commission awaits final figures",
-      "source": "Eye Radio",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXZZU1g4eWpLTnlJb1Jjd05QVlJubGpkNEY5RnNwbGh0Wkxvb01fQ1BHMkxyb0IwenNsMzRPTklGRVpHT1EzVV83SFMyUjdkS1JvOVBidzFmQ1Nqc3NrcGVtSnpzalhjTmRDVHNmUWxLUGVmV3BtbUZRVm5ESW1OMmxKd2kwX0d4aHB2SkNGaURKcUhiM1ZOTE1lZ25JR04yWmdPVk1HYlZsQWVnQVdVQ9IBtgFBVV95cUxORGlBVEUxMWZidU92ZE45bEZGV2NVbFFnWkxpSWtjekc1cXA2cV9oVHZCM3dBSFpoMU04N1Y3WnpSN0pkNHZDSjU0M3JsZW5NdktVYVpwN2xnWllLQTdhMXRlYjVELUs3bDdQRS01aHV5a09nZnFfM3ExYlRoUnJjVEVqdE42dmdGSDBESUtsNWhzcnVXWW95RE1GaDB4a1VROGVFU2gyejd4Rjg5cE96eFBRbUJkQQ?oc=5",
-      "publishedAt": "2026-12-06T16:06:05+08:00"
     }
   ]
 }
