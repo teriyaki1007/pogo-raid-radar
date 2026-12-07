@@ -1,7 +1,7 @@
 {
   "iso2": "CD",
   "name": "DR Congo",
-  "updatedAt": "2026-12-07T05:03:00+08:00",
+  "updatedAt": "2026-12-07T11:05:34+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,34 @@
   ],
   "headlines": [
     {
+      "title": "Australian to be tested for Ebola after returning from DR Congo",
+      "source": "RNZ",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVE3blpkWXpGLU1oaUhBRWxDVnQ0ZDdNTnhILXNEQWNLZzE3QTM0dm5QRXhnSTNpSWw4ZVk5QnNaNzEtR3ZudHVXTmV6dnZESUFSNldxQTU2aERhRHlDNVBEamZIcmxFVkdQYzlGWWZUbUdYZlpKbG8wSFRsTG5DZncyNldPWll0a3FOMXltdktYcDhhMkc4UHZtYXd5TzE3dlYtaVYwNA?oc=5",
+      "publishedAt": "2026-12-07T08:07:11+08:00"
+    },
+    {
+      "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlV4TW9BTm0xTFkxTjhkUTJpajJDTC1PQzhES01lUlBTUjBWckNId2QwS1hzSXFJaV9sYTNsVFI4WVRYcDk2UTNUM3Uzdi1sY0F4aXJMZzBYNGdSVjVLWFhJS1FyQ2hIU0VjUzJycnVzYm9sOU5LWTZEdmFIVkhLQkZ6c3FBY1VFWWRPeDB0RkdiaF8tQlFJZWVHR2hnd2x3VHVpbFZ2cVUtT1NX0gGyAUFVX3lxTE11Z085VFlVX2NWa1NTWFh3Q0JWaFYwN0U2QVE5dHRJVGFobHFveFNEVHdjaUs1bEF6N2dqRTR2a21wY1dGM3Q2M1JESEJSVWVVbTJnSXppV3pYVzZhWVFVMFVMc2FHeTFrblR4ZkxrbWdUbFA4UDdmODUwN0FjZjFhekpjak5TSU5ndk4zNFdaNWFiSUt4aVE4WnZ3SExUeEdabk9kLWFIRnZZT2lXN0lJOVE?oc=5",
+      "publishedAt": "2026-12-07T07:55:25+08:00"
+    },
+    {
+      "title": "Two Ebola supply workers killed in DR Congo attack, WHO chief says",
+      "source": "DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ydkdVcW94Y3MyYjRfVGhFdEpvTGF1NEtJZlI3a3ZlMjYxbFNsd2phakMwVmwxTlQzSnVBTF9wZjRmVDEzY0dQWFFpMWU0RHd4TEJPMDZFUWdSWXdYTmQ5blRfQXNEMjF2TktMc1pUNi1YRVljYlFZ?oc=5",
+      "publishedAt": "2026-12-07T07:30:00+08:00"
+    },
+    {
       "title": "Ebola Outbreak in DR Congo Claims More Than 6,200 Lives as China, US Step Up Response",
       "source": "DNE Africa",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT3pWWmZtT2M4WEN3bE1iOE5fWE9DUlNXbnhxM0dQMTQ4VVlibVJTcHoyaVh2aXV6X0c0Q2drWTdRRWxYYnBYTjRSMXZMWGx2YUpnRXp4NEliYWQ0ZVRjR0RHcEIzam84eGpaR3g5TlBZeG81TGJoMGFkSm5raV9tUEVsb1l5SjgxQmhWVTdwampucC12VWszYzE1X1k2LWhOQURmWFo1LUFVU1dHaDMwck8zQXJuR2tuOHc?oc=5",
-      "publishedAt": "2026-12-07T02:40:46+08:00"
+      "publishedAt": "2026-12-07T07:27:44+08:00"
+    },
+    {
+      "title": "DR Congo Has Traced Only 27% of 750,000 Suspected Ebola Contacts",
+      "source": "KT PRESS -",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSEVCME5VTHFQOGpvSGdhR0tmV2pGMGUwTnJpMG1vLTJYZTJwRmtJUnY1YnVGWTFsR1AtbmRBRkdJWE1FT1FPdWxoZ3ZsQnFjYXpDUml6eERNek83VDB1WDJvbGJscXJha3NvUm9yaGVrOHNqbW1ITGItd2tRcVgtN0RjVGZxdGpVX1BZNV9oNFRuRThhSzFMOGJB?oc=5",
+      "publishedAt": "2026-12-07T04:49:32+08:00"
     },
     {
       "title": "WHO: DR Congo violence threatening efforts to contain Ebola oubtreak",
@@ -52,30 +76,6 @@
       "source": "UA.NEWS",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdVIxdUZPblZzOHVqMk55MVB1MmMwSVNKUDAzZlJXcjFBZ2w1NC14d2R4ZUF3NC1tVWlYRjhiTWxmV1JXMzYzQW5CcTA0QTY2NlNpRmhzalhhWjdSR1lFeGtUWkNsTl9ReDFDdTJUZ2RmejlUMmtUdlB2Q0hjc1hDZDdsWUowU2xuX0pXWWVKNnNtWnEwWElrVGJrVDhuOVhMamUtMXZLQ2JDNXVneDZMUA?oc=5",
       "publishedAt": "2026-12-06T22:15:18+08:00"
-    },
-    {
-      "title": "Exclusive / US-backed DR Congo miner nears $500M loan",
-      "source": "Semafor",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZml1RlI5LUVPUWlpa1VGUGNIeUU4MjRoMEIwTE1CRGtRbS1zaVM0bEltMnQ0aUx4d0xfakFuUFlLYXF6a0JCODdoaXg2TmFEX09CMzdXN1ZVcTExaXRubHJXXzhuY1dWNGwwMXdNZjQ1OUdsNnIwTkxabjFaYmF6ZUpRNjVJRmoxYnlHXzRITTJucVhn?oc=5",
-      "publishedAt": "2026-12-06T22:14:00+08:00"
-    },
-    {
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81NU1XSWNYZkJiR0lWcEVYWGR4ZzY2a2pyazZ2Rmlab0hIRE16N2pPWkFhN19jcDI0SUQxQTdYeGI2YjM1NWN6QmQwc2NJRXBjWnlHVmwySml0dkE?oc=5",
-      "publishedAt": "2026-12-06T22:08:35+08:00"
-    },
-    {
-      "title": "WHO warns escalating violence in DR Congo threatens Ebola response",
-      "source": "سانا",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qbmwzMHJhWWtxSzVNeFZDbFBzeENRaXdrV1ozeFFLeFVJYW51Rnc4SkFrZ1VZWGNKNXhxZG1Ld0xfRVJ2ajF6d2VR?oc=5",
-      "publishedAt": "2026-12-06T21:41:24+08:00"
-    },
-    {
-      "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa1J0THRLUlhyTGc4WGdYOGo4RjlZeTVQdzdpYmU1dUl0X0F2YzZxN1VCREZiSW5NSVdvZWV0SWc3V0dhakdHYXpaVzh6N2dfem5LaFZhVXJlekJYTDBqYnFEUUE3TF9mSWFBbzlkTUgwZUVyUEtwM0pkc0RxU1RkUDZMM211YzljN3lKLUJ1a0ZsdGtxaWFUdURXbkFMZ1F4SHVaZnhmVTZkeTBTOFVKdNIBtgFBVV95cUxOWkhsczcwOWluU0VILV9EOGNmQmNWNFNWR1h1dWtyMzNOQ1lCWDNQWGY2bTJuaHUzRGFaSkJBVFhFeEV1eTdBa2N3Rm95dzBoZGFSYUYtaUNLQmFfX2laVFdlcndvcmFJZGFhemhtS19Ic2k5b1VZb2UzYTBGWjdyWVhjbXkwTUxsX1Q4d2xRWVpJTEZWUDBsTEkwd2Vmck8xSlZ6LVA1ZUVEU09PcGZrWEZhbG1LQQ?oc=5",
-      "publishedAt": "2026-12-06T21:11:14+08:00"
     }
   ]
 }
