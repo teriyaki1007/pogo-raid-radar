@@ -1,7 +1,7 @@
 {
   "meta": {
-    "asOf": "2026-12-02",
-    "asOfLabel": "2 Dec 2026 ~6:30 AM HKT (Daydream Destinations egg pools now LIVE worldwide after 10:00 AM local Tue 1 Dec)",
+    "asOf": "2026-12-08",
+    "asOfLabel": "8 Dec 2026 ~6:30 AM HKT (seasonal pools unchanged; upcoming New Year's 2027 2 km baby pool noted)",
     "season": "Daydream Destinations",
     "seasonWindow": "Tue 1 Dec 2026 10:00 AM – Mon 1 Mar 2027 10:00 AM local",
     "sources": [
@@ -24,6 +24,14 @@
       {
         "name": "Pokémon GO — Tropical Paradise",
         "url": "https://pokemongo.com/news/tropical-paradise-2026"
+      },
+      {
+        "name": "Pokémon GO — New Year's 2027",
+        "url": "https://pokemongo.com/news/new-years-2027"
+      },
+      {
+        "name": "Leek Duck — New Year's 2027",
+        "url": "https://leekduck.com/events/new-years-2027/"
       }
     ],
     "notes": [
@@ -859,5 +867,5 @@
     }
   ],
   "eventEggs": [],
-  "eventEggsNote": "No event egg override is published for Tropical Paradise (official event page + Leek Duck). Daydream Destinations seasonal distance pools apply to eggs obtained after 10:00 AM local Tue 1 Dec and are now live worldwide. Egg contents are fixed at pickup — eggs obtained before the season start still hatch the previous Twilight Trails pool."
+  "eventEggsNote": "No event egg override is published for Tropical Paradise (official event page + Leek Duck). Daydream Destinations seasonal distance pools apply to eggs obtained after 10:00 AM local Tue 1 Dec and are now live worldwide. Egg contents are fixed at pickup — eggs obtained before the season start still hatch the previous Twilight Trails pool. Upcoming: New Year's 2027 (Tue 29 Dec 10:00 AM – Mon 4 Jan 2027 8:00 PM local; official published 7 Dec + Leek Duck) lists these Pokémon from 2 km Eggs: Pichu, Cleffa, Igglybuff, Togepi, Tyrogue, Smoochum, Elekid, Magby, Azurill, Wynaut, Budew, Chingling, Bonsly, Happiny, Munchlax, Riolu, Mantyke, and Toxel. Current Daydream Destinations seasonal pools are unchanged until that window; egg contents are fixed at pickup."
 }
