@@ -1,7 +1,7 @@
 {
   "iso2": "CL",
   "name": "Chile",
-  "updatedAt": "2026-12-07T23:11:54+08:00",
+  "updatedAt": "2026-12-08T05:02:31+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,42 @@
   ],
   "headlines": [
     {
+      "title": "Enel Chile's distribution arm sold 2.2% more power in the quarter, and that is the part I trust",
+      "source": "Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRkJQQU1LcTAxeXhZMUdxUzNDS3pGaEdmbUM0dVYwSlV0anBrLWZpZFlNb25ueFk4UTNHRllUSWQzaU5KWF9HY0lkUDRPTXI3SU1jY1lXa2Z1SjFwT3I4UlRHN1cyaDVvc190cjlDZTJsOTd5QTVkaHljNGlBTUNxUFlPb3I5UU5IS09OTC1uN1NkLXZ1Z25pa2NkSVc5X3JsNkhMaUh3?oc=5",
+      "publishedAt": "2026-12-08T04:40:17+08:00"
+    },
+    {
+      "title": "Chile’s inflation hits 4.8% in recession, sharpening central bank’s dilemma",
+      "source": "IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2JyQlN5QTZNVXNXU2FzZF9pSFByVXJkODdEVVMzXzlHQjl0S3g0UjJLMHlvR0RIOEc0b0FhOW5Wb1JJeVZHT1JQSDdXSmlha2JPZl96dUJkeWZuNy1lNGhZMTZsczdyQUNRdVplSnpZVHhvM01MUEpFaDZtRTJYSEhhNkhFMnR0XzJIenBxQkpfT285RWFabC1rcG1SbVBRSVE?oc=5",
+      "publishedAt": "2026-12-08T04:10:25+08:00"
+    },
+    {
+      "title": "Chile Lifts Suspension on Colombian Beef as Exporters Target New Markets",
+      "source": "ColombiaOne.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JZnpxdDI1TmoxNlJkaHI2WGNWbU9MOWV2UUJtSXB5SmhvcXYwc0pRajJIQm80Vk14S1RWbmNDbWI1RWQ0NFpYSXhwc250Z3BZSFViWHBJVnFuY2JJaTE0Y240Mm1xbG5kZlBKU0R5WWJPNExwMmxSZ0VEX3Zkdw?oc=5",
+      "publishedAt": "2026-12-08T03:30:00+08:00"
+    },
+    {
+      "title": "Chile nabs 14 French athletes for desecrating archaeological site",
+      "source": "Panay News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUVY0X2hseUxJZFRNQTZ4ZWhxSUt1N2EtblFqQktJaGxPUHFrcmp1cUxrUk84QzRKUGp0RWJENTU4cWZ5V21VZDBnZFpvN0xaaHZBUHVVQWJFRGptMk5BSVE5ZUYtSWNNekpGRDI5MkpSVWJkcEJ6bUZ2QUpJdnBzdE8xR3RLZkszQ2ZmZkhndVZBcmxHN21N?oc=5",
+      "publishedAt": "2026-12-08T01:07:00+08:00"
+    },
+    {
+      "title": "Chilean salmon prices to Brazil jump as holiday tightens supply",
+      "source": "Undercurrent News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNEVOWHJmUFhyMmFnQ0hBT1JGVlJqSFZHMU9hZGw5VW1fZlg5U0R4aWpNX3JHVzRvSmYwanZzejBhOEVDc0tzYThxVnRoRE5vYXNIV2xQb202VzZvM1NwRVc2aGVfOU02U1o1Q3JrYmhEUXhiXzhfS3RpWEZCN1R4aGtocThySTg2OWJHQThaeWlfRXY5ZGZXMWRvR1hsNWs1LTMxOWw2WFR2WmpV?oc=5",
+      "publishedAt": "2026-12-08T00:47:00+08:00"
+    },
+    {
+      "title": "Chile’s Oscar Entry ‘The Meltdown’ Explores Societal Trauma Through a 9-Year-Old’s Eyes",
+      "source": "IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96dzVNMFJ1VXhjVE9RYVcyYWVzTmZzZnB6NXVTU3k3clBUN0RCUFNuemswdkNYa0RfYTRYaU0xbFRpN0h2Z2w1UGM5WWFsVEItcWZYcGwyLTlyQnR3amNTR2Jn?oc=5",
+      "publishedAt": "2026-12-07T23:43:14+08:00"
+    },
+    {
       "title": "Compactness or Compromise? The Applications for the BBNJ Secretariat between Chile–Belgium and China",
       "source": "Opinio Juris",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTHVheURQdllPWVJ2bkFodS1LWGhIQllWaDBOQ1JsSF8yRG42dHdZeURVMzNiMGpnTHVkSFhwbS16TGc0eWt3TkQ3cUVBRzVONHcyd1NvZXBGWTJNakUxbXlGQkpxbmhkZmRxU3ZQQkR4T3BvUm9KQlZoN0xpMFpYb1YxRnFva3FodjFadHBYTG5weS1RTkFtSlNfWXpZSkpoM0dXclhKQUZhc1M2SWkxVjI4TjlnUWdJamxPcE9jcE1nWW5fWjVfSXpEX2ZENXV2?oc=5",
@@ -40,42 +76,6 @@
       "source": "Modern Ghana",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96UjVLS0RkdHdfekhSOUZRVXVtX1dtV3dITnkyWEh1Qmc3c1dPYmc4QzNfcHVCS0IzNFdvWkprOGxpeWNvcnBoZVQ1N1hoUWEzNDNVX2xfRkJLR0tCNGtqVElZaEcxX03SAVxBVV95cUxOekkwcVlFemhqeENsMGVBU25JLXhhWHJMUnNuWWtwQ0JVcDBQM0Eza0F0ZFdoR09ST0VsczZwSURqNzZTNVpvTkVETTlXR3lzUGVSR29tZldIaEMzMQ?oc=5",
       "publishedAt": "2026-12-07T23:00:00+08:00"
-    },
-    {
-      "title": "Colombia ships beef to Chile again, but the market reopening is only provisional",
-      "source": "Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZbnVMTjFaeFNLbl95b3pGYmx1WGdpZXRUX0UtVzR4SVRPT1NBUzVSa0Y5TWpoNDJac1RIYlNsWnRIQ0J5azc3a1p1RjFFOG9oaUxhZGtudHo5NDczUjJ4d1Bub2drQ1pndE0tNWktSDNibHVJbHd0VA?oc=5",
-      "publishedAt": "2026-12-07T22:32:59+08:00"
-    },
-    {
-      "title": "Chile pepper supply expected to increase following growing region transition",
-      "source": "FreshPlaza",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON1J0QVhSSEcxM2VNVm1LSElqVTRXY2xhQVF1T0laaVpHbS1iS3IxekFxeTVSM1J2ZjhKdWxIUUZjMmVNYy1iWDgwSERxOFc3YmVsZ3BCQk8yc2NUdzNoRW9ubF9MbUZsNHFZTi1iRFJuSWZ1d2VaN3JTRnRDdmVyM3Rvd2tSZkdlSFJxb0RyclhUbXpIcVItYUdYcVRSRjRnZ3JEX2J6UmpCOHRXWWFPLVJhMXA2MkdpMEtjZVNILUgwcWs2WnhkRE5sSlM2YTQ?oc=5",
-      "publishedAt": "2026-12-07T22:10:51+08:00"
-    },
-    {
-      "title": "\"I think Chile is in for a good year, as Peruvian supply is expected to decline by around 30%\"",
-      "source": "FreshPlaza",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa0ZGVzR4SHJRRHlPZjRacVd5M2VhVDlpOEVfNmxVNmNlWk1sNS1xMW01QnYyZmxmRXZyX1ZqOGhibW8zRzZfdjRNeWlEcXc2bWRnODdNUlNlTy1VMjVXZ01nZk4wLVlHYlc4SHQ5TWdveXpwVFdWbzBlVWRGSmZCc1ljVkFpTWtLcjQyR0N2TXNIbFBxQWZFcXBtR3Q2al82bTBBZ2dYbnBQMGZkQlhiZkx2NTQtTVB6V21GX3JmaHlDeHBtcU9fVmY3enVuTjJ6VHA2TTZqSzNkd0h3YzB5akhn?oc=5",
-      "publishedAt": "2026-12-07T22:10:51+08:00"
-    },
-    {
-      "title": "Chile's C1DO1 raises $2.5M to scale AI skills training",
-      "source": "Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbi1fdEhnSHZOU1VfaWZLMlByNDFzOTc3d2RqTjJBc2oyRkgwUzJaRlBvaW82UnlXUm5GOHF2QWlLaF9TRXdzcDJSbGpjQXhRS1pPdUNlSThBaEQ4QXFKaDNLNF9jQTVreFAwUVJZZ1RnRHJpN3VmRnh2OG5WdXhQQlRyWHR2STRQSlRna0tMTkc?oc=5",
-      "publishedAt": "2026-12-07T21:21:23+08:00"
-    },
-    {
-      "title": "Bids arrive in Chile's 2.8 TWh power tender, mostly from renewables",
-      "source": "Renewables Now",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT1BFamxxNHRlSlA0OGUxTTRBc2h6U0pHaFRVTFBfblUteHVfV1ktSVRyLUZWXy04RDlIMDd3Mk5RRzRvYkYtejljdktpa3VDa1JkZTNXTFBQNWdLTzdRM1VITjBrS0JkZ2d1VE5mTkNTSllxVUZtd0JraFduVUpscXduOURoQUxBN2s0Zmt2LXYtSThjZE1SOGhqM0VmRWE2SlloallabFI?oc=5",
-      "publishedAt": "2026-12-07T20:47:57+08:00"
-    },
-    {
-      "title": "Chile Prices Rise More Than Forecast Ahead of Rate Decision",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVnppa21FLU80NkZidXlfeWw0SE5abDdOTmJyNHdnd3FvbEZLTklfbTh2alQzMFExYTFDSDZpQlU1bjRnOV9wblpYaFU4UHhZaWRXbmFVTzhLdlNvVmExMHJtU2J4a1pkM2FSVUhBRnZzUjkyeUh3eFAwR09PaGtLR01zN2Z3eW5TMFZOWFRCT0YzY3gwTzNYUVRYYzZVQXlqUURUU21NcHJMa2l3YnlGRE1B?oc=5",
-      "publishedAt": "2026-12-07T20:41:11+08:00"
     }
   ]
 }

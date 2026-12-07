@@ -1,7 +1,7 @@
 {
   "iso2": "MD",
   "name": "Moldova",
-  "updatedAt": "2026-12-07T23:11:54+08:00",
+  "updatedAt": "2026-12-08T05:02:31+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,16 +30,40 @@
   ],
   "headlines": [
     {
+      "title": "Moldova plans 42-day military training programme for civilians",
+      "source": "AzerNews",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QNlJWYUlEWGptZkJiOHZudlZHUmktWGZSbHJYY2p3WHduWTZ2QWNmSFBnQ1I1Sl94ZDl1UWJwNlduYzJPSzJDaU5iazgwc3lqcWlfbw?oc=5",
+      "publishedAt": "2026-12-08T03:45:00+08:00"
+    },
+    {
+      "title": "Moldova has asked Interpol to issue an international arrest warrant for former Prime Minister Iurie Leancă",
+      "source": "UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTRuTlV5T0s2Q0ZfaERWbHlwVFhmSnE1aEdvQkQtbTB4TWVpc25kNWNoUndaN1M3Q2Y2dDlsTjlGbVJScEhGWmlfemx0Z2JuMGdvUGxsM2NjcDNqeVVYUFVHLXZjWUFTc3lMQjNxbEFrdlRORFF4LURjSDd5N2hwOTdfbEZ0UjY1MUpMQjNTQktNaFhldFV3VkZsb1hFc2FBOG5aRkE2dk5OTGh0MWV6NFJRUXUtLVFRQ19WT1NYRVhGSGdJTVE?oc=5",
+      "publishedAt": "2026-12-08T02:14:48+08:00"
+    },
+    {
+      "title": "Moldova has agreed to hold talks with Ukraine on joint control at two border checkpoints",
+      "source": "UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2l2ZVlKZ3NJVjVaRUxLejlEU3I3WnJ3N3VyRkRaMlFodkJxaHY4WjhsdjcyTGtnV3NpNXBieTY1RFF4S2JTN3lqQW83RlNwTVVRTW9wV1h3Qkt1VEV2eVZ3eVd0Z0htek5KNUNLWk01U1VoSnRmcUJSekl5UFJtanFYanZ6YXpFdjBNVTdqaW1nUUVNZzhUVWZvalktNkE3c3c?oc=5",
+      "publishedAt": "2026-12-08T02:06:45+08:00"
+    },
+    {
+      "title": "Moldova prepares mandatory military training for men aged 18-55",
+      "source": "The New Voice of Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV3dzRHloTlZraWt4ZGxrX3pEcFVlSHlrM0ktbGpsekhVUXh5aTkzZWZlcF9lckltYlJUa1UyNUtCcVEyRjh1dURzdG5WbXlsT0J4MXB1bWhweEJxcFFmdlNvZjFGdm1oMm5qZS1vWHN1Vk9OQkZNcDVGME5GT1ZTdkRUbTNPaklEZDN6dF9fRjdwTWpwMGZNek1ITE1pMHo2WnJCR1JEU1FRUlhHR2IyTzZ5c3c1SURsbXgybkJVWW9kZ9IBvgFBVV95cUxQR3ZLaWpEdFI0cVcyZGhXenV5aEI3Sng3Uzgxd2hVcmJ4a3FXamVzY0hmRDMxX29lUjFwY1pfeWM2YTJiYmNoZGhVLUNGcG1DcFZLc05iRnlJeS12eW4wTlRIbE1xUGVSclZjZjhVNTZZT2lnclFBSU1tOHUzZkV4N3JaaTYxQ3U3T0ZFemhFVDQ5dTJtZWUzUVlRZlhaZ2xEdTVkcmlCOG1VT2MzX090QUdOTkttOUpDX0pGdEJn?oc=5",
+      "publishedAt": "2026-12-07T23:50:00+08:00"
+    },
+    {
+      "title": "Moldova Flight Delay Rule: 3 Hours Late Means Cash, Not Vouchers",
+      "source": "deeparrival.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXlobHMwcUFKamVHbDQ0aFpuMWlrTko2NnhIU0RkeEEwTjZiaFQwWmJGV0FiU0pDRk1TUjgwX3lwalUyaC11XzM0ZnQ2UzUxWnlFa2dSWnZZTl9wUUE3b2VPUVR0eTA4RU5VSm00b3JkOE1mXzdRdXBZR2lXcW1HbU81X05fZU1wVmd0TDB0NVo?oc=5",
+      "publishedAt": "2026-12-07T23:44:41+08:00"
+    },
+    {
       "title": "Moldova ships first trial consignment of apples to Portugal",
       "source": "FreshPlaza",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0ktWlh3RmhUSG54c1huNzZHU0tuUFlwZGVBY2xOTzJreU5wOTN2cDNCUy1rZGlwWl9zalh4SjhsQmQ2VElCQXJzWUZYWWRiYUNFUHAtSU9nYTZLXzFuMlp1S0JidTFSUGlrNDd4cFhFNzBSS3ZINmJ2aWFlY1ZJcHljb3JqTE9MMWFDcWJCbzc3RHViRGJ3UkpsZnh3NkRaRGl1bElDQWtlZjhDQkdrdG1DcnBVRE53?oc=5",
       "publishedAt": "2026-12-07T22:32:50+08:00"
-    },
-    {
-      "title": "Fugitive Moldovan oligarch Shor discussed with Ghanaian authorities an exchange of Russian oil for gold, according to the Financial Times",
-      "source": "UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdlZGRGRmQTJiRFJiSUdlaHhBODhkQzY5OV9EaVBFZFlHX3Btc2g3a1JDTEpBU0pRNTJ4YnVxeE96UUVtYWpqVGZ6c1Y2QTNKSHhlczlSMzNkYVZSWnNfZTQ2aDgtZm50Y0NjV2lyOGxaY0lVSHdZWkFqVGdOLVBWbURrQnlLb3ZaaDVxX1dPVUZOZU5hR0pvb29zR3ZIeTZrRUhCbVI5U0toUlM0VV9ubDExNjg0X1FyTk9uVm9VV0tGdHY0Tm9CQXlZbWl0R2s3?oc=5",
-      "publishedAt": "2026-12-07T22:13:17+08:00"
     },
     {
       "title": "Moldova plans mandatory military training for men aged 18 to 55",
@@ -48,34 +72,10 @@
       "publishedAt": "2026-12-07T21:45:12+08:00"
     },
     {
-      "title": "Moldova will introduce military training for citizens with no prior military experience",
-      "source": "UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVVEZnNRWGhTOFNiRFJERUEyVzdSWmZkeTByVk5sa1hqLS1KWW5DSmR3RkF4TE1kM0JpTUJYUE5KYXBQRDJzQjFHRFJGZGUwaW01UWVOcXBDd1YyRHAwX2F0WGZNV0Eyb0ZqTV9nQ3ZvR3ZMeDNlZmhCVXJsVzU4QTlIdDNnLVpxeU8wVEQxd0FxeW1IZTBDZC1xTVpHOVJGRFV3?oc=5",
-      "publishedAt": "2026-12-07T21:41:07+08:00"
-    },
-    {
       "title": "Moldova’s foreign minister and Israeli ambassador attend Chanukah menorah lighting in Kishinev",
       "source": "JNS",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWU9EenFlVlBJU2RzZ3N2VHNzdDZncEVQdEl0N3lMSlFtVF83R1htSVpIUE5Lb2VEYUdicklGNGVGOW9FZGlxOEFPc1A5QTR4Nl9VZVNKQUZJMU5ZT1VqdzhYZkpQbHF6Ukkxa3NRS0ZQNFc3YnJkbzkwc2Y0VjAyQWRnVTlFM3ZLcTZCZXB4SGVhVF9TS0QtYmYtZ2NlVFZEQ1ptYVNtcUFNVkQzQzFnZjVKU1BPNTBqLVcxcmhlMzlwVExRUkJFTUEwWEhCdVExLUhtT0k5SmFyQ2ROSnNr?oc=5",
       "publishedAt": "2026-12-07T20:39:07+08:00"
-    },
-    {
-      "title": "Moldova to leave CIS on April 8",
-      "source": "Breakingthenews.net",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYWZnZ3ZmRUM5Y0RqVDc5Rl9zYjliRWNNaDNSSzFOSHpvd2JMeVFZUl90VDd2RGpLZHRncnhTQ29IaTBLWFNPTm5BMUI5ZkMxVjJVazQ4VmhXOXVyU3J6a051NFoydHRLOFdWWFZMSnVSaVRqRkNuWkpjLVgzdjFrWFRB?oc=5",
-      "publishedAt": "2026-12-07T20:36:00+08:00"
-    },
-    {
-      "title": "Moldova to officially leave CIS on April 8",
-      "source": "AzerNews",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yMmVFRjROT3lla2syYlpJeGtMU211aDVLTl8zZUp2bmhpUUUxNGs5QXpfLUtRTW1pemVXeERycDd3Yk8xT0ZFRWlmbW82cHo5QTN0dw?oc=5",
-      "publishedAt": "2026-12-07T20:24:00+08:00"
-    },
-    {
-      "title": "In Moldova, men up to 55 years old may be required to undergo military training if they have not served in the army",
-      "source": "Судово-юридична газета",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd00zS09ieThIcERvRHlDRWs0VmlVd2NfVG5NR3dpZUNWanJ5dnNQdGljZDE2c0JIX2JXWFpsejk5TndIUFJEUzFfMno4eXgzakx5eGRYWF9ReFVhNXN0MDRORVpMaktZS01ubm5FeFBiLUdXYm80dzl1Y1hFaTZZSWZ0a2hGXzZrSkJjME9DV0tFM0Z2RzNGS0t4dHUyOF9NZUs0RkQ2YmJmdmZsQXhDLVFGRlZOaVF4RU5QeUQyOHozd3MyZ19HUS1yalVnVzhWRFhnVk04U0FkNW9QY1BPcC0yLXY?oc=5",
-      "publishedAt": "2026-12-07T19:55:00+08:00"
     }
   ]
 }
