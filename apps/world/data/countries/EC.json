@@ -1,7 +1,7 @@
 {
   "iso2": "EC",
   "name": "Ecuador",
-  "updatedAt": "2026-12-08T23:05:26+08:00",
+  "updatedAt": "2026-12-09T05:09:59+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,40 @@
   ],
   "headlines": [
     {
+      "title": "Washington pays for Palantir’s push into Ecuador",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbG96SlhBeEsyM212M1UtbXg4YWZucU9UTkpkazgtRmJUQzh2Ujl3a3A1RXVvZG43cmxXclQtam5rbkhLcEVxb0FMMWFZSDJBeHJtM0tBX195cGhjVzVqQ1ctMTVFUmlIYWdkelBTbjcwZ1FfckhVMjZib0k5MUJydDBmUmxYY2hGeHBaVHBwMGd2bEl6NkE?oc=5",
+      "publishedAt": "2026-12-09T04:21:18+08:00"
+    },
+    {
+      "title": "Ecuador Seeks Trade Pact With India, Eyes Auto Assembly Plant",
+      "source": "MENAFN.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcXcyUWhPWDU1OHhJMFJLMHZVRnp4NjRwbnA0aExjSHlfaUE4a3dPZmZWY1VBcGlJVTJyTUNzaXVKSjlEa05UNGtnSjZTdUdRc0NnZ3l4WGNSR0ZERmpoYThENEg5Y1ZQQ011T1d5S3UzSU1VVDhYQUtSS2FyQ0dPNkxjcDM1Z3R2cGIyUFQ5eUstaTFL?oc=5",
+      "publishedAt": "2026-12-09T01:30:28+08:00"
+    },
+    {
+      "title": "Ecuador - Costa Rica, Lineups, Starting XI",
+      "source": "Forza Football",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nVWk1ZWpBRlBVX3JzUTA3M1FlVFEwdEFpZTVDcmY5VmZUcEJsLUgwM3YxRTFnWGl1dDV1b1NnNldabzBQbGJLbmhkLUtsLVlDam14dXhiUWZIRFpUQWpEaE9GT2pRMXd2VkFCbGFieWFnVkJySFBtNg?oc=5",
+      "publishedAt": "2026-12-09T01:29:15+08:00"
+    },
+    {
+      "title": "Ecuador busts cocaine ring that employed banana exports",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNThIaENFUEV1SGxIMWtUNDRXMXRYdjBVcHVSLUlJTklOYzFSMnpsaHRtVTdVbGZ0bE5wbkkwZDFDNW5wRTJhazBkMm5xY1NrTWs4QUI0NXJuNzZDQ2pDdVZkSHlkaWNEdDNNUlpTblgxNFh1eGJWS1pfWTY3c0NJTDNYVUdmUGs4ZGt1QTdvZjNOaU1TRElN?oc=5",
+      "publishedAt": "2026-12-08T23:31:28+08:00"
+    },
+    {
+      "title": "Mars, Barry Callebaut Back 1,093 Ecuador Cocoa Farmers to Cut Emissions on 3,700 Hectares",
+      "source": "ESG News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZOVRKUHVvdnVxXzRodVM2V3ZUS0NiSUtpdHBzT19YM19HSkU0SURtSDlic01mY09lUkQ5SW9ESzZBT1BmLW9VakxPaWM4Q1R1eDBIWVBCM1FXZVVfZ2gyTzVTRVNDYUhIUnpFcFFzYjZiUQ?oc=5",
+      "publishedAt": "2026-12-08T22:22:48+08:00"
+    },
+    {
       "title": "Ecuador’s SSP Reports Progress on Shrimp Sustainability Initiatives",
       "source": "Seafoodnews",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRkVEVmRib2dTaFRudXpoYnFMOFdXY3NIMTlsSk1CcmtRZE90OFZnY3c0cUtYamtsX3g5UVR3aDcyejU1Y0MzUDVfLXZBcElYMG1qWDN1MkU2MGEycXM2WGNCSVJHV0k4LTA2dVdNQWRkNWVXUUx3RkIySFFwWTdkaE1mS2I0Yy16M2FFV0I0Vk1UMzQ4UVNNRTlmOXR4RWVSSE96SDdYdUhsSDBP?oc=5",
-      "publishedAt": "2026-12-08T21:08:04+08:00"
+      "publishedAt": "2026-12-08T21:08:28+08:00"
     },
     {
       "title": "El Niño rains kill 11 in Ecuador as nationwide death toll rises to 47",
@@ -42,40 +72,10 @@
       "publishedAt": "2026-12-08T20:28:07+08:00"
     },
     {
-      "title": "Ecuador’s tuna processors cut output as raw material costs bite",
+      "title": "Ecuador tuna processors remain resilient as raw material costs bite",
       "source": "Undercurrent News",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ3RHdDlQSktsQURuQ2I5eFFKczR2b2ZjRlgxTGVrdjFPSUwtOGxlUy1Uelkzbmx2SnZZbk1rd2dtV1ZEZnlJbUhQNDZVbHM2WGIzRkU3VjBBM21rdl8xcHMtTVVSclloQTdwRDdGUlZYZGV6S0ZoYURWQlIxMnlZV1hlamxJZlY0ek9JVVRZNGpqcmN6STNSMzY5MW5iMmx1SmZrZVpxZElGQnM?oc=5",
       "publishedAt": "2026-12-08T20:28:00+08:00"
-    },
-    {
-      "title": "Ecuador Seeks Trade Pact With India, Eyes Auto Assembly Plant",
-      "source": "MENAFN.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcXcyUWhPWDU1OHhJMFJLMHZVRnp4NjRwbnA0aExjSHlfaUE4a3dPZmZWY1VBcGlJVTJyTUNzaXVKSjlEa05UNGtnSjZTdUdRc0NnZ3l4WGNSR0ZERmpoYThENEg5Y1ZQQ011T1d5S3UzSU1VVDhYQUtSS2FyQ0dPNkxjcDM1Z3R2cGIyUFQ5eUstaTFL?oc=5",
-      "publishedAt": "2026-12-08T19:49:28+08:00"
-    },
-    {
-      "title": "Rain-related deaths rise to 46 in Ecuador, nearly 179,000 affected",
-      "source": "Times of Oman",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObTV2cl9BeWtacW90eG9wU2tsUDM5QWhGeTIwR3ViTDE3VzlrV3MtRDF6ajFKVUg5aURzcFloVkRWdWpSUjlMOEpIMjZRMHliaEVEbW9aZDAwaHRtRkJCeWtfTEFmbERKSmJRNnAxUWtIVlp1eTQ4RU82TEJzSWx2WkF1dHJpNGpnTTltWkRDSFRvc1lvemdqQzhNT0lNMi1rNDlUcHR3?oc=5",
-      "publishedAt": "2026-12-08T19:15:00+08:00"
-    },
-    {
-      "title": "Ecuador reports 11 percent increase in banana exports",
-      "source": "FreshFruitPortal.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZSzQ3VnBLZjFmelVzc0ljZndmNmE1VFowUFlheVFCMXZ3U0dnZ3RYbFVmZDFsS3NnSmZNSDF6TnV0T2Q1ZFJZRXJJYkU3b3BXaFV6QmxWMWQ5UWp5RzE5c0tjNzJqOVdqUUpKb3E3V2RVZGczdXc?oc=5",
-      "publishedAt": "2026-12-08T19:00:59+08:00"
-    },
-    {
-      "title": "Ecuador tenders grid link under power expansion plan",
-      "source": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGQzZVBVcktmYVNpSHo1SHdMT2RpN1FqQUJnRjBLNmt2OFRuYXZ5elN4OW5mLVZrWDV1TVpmY1hvQkdtNzdPcl9XUFdOb0tQZ2tsdWdDcGpUcHNYS25Bc3VXQVR4Y1NlUnZJNkhnLVNTVWwwYllITTE3dy1INldWSThZdTMtQ21oTzVFbjE0Q20?oc=5",
-      "publishedAt": "2026-12-08T18:58:55+08:00"
-    },
-    {
-      "title": "Ecuador, US Sign MoU on Mining Cooperation, Aiming to Attract $3B in Investment",
-      "source": "Shanghai Metals Market",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSmQ3cUdPVlM2RDY2RC1aN3N3b25zYV9CU3JWbUtvSUk3d1ljNWxNMHYzaDlYLTFrTHV3cjVsdHAydTBBUEdxU0FpdDFzWHh3RW5lZUxfTWRqVjNIaldfc1FHYTlhZ1hxVDZGeS15em1tTnNvaUN1YWJKbG5GUzZYMDhwU3BmWDJOb1dpMzVtUUNMYll2SU04VWs1ajJ2SDlmc1hxZVZxRFhZejdDV3QyWUs3ZENfQnpKSWtCMVRJVEFIMWd6SnhWTEI5WEJfOUdLRWZXS3lmUTlDMk0yek9uOGhVcTVhQQ?oc=5",
-      "publishedAt": "2026-12-08T15:26:00+08:00"
     }
   ]
 }
