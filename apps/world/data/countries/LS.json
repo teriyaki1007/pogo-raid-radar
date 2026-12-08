@@ -1,7 +1,7 @@
 {
   "iso2": "LS",
   "name": "Lesotho",
-  "updatedAt": "2026-12-08T17:09:53+08:00",
+  "updatedAt": "2026-12-08T23:05:26+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,18 @@
   ],
   "headlines": [
     {
+      "title": "Weekly dam level update for South Africa, Lesotho and eSwatini – 8 December 2026",
+      "source": "Snow Report Southern Africa",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4NHk0V21RTjVReno1bHB1Q0hXSjVmR0k3MmNKTHg5MVhuYk0tdzFBckJNSm9IdVNMWFZzUUNFWGxsT2g3RXJQZWhWTEx5X2NuWHhhNHRyRVpfQUdJZ3VMUXQ1ODRlSGY5TG5pMWt2bDEwQk1WZjRDTEdTTQ?oc=5",
+      "publishedAt": "2026-12-08T20:05:00+08:00"
+    },
+    {
+      "title": "Attaf Received in Jordan by the King of the Kingdom of Lesotho",
+      "source": "الإذاعة الجزائرية |",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqTW1rY0U5WmsxTnlPUGoyOUNqZTI4RkFHT3dfQjhldk5tbnNtdW5Bb2xZS2ZQNGN5Z18yX2YzVmhnQ1U1anVqdk1NUzgySldCeENWQ0Z3?oc=5",
+      "publishedAt": "2026-12-08T19:37:11+08:00"
+    },
+    {
       "title": "Watch Lesotho U17 vs. Eswatini U17 Live Stream Online | DAZN US",
       "source": "DAZN",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTRSTUJSQ1I4cXV4eWxncS1ISXBqQk9hTHJjRmgyX0dHdmhlV1RFYzlUb1ZYa1FTdlpWUWtEQlpkemlwZXRlSjdtZGNvNmJkNk5yMUc1MkZhalBDNEZtdi1CNjQ3anU2WVNkNUttTExkd24tOVBQNVc5dHBTNDNWWDVCdTljVHFQNnJZMA?oc=5",
@@ -48,34 +60,22 @@
       "publishedAt": "2026-12-07T20:28:04+08:00"
     },
     {
-      "title": "Ex-Gallants analyst Kiki Monareng joins ‘Sundowns of Lesotho’",
-      "source": "FARPost ZA",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXNObUFjSmJaQjdiNmhRazhwR1pMb0dMWHFMdjJPMm1YRDRyRWtCVmlETy1KVjBHM25vVzV4QTFQbVk5Qmw3VzVpdzRJQlRldHJXNklBXzdSVkhGUWVyY0lUM3NpZ2g5eEVIMU9jUFBUSGdUZVQ0bTNWZjNRTVljOUlsZ1d1eUlYbFhJeG5CNmZiRkhzWkpRRw?oc=5",
-      "publishedAt": "2026-12-07T18:30:29+08:00"
-    },
-    {
-      "title": "The Blogs: Israel’s Lesotho Axis Outflanks Pretoria’s Lawfare",
-      "source": "The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeVU2cDhHMHRQa1BoV3ZPYlNrU0xRX3hybjR1dmtmMnlxQ25pQW4yRlZ5UE5UcnRMOFh5cUJyZXQ2NWxZODNZc3JGT25DOTYyeEFOMUVKWGpKSTFlSmozYVdjbGE2ZmRNYmE0b3RVTE5xT1ducWE0ejRIR0FEaUdFSVhGR1NIdWVN?oc=5",
-      "publishedAt": "2026-12-07T17:24:00+08:00"
-    },
-    {
       "title": "King Letsie III of Lesotho Arrives in Jordan for High-Level Conference on Humanity in War",
       "source": "وكالة الانباء الاردنية",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaXZXRnlndk9XeTU4Rl9RRmhaNmU2NEtuT2kyYXZTWk0wQmc5WVJnRzBMUmstRnZ5bUZ1NW83OXZxbzdqdTBmYlhVOWU4Mk1UcW1jVGNIRS1CR0o0cFhFaVNwZ09qd0pnZldObXFJSWZEVlJmVlNDaTVFSXdmdFI5SzdSZjVjWU5EZ3JoUHhTOU9SdVBsNWQybEMtNWl5VHBpOVFtMHNtRGs1N3p5SFRiWWNMY0JtajZROVE?oc=5",
       "publishedAt": "2026-12-06T16:52:14+08:00"
     },
     {
-      "title": "Development, power and protection: Rethinking safeguarding in the Lesotho Highlands Water Project",
-      "source": "Mail & Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ3gzUkZXamRxU05qeUNJV3Uwc0gzZWh5Ny1HVkhnMnVLdndWNWw4TGhTNXRGU1dhbUM1OTFFaWtpeVNSWUdWem5SQlNyZ1VhV0ptX3NSaE5KNng0Sy11VU05cnNLRzl2R2t4NDVPN2pMdEtzYmhQbnNsWGt6SXFDdHJjUXlxcWdpWGdocXBBYnZ4OGd4Ny1oWDFlRWpmajB4ODR3Ml90Nm5Td3NyekZyT2gxNkdNdktmNDBocEZub1FwQ1BITExDQWkyZk9nbDV4cjZ3NEx3?oc=5",
-      "publishedAt": "2026-12-05T06:04:07+08:00"
-    },
-    {
       "title": "Court releases radio presenter accused of calling Lesotho PM a liar",
       "source": "GroundUp",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZF9fa1VIQVhzMkFGRjNGT2h6T0RHWjVsdl9kNHlISFNhQkpwRTJOczVZbEx0cEtLZGg2MTFwRWFpSWtXb3hmMDE4d0oyTDRMTzZ6UWdka1hpQ1dlU0hxNTlRNXhUNzE1LV9mQWNsQzRWak1Jck5pZEgxVkZydURuZ3BNbWg2cmwtamRieGtpWWw1Qld4RmZZOUN5ZW5WU2xJdGc?oc=5",
       "publishedAt": "2026-12-04T23:11:41+08:00"
+    },
+    {
+      "title": "From Lesotho to Alaska: Commemorating World AIDS Day | Line One",
+      "source": "Alaska Public Media",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzVUc0VjU2hsaTlvRm91NXdPYlB3SV9kWDh3bGJIWlp4ZDdJVGJjYlNjQVhWZjJnbkVRZXE4UUxTNWgweDlaXzlCejMyeGl1UEdjMno1cEJnZzlDd2Z3SnVfZHNfYjNnbFl6M0hrNW9SaTItWUdyRy1JY29WcU9oTUl4S1owOEgzYjJrOExfMGs2Vm5JbGp2VmNtNFBmZTh2d25HVllSUjRRQ3hjN3pUbnhkREI?oc=5",
+      "publishedAt": "2026-12-03T04:10:00+08:00"
     }
   ]
 }

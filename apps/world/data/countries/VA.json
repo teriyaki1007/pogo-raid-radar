@@ -1,7 +1,7 @@
 {
   "iso2": "VA",
   "name": "Vatican City",
-  "updatedAt": "2026-12-08T17:09:53+08:00",
+  "updatedAt": "2026-12-08T23:05:26+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -26,10 +26,34 @@
   ],
   "headlines": [
     {
+      "title": "Vatican Pope",
+      "source": "WV News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVVEUFcyWVVZaVdxaTNjckdzbEhBT2tuMXNOclhzTDFfYTBGNWJLdFl2VWFObnJ4Rm9lT3FyM3Z1S2g4TFBKS2d1ZW9UVWdMM3YyUDhNcVdKTGxGcFliT05namI3U1dZRDZTX2xILWM4VGhrNkJuYlNYRmhMc0djWDFkWE1GdHhFaTZCQndXcFZRQzJ1WnB1SnQ5cTRJcDQ?oc=5",
+      "publishedAt": "2026-12-08T22:50:06+08:00"
+    },
+    {
+      "title": "Vatican unveils annual Christmas display",
+      "source": "WPLG Local 10",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdWw2QkhOV0FGMEJ5bTVEYUxMa1hpZHdndVZiRGZfT1VSNXhmaVRkTjZ3b3h2aE45N1BsdmhpWHdveXRYVEM5d1VfR0txdlU1dkhZcHdIZTBoN1RKTnBqVGhLU3ZMb3NMOTJaNzNTaUtudFoyemlBdEkxQnVad3V6akEwMTdkLS1NbktKQ2JUOUhtMmpsanc?oc=5",
+      "publishedAt": "2026-12-08T20:40:11+08:00"
+    },
+    {
+      "title": "Months after schism, Vatican upholds excommunication for SSPX priests, laity",
+      "source": "National Catholic Reporter",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcWtQMVA4OVBkcGxib282a2F0RGhCTTcwR3MzNjU0OVNoSnMxMjd6ZGtaU1ZDMmVoQXg1MGhLVS1tV190OTBtZ1RXdjhoNHhiM0tBTG1wTnU3VnlLU1RuVmx4aEJKRTRlWm1aaC0wRi0tWTlLdkhnS0MtR3FlT1dLcW5xRElzcmZoZEZ2NUZ4eW5JVGlyNlRhaHZmaExUU0JrRVoxRFVUeFNVcEhKTTZnUjdMZWlwMUpk?oc=5",
+      "publishedAt": "2026-12-08T19:42:28+08:00"
+    },
+    {
+      "title": "Pope at Angelus: God frees us from what dehumanizes us",
+      "source": "Vatican News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXczRlg5X1hLc0pHeHBpZ05jZUNzZlZQNkwzaktfRThrNUs3eDBmaGtTdlhqMHM5ZkV3MTdXUmlhUjVtdmlId0RHVExybVMtQWg2Q0FmQnM5a1gxcDkyTEQ3cUNwT0lra2M2aHNoWmRBRjBtV2tuR2pQaEYzRWRJUC13RXd3czBzWEwxb01hVE90UWtaWTNHNUtsOE5iWUp1cFpLX2lQZHFLNTE3VklXaHp5OEFoVm9i?oc=5",
+      "publishedAt": "2026-12-08T19:19:55+08:00"
+    },
+    {
       "title": "Child cancer patients light the Vatican Christmas tree in St Peter’s Square",
       "source": "The Catholic Leader",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFFPS2FfdHROUVJlX250LTRZUFdpNlljaGlRU2QwaWYtLTBZVGZ1SW5MSlhmV3RtQmhOajZtNC1FckswMGNUMXR3SjNBT0hDZF9pRzZsaUJEOUhPa1lVRF9md1JtUVB4TnZuQ0lvTzNqOGo5LU1FdHBiX3lUTkVuWVNCU28zZHRQVFlNTHgyMThVNnBEbExLMnNySmhnRHc5T2cyYV8wV3JhVkNMOFpqV1laZGIyaXFiREE?oc=5",
-      "publishedAt": "2026-12-08T13:51:55+08:00"
+      "publishedAt": "2026-12-08T13:53:21+08:00"
     },
     {
       "title": "South Bend drummer plays for Pope Leo at the Vatican",
@@ -44,34 +68,10 @@
       "publishedAt": "2026-12-08T12:20:31+08:00"
     },
     {
-      "title": "A 24-meter Christmas tree with special decorations made by children with cancer was lit at the Vatican",
-      "source": "Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTjE4UWVpQkc0TVo0VjZSaDJjWmJ3V2FnaUEzMzR0WE9xNVVtWGpBUlkzTjhHcGtlQ1VvazNRNm9GaWRad3hwVGlwTWNzQnlNdjgzdzFvSlZvOC1VMGFSS3FpQ3ZYdm4xcXFEeUdKM1pvX2E2cjROU0xKUXJXSTNKWVdXSlpYeFdjdHlTbWJYNHA5ZGc1ZkxMOUluS0JpZmhqS2IwaGNNX25jdDUxYUI0Q0hiMzlnNHpycjQ4VWRtRThYZGvSAcIBQVVfeXFMT0haVWYteldmazJ6M2xiOEp1OGNpelI3NHJBN2c4V3RQaWxMZF9Nc1RuRWttWklsZlhGX2JLWlpoTGR0XzdwN2FKOVNkTHFpV3JqSXdJeXNPeVQ0N01PeFBHZElyWXF6UEdFWkc3WEExV1ZlYTJfQTNnTlZMeml4VFJWclg0YlVNYzd3anNKS3N3OE1WMFAySjkyS3p1VlB5aE5mNXA1OXo1VW9fT2piMHFabGtGalR6M25IWS14c3F4eWc?oc=5",
-      "publishedAt": "2026-12-08T11:55:57+08:00"
-    },
-    {
-      "title": "Thousands join Vatican 2026 Nativity unveiling",
-      "source": "FOX 2",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNXlzUTlDaERXa1ZVcU1EeGFmcl8wQkFNUGVFSlotZXI0ZmZsS2Q1a1MwVFAyZUFIY2JuMVljUXNFWjVJX3UwUmZwei13SmlKRXd6R3RWMk5IbEM3aGZ0NFlkbmk3ekZCVTdSMVlqdnJVaFVnNXprLVdLYTJDdlp4SXQ5US1BekNLWTlaNUVEdno1cDRw0gGaAUFVX3lxTE42cFRDUWp6UjVnU0E0VDBOVldJU2FfMXJGdXlRb1h0ZjV5TTA4MUZrQWJyZnZ1QVhjMVJSYXRaNGRDQTA4NEpmODR0SnkxUnFJcTVPMEZfRm1sdzdTa3QzNGJ2SkhIOGZST19XeXRxZjZNTy1WOWFwaUthMExVRU9QOHFaWVR5RWF2RUZWWkQ4YVhJTTVuWkU0anc?oc=5",
-      "publishedAt": "2026-12-08T09:38:07+08:00"
-    },
-    {
-      "title": "Nobel laureates join Pope Leo’s call to make A.I. a tool for peace",
-      "source": "The Salt Lake Tribune",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUWF4djJ3N2JsZ2lzN3R1WERENWJaZmtSZnNQd1R1b2x0c3J3d01EcV9ncXN5Umo4ZElOdWU0anBCbUNrMWV5MUdmdHRtYUx4clIxdFUyU3BOSnBvQXUzUG9RelpJSlE5em11bFQwbzRYcHBTLVhQWUN6M2hWb1lPaUpaQQ?oc=5",
-      "publishedAt": "2026-12-08T07:30:03+08:00"
-    },
-    {
-      "title": "Detroit Hives founders invited to Vatican gathering of beekeepers",
-      "source": "ClickOnDetroit | WDIV Local 4",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0RxZTU1N2ozX1ZsRFhoMk1fM2cyWmlVeDN6Ym9JbnBHZlJIVnQzYjNDOW9waExvM3NwQVBVcWI0STZTQmMxUDNNMlVkNEhFMUU5VGNZMmJOeTR5Y0NEUUduN1dUbEZIR3kxU0JpNnF5Nk9uak41WG5nQ1BPcGxWcVFUcm9TMDd5TXNQX1dFdXNUZ0t1dmxJSmJBNHVxQzFNQ0U0aWhuOWhPQ0tFcjAwX0hPOF9UbWFsOGQ0?oc=5",
-      "publishedAt": "2026-12-08T07:24:28+08:00"
-    },
-    {
-      "title": "Vatican lights up Christmas tree and unveils Nativity scene in St Peter's Square",
-      "source": "Africanews",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlZMMFRTVWI5aEFBOU4tcmhEZTBTVm15UE5MbE56Z1hZbDdKVDBPaUVEQWhHZEh5TDk4U0k2bmdNV1J6OFlNRXROQ0xDMzlvdDV3YzFlQU9xbFFWMWg1QXRqWWNiZUVod1A2MWlSTGg2aG4yWUEtSVhSUDRCSHRRTV9QNUpVdF9aTVo4ZjBIS0JGYUlJdC1sTi1mZTRzakZlZ09zazYtT0pqdEJtUGV3eWdTQnJES3B2VlHSAb8BQVVfeXFMT19xVk9zZ09na013ZWk3TzNsWk92ZlRwZi1EQlJFRzVtQUl6OEtMLUhOcV9BQ29ua25qd1BnUVlSc3plZ18weW5LWkhManlfeXF0MnlUUGN5Z18wT0c3X1pmcG8xbUFfMXRyZWZWM1VOdG1ueXQzalhYaEhHa2QyTVVscFl5UTBUaXBqQ3lVSVphWnd2d1VXRDBfZ2JHY3ljdTdoNGtBRHNRUURZSi1URVZMVmhLZWh2eTJ5VHBfQkU?oc=5",
-      "publishedAt": "2026-12-08T06:26:18+08:00"
+      "title": "Jennifer Hudson Serenades Pope Leo XIV With Aretha Franklin Classics at Vatican Christmas Concert",
+      "source": "That Grape Juice",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZnNRMUI0NGdPOEw5MDJiaTBnOGlUck5LdWczVnRVNTVjVVUwajhYaFBLY2paYm16d1lxVlJPTkR4cXVPRkxGTFlJaW5DN01HVnVQMjBHUkhKNXdGZzNMdzFKeThVSFl3S3Z5d0RoWnVIa0VTUHVsR2Y0VnZaczVzTFdPRDFyNGQyYXdtUzdfYlVQR1RXX0Rkdk1tSllkZ24tU3Q4S0hpaGwwZnluUXplQXZtZE80d1M0VkpuR0lfQlpLMmJLWXFjZ1diQVRrZw?oc=5",
+      "publishedAt": "2026-12-08T09:41:02+08:00"
     }
   ]
 }
