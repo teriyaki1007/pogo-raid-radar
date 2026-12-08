@@ -1,7 +1,7 @@
 {
   "iso2": "KG",
   "name": "Kyrgyzstan",
-  "updatedAt": "2026-12-08T05:02:31+08:00",
+  "updatedAt": "2026-12-08T11:02:36+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,15 +30,27 @@
   ],
   "headlines": [
     {
-      "title": "IMF raises its economic growth forecast for Kyrgyzstan to 9% for 2026",
+      "title": "Unemployment in Kyrgyzstan to remain at 4% until 2027 - IMF",
       "source": "AKIpress News Agency",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOanBTalRZODNnNmdQZWFZeXZlRVRqVl8ybmEwUWZkTzNOMGhxT2lqUENEbUZnMjJLTkdmRWhYM0RLVnZuekg2WXFUWjhxNFFyWjJFd1hUd3l4ZUhwUkIzcWd6ajhQb0xoTDBZTk9CajNqWF9ua0V4cUp6ZzZEV3NQTTd5aXpCUGNsNXpNS3dvOUI3N0V1aDZ5d2xoZHoyaE1Bc3BBbFB3?oc=5",
-      "publishedAt": "2026-12-08T03:34:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd2FsQkRiZWFKN3otZzdNQTdSd1Jsd0VBVU5hdDNNOUlTeXhaYzBiUlJfRWxMQ3dQN3VZQ1hNZFUzeEo4dVdoRHBJUDRkVElQMWpvUHU5ZzZfM3VBVEVoVzNoa3UyS2VMSnd4U2ZKYUl1OXpyRzhackFfNE5KUGU4MzF6cUJ5aUtsc3E4THliYll0d09LTVN6eg?oc=5",
+      "publishedAt": "2026-12-08T08:34:00+08:00"
+    },
+    {
+      "title": "IMF forecasts average annual inflation rate of 12.7% in Kyrgyzstan for 2026",
+      "source": "AKIpress News Agency",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQkVSVlFQY2V0SW02TlBjS3V2VmRWbjNkN1FBa25feXNiNnQ3OUsxNlBjaHVoWFQyMDhBTGROS0ZXS3ZaTTZfQ2NnOExTM2Fpdi1yMExnNENXUDh5N24xNWpTLUJSc3ItOWFyOTZHNDJ6NmN1dTlaMFNpN2phTEhfWFZEdnlCM1A4MHhkSmhqZVhoLUVtTUNQNjZvZDBVVXd3Tk9RMHVMUHl4OWdLaFE?oc=5",
+      "publishedAt": "2026-12-08T06:19:00+08:00"
+    },
+    {
+      "title": "Kyrgyzstan launches AI crop-monitoring platform AgroMap covering 4,000 fields",
+      "source": "IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVER0M1NBdFJOZzJQby1VWVZaUGJtdTVZdDQxQ1BsaHNLSmt4bFBCNUJhc3ZaWElJTFNFTHVPeDZ1blpVYldhaF9PQURnV1pqMURZMGRHQ1JCamV4RnBONU4tZEVDQXFVWWI3LVdVdXFudTVrUHZhVzlXaS0zQ0N6MDUxSGw2QW9XN3B2ZlRmTTM2blR0SWdIYkt2Nm55ZVFhZmFjTkx2cy0?oc=5",
+      "publishedAt": "2026-12-08T05:30:33+08:00"
     },
     {
       "title": "Kyrgyzstan's grain harvest rises 27.5 pct in 2026",
       "source": "Xinhua",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yY3M5aTczcW1QeGNVMmhmdlM1RjJiZ0RRSEJEUG55M2ZrRzFrQ1A4cklVOGdNVHNFV0l0VkZMTG4zd19YZXU3Umt4dVJ0dkxpcV8wbGpEUkNnQXBCTWwyQThuOEFHYmVZUnloWXR1M3RLaGo2YjRGNmRpN3o?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVJtdnNhRDR3ak15TE9laXR0S3BSNkFZMWhVdy1kTzRfRUlZemlTODdJV2E4cUNXODVheVFMWG5nMFJsOTFMUk5YNGFPSl9hT25qems2azJEWWE3cU9Pc3I0Vm5DZ21JRmdieTFYcDZGaHB4UEpyd0dpWEdIVWZvN1AwSW5TZjN6UDB0cw?oc=5",
       "publishedAt": "2026-12-08T01:30:15+08:00"
     },
     {
@@ -60,22 +72,10 @@
       "publishedAt": "2026-12-07T21:20:00+08:00"
     },
     {
-      "title": "Kyrgyzstan has yet to decide whether to build a nuclear power plant, energy minister says",
-      "source": "Economist.kg",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWkhOWG9SV3pka3JTTnhFWGR4SExDc1VaZEZ0ZmZlY3JMTV82VmhGTXIzaUZvSGt3WTd3RDhwYU9QOVkwWjdJWjRMMWFTcmNkVWRqa2ZmUEhLOEJKWnFFLVhQQ0pTUEVKSndweXA2cTdjNFZRc2c2SEZWT0NiM055UmF6LTdBeXM2T2g0RjN3?oc=5",
-      "publishedAt": "2026-12-07T20:53:44+08:00"
-    },
-    {
       "title": "Nine presidential hopefuls in Kyrgyzstan clear 30,000-signature threshold",
       "source": "Economist.kg",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaExMR0xIYWdBSXVjZkJJa0hYd21WSm13V1FUWHZkOFVVSl9jTVRDSEZJaGhCempMbF9MU0szenUzNnFoX2tjRlFsWjBxV3JwYlJZOVRHbG05STdMM1IzRkVzZjM3OTJtSC0zWGI1Xy1ZTUNjZktEeEFPaGpSUGVpc01jQ3FoWG9DR1hR?oc=5",
       "publishedAt": "2026-12-07T20:53:41+08:00"
-    },
-    {
-      "title": "Kyrgyzstan Launches AgroMap to Monitor Crops With AI",
-      "source": "The Times Of Central Asia",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGTUpvWWVicVdCNHRrUXdFaU5iaEJEb1ZDTExraVRXaW9MbHdHUHktNlAwWm9KWUp4OTdhSmRpbjFrLUxqSklwQTVpaEUtTkUydFZTU05ZOFdaRkhDeEt2NmNPT0k3ZzAtNi1aU25vNXRIaDVvbnNtdFZfVTJIUQ?oc=5",
-      "publishedAt": "2026-12-07T20:41:48+08:00"
     }
   ]
 }
