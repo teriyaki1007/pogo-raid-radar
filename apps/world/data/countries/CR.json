@@ -1,7 +1,7 @@
 {
   "iso2": "CR",
   "name": "Costa Rica",
-  "updatedAt": "2026-12-10T17:07:17+08:00",
+  "updatedAt": "2026-12-10T23:09:24+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,16 +30,40 @@
   ],
   "headlines": [
     {
+      "title": "Costa Rican wildlife corridor provides safe passage for tapirs",
+      "source": "news - Mongabay",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaFU3dm1TU3VOT2FzSzdIeGJYMnh0TFZ2WjdKS1ZLVDBMam5RQndfUW1FLUVqNzBoZ2FxWEhiMkhDUTJnRHhHbGFLcmptVzRZNjFaMGZzeUIzN0tmMnZmcmpOUjZGejZpMTB4TVJFZnpDdmlpdHNJV1FmeEJoUWJGVzNFYUNrcWxUN0xiRTZvTVZ5WURYMFo4cXowcldKUdIBowFBVV95cUxOMEFRb3VnZGJ1Um1laHA3cklmV0VoRDRuU0NsT3A3Z1M0aHFpOEx4TlZoX1ZIRFc3bUZMSVFNMTNOZmkwb1hxLWpCUGViTlhlUjBfYjVrbU9DaE94NHZTOFJiNnpQMHVkeVJha2dUVVh0V2lVRGlqN2ltc2EzYVZ2aTJFOXhVa3NXTFQ1N3NwOE13eVYyazFPUzRmQUJVejQxdmx3?oc=5",
+      "publishedAt": "2026-12-10T21:41:15+08:00"
+    },
+    {
+      "title": "\"Melon and watermelon exports from Costa Rica starting considerably earlier\"",
+      "source": "FreshPlaza",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMUtZanhJazJjYzUtN1NvbUgwOUktS2tuY1V2a3FuQ2lpMXVoUDVVZm1vZ2ZZbmZsOVJUV3JvamFnVmZnTnRJWTFtOEJ4bDQ0bkt4aG9pNGYwWWRHTXJPNTlXcHFVQWZ2NkpWMUgtbUVURkhNZlNIdFdNUGJaYU1qQnp2d3l2SUVfN1dXOXBKRC1aRlQ4ZWp6RlJRamZIb3dYTVZVRnRzVHpOdktraGlrQmJ2SEUwVW5LSmpnU1ZVeXFLbnJ3a1Z4NG03RTY?oc=5",
+      "publishedAt": "2026-12-10T21:16:31+08:00"
+    },
+    {
+      "title": "Brazilian persimmons reach Costa Rica in first commercial shipment",
+      "source": "FreshPlaza",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTR2NkJRQWstMlhtVWRabG5zZmVJRUpidFNLYnNHLXJsa0UybUo5YXdTX3NIVWZkejltOVVqeXRfenVSTTRDb3YyYm44cnpBakJHRldZd0hLRmJ1OXlsZkZmVzJQREJvVkc3VGtCcGRlREhCUmtiQ19MUFl5Z2hFM0syc3djMUNlZHBGTWhnSHpDT3lkMkVMcFFhMzlVT2dtV2tNTUdsSHYyQm5zUUlYaUhJR19lSjljRFdnN1VWaFRaUQ?oc=5",
+      "publishedAt": "2026-12-10T21:14:47+08:00"
+    },
+    {
+      "title": "Costa Rica’s famed ‘Blue Zone’ is losing its longevity",
+      "source": "CTV News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSDBDTUdEYlp5QnpfdWsxRkpDVjBLRnNseUt1ZDhYb3dSOTNjUU91cG02TFVURTRJVFp3SFVEZDRyVjBrd3FjY0l0c2UwalAyc0NBMlRkaHM5aFRtQ3ZMZkNCSks3OEd3eGRZOGh4UzZJTlV2V3VJeWhaaWw4TkZHbnhqdE96SXNGTEc4SHF1c0JSWnY3?oc=5",
+      "publishedAt": "2026-12-10T21:14:26+08:00"
+    },
+    {
+      "title": "Magnitude 4.9 Earthquake Near San Ramón Shakes Costa Rica’s Central Valley",
+      "source": "The Tico Times",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IYzdhbDBmeFA2U1VWanNxdFV4QlJzWDgyVWxQbnFCMnlIUmJTWlJPalFORElsRlFxTWUyMm5xRmdmVVRhdmFCUFFlSDFqV185T0xMQ2o5VGdnUmx3RDhhX2lNTmR0MTQzdG5SMnhVYVhfWmhJbnM2VHlwRUs?oc=5",
+      "publishedAt": "2026-12-10T20:38:36+08:00"
+    },
+    {
       "title": "At Costa Rica’s mega-prison, inmates and families allege hunger and abuse",
       "source": "Sight Magazine",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3diWnFHbFNFRlFjQXkzcG13OThyVmlTRzhZUVloUXpOU1NLU05wWjMxQWFRSGxsQzFELW5KMUJSWlVSX1Q1WE11c3BSWWlYeTJWUGNMX01xeVhLbVJHZlNiZVA0emlkTzE1RmJkZFgyWXNZeDUzTlV1WjhmUFMycUI0cjgzN1JSTmtpbEVaZ1pSYkxEQ2wzN2hQbjZoNU1ZaDFIRmx2WnFUQQ?oc=5",
       "publishedAt": "2026-12-10T13:36:29+08:00"
-    },
-    {
-      "title": "Costa Rica prisoners allege hunger and abuse in new maximum-security jail",
-      "source": "Antigua News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMUNVZnpaZ3hUM0ZDQ2F6NFhJNTVWeGpxNG9nT2s5YmRrRjFaOGJkRlM1TTd3LU5DbVc2UmxSRGNXNURNbWQyUUxkVnd6MGluMll5T0hMamVCRG43clJHWVNYTHJTcHBqanRYVUpPUXNSVmhteE44eVN6bUtGUGgtUTlxSTI2bExRMDBmV2xKa0ZfQVpoRS0wNlFR?oc=5",
-      "publishedAt": "2026-12-10T12:44:30+08:00"
     },
     {
       "title": "Costa Rica seizes record 14.5 tonnes of drugs",
@@ -52,30 +76,6 @@
       "source": "Outbreak News Today",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3ZkVUZFdVkxd014c0otSlB1R0tSZnZyb21wM2h6eE1iRTJXU2FZcThXNWM5YURiMHNCZTBOTXhSUEdDM0Y4eVVaR3B6QTJvV3JFM0Q2Q09tTjJoRjZLa3Z0Yld1YngzQVY5ZW9Oc2ZqXzBjS2xnYi1GYWVvVHlOQUJ3bFhLdkJO?oc=5",
       "publishedAt": "2026-12-10T05:57:07+08:00"
-    },
-    {
-      "title": "Skip the sweater: Gift a bucket-list Costa Rica adventure instead",
-      "source": "USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWl8za0pWUElTWWRMS2xnS2ZKQkhJQlJfdGtBazRqNmVUX0ZwOTAzbm5CbWZQX1gxZUd0cjA0TzItT29oa3BHcUdFM1NfOGtlWHAzOTE3dk1NN1pfWGx5aGZKZ256UDNNNXo4ZjBzN0hjNGR3ajdmbDBNQ1UwV0RoMmU2OVhhdjJLNDN4WWxpTVdLNklIYVY4NmYyMVFTandUdk1ZRkR5Skt0dmlkbFZoREtkRzVFNzltTE1La0I5anJVM3ZkVDctalllTQ?oc=5",
-      "publishedAt": "2026-12-10T05:57:00+08:00"
-    },
-    {
-      "title": "American Man Dies After Dental Procedure at San José Clinic",
-      "source": "The Tico Times",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU0hMME1wMC1DZjREM3hxS0NsUVFxTm1aZGZWbzM1TjBXMDdhcHF5VlZiOEVTSVNXdnJwSUN0VERwazdqUmxoYXpSWU82TzY1MXFscTFnS1dKaW9RM1BfaC1ZX1dOdDloN2dTNEtNcTJtX0N1a25DdVJydVdIMkZGYk13Q1RjQQ?oc=5",
-      "publishedAt": "2026-12-10T05:12:48+08:00"
-    },
-    {
-      "title": "Costa Rica Leatherbacks Dwindle as Ecuador Sees Record Nesting",
-      "source": "The Tico Times",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR0VaTkpxa1dSamNxVTRiaHlIYVFfZ3AwMTdoUFpYLW9SMV9zWGtnVHFyR21XR1JSMGlrWkpWaUJpU3IyWXdHdHhubDRaOXdRRGQ2TkhaeVlMQjRBbHZJYUR0UGxJZFA0SDZaQlp5aWd6UWpQVnRsNlNyeHVlS2tHVWtVTW8yaGJBdGs4bktJWQ?oc=5",
-      "publishedAt": "2026-12-10T04:23:00+08:00"
-    },
-    {
-      "title": "Costa Rica inflation rises to 0.78% on petrol prices",
-      "source": "IntelliNews",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZEp0eExTZnBQMWx5M3JJTlB6MjVOQW9pNkczYUhzUmlpYUl5WVZRZTN4ek1UT09XOUJvV3NfX1VXblNFWFdTZWNNU0pYdFRFRzNrSWt0bS1jRGJrUWdpM1FESkQ5cG11U3hDS2c1SDJ0WjlkQ3dwQ1dkcWZGdk5mWlZTb2dxT28?oc=5",
-      "publishedAt": "2026-12-10T03:37:55+08:00"
     }
   ]
 }
