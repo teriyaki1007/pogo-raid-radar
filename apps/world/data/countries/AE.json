@@ -1,7 +1,7 @@
 {
   "iso2": "AE",
   "name": "United Arab Emirates",
-  "updatedAt": "2026-12-10T05:09:29+08:00",
+  "updatedAt": "2026-12-10T11:04:16+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,24 @@
   ],
   "headlines": [
     {
+      "title": "DMCC Introduces New Foundation Regime: Who Controls A UAE Foundation?",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTTZ5X3RDcXNiNnhGc2k0X0JQb0lPUW96SGM0cFV2WFA3Vi1YSmtmMEZPMDAzVC1lUUc2NE95d1djMUowTnRRbGRxRVFIWE5xaExScjU3dkoxMk9nRVNwYXlGR0dJLTJ6SnF2dHQ0cDk1c3JHdWRQd2lwRWhjRVNJdVdCSUpTZTJQS1ZOVS11bXQxc3hlMUZpUnNVNGZGTGQyNFlZeU42SFNrbjNlYkU4TG9OOHBDdW5UeVJramlhV0J5aHVucFdZMG1Icmc0ZDFtUzZ0TjFRZ0l1UDU0?oc=5",
+      "publishedAt": "2026-12-10T08:21:05+08:00"
+    },
+    {
+      "title": "Curling in the Desert? UAE still a possible host for playdowns but clock is ticking",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGt3b0pmcTZfd2RvalhwSjlIWVFxcWFUeVlqclBQdlpUb3RjNDIzclN1aEp1dzctdUFkUkpDeDVNdjBhbV9GeFJ2UmM5MGtiVm9VbS1hbTNlY01PNkRZSGZwSWlpckdib0lCTjh5UzhYOFYwczdnX0hCaElfOEZHZ3FiSVNDTGhB?oc=5",
+      "publishedAt": "2026-12-10T05:50:14+08:00"
+    },
+    {
+      "title": "UAE, Palestine condemn Houthi militia attack on Riyadh",
+      "source": "سانا",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zS0JJR0lJTVcxcW5UU0hWaV9QTzZNMWVuclhuSUdaRmtic1RBX1d2VHBPM3k0d24ySWRSU19faGpudmE5MUFNenZ2dmFnakNS?oc=5",
+      "publishedAt": "2026-12-10T05:06:39+08:00"
+    },
+    {
       "title": "UAE crypto bet presses ahead as AI threat rattles industry",
       "source": "Al-Monitor",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZjBBVlU5QXgxLWIzUmQ3dElEM2NrcjhzZ25XNkFZUDF6cUllaG5ZWEgwb2Q4bXIxSE0zUXJxUGFRUjdydV9wcGtGNkVabnBhTGtQcnNQeU9weU5SWnVBRUE2T21KZm1zWHJ1c3VxZzJ1blBiRUJMM3ppcnRiZGdlZ1pfczl2RzNRVy1yb1hnVTVOUWdubWRXVzlFS2ZQVV81bFE?oc=5",
@@ -42,40 +60,22 @@
       "publishedAt": "2026-12-10T03:02:16+08:00"
     },
     {
-      "title": "Mapping the World - UAE-Saudi Arabia: Similar but Different - Watch the full documentary | ARTE in English",
-      "source": "ARTE.tv",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vRDZQVmtLcVBQN2hLdi1FbGdpWHctUE5rZnNQMnZ5NHJvNEw3LXpJNlp4UThORzdsc1VMRHowYTFBVXAwX1RnQi1LaTFNQ3FBeW10Y0NTR05MbjlkeFA4NkltSlg0OFhxLW9ndVl3?oc=5",
-      "publishedAt": "2026-12-10T02:20:42+08:00"
+      "title": "Group A: Al Wahda FC (UAE) 2-1 PFC Nasaf (UZB)",
+      "source": "The AFC",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdmlHM2dNa19kMjM1Wmloc3J3SmdnVkQwS19WMzJHTmY5QXhjM3BkeFQyandmdFo1TDQzSXE5am9yckhMb0hEX3I0MnBxNXpuNjBRU2ZXNURZU1hXVTVlcU5wNDF4bjc0RDBaM0RDc2h5cFVadjJwTFRlZ09aMHBhS0ZxVm0tYnVnMU9rcS1vYnFYODg4cHJrM0tGWkRiNEtZT0pYcmVoNGcyQ1RE?oc=5",
+      "publishedAt": "2026-12-10T02:09:40+08:00"
+    },
+    {
+      "title": "UAE's Nusseibeh gains ground in race to become UN chief despite Sudan concerns",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaXJnMmpHMUFaRkE5S3BKcGZhay1sU09Sb0luYTE1V2lZX3JzSEpvSDB2RDBRa3lVSm1neXF4V0hjUVQzUTBoR2gyY1dqZ0c3OE5STXhoTm1JUTcyemR3MWVONzh1akZibWZWSUFvclVvdHd2TDF0czZsZ205czdMTXVEOF82WXJsaWwxZXVhSzEwQjg3emlhaXNzRFNZU1Y5WXgzSVVfd0NMSjRzUjRwY1FUckJtVXAxWEZJ?oc=5",
+      "publishedAt": "2026-12-10T01:42:52+08:00"
     },
     {
       "title": "NBA faces calls to sever UAE ties over Sudan genocide",
       "source": "The New Arab",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdWdNM2l5a1plSURjbEpzNVA3NE15RmhRX2hCQjl0SXJTeTR4OTZSaWpsNFZ2d2NxLUVlN3JCNnA1eXNYX2FULVNabW83N1huRnlMN2J1MXp0cUlvWDR3NWZELWY4bmltWWdqZE85Y29pQnVCd0ljTTUwYVR5WS1nRGZwZGt5Z9IBiwFBVV95cUxQbWxZNFpzby1iT1BiZUNhY0tTbWFNeUhFRTlpR2kzWkloX3g0X18yamhCNzltMlBvYmZ4Q0lldmFkLUphZThuZEhwRnZMOHpIR2NhZGVNMkVuRWk3dlpmZUkzd1Y0LUtfSEhUdkFrSGhfRVIweThOektxLVhzMTIzRkc4bWszYkE5b0pZ?oc=5",
       "publishedAt": "2026-12-10T01:41:27+08:00"
-    },
-    {
-      "title": "UAE's Nusseibeh Gains Ground in Race to Become UN Chief Despite Sudan Concerns",
-      "source": "U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSkpHOTgwSU4tMi14VURqblBENkM3d1RDeGt1eGh2MVhLVUttS3VyY2tBZldaamVYUjZGLV9FblJTaEtNUjdNd1c1NElXQzIteTJ3MzBXZTVnaGhPUFp3SFhnR0xtOXRHWjJtLTZGY2RBZlQ0cGQ2dXhZQU1Ga0ZGbHVETmU0MjUtVWlrTnZtZ1ZLSVQ4ek1SbWdyQ0NGWmlQRk9qdFlOT0t5X3VBM2hIWFFFeTRIVjBqaUYwSXhEZzNDQm1sY0NGY2Z5bw?oc=5",
-      "publishedAt": "2026-12-10T01:40:00+08:00"
-    },
-    {
-      "title": "At MEBAA, UAE’s GCAA Pushes AI-Driven Automation To Cut Red Tape",
-      "source": "Aviation Week",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY3VENnh2eVBPcTBpalpCNExpblBhckNTTUI1d0RzUUJpa3dtMzJrMGxRSHhTbWhJZHpfVFp2bXFVUGFBMFJyc1luTUt3SlVlYmhxNTNteFpyRHBaR0Q1eEVKMnNaSmkwdFB2R3lSUkZSLXdOd0Q2Z2hfU3FCSF84SFNpVnd5aS11TFh3MnpNQlhMQWM2N25uQzZ0WkhtVjdDVUJLUk1RZ2tNUXpfQ0xkQS1tb1VHaWtpLWtHeW53?oc=5",
-      "publishedAt": "2026-12-10T00:23:50+08:00"
-    },
-    {
-      "title": "National Book Award Winner, UAE Rhodes Scholar, UNAIDS Humanitarian Award, and More Accolades for Columbians",
-      "source": "Columbia University",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd2FzUE1IZS1yVml2UDVpQW12NHJmWi1iR29HUm9XNndWX3VTX1hPd3FUR2lUUEhfMVJoSm9yRVgwemJ6VElGR0RmT1V2Q1Y1a0VDWExidjVfeFhkQ0xoNmpWelJJZ0xEejQ0TWNaTFNHVmdJOEMwNDNPUmpaMWk0RmpCSXhkZ1hmazZTeERDc01zM2lmd0Mzc2ZtLU5yZXVPTGw3UkVCUTR5MUU2R2NqcS1PSmhIVFM5TUtYYzFn?oc=5",
-      "publishedAt": "2026-12-09T23:48:46+08:00"
-    },
-    {
-      "title": "UAE's Action Aviation secures Aruba AOC with owned BBJ",
-      "source": "ch-aviation",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNGVvbDNCemU2ejRRS3BsZXRjM2RmRENJa1Jzc1JCWWlQZGdqTTVhd0xzMzlKWGZFcUQtaVhXSjhMRk5UMGJCeTFTeXd4aExtd3F0dHpRZnJmUi0wZ0JmbVVsZ2JtZkl4RXd2YkVxaUsyTDV4SzF5SFlocUxvQ3g3WEpVNnp0T0ZzakJ0NWFBSVBqb3B5TGZMdw?oc=5",
-      "publishedAt": "2026-12-09T23:05:15+08:00"
     }
   ]
 }

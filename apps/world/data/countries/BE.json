@@ -1,7 +1,7 @@
 {
   "iso2": "BE",
   "name": "Belgium",
-  "updatedAt": "2026-12-10T05:09:29+08:00",
+  "updatedAt": "2026-12-10T11:04:16+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,40 @@
   ],
   "headlines": [
     {
+      "title": "Belgium refuses permit for Google data centre",
+      "source": "The Express Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN3hKOS03VTBFU2RPU29nUGk2RlBranR2NFkzamRQS1h6Q1NSRGI3TzFIWGhvUzdnMXR0UTRreXhZR0ZfekpNUGNMd2NLdTJoYTIxR3dUQ0dMekYzczVlZUEzc2gxTXdEdHF0bTlXVl9UUTFTUkhlNmJnMTlmWWlINTh5ZENKMW1TcVHSAZIBQVVfeXFMTkZFc0h0Y0tBQS1ZLXNtR2ZTYnlCSDA5bHZaSUFySFFLTkh6cGhsekF4UEtVem1VR2o5REMzRnlUNHM1bTVqVk9ObHp0NzRGWWZjZXBfY2w1Ml9nVXhXajNBU3ZTQnl0QlZFUWZOamgyMzNyaDdQbzd2eWdoc2xHaGt5bzFmWWtkUkZ3OWxydXFod2c?oc=5",
+      "publishedAt": "2026-12-10T09:17:56+08:00"
+    },
+    {
+      "title": "DEME Deploys Remote-Operated Bulldozer to Enhance Safety at Belgium’s Oosterweel Infrastructure Project",
+      "source": "DredgeWire",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWndEa0hCSEdQQUlmaHJ1WkdSN1ZtWEpQSkRiclhJcnBONmJTSW1aNm9SbF83em1WRkZPTXBzQS1UdkliQ1lhdmZzM0dyZk1QOEpjRFlxb2V1cFpzeTdaS3dYcXBWUUdRdnh2ZGJjZ0RsbVowQl8yTGxON0JLR2xWZFpfdWdlNFVRTnZSRElfbmFtLTg1emRJaGp6MHJBUEVKSWtsWGZlZnI0Q2EwdHRpWmRvRk56NllDWXAyb0FHMVUzNmRf?oc=5",
+      "publishedAt": "2026-12-10T07:25:09+08:00"
+    },
+    {
+      "title": "Belgium stocks higher at close of trade; BEL 20 up 0.18%",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3JaQkx2OGc3dFpZSzVzUXROZ25fQk4tbTY1X2N5cHBYN3hTcEVZc2VRcmxCRFVQY0Q5UXdLbGtJUl9kUkFmQkJKeS1WRm1Xblljd2Fvb3RaeW5XODEzRVBBa2VqLWpDeG9DS2RMMmdrdTBsVXUxX3Z5QVVtNXlqcW5jYkUzT2F2bEJ2ci1KR2RSZEVPRnFHTHNpOVc3LUpWRVdzT2xsREkybUxPdWQ0?oc=5",
+      "publishedAt": "2026-12-10T07:03:45+08:00"
+    },
+    {
+      "title": "GeoVax gets Belgium approval for mpox vaccine Phase 3 trial",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc1RJeTB6Ty1iak5qSWFnTFFObzdYTWkxMXotWjMzeXQzdFhXMjFfTVRGWWN2M0dHMUd2Z2Z6RDhnQlFiRl9kVy1GZ1FUbkRGSEdPWk5xc2xnSmxud09YUlN3UnlEckFDTFZoUHRUSWNYd2U4c0tJUXJfMDhfR1lZR0NJcHR0RUlwenRSSUtVWEhpVl82eGFqUnFQYTRaeWxNdWtrWk4yNUcxdFZHaTFpenk0Tm1nSGc?oc=5",
+      "publishedAt": "2026-12-10T05:51:09+08:00"
+    },
+    {
+      "title": "Belgium’s Ambassador to Lebanon Has a Foreign Policy of His Own",
+      "source": "The Foundation for Defense of Democracies",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzZhQkVlUllFbXFkbVdnUEhfRm1tNmtGSmUxTXdRSnRIRGJEdTFkRjlabHE2a1ZLSnVMZ1d0cHg1OGdQaTJraGtzVHhYUW5VVDNhZERrd3AtT1dOY19uYkdkZjFZQS1WSGo4ZTNRSWRjLWtESGlCU2lTWDBNXzNJVnY1RWVRQmZDd0NRdGpXb0xLb29zS3hz?oc=5",
+      "publishedAt": "2026-12-10T05:13:58+08:00"
+    },
+    {
       "title": "New setback for Google as Belgium data center permit rejected",
       "source": "Courthouse News Service",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcnB0eUVwLVRFNGJrV2xKcnUwQ2dkTy1aNWhLQm91ZkRicXFqcGpiaXN1aUNPTzFLUXZmU2ZQaDVpQkE1bjFmb1luSGF4X3hCVk5hTHRJaGY3QmUxWUpvb1BaN2RPZ2JGQl9nLWRFLXAxaTNyVGsza29VRWtKYkVwWDBNMUtOUnBxVERmNVlyUGtiaG91X2hsYw?oc=5",
-      "publishedAt": "2026-12-10T04:21:35+08:00"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1lIb1FTS21GR3BQZlRsZDBTT3ZseTQwRi01b3FFd2U4UDViZjljMmhwMWlmX0s3T0l6Z2M5LTFoOXc0bU85amZkc2tFMHkyZWxnSzdBQXhHWkxaa0lTdWNITTZpWTRLNEZULVlBTWdfSDF2bTVtYmktMmRVTjNwaW9JalVETFVwWjRRaEhKb0RyNktSeEFF?oc=5",
+      "publishedAt": "2026-12-10T04:27:02+08:00"
     },
     {
       "title": "A tanker removed from the sanctions list delivered Russian gas to Belgium",
@@ -46,36 +76,6 @@
       "source": "AzerNews",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyaDd3Rk9STkg4a0QyQjFLWjJScnhGU1VacHlLSXRQdWlqVnBOZkdGN0JVYVRDa3ZvWUs0SmFJUkIwSHdCQ0ZFOTJRb3RXNUJCV1AzVQ?oc=5",
       "publishedAt": "2026-12-10T02:57:00+08:00"
-    },
-    {
-      "title": "Belgium Chamber recognizes its best of the year",
-      "source": "Ozaukee Press",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbm94Vnk5WHdWLXFETGlOOGU4VWJBUlJWcl8tWnFpcllqT1M0NzFjZV9iQVJSTnNGRXFXck9lZmtqYkpDQUJ0VE5HeG5fa0ZsYkpXeElSdWN3VEx0S2NIOGFHUTVnd1hrMWVKVDhLYnAxWlI1LVBDWXJSa2VLbVV2cXVjWQ?oc=5",
-      "publishedAt": "2026-12-10T02:40:05+08:00"
-    },
-    {
-      "title": "Belgium's Wallonia Rejects Permit For Google's 160 MW Data Center Project",
-      "source": "Forbes Middle East",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcEhUU3VxTTBwRjRrXzV0LTI2elR5SVJYMDhTSnJFZXo1VEtpdnFlcVFmNEVtcGNYQUQ2V1FVZ2tyUmtwWmFhczZEVDRHeVhOQi1CZEt6MG1Ybmt5Qnh4TTRkME0tME9MMGNYbU5EeDlYZGdPMHJaYjFUQzd2MHFNSDlKeGk3OHpCUnQ5S1F4WTU0VzZuUkt3b1JxVWxIbTd3TmVWRjh0T3lROG1hd0l4bHRLZjlRZTdrd0Q2cGFtWVJaTFBBNlVSMlg4cFVrczVOM0VpWF9hMHpSa2pSMUN6NUtPSGg1b3M?oc=5",
-      "publishedAt": "2026-12-10T02:34:22+08:00"
-    },
-    {
-      "title": "Belgium’s Ambassador to Lebanon Has a Foreign Policy of His Own",
-      "source": "The Foundation for Defense of Democracies",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzZhQkVlUllFbXFkbVdnUEhfRm1tNmtGSmUxTXdRSnRIRGJEdTFkRjlabHE2a1ZLSnVMZ1d0cHg1OGdQaTJraGtzVHhYUW5VVDNhZERrd3AtT1dOY19uYkdkZjFZQS1WSGo4ZTNRSWRjLWtESGlCU2lTWDBNXzNJVnY1RWVRQmZDd0NRdGpXb0xLb29zS3hz?oc=5",
-      "publishedAt": "2026-12-10T02:16:27+08:00"
-    },
-    {
-      "title": "Griffin Knight Takes Lead for Cedar Grove-Belgium Basketball",
-      "source": "BVM Sports",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGNzdXhULTZBLWFYaWRiYUh5cHpKa3U5YXljYjhPRWdNZXloeXNyUTZpaVhfdnVVNllGUzV5RWtaTXFyY1lDRExlOEtsZEFEYlM5MWFYRm1iY1Z4NU41aGpMbGRHTzk3Wk9xSjMtTHppOEh4bU5wQWF3ZDVhaEppenNveU5xUjdsSWQteExXM0pxeG9pV0ZkbUln?oc=5",
-      "publishedAt": "2026-12-10T02:02:21+08:00"
-    },
-    {
-      "title": "Leaving for Belgium’s main airport five hours early was a mistake",
-      "source": "SMH.com.au",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY0Q1WGhvWTZWbjRSVE80QVRmQmNZTXFPX2Y1YXRxb3pRYTBwLWdmWWljNmExSnJOdE9Uc1Vyb2RRdEo2NnhaOW9Yd2Vld1dsT19sOG1fV0E3c3dlWWxqSUQ0dVY4TlNNQ3ItSHR4N2R6dGpzMWh4c0lLOUZLUmhpZkZERmg5T0FRNUJoRkFTaGVBUDF4ZE5yRzJaVHdvNmI2QzZRZ0dMY3pqNmEyYUJMQ1I0azM2ZURMcFlGY19qZVZzdVVOa2tJWV9IWnE1X1JMVkc0Qw?oc=5",
-      "publishedAt": "2026-12-10T02:00:00+08:00"
     }
   ]
 }
