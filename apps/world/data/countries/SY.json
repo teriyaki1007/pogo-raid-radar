@@ -1,7 +1,7 @@
 {
   "iso2": "SY",
   "name": "Syria",
-  "updatedAt": "2026-12-11T17:11:17+08:00",
+  "updatedAt": "2026-12-11T23:07:14+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,13 +30,31 @@
   ],
   "headlines": [
     {
+      "title": "Parliament speaker visits Syria, voices Türkiye’s support",
+      "source": "Hürriyet Daily News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWhJbHpTYkRDM3NtU3FFOW1iXzdWRTRYWkNMWmdzQXBjNHg0UnZlQ0t5eXB3YkNqT1dOZm5zZXdQTExSYlJUU1I3aTNHY0VvSFUta3ZORE9KWWh0eWhYRUZ3TlRuYzNXbzctQWpoMUJCZmprenpoVDZUem5OeHprc3Jndmo4b2hZc1ktNHZKZ0N2UzkyY2dYNmRnTHc?oc=5",
+      "publishedAt": "2026-12-11T18:17:00+08:00"
+    },
+    {
+      "title": "Syria’s optimism contrasts with unprecedented pessimism in Iran",
+      "source": "The Arab Weekly",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT2ExVmxFNVFrRVFRQUZtTkFwSTAyaUNzWW1OVHhzNEd5aGkySWUxVndraXRkNU45elNwVlpjS0l1d0NDckZvcWprUi1xUXZpdHNBNHg5MHFCXzczTzZQMXF2YzN2YmxENkJ6YVpXbkNrOFcwb21lSU9EZm9CWmNleVpJN0Q3dkE?oc=5",
+      "publishedAt": "2026-12-11T17:16:39+08:00"
+    },
+    {
+      "title": "Kurtulmuş set for Damascus talks on Syria’s unity",
+      "source": "Hürriyet Daily News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWx3LWN2Vl9HN0duMUFMZEVYNWV3ZnRpd1NsVzZXNGtKZVFjbTI0djZQU3V5dHAyRXBDSm1wRXRSRVZGZDFiREhjM1kwTXdRd1RwaDZad3A5NFZNUFJjSFY2UmdkUG1ySnY2cnViQVVYWTlyUWFpYkxhRHlKaEdyTDR0VWdxLTBrQURIbjc5ejc3TWs?oc=5",
+      "publishedAt": "2026-12-11T12:03:11+08:00"
+    },
+    {
       "title": "Hanukkah candle lightings offer rare glimpse of Jewish life in Iran and Syria",
       "source": "The Times of Israel",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2tueHh3RE1vMS1yZXRJcGVUQ2dqS2czUzRXdUtNRjhHcGZqcGJWSlNMOC10akhaSFpoME1lM0RJSVlXdWlhb296SUxWRFZCdDVaUDBXZEpjdmVZME8ybHNYX19uc0loNlN6dnRBNXFXZEFBUVAzQkhQdkVPRFFmYkZCWmtVblN2UUN1alFMdnBYRXQ4dkM2dU5XTHU4MzF0UDVBd1ZMOGI2THZi0gGyAUFVX3lxTE0zeG9USlJfeWFTMnpvUktDUTRQQVR5clcwbkR1QTBXWWs3U3QxRjNqZFRGMHFLUk9oQmRlM3FRdUZSbW1iVVJNanRMSV8xR1FJVjZCTlpfaEFRT1RfT1FrTGNYQ2UzS214N3g2MG9WRlNUc2M2YVZsd2xNLVh1bk9xdDEtcGR4ejFVcEFVamJobmVnMWcwMnRWakNoaVJIbkxuWV9sSE9iUkdKLXAzN2FEVFE?oc=5",
       "publishedAt": "2026-12-11T11:26:58+08:00"
     },
     {
-      "title": "Ahmad Al Shara replaces Syria's only Christian minister",
+      "title": "Ahmad Al Shara replaces Syria's only Christian cabinet minister",
       "source": "The National",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbzlLRHBYRjFGUEtiWGZydE1BUlBJcWtjTXp3VTF0d05FM0t5V05QeFJVd1JmdnNScWliMmJxRkdUbG05RHp3SV9MdkdUVDRwT1AtTmRUSmNENGN5ZzMweURPdjlYeGtfUVEyMnBYcWcwaHJSU0xvSjJDMlpXU1Y5UC10V205MHZYRXBJWE1HbVI5TUtlSXdfY3JLd055b1pfTmRuT282ckdZVkRP?oc=5",
       "publishedAt": "2026-12-11T11:09:35+08:00"
@@ -54,28 +72,10 @@
       "publishedAt": "2026-12-11T00:39:28+08:00"
     },
     {
-      "title": "Why Syria Wants Qatar's Mirage 2000s to Replace Destroyed MiG-29s, Su-24s but Not New Jets from russia",
-      "source": "Defense Express",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTlA1emNyZU9wUXpQT25BRnFSVFRNMEF6SHJHT2d3VVN0N1JZU0VjczRodjc4bEVCa0NpRFZCSnlKNjkwbjM3cU8xV3F2ZXVaQ0dmYkxVNV9XNWswLUhvYTBIWVRFWDdrMnpMaFl3ZjhxVXhKd1NiZlBIYkNSM0RYUUdISHFTN1ZjM1ZDa0NWMkZWczFoel9xM1llNkg1cWo2NTdSaUJrZUMtcHVLU1JRTHpyS1VoRnZacVRoOEdoRG1tb3RlQnpYLUpPRnhhMU9BMGZWdm9ZeUJCUQ?oc=5",
-      "publishedAt": "2026-12-10T22:20:19+08:00"
-    },
-    {
-      "title": "Türkiye records 783,000 Syrian returns since December 2024",
-      "source": "Daily Sabah",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanBMNU54dE00b3FOZUZEMFBkWWlOUjJDd1JLUDdaT3c3Y1cxY1VyaDBhcUZkTkhHMHJVVDF5Nm9jd1N6RHdzZ2pXWkRZdU5kRFg5SlRZeThWRUo0dDJJR3dHQVBBZF94bXlOSXZ3eVhIMnFvM0p3cWxGYXEyOW90aXZueTdjN1VaN3Q4WF9BNUE4ZF9jUlZwcjVTbVBSdw?oc=5",
-      "publishedAt": "2026-12-10T19:30:00+08:00"
-    },
-    {
-      "title": "IDF fires artillery near Syrian border, Golan council raises alert level",
+      "title": "Marco Rubio hints at US-brokered reconciliation between Israel, Syria",
       "source": "The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxbFRScWtBdkJRUE1STWItWVh5dUdlY1ZHcVlhZjlfOGlleTRMNThxT1hvbnI5dUpTb2ptRG5udnBxRkwyTGFvcUlfX2ZLNEVtX2R5Qi05ZXczbkMz?oc=5",
-      "publishedAt": "2026-12-10T11:20:12+08:00"
-    },
-    {
-      "title": "Major shareholder in Turkish gold firm sanctioned over Hezbollah ties controls vast business network in Turkey and Syria",
-      "source": "Nordic Monitor",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ3FNS213anVLUGhtRU1UZW9PQUQ5a2FOWGxHaDdzNWJpYXhDLWY0OU9CZjFqYzg3ZkU3RERTM0hrOV91LWVYMlZzdFhZWGphM1J0MEFDX0ZBUTZmRkNfalp6TTVvSG82V2Q3aHhoRnZiOE5VWVBmaURkOFdxTWhWMXpFcElhc2ZlSGxUamx4TnZxcHkzSDliUDBBVEI2eEdZZ3J3bm95X3JYQzVya3dqY2VET0d1WGV4WVB6RURwMG5IMmlITlRmZlhaRU5DNjV4a1FVU1JNM2padTlQYzdBMVgwZm1kUGlPcks0?oc=5",
-      "publishedAt": "2026-12-10T07:29:16+08:00"
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HaUt4Y2xjV25lY2tmb3ZzUjdBMnRXdkRSRkszM0trRVp3YkpURVJ6OVZIdmNIdTRlQW8tWmJYR1F4MFpaei0wTHV5MTIyRC14dkZjRGQtSFFLd3pO?oc=5",
+      "publishedAt": "2026-12-11T00:27:33+08:00"
     }
   ]
 }
