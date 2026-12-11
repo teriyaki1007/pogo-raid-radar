@@ -1,7 +1,7 @@
 {
   "iso2": "CI",
   "name": "Ivory Coast",
-  "updatedAt": "2026-12-11T11:09:43+08:00",
+  "updatedAt": "2026-12-11T17:11:17+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,12 +30,6 @@
   ],
   "headlines": [
     {
-      "title": "Zero Points in Six Games: Inside Ivory Coast legend Yaya Toure’s shocking UCL nightmare",
-      "source": "Pulse Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS3JOcG02bk01RFV6WXBvNW9WVjB0enFvN1hQMmdGV283Vk5BQXNnTk9OZGkxYl9TSUhfeGNWN1lYc2dDZTRycHJtVDVmZElTUjVvNHpGX2hMN1liMk1oNEQ3cXpkS2xkV092RzJPRG5Na25zakFHLWh1bWNPdWJ4VlJkYzZJcTlQdlJ4N2g5UTBleUU2WV9tTzd5OTliTkxfaGU2SXVONzVMMHNlck5BUkdMM3RpSEl3Uk5YQ2syOWJtdE5nSnJKX0laaEk?oc=5",
-      "publishedAt": "2026-12-10T17:59:56+08:00"
-    },
-    {
       "title": "Ivory Coast cocoa arrivals slump on El Niño drought, raising risk of contract defaults",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPa1V6WFg0QUpKZV83SjZ2WllKeUs2cC1yMnJ6X3VERU1jOU9haWo1azhpR2xtWmlvQW9YUlV5SWtoMmp3QXNsd2drbVQ3djZwNXE4ZXhyTDFxUndVTVpNWDBqVWRFM3dWTWM0TW13N3EwR1QwbEowYTJyOXEzVFRmVWlDNGpBUmFlY1lFdWxwZVJFSWdUUWtyM3p0YnB4aFluQnRGVXZtS2poOUwyc2dGMTRocmxWSDBSTGdiYmI0YTZFaWtENHVEM2pR?oc=5",
@@ -48,10 +42,22 @@
       "publishedAt": "2026-12-10T13:40:16+08:00"
     },
     {
+      "title": "Ivory Coast Cocoa Smuggling Falls Short of Expectations",
+      "source": "Global Agriculture",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTWlncVBlcmNzb2FwQjhuTm43cXFXQW1jekFmSDZYdVhWUzdCUlBTTVlXSVdkRnJVdGJrMUVsQnRDRTFzV0pnZU1UcWlmbmNHeUZ2OU1yNGlub2V5NVNac3Bra2NzRFViRlpZQ056b0lQMUlUWHlpa1gxYXFNdnZEeW5MNHlISGFvNVZJRVVuSDAzdlhlVVlsV2Q0V3gxaEt6aWZMUVlOVzRTNk1rYmJ2MzNR?oc=5",
+      "publishedAt": "2026-12-10T00:24:49+08:00"
+    },
+    {
       "title": "US authorities crack down on Meta Sextortion network in Nigeria and Ivory Coast",
       "source": "IOL",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTThuRlpNMmN5YWZjTkhQZDM4ejZmRU5KYlZzRzBtVGc1YkdBSjZrcktYeUd0S0trZUlENmNia1pDenNHWFNlZkpyWk8tZGN4dGZZX1prY194WjVtRWpoTmtXaTV1WGtwRHlEc1dVTGVBd1lIUFdFbjBtcVhLeFhZNjkyUDlnS0gzb0l3Sm1OZFZVT1JVX0xMSU5GRG9SWkV0bWd6aDRKd0N1ZkN1TDBJZklxd0E3N0xYRERPXw?oc=5",
       "publishedAt": "2026-12-09T17:04:01+08:00"
+    },
+    {
+      "title": "Ivory Coast • Season gets off to chaotic start for cocoa exporters",
+      "source": "Africa Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWJna0ZLMVk4MVotNk5HZEdib2VCZzVRUEFVU0lFcktWODF1bFpMYm95aVdEcnV1THQtZmdWbzFiU0VkSmdLa21hT25pZGI1NHNiRmJ2SUJlYkxoVHFER1haT2JrQkQ0ZjVUTDQwSVp3dVNtUEFtaDhTTG9SSmdILVN6T0dhbWcxLUtSdndKWWNRLVNvcHlRR21OMkJxRHFpT2N4NUJ5RkJtUjBfWXlIS0hZWXVTTFZzcE1Ob3FxRGxnQQ?oc=5",
+      "publishedAt": "2026-12-08T13:41:07+08:00"
     },
     {
       "title": "Cocoa Prices Climb on Ivory Coast Weather Woes",
@@ -70,12 +76,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUFybmVhY0V4WUtuUzBrNHFpLWhaTUFJVGQxZFhCcEMwN2Q0SmxlZlptZFVfRzlscEVucHJNSzUtdFBXSDhBampGNVZ4SU5PektISG13NGt3WlRLd01TMmlLaExNSmhaNXNwOXo5amZpbWlhODhKVlp0VGtrWmdLb1ZVa1JHMlNFWmlTVUdKaGF1aE1CMFNPMW9uNnU1Sy1hU1laRFZ5YmIzYUFYRWNDSVpTd2luaDV2?oc=5",
       "publishedAt": "2026-12-04T01:42:09+08:00"
-    },
-    {
-      "title": "Amad scores cracker as Ivory Coast qualify",
-      "source": "Premier League",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY2NnNWJkM1JTQ2tnbVA3LVBXU3ZyTFAtaWtxZWxzQkRwTEgtdzd4TmhFY0hXSTR2R2ZwczgwOW5HZ3R2MTQ1aGxxREZWLVlaX2otQXMtQV9BMjE4MnNzcjJTZUg3OXhrR2s0MXZRTmhhU2piNVc5T3I1cDlMei1XUVRvTTBIVEdGNjgwQWFaZ01lUQ?oc=5",
-      "publishedAt": "2026-12-04T00:13:24+08:00"
     }
   ]
 }
