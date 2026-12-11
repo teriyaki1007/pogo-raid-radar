@@ -1,7 +1,7 @@
 {
   "iso2": "CR",
   "name": "Costa Rica",
-  "updatedAt": "2026-12-11T05:04:15+08:00",
+  "updatedAt": "2026-12-11T11:09:43+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,22 +30,34 @@
   ],
   "headlines": [
     {
+      "title": "Spr. San José vs. Cartaginés (11 Dec, 2026) Live Score",
+      "source": "ESPN",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82UmV3LVk5VXphNWViMmF3OGtjRmRPTHBab01RRy1id2diT2dGUkNfRURNclJJZTZzbWJvckJxdUxhaUd2ZmJCYXgxQ3pHLVlaU0ZXd2h1cDdMZkVwc1pzWWpzZlJBaDA1?oc=5",
+      "publishedAt": "2026-12-11T10:38:39+08:00"
+    },
+    {
+      "title": "Carlos Alcaraz Chooses Costa Rica for His End-of-Season Vacation",
+      "source": "The Tico Times",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hYVBiR3FXMEVKejF6WVpZSWpMX2NRRE1GNTNlekRraURSS2dCekpWQnBYOVY0UEx0N1hpbXpIZHkxTTNtTWZycDl5WkNUdGZzaVFEMWlRRDR5ZE9zTmlJbS1JcXB4VXFNZ19SRUJlSXhIY1duNWc?oc=5",
+      "publishedAt": "2026-12-11T09:30:00+08:00"
+    },
+    {
+      "title": "Tourists Are Spending Fewer Nights in Costa Rica as Airlines Cut Seats",
+      "source": "The Tico Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVVRWa3hfNUJZa3pGQW1xcjE4UTJDd1NkcTk3dm5adlY4TTg0RlZ6ZEctQUhkbXh1UW13ajFsSHBwekR3MU5qeUJrRm9HdkFzNG13TnB0NnZlYktPRmNOOHgzUEQtN21Xc0ptUUpNUmoyQk1XTmRzeXdEeXU2TzN3bm42bC02Ml9sNUx3UA?oc=5",
+      "publishedAt": "2026-12-11T09:15:00+08:00"
+    },
+    {
+      "title": "Costa Rica is losing its 'Blue Zone' edge as modern habits take hold",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxSWpJVE9uODJ1VUNRejR0MG5xOXpsb3FzamhXVVdxMWllSldlWGFoOGxzSkF0ZG90WU1QNVJWbFRtbEVLZGQ5UElHVnlCSWY0YXJMNllFdEQzc2NqNHpfcW1FN01vRHc?oc=5",
+      "publishedAt": "2026-12-11T07:08:01+08:00"
+    },
+    {
       "title": "Costa Rica Versus Panama: How The Retirement Race Has Changed",
       "source": "Forbes",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORl9BeGNoVl9nbmtQcExyMFJIRDM5UVA0Y2hyYTRXTkNZV1EzbDN0THlvcHExRWVDeFp4b0pWdFlVV085ajE1TWVkT29nMHB5ZklsTTZ1dUNyZTVFM1cyajBNWnJSOXRJMFUzbkk2Vm1Ob29xcjFzcW5BWXNYVWN4U25qWFhFcE5tLUJIcTF4NVZrckFabFlranVkS2plc29KWUJpYkhISlZCUzh3WTM1alZvd1ozamdFNDJpelhR?oc=5",
       "publishedAt": "2026-12-11T04:04:21+08:00"
-    },
-    {
-      "title": "Costa Rica Passes 800 Homicides for the Fourth Straight Year",
-      "source": "The Tico Times",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNzRZVGhfeDYzaVNteWE0bzI1WjJxUE4ya1RYbGNJcDFmaE1TcEhRbUtIa3ZzcTNoZjYydmRXMTZBNDZlOGY3MFNwS1ZTV1J2S2pOd2dmdDZvX1hGYmRaVUljSWp5V3hGa25jVU9HU293TW8zS2xKQkpQMVpYMWNQbw?oc=5",
-      "publishedAt": "2026-12-11T03:00:00+08:00"
-    },
-    {
-      "title": "Costa Rica’s Biggest Bike Race Starts Friday and May Slow Your Drive",
-      "source": "The Tico Times",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04Qlg5MEw1R090STd6c19HTXZONUlRcXJiWGZ2cFRTUjNWRHBOeDRFdGp0UE1CS2RycWY1ZkJBdU1XaEcyRDhpaTdfOXk1cWVrV2NWWnVnVzhxQUwzdTBhbk1XZHZJUXhkdHl5amJWZk1QRU5GV2M3SjFTUUs?oc=5",
-      "publishedAt": "2026-12-11T01:35:54+08:00"
     },
     {
       "title": "Costa Rican wildlife corridor provides safe passage for tapirs",
@@ -64,18 +76,6 @@
       "source": "FreshPlaza",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTR2NkJRQWstMlhtVWRabG5zZmVJRUpidFNLYnNHLXJsa0UybUo5YXdTX3NIVWZkejltOVVqeXRfenVSTTRDb3YyYm44cnpBakJHRldZd0hLRmJ1OXlsZkZmVzJQREJvVkc3VGtCcGRlREhCUmtiQ19MUFl5Z2hFM0syc3djMUNlZHBGTWhnSHpDT3lkMkVMcFFhMzlVT2dtV2tNTUdsSHYyQm5zUUlYaUhJR19lSjljRFdnN1VWaFRaUQ?oc=5",
       "publishedAt": "2026-12-10T21:14:47+08:00"
-    },
-    {
-      "title": "Costa Rica's famed 'Blue Zone' is losing its longevity",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2pLV18zajRTeXdNcGp1eThrTGlReklxd2NfcHc4SU9VQjdWczBLUjB6ZHUwNlIwTEhTRzk5Q0t4LU9kMXptbFFIS2l1dlhISWdHQVY2aGpXdy1ERW9VblFMYjE5a2oteWRZXy1XLWJWNGZveFpUM1lMVHcxVDRhQXZuRkJWSGx5UmF4Sw?oc=5",
-      "publishedAt": "2026-12-10T19:33:18+08:00"
-    },
-    {
-      "title": "At Costa Rica’s mega-prison, inmates and families allege hunger and abuse",
-      "source": "Sight Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3diWnFHbFNFRlFjQXkzcG13OThyVmlTRzhZUVloUXpOU1NLU05wWjMxQWFRSGxsQzFELW5KMUJSWlVSX1Q1WE11c3BSWWlYeTJWUGNMX01xeVhLbVJHZlNiZVA0emlkTzE1RmJkZFgyWXNZeDUzTlV1WjhmUFMycUI0cjgzN1JSTmtpbEVaZ1pSYkxEQ2wzN2hQbjZoNU1ZaDFIRmx2WnFUQQ?oc=5",
-      "publishedAt": "2026-12-10T13:36:29+08:00"
     }
   ]
 }
