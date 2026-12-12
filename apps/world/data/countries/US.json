@@ -1,7 +1,7 @@
 {
   "iso2": "US",
   "name": "United States",
-  "updatedAt": "2026-12-12T11:06:18+08:00",
+  "updatedAt": "2026-12-12T17:04:50+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,42 @@
   ],
   "headlines": [
     {
+      "title": "Zelenskyy Renews Invitation for Trump to Visit Ukraine as Holiday Ceasefires Are Set",
+      "source": "U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN3Npd0YwTXBUbGdEYVB5WmlFLUJzdzRQa0FEUXM5MWN3Y29aVW1ESVFxZEZhbEdxY0YxbzJfMDhrVkRFRzJNaF9WUHJ4YWdxWTlfcWR4M1pRODlPSHNnYURYUEUtOWNfaUJRdG1qMkx0V2JMNG1MbWQ5bVFlMDFZdllxdHNGMWR1MTRkSEw2cFgzdUhqN3R5bzQ0WE1JWGpLTy1BYV9oemFGaEl3NDN2cmF5dU9CalJwbTlmNlFETWYtczM3NXVmZm9mSEdTLUxleGdDWQ?oc=5",
+      "publishedAt": "2026-12-12T16:25:00+08:00"
+    },
+    {
+      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzlwZ204YWx6a1N4OFZYZ2hOVjFrUkdaUHBwenRmQkhjWnBSaXh6MEExWHBKR043cjlObFg4S0lacF9qb2htR2NVYkh5YWFwMVRYVXJGZUppT3J4NDh1czJuSmZxZFRKVXJvVGg3MTMzS1JlaEl2dUxQSFJETGFOaDBBZEpwOUUzLTI2Z3FIR2pFbzJGZUd5T2JVcGNILUE0V3JqcDF3NFFXLWZDRy1zZTJB0gG3AUFVX3lxTE81dDNiWE1hZ1I1UE9IWEd5Z2FEMFlFZmlWRS14YWVIdTNzaElRbzZ3Wl9NZHNtTnJ2MzU0VzFCeGxUdnRFR1gwMHFLYkl4ZHBIVDRuU0Z6WVZOQ1UyNy1lNmdIZUFxUzJ3ejgzd1NBYTg1VFBFOFRKTEFzdFNRNngyUmEwbUlPOWFEcnNidkxhVkZWdWxnTU95R0w0d3l2bGdkNXhrcnI2SnFSWWkyMDA5WlhGQVQyWQ?oc=5",
+      "publishedAt": "2026-12-12T15:55:41+08:00"
+    },
+    {
+      "title": "Senate passes stopgap bill to keep government open and avert a shutdown, sending to President Trump",
+      "source": "Federal News Network",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWUdiRHZ4WEpjLVh4OUNsUlRLdGdFMFZaaUJneF9kUzVtbFNpVzBDMzN5ZFBTWVRaUXNubmlEZ1lXTG05ZG9BMWtsR0s4UXNQUFhZVHk2ZDY2SkQ5OFo4THRpNjVELS1zeDk2bW8wUVN4NUFNV1IyLWQwTXZoRHlldUxjZnBTLThZX3pNVy1YbVhzcG5QMkthN2xNei1CNjhubllXa01xbDdvUm1nbTcyRVFKemQxbk1WM0lDZklGck5BQ3dzYjNXRDNIbnRubDJ6R0pLX1VR?oc=5",
+      "publishedAt": "2026-12-12T12:55:05+08:00"
+    },
+    {
+      "title": "Fatal crash closes part of U.S. 50 in Churchill County",
+      "source": "KTVN",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNlNpRWY5WmVjdHlwOXpXZGVhMXNmMGQ3aDNzalZMTkMxTlNPSmo4UGxGWm9QLUpZaVFFdkFtMV9GZ0ltWXpRR29wdkY3cVFrUlV4Z3hYV014RlJvcmZNYjBKcHluSFVIMVRtbS1vaVdpMnZFVmExVzVfbENqOHNNeHRRclcyb0w0SFE4VjF5SmtVckczUVBxTk1jTHk5azhzd0dZMXdfRlo5R18tb1c5aVdTSVJ2bkVRWVlLTWM3bFZCaDBvLXRCc3RFdmphLVV6LWc?oc=5",
+      "publishedAt": "2026-12-12T12:43:00+08:00"
+    },
+    {
+      "title": "Six killed, three hospitalized in crash on U.S. 50 in Churchill County, part of road closed",
+      "source": "KTVN",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWlA2OGZwNmNXME9EZnFNUi1JenBzcHIxcklQcUp2ai1jZ2xuZFAxWkh4Q1JfdVh2b3VpTnVzYnhQQzlVZFZCcVRfYjRFaUN6cG1qNzNRV2ZMU1VGcm8ydl8wQUJHOWRkZWdwQmMybmRZRVJQbUpBTGx5RklOVGRUQlVYckJQQXZ1Y0hsT29Vd0JKdDVvbGpTMVl1c3lxSlM5MUFtc1ZnZkYzWFpHejcwMTNXcXZLcDE2UThvYThjaVBxT2d6OU1hX0k2TVhBNGtGa3JXM0p6LUlpSHZ0YzdPYnJVZFNUZmFNX2R0RjJRSTc?oc=5",
+      "publishedAt": "2026-12-12T12:43:00+08:00"
+    },
+    {
+      "title": "BREAKING NEWS: U.S. \"encouraged\" by Japan's higher defense spending plan: spokesman",
+      "source": "Japan Wire by Kyodo News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2NV9fYWZ1Wl9NbktUNWdfMDlsY25tMy0zY3ZHRU41Nk9ON2JOTm1Ea3FHVjhoMmozV202T3ZlZnRBVktsNmxsRkt2UFNmakV1SnY0SnRtVjAtQQ?oc=5",
+      "publishedAt": "2026-12-12T11:30:04+08:00"
+    },
+    {
       "title": "Six WVU Medicine hospitals recognized for maternity care by U.S. News & World Report",
       "source": "My Buckhannon",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTjdfYTRoWmJDSHNrV3dLTFV1UEh6Um9CN2ZFN2dMS3YtVk8waEhIbFlpX2htQzRzd1VCZWxROXRhaERIMnhTMWlacUoxM0RIZ3RTLWJrX0dEWk96SGppNjJZaGdkTGdrVmU1eWRVNHFHRmVGbDVmVlNPUzNXTjk5ZEE1T3JSVkdHcnF0YzBNYlJkRWdHaHJ6bWNPZ1Q0VXVaemQ4U0p2dlM3djczRXlzTA?oc=5",
@@ -40,42 +76,6 @@
       "source": "PACOM (.mil)",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeHpNVFZkMDJCM0ZKdFh3cXZUUWxUVU04eEZIRlFBOExEaHlDblNmbTJYdEc0SlNkak54M21TM1IwdGM1YnFzRDNLT1Q1S1hmRkZQS1JXdTg0Y2RlbG56azdZdEpYd0hBd0xZcExYbVNpY2pFZlNlU0hnZjRTbmlFM2UwWm8tY3FfX3RrRUx5cnJVY2c3U2t3YzVNUlJNRjkyWTRnT0JETkJUS0VWNnY5N1dDNkx2QW5hOGNqdDRwUTNlWTlDNjQzci0tU2FNMjhhY0RLTnln?oc=5",
       "publishedAt": "2026-12-12T10:07:50+08:00"
-    },
-    {
-      "title": "Senate passes stopgap bill to keep government open and avert a shutdown, sending to President Trump",
-      "source": "Federal News Network",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWUdiRHZ4WEpjLVh4OUNsUlRLdGdFMFZaaUJneF9kUzVtbFNpVzBDMzN5ZFBTWVRaUXNubmlEZ1lXTG05ZG9BMWtsR0s4UXNQUFhZVHk2ZDY2SkQ5OFo4THRpNjVELS1zeDk2bW8wUVN4NUFNV1IyLWQwTXZoRHlldUxjZnBTLThZX3pNVy1YbVhzcG5QMkthN2xNei1CNjhubllXa01xbDdvUm1nbTcyRVFKemQxbk1WM0lDZklGck5BQ3dzYjNXRDNIbnRubDJ6R0pLX1VR?oc=5",
-      "publishedAt": "2026-12-12T10:04:32+08:00"
-    },
-    {
-      "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles",
-      "source": "NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
-      "publishedAt": "2026-12-12T08:59:58+08:00"
-    },
-    {
-      "title": "US Judge Blocks Trump Rule Ending Housing Aid for Mixed Immigration Status Families",
-      "source": "U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR1djU3NUY0lnNld0U2k5UklPaFFXbXYxS3M2WF9iUV8zSGZUQ1JDaTFhX2xrVEVBaTZsd1pEM3dxSGRUelotNjlmUG9tWXRjSlNORkhNeVNYa082U2Ffd2ZtVlVndk5tVjhZTklaVVVuakUtMWtjVG9RZU0wOFBXWVVtU05USjlmLXZqb2ZMLTZhWGtfM0cwMDRzekNnNlpuU0RsR2k1UDJCemczRnRmODFRdm1KNUJieDR5VUZucXkyWGpzSVpiUGNYdjBSSl9IZjRNMm92MA?oc=5",
-      "publishedAt": "2026-12-12T08:49:00+08:00"
-    },
-    {
-      "title": "George Washington Carrier Strike Group returns to Yokosuka after U.S. 7th, 5th Fleet operations",
-      "source": "DVIDS",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZVFWMl9jazBFNWFFdEVVaXA4NXRxbkZfLUQxSGp4ajN1RUUwZ2U5THZockxzeGoxdzhTb0pnUWFIbFVJNzVPZ1RfOUU1QlRiSEwzNzZKVGVYMTRTckVpU0hLVE4tVXB5Sk9qdFhsd0Uxcmd6VndqejlGR3dwb2N6TTJuX3VrcmpKY0JMV05MV1hseC1meTk3Y1FtSVo1QnhSTFkzd1FvQVJieFVfMC00ZjM3R1dvRDdMR3htMHNSYkd1MDNR?oc=5",
-      "publishedAt": "2026-12-12T08:31:00+08:00"
-    },
-    {
-      "title": "Readout of December 2026 U.S.-China Defense Policy Coordination Talks",
-      "source": "U.S. Department of War (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONlJCcnZEN3FObTZlN3FIbno0ekgxQkxDb28waHBXbnBFR0VOYjVPN0ZBLVlGUEE3VHAtMGk2bUhDMmNfcC1WdXJTdVhtcGJ5WnZqVXVORjVuMFl1Q0FFQzFGczRSVG50azBFWnR5SnRaN1p0cDNBMEpqU0ZLbjVrNGcxX01lLUdjaDltUndiWGVyN0c4SlJRMXd1S0VGTHRHQ2RiVTVEcWt6R2NXTW9VcGNYcXUyaVdfSDlodXo0OEJ6UWJ6?oc=5",
-      "publishedAt": "2026-12-12T07:41:56+08:00"
-    },
-    {
-      "title": "Trump’s DOJ Clears Path to Exclude Migrants Without Legal Status From US Census",
-      "source": "U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ05CUHVJb2hOYkkxUEtrTi1TQUhEYzcwYk83M19vRWFKUXJCejlybmxkR2FOdVpoY25VM0V0Ymd6WmVaN19JdVEzbG5lSm5EdTB5YVFjXy1ZNEtldG93UlI4NHdzdEdrNzR2Mm0xQlJIZmVMMEtYcmpxZEhUZVEyNHF5ZzNaOHBJaFpwWERXUk1IaDVtT3h4eUtfUjBibzF3TUFjOHl1OExzazlKX2p5UEhSZlB4Z0EzUkNLQ2lEREIxTjVZRTNJZkgtOFVPRHVB?oc=5",
-      "publishedAt": "2026-12-12T07:20:00+08:00"
     }
   ]
 }
