@@ -1,7 +1,7 @@
 {
   "iso2": "GI",
   "name": "Gibraltar",
-  "updatedAt": "2026-12-13T05:11:39+08:00",
+  "updatedAt": "2026-12-13T11:08:25+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,18 @@
   ],
   "headlines": [
     {
+      "title": "'Even if you're a little different, it's alright:' Gibraltar 7th grader's basketball shot unites community",
+      "source": "NBC26",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaFdaVUk5WjNfWkk4ald2NG5rblp2ZHlMQldmemN2cFZTRkZRdS1CX2FtYVNkeVMtYUFEaWFpUnItd3l0bUN0bDAwcXlpVlJLYUgyRGZnSDRyZUVNTkxhY1E5RTVOYmJYSElyR3FIcVJGNkFnZnQ1QmhFcVFPdzRWeWs1ajNBXzNQZEhwQ2NsUnhEZ2czYl93N0V4b1NaUFEtM05hcEI5Wm83bTNMQ3Z2MVpQN2VoNks3UGRheUZuU1BaU2VTTThQX0RVeGI?oc=5",
+      "publishedAt": "2026-12-13T08:35:35+08:00"
+    },
+    {
+      "title": "CM reaffirms support for Royal Gibraltar Regiment at JMC",
+      "source": "Gibraltar Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGtHZURfWjYyTGdmekFvcEt5aG9OR05oS185a045ekJHYmlrR3U0bFNaQk9tWGFvNXJEQTVhbGY3cWxRS0Nocjlzc080OE44OGhnTXJQTmo2SkdVZHdsRnlUdTJPMjV0RzRqcTY2NEc4SWJXRGM2OHhUWjNmakZhZVRZM0RNLUE?oc=5",
+      "publishedAt": "2026-12-13T03:26:16+08:00"
+    },
+    {
       "title": "Gibraltar’s outgoing leader does Hugh Grant dance from Love Actually",
       "source": "The Telegraph",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcXlzUGpjbzkyS2R5UnZFSHQxX2x2X2dDdnQyRURnR3JaUWdsR21zQWIzelVJRlVzT3JXWTRIeGVjLTRzMFNCeFoyanF3b3NDOGdRSHZSMDBlNDNkLWhFeURkWlY0Y1B5X09KT05PZ2hRVWU4TjlDVHpzS2R3eWU0dm9ya01DV2lmRTZ1QUdnVkJqazVyOC12VnVublJXWEFXZEZEbw?oc=5",
@@ -48,34 +60,22 @@
       "publishedAt": "2026-12-12T16:30:00+08:00"
     },
     {
-      "title": "Pilar Rangel: \"The Gibraltar agreement is a mirage: Spain supplies the workforce and public services, while the Rock reaps the corporate presence and revenue.\"",
-      "source": "Escudo Digital",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPNWxMUHdoeUdQVktCbHJ0M202dEtEUzJieVNwcmoxQnBiUjRuQVRpb1lsV3FmUGEtU1dZTHB3b0pkNEJrVUhuQjJpa003QWU0RXBRT2FIYXJvVUo2dTQyXzNGN1doTllPWnFGTVpVZTc1UUR6RzRfUnFNZUlrd0VYZ1RMZTJ3aDJJRGdiMlRyNGVFNm1uSmpuVzFhYjlTNlM4UmhlRlN4ODFlTXg3eG9oNVpYam5SS0UxbVVCRFpQeEVXSmFWWE5pY0RlamIzVDI5Z3dOSzlsLXVUVHRFYkJxU1FneEZmRXF4c2JvRVVEa2pPUThiRkVFYkJQM1pzb08yd3l1Q01aZDlxV2ZNTGJhcll1eldyd1EyZDhPd0pDb3FsS09fcWxRMTktWGpyMFhmeU1RbA?oc=5",
-      "publishedAt": "2026-12-12T13:05:01+08:00"
-    },
-    {
       "title": "Global cruise terminal company to invest £25m in Gibraltar’s port",
       "source": "Gibraltar Chronicle",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObXhDN0NlX1JXakp1eVVITHdib0Q1RVdyc2JQN2pNbFVWLXp1UWVaaHpSR054YzdsQXpJQ29JQ1BhVkRLRE02T0ZoSmFPNHJxNnIyaUZ1eTNRM2hfTWhjbXFHSWVYNXZnWmMzd2ZPamx4Z2s2U2lfZXlENy1kSXl4YUJ4ZGg4dVRILUZYNGYxWlpwTXM?oc=5",
       "publishedAt": "2026-12-12T13:02:18+08:00"
     },
     {
-      "title": "Gibraltar's New Cruise Terminal and Port Modernisation Plan",
-      "source": "KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRVNXRUtZck1wdFlTdmxuV3lja2dqQXRSSTNlaXR2UHdiVXljNEZQTS1LNU1UQ0pwbGNUaGtqYjllcjJzMUl4NncxdFJMTGI5SjR6Qk50XzJxOWxaMGlmdGt5N0dLMUhpak1odU9wVmZacFBrczd1NnQtblcyX0tHd2w4T0FtZDVkYlpjQUk1enJBamdfRzFGT2ZJQmJlcFNsOUFDc0xXdXRWa0tJZUdVQVNySERSYmM?oc=5",
-      "publishedAt": "2026-12-12T12:10:02+08:00"
+      "title": "Gibraltar Signs Agreement with CTL Maritime and Tallit Alliance for New Cruise Terminal",
+      "source": "Data Portuaria",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYXpkWjhWdXQyVVBmS2hrY2ZBWi1nUTFDUnVzU2lxY3QwNHN4aEE3czRjUGJDM1BDUHY1dXRMV2E0Q1BUbmwtYmdCU05hUXR4djQwUmpQOE96eVFQenBqYWE0NzRqb2VWbjNIeXVWcG8za1NRMHRBeUxnVGpWdE1aVml0UmRrNG16SjJEeF9Oa0diNDZLcUwzZml1MzhzOEc0QlVLa2k3dF9JOGtGM012WGxqQVdkODVWOUs1ZjZHeTNzQVpyZDRrY3NQdWNwRGc?oc=5",
+      "publishedAt": "2026-12-12T07:35:21+08:00"
     },
     {
-      "title": "Gibraltar Plans 2027 Cruise Terminal Work as Ships Keep Calling",
-      "source": "deeparrival.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNm1MMnNLS3lLSTlfUVhEZDBuZTFubUtwbi1MMHhCOHZsdDhfV0lLLUFyUGtRU2h0VjdTNlpvT2x2Nmc5dHNiTzI0RjFmMlIzT3hwU194MjJlaHpYRlA4NE1mcVI3NDBXRVVXR2oyMFlEeWhpZG5CeGYxOXNaeVU3ek5tb1hHLWtUSG5lbl9RY01BTmM?oc=5",
-      "publishedAt": "2026-12-12T09:10:07+08:00"
-    },
-    {
-      "title": "MSC Group’s CTL Maritime to Develop New Gibraltar Cruise Terminal",
-      "source": "Travel Market Report",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRWdXZ1Q4WEppcXQwNjVFblJWaGNpY2Y1MTdYYzhHTmU0YjltM2UxeHBybkJPb0JKcVhMSzJKWDllSzVseTgzZUVwMWZWM3o5VlgzU2pQZTdQZm9ydUFfTk5qSkdRWjMwQVhfR1ZRVEladE5zMjQ3RG53VlhEY0ZGMnpSUXVUdUxnWktfYjFTTEFaVDFTSVVWeDUyY0dqbGp6UFAxNmNaaUhfUWxMY0pobGw4MmxxTUk?oc=5",
-      "publishedAt": "2026-12-12T04:32:14+08:00"
+      "title": "Is Gibraltar (NASDAQ:ROCK) Trading Up 4.39% Today With No Fresh Catalyst in View?",
+      "source": "kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMmdodTdqNVl5aE4zMHBldnlJQmlXNERqb1RBR2xnQ2ZreTNJU3JkU2RVQ3RSWHJybGR6NWc3MTRJUGo2ZDF6Q29pQVY3TkpPdWs1MlpaTEtud0pZc2pQZXZOMjdwUi1wTE5OX2dFaTVUSzE4UXpGbHpaTVBMNmpYYlNfNjd2Q2RBTUxUcXNPcFg5UFdjM1VEMFFzc3d3OUtfNlZ4aHNDVVE2QmlnREdsXw?oc=5",
+      "publishedAt": "2026-12-12T02:32:00+08:00"
     }
   ]
 }
