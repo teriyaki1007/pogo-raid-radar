@@ -1,7 +1,7 @@
 {
   "iso2": "US",
   "name": "United States",
-  "updatedAt": "2026-12-13T11:08:25+08:00",
+  "updatedAt": "2026-12-13T17:08:38+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,16 +30,34 @@
   ],
   "headlines": [
     {
-      "title": "Key US allies decline Trump’s invitation to stay at his Florida golf club while attending G20",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzRMbjFvZlpYN0xsMllZal84VFo5aTRsNGlEb0xBcG5nWGhzbTBMT0VGUTdNUHhJdHh0YUpGWXJfRmxPQktZVEVxYlBMRFRFS08ybURKbklMdzZRMHlLUnZMc05VTlh4cFF2dm5OM1Rnd19IVjRJRUtIZU9UWjJxelFHSUdaM3JQYzJWeElnYmw?oc=5",
-      "publishedAt": "2026-12-13T07:50:24+08:00"
+      "title": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties",
+      "source": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjVVdGljSHNDY1kyVFBNQ2xIWkp2eElYNDNCSjRDcTJ4djZFeHdDMERQY0tOdkN0azFwYmVXb0kyaTZ5VmpBYWZHR2hVUTQ5MU8tZTNoSE1wUnhReFU5ZGJBY3BZQ1ZTOGQ0Si12N1VwZDh5ZEZheFVNN1RMZkhNZmVMblNkOVRtSmIwaFozOERHRDgyNVVnTDkzc3dzVlczV29jSWxrdXdfOW5Bcmtnag?oc=5",
+      "publishedAt": "2026-12-13T15:51:00+08:00"
     },
     {
-      "title": "The Atlantic: U.S. military action in Cuba likely before 2027",
-      "source": "WPLG Local 10",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOclFFeUdpNVhuQ3B2UjNzNTFIdDUxdHc3TXJDQlhZa2NhaU02VURHYnAwTXdhZG55Z0sxZ0pMdjRuVklBcGZKTFFpY21OUUlXX0xyT0VHQXMwNWV1ZVFHVkpfQ294c2o0ZWtBSGdqMzl3cDBiU2tsT01YdkdQLWRnWFFIbVdZRUVfQU1xQko2SU9sazJkY05MMFdDY2Z6UnRIY25KZUlfMkI?oc=5",
-      "publishedAt": "2026-12-13T07:37:06+08:00"
+      "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQU5vTU1BWF9zTFBLbUo1cndIM3pUQ25iS0JoOVF4LWp1X3R0VU5HVnFEUjBQbkpDbzFlSURoaC1XTTl4UE5KUEc4QWtjTXRfRHVEN0RpRGRMcGlrQVUwb3FyZnBGYjdOak1ycE9yWHJLMWJBZ0trY043VnNOb3VpbzdiR1NCUmNlbmVmMUdEM3FPTE00R3ZLZUtB0gGfAUFVX3lxTE95eVRkWnl5WGwxQUdQZl9QUTVtVW1mLWxnR1V6UXlYeHpPWFp0WkRpc0hyNnFpQ29xZjlLRUZneHEwUEdCOEwtemFIUGZ4T2pKVlhEVkl6MkdKcVEtRlFoTElRbVY2LVVxYmI4YjBVMm9uOWtVN09mRjlhUkJPNm5LZjlQQXpNbHo2SGRZWUNjNXJjMDc1MWxnYVdwQkdNdw?oc=5",
+      "publishedAt": "2026-12-13T13:53:24+08:00"
+    },
+    {
+      "title": "Judge Deals Blow to Trump's Washington Golf Course Project",
+      "source": "U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOTRVLVJHRXRJZ3FwRWg4MG05dzdRQlJRXzZfTlQzbmpTX2wxQWNuVzJjX1QzTGthbVJNXzlZRzdXdURUSnF2VGFnZTZqcFU1MUE5VzR0RUI3REFYdTh6V0lQSDZEMllTRV94c0tLYmNqLTZDQkROOERBeFBla3lCa0lRTzA5U2djN1M3cVpXNFBYUUhJNlNxYU9YV3dGVlYybzBKYjFnQ1Y3ZWk4cFV5SG9UVDc?oc=5",
+      "publishedAt": "2026-12-13T13:04:00+08:00"
+    },
+    {
+      "title": "Fatal Jeep rollover closes westbound lanes of U.S. 192 at Everton Drive",
+      "source": "WFTV",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMTBnaU52b2tRc09xZ3M1cnM3UENzWThXMGhMMzF3X1l5dDVRaG0yczhGRmpKWmdnd1ZsdTNSam1kQm5rQm9WRlIwMVBjQlVJWmZOVHZ5alRRbkdqTWhDeVEzMGhoWnc1NU4yOEIzTm5LbGtxdzl0czV0X2dGY0hHRWNtdFdBYVU4ZTRqbkpDZllNaXJBZy1mMVRzSXZxTDJOSnpZQzhiUUdZRXA5Ty1zT1BuY1hrd3R0c1NVTFB5RXjSAdQBQVVfeXFMTnViRzdDTW9iZ3gyVHlQSWx5NTI0T2d2RERreE1MUXNKWG91VHN5T3ZhRkVRU3NmTlVEcmQ4cm5Iei1hTVRpeHlsaXhlN00tSjB3VmVIV244SWtoLWxoZW1OY2RNTkJnd2hXX1I5S2I5Njd4M1UzQnMwVnZtTG42TmxtbXBVdC1HQkxmTThQd1BVZUpZaVVfd3kwNk9xbDh1bENlbUJXOHBOSUMwZGxXdk91RnRCSDdCeEd2b2xlc044bGxkZG1RVUJFY0VUTDBlQVJlcE8?oc=5",
+      "publishedAt": "2026-12-13T12:39:00+08:00"
+    },
+    {
+      "title": "Judge Blocks Trump’s DC Golf Course Redo, in Latest Setback for the President’s Washington Revamp",
+      "source": "U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU09ZRFJaUk5BZjQ4SG1IOFlxN003YVhKbk9OSUNySVQxUUFvU0FmQ2FiazF2ZUlCVFRJOHk5czk0eXBuVmhuTnRRc3U0OVdBY2ZPaS1yWi1KbWdHeGlOLWRLMlRyVHJaR1JGRGpCSnN5S2ZMZW1NclVTaDlKb3RzUXVLdFJkV0FJSk92dmZXSlNJMFowazNGRTA3V3l4M0NVQm03V2hwc084V1VaUkNEZVd1OU9QOFRhMjJpY1c3Sk8zdmNfdTI5QTctdjBvVXVCaGEyMHpBMXd4R0VkNWNaZVdHM3lBQQ?oc=5",
+      "publishedAt": "2026-12-13T12:36:00+08:00"
     },
     {
       "title": "Six killed, three hospitalized in crash on U.S. 50 in Churchill County",
@@ -48,34 +66,16 @@
       "publishedAt": "2026-12-13T06:49:08+08:00"
     },
     {
-      "title": "I-70 and U.S. 54 near Kingdom City see single-lane closures next week",
-      "source": "KOMU 8",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbTFhY0g2XzRjQjhIT0w3Y2dRVWpKSzQta2RkeXgxTXU4SXhXYlE1aXpxQkIyYUhqWUdRdXQydTVCWll4ZzhvRmluLXVCTE9RLTRBS2ppa082ejUyXzJzODVCYWhXNXh6S0VLWl9qVlFybURoRlQ1U016M0dkdjR5T0tMSzV3ZjZxRDh3M0RyV0lxdk5zeTN0aEU4dDF1X0VlbjlIbEhWMzdINVhfeG11TXF4TDVKdVh2N1VhNUZmbDF6QjlfSlg5dE4tRW1OemUzTVBzLVh1LURkZDRGT0NINVhYOThJVlU?oc=5",
-      "publishedAt": "2026-12-13T06:25:00+08:00"
+      "title": "Trump signs spending bill, averting last-minute government shutdown",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcXZ3NWhubllNamtBTFR3blVOYWF5dk8teXBmT0doM0JDT1RuY256NDZVUjU0azdKeDVDSHVvOVlhQXFQYVltczVDOHV2YmRBZnl6NFF5c1NNNUNsb004RXdrajMyc3k4a01wS2tBNnc0YklmVnRhRlBBbzVDd1JDLXJBYTdPQ0Y1aUhXQW1uZGlFS3JsU0hsVHpmZmFDdXp6RGFiQ0xEQmpXQUVJ0gGyAUFVX3lxTFBkeXJPamMxN080RG5SaFE0TTBRRkxiWFAyanJUdzhFWnVVV3plbWh5UHo5WUduNlFFdGxqLUdMRFU2cnprUnVjRXhxNlpZMlRkdTV6NTRsQVJ5S2VoUWZKc0tBQWZhOVdjcHNFVmswNjVPSG5vSjh2SjZjMldWd0tqWDlMZjM0c29nNjFiZzBuXy1TbW5XSERXRUJ1MEtfN0dDNHdxT1l6cHNQWkdXel9yLVE?oc=5",
+      "publishedAt": "2026-12-13T06:02:47+08:00"
     },
     {
-      "title": "Louisiana U.S. House election results",
-      "source": "WWLTV.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNendqZ3J6SGZsNW1UNy1BM2ZmUlR6aEFnbElqRkI5ZWdPUkpNaDZwdVc3M0pJbEZGS0pyZWJzN25SQkVNY3k4dHVyQnphbjctVzk3aU9IejZ6SWJiamQ1MzRIc0swNmlrSWJjMEZxSGhkUTZmWjZHTGloMzhlbXhONDFZVi1ESWRLTFRkRXJTZmhkTU1WRk43NlBDNHFKYTg4bXdwSGxVNHA2R0lKVkU0ZUJUR0s5ZFFlMDE4YTh1N3luU0ZPQjBESGF3?oc=5",
-      "publishedAt": "2026-12-13T04:31:12+08:00"
-    },
-    {
-      "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXJkYUUxUVVkZFFIaHYtck9aQURHWmN3a0FMZnZNODA4REY5NTVVNzZJbTdsYUhFVjg0bEdZQ0dnbk51bVRQTklCcXdjWURpMDhlaTFYN3FSS0pTVEg0SDBQaHozMkU0enRVRWNjMmFzaVZMWFNDVTVzck5FdTZjeTFjZTBVZGc5bVRXS0dYakE0X28?oc=5",
-      "publishedAt": "2026-12-13T04:15:00+08:00"
-    },
-    {
-      "title": "Family of Chinese Immigrant Killed on New York Subway Has Arrived in US, Trump Says",
-      "source": "U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQkd3RV83UFdDTDBrNG9jOWQxWGZ1Rld0Q0RIdUpZU2NJc3NhSzZ1dnpkTzZxQVd2Z1M4MWZzVDhJWjltRWxwSHpVaUhlWXlLR0s1WUhRcF96cXIzUmQtRG1nZkUxc3FvTUZsd3hLaWNDNnVrNkVHV3pWQUhXZFUtaGtzdDhQcWh3dHJrbkpUYXNpTDNjUnVqNXBmUnNLRHBYQjJ2akljMGNfZGZmdXZDTUc4eDJXY09NVFlzNF9PRHRDcDB4Z1BxdFUwUU90aUFKU1E?oc=5",
-      "publishedAt": "2026-12-13T04:04:05+08:00"
-    },
-    {
-      "title": "Trump to Sign Trade Deal With Vietnam During G20 Summit, White House Says",
-      "source": "U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRlNNX1dHVjNoMTF6SkFNa2tTWG1la1hzSkpwcWE0dkpyMXkyV1ktdl9ndE1JQUdJX1hWTDNOYTQwcG1kRUN4T3dDSGhMYnpzaXhGanFvUWYtdk9Ud1lfd3pTamZqT2NqT3VmYWJoejVRRkp1UElhUDNfRXJqNFQzVm1kWjM3X1VPamJkeXI0eFQtb0VaYUdLVUVRanFCUEx4YXlPaFhEdE9lcUtBck1xU0oxdndXeVNJX1otVGwzdEh0c0xa?oc=5",
-      "publishedAt": "2026-12-13T04:04:05+08:00"
+      "title": "Jacky Liang's family arrives in U.S. ahead of funeral as supporters rally nationwide",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ3p6NEpaX25XTjdhQ0VGN1pPVFo3b0FhMWZ0TDRZbWllQzh2U1ZydGZ5Q0kzejF5OXlUa1Rfak5YM1NrdlRjWTBtOWdNWkhrOEtUNUhyMjJrelJQMW5DTklQMHN5MG56LXlEQlN1bWZWZlhRTVpVd09Wd1AxR2xxYWNGOWdEcHRX?oc=5",
+      "publishedAt": "2026-12-13T03:55:04+08:00"
     }
   ]
 }
