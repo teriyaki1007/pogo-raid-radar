@@ -1,7 +1,7 @@
 {
   "iso2": "AF",
   "name": "Afghanistan",
-  "updatedAt": "2026-12-13T23:08:19+08:00",
+  "updatedAt": "2026-12-14T05:11:06+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,34 +30,40 @@
   ],
   "headlines": [
     {
-      "title": "European Union Allocates €5 Million to Tackle Child Malnutrition in Afghanistan",
+      "title": "UN Reports Meeting on the Situation of Female Healthcare Workers in Afghanistan",
       "source": "8AM Media",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdjZiRXIzb3ZYRFhTZVlmeDJMenp6LWhZSEo0R1M0RnVqSzVtRkh5N0tLd1lkNDVfcUJsZWtQNVphSHhZajNaNDh2TFM3ajFtcmZwNjVfaDNMZ3lERExDZGZWZDZZVDRPQTQ4UVZ5OWRqVkNLYndMSlNQakF2RXAzX0EyYzlZSmY3Y25uNDdOeDFHX3lkMHRMQjdrTWNyUnRSUjl1UA?oc=5",
-      "publishedAt": "2026-12-13T22:38:33+08:00"
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcXFERDhETmJoR3RjaVI1eXNzeGFWczFUUE9sdDI3QnZZc2RRVWNNY1pHRUhUaHdZak5JRlp4MV9EUDR2RXFoMURkRXFQNmxxOXdVNF9BODI1TjJsY2JGbnRTdlpsS2NCeDNJWGZfMnJEcW5lOU5lWWZBUWc5cWs4dVE5c3hUcXk1ZE1XV0dwZEItdlJuanlVSkVOb0M4VFZEZVJVeg?oc=5",
+      "publishedAt": "2026-12-14T02:17:23+08:00"
     },
     {
-      "title": "Evidence links terrorist groups to India, Afghanistan: Sarfraz Bugti",
-      "source": "Kashmir Media Service",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWpYY244NFFyN0QtS0xHX2IyNWxvLTZhSGw3LVB3djhQQURUN3hmVjNGaGlLb1NKX3RCc2tyUFA4azRpc3A3ZF9hY2RkSGVYY2JvVEdwSXBhS3FwRjRCVG1BRHhLYzRmQ3hVS0lkUjZMa1RlT2tfVlJwRE1ZeVpHVEhKUzNNUjFwWW52aEQ4ZnI1RU1CcUFlcXluSzU5SUVabnhDZ2d2dDJMdw?oc=5",
-      "publishedAt": "2026-12-13T22:21:23+08:00"
+      "title": "OCHA: Education Ban Has Shattered the Dreams of More Than Two Million Girls in Afghanistan",
+      "source": "8AM Media",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHNzVlhIZHJPamNTdS1SaWxxeF9tM3dUSjVaR0hRVVNkNS04bVhVZVV4eHlNQ0VoWmd3Q0ZNckFNV3dJWTlZUy1EVmhlZVF5RkppUEk2SU5weG9NeVh2bEpFNFFKOC1rX19UUmlJWFpXNXpUaHUyNzBKa09YQjY5ZmZnMVpXLVlaRGlQbi0xYTRIVnI1OGVWS2haeWFKV0M4OXF6VmRkdmlPZzdTeGV2NGJB?oc=5",
+      "publishedAt": "2026-12-14T01:25:39+08:00"
+    },
+    {
+      "title": "30 years after Afghanistan: Kazan Victory Park honours the memory of soldiers-internationalists",
+      "source": "Realnoe vremya",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tS3Y5em5meGxzUFRBWklKLWdyY2hxb2pFbElEN0k3dXRQN2huRmQ2aG5XamhMUWlzU1E3RFFCUFpfdVg0TTAtZ2tEc0ZncHc?oc=5",
+      "publishedAt": "2026-12-14T01:04:11+08:00"
+    },
+    {
+      "title": "UNFPA Says Female Health Workers Are Backbone of Afghanistan’s Health Care System",
+      "source": "KabulNow",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVURnUE5jcDhBNFJhM0hjTWdzVjFkYnU0Vk9Jd2hQUUNyZjFKYXloOHJ2Y2U2Rm9QWFZMb2c1eV9uWVhsUDBCb2NXRlRHMFVxU29id29tRWdCb3p3NWFhY2Z6WkZnbGhmQ3BpYUhpWmdrMHlSYkRDM0NTRmFxbWRNdG1sQUo4Y2h2TW5IZUFYcktPNjd2cHBULVlfNVkyWlBkdkRCS0pPVXUzUUkwUXBN?oc=5",
+      "publishedAt": "2026-12-14T00:28:12+08:00"
     },
     {
       "title": "Afghanistan: Two radio workers detained by Taliban over music ban",
       "source": "RadioInfo Asia",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEMxdVBJNVlycXZMdFRBTS1rY3hKYjU1V0xmNmo0d200NldoYjJZZlJ2MWM2MHJQTnYxWDl5MW8wSnh1eTNiUDQxWlZHZVVRZjZEdzdTV2Y5V0RXU29ncDRwa3JDR1UwZTZpUHB3ODVPZGlKR3dBY25udzBVWllYdGlST3ZGZzB2U2RfYXRQazB6OVljLWFnVlBzd0M5N21pb0E?oc=5",
-      "publishedAt": "2026-12-13T21:09:53+08:00"
+      "publishedAt": "2026-12-13T21:09:12+08:00"
     },
     {
       "title": "Taliban Detain Two Radio Journalists in Southern Afghanistan Over Ban on Music",
       "source": "KabulNow",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUJhSVJFMUxYc0VnYTRqQzlYb3R5T1ZIY1lhOWUzSkpiQklDZ01CVW1sQzBNYmFDZFdHWW4wX2g3cXZ2bFJrX3k0LWNOTS1fUm5pSlFfUkwwM1B4Ti1pSE1WN1ZxT0tBWEIzRDhnM29NRVo4SHpZdGd6VnJ6NjEzODgzeFZrN2FjYUxCNy1uYXh5cDgtZ0ZGVUtWQ0llcHdJaUFYYkxhUklIdHNx?oc=5",
       "publishedAt": "2026-12-13T20:39:23+08:00"
-    },
-    {
-      "title": "UNFPA Calls for Greater Support for Afghan Female Health Workers",
-      "source": "thekabultribune.com",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vYzBvQXZTT2hORzVCUW9JRmpkVGNVc0pDQU13R3lzNENEUjJTS1ZmamNnM3NXODZCQlU1SlA3UzJzTjJOWEdHeEI0RW9EVm8?oc=5",
-      "publishedAt": "2026-12-13T20:35:14+08:00"
     },
     {
       "title": "EU Allocates €5 Million Treat Malnutrition Among Children Afghanistan",
@@ -70,12 +76,6 @@
       "source": "ABNA English",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcHI5Rk1weFJrRmNkY1NpdS1Nb3Q4aHgyS1lrMUN6LThKa3hTcmFYdnJlUVRtM1g3d2o3YjlMLWFiLU45and5MFNTMGpGaWVHTXRzMTMwcGJrQmhqemhhWkRYU0FVTWRWY0VBVWhsUV9uOHVNck9JS0tpYWRXdnp1c2RucUtZUHJfckZqR3NlX3VmOXN4T01IOFljTzNMQQ?oc=5",
       "publishedAt": "2026-12-13T19:32:00+08:00"
-    },
-    {
-      "title": "UNFPA Calls for Support to Female Health Workers in Afghanistan",
-      "source": "Khaama Press",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yMTdZc291OG81VzVCUXJVQUxDWHEyTXR3WWRkeGpSdlpSOThuSzhPVmdBMTZvUzNlTFNTVWFlcWNyeHgyTGlSSGppeHpVUnpZVjVlWGRRYzRtZVF0UXhrb2pGX09xak41YkZ1N1dLUW9tWGJGLUhzZ2JEOA?oc=5",
-      "publishedAt": "2026-12-13T18:40:41+08:00"
     }
   ]
 }
