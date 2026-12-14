@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2026-12-08",
-    "asOfLabel": "8 Dec 2026 ~6:30 AM HKT (seasonal pools unchanged; upcoming New Year's 2027 2 km baby pool noted)",
+    "asOf": "2026-12-14",
+    "asOfLabel": "14 Dec 2026 ~10:30 PM HKT (Leek Duck eggs chart Updated Dec 13: Adventure Sync lists filled in)",
     "season": "Daydream Destinations",
     "seasonWindow": "Tue 1 Dec 2026 10:00 AM – Mon 1 Mar 2027 10:00 AM local",
     "sources": [
       {
-        "name": "Leek Duck Eggs (Updated Nov 30, 2026)",
+        "name": "Leek Duck Eggs (Updated Dec 13, 2026)",
         "url": "https://leekduck.com/eggs/"
       },
       {
@@ -35,15 +35,16 @@
       }
     ],
     "notes": [
-      "Pools compiled from Leek Duck eggs chart (Updated Nov 30, 2026) and cross-checked with ScrapedDuck and the official Daydream Destinations season page.",
+      "Pools compiled from Leek Duck eggs chart (Updated Dec 13, 2026) and cross-checked with ScrapedDuck and the official Daydream Destinations season page.",
       "Hatch rates are not published by Niantic — not listed.",
       "Shiny flags: true only when Leek Duck cards show a shiny icon (and ScrapedDuck canBeShiny matches). Yamper (2 km), Flittle (5 km), and Maschiff (5 km Adventure Sync) are not marked shiny. Sobble (1 km) is now marked shiny on the new-season chart.",
       "Egg contents are fixed at pickup; event eggs can temporarily override seasonal pools. No Tropical Paradise event egg override is published (official + Leek Duck event page).",
-      "5 km and 10 km Adventure Sync lists are incomplete — only species revealed in the season announcement, rarity unconfirmed (Leek Duck).",
+      "14 Dec evening: Leek Duck eggs chart (Updated Dec 13, 2026) now lists the fuller Adventure Sync pools, and those sections are no longer marked incomplete. 5 km AS: Chingling, Happiny, Sableye, Tyrogue, Maschiff. 10 km AS: Gible, Toxel, Druddigon, Drampa, Frigibax. ScrapedDuck matches. The season announcement page still describes the originally revealed AS lists as incomplete.",
       "1 km starter pool is unchanged from the prior season except shiny Sobble is now marked on the chart.",
       "7 km Friend Gift, 7 km Route / Mateo, and 12 km Strange Egg species are unchanged versus the late Twilight Trails lists.",
       "New or moved species this season: 2 km adds Yamper, Swablu, Vulpix and drops Pichu, Togepi, Tadbulb; 5 km adds Flittle and Lickitung and drops Fidough, Sizzlipede, Maschiff (Maschiff moves to 5 km AS), and regional Mime Jr.; 10 km adds Goomy and drops Impidimp and Frigibax (Frigibax moves to 10 km AS); 10 km AS now Gible, Drampa, Frigibax (incomplete).",
-      "Daydream Destinations pools are now live worldwide after 10:00 AM local Tue 1 Dec. Eggs obtained before that local start still hatch the previous Twilight Trails pool."
+      "Daydream Destinations pools are now live worldwide after 10:00 AM local Tue 1 Dec. Eggs obtained before that local start still hatch the previous Twilight Trails pool.",
+      "14 Dec 2026 ~10:30 PM HKT: Adventure Sync egg pools updated from the Leek Duck chart dated Dec 13. Other distance pools unchanged. Upcoming New Year's 2027 2 km baby pool still noted, not live."
     ]
   },
   "eggs": [
@@ -496,16 +497,16 @@
       "label": "5 km Adventure Sync",
       "source": "Weekly Adventure Sync (25 km milestone)",
       "window": "Daydream Destinations season (LIVE worldwide after 10:00 AM local Tue 1 Dec). Eggs picked up before the season start still hatch the Twilight Trails pool.",
-      "incomplete": true,
+      "incomplete": false,
       "pokemon": [
         {
-          "name": "Tyrogue",
-          "pokeapiId": 236,
+          "name": "Chingling",
+          "pokeapiId": 433,
           "sprite": {
-            "pokeapiId": 236,
-            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/236.png"
+            "pokeapiId": 433,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/433.png"
           },
-          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/236.png",
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/433.png",
           "shiny": true
         },
         {
@@ -519,6 +520,26 @@
           "shiny": true
         },
         {
+          "name": "Sableye",
+          "pokeapiId": 302,
+          "sprite": {
+            "pokeapiId": 302,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/302.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/302.png",
+          "shiny": true
+        },
+        {
+          "name": "Tyrogue",
+          "pokeapiId": 236,
+          "sprite": {
+            "pokeapiId": 236,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/236.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/236.png",
+          "shiny": true
+        },
+        {
           "name": "Maschiff",
           "pokeapiId": 942,
           "sprite": {
@@ -528,8 +549,7 @@
           "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/942.png",
           "shiny": false
         }
-      ],
-      "incompleteNote": "Leek Duck: only Pokémon revealed in the Daydream Destinations season announcement are listed. This list is incomplete, and rarity tiers are unconfirmed."
+      ]
     },
     {
       "id": "7km",
@@ -759,7 +779,7 @@
       "label": "10 km Adventure Sync",
       "source": "Weekly Adventure Sync (50 km milestone)",
       "window": "Daydream Destinations season (LIVE worldwide after 10:00 AM local Tue 1 Dec). Eggs picked up before the season start still hatch the Twilight Trails pool.",
-      "incomplete": true,
+      "incomplete": false,
       "pokemon": [
         {
           "name": "Gible",
@@ -769,6 +789,26 @@
             "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/443.png"
           },
           "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/443.png",
+          "shiny": true
+        },
+        {
+          "name": "Toxel",
+          "pokeapiId": 848,
+          "sprite": {
+            "pokeapiId": 848,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/848.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/848.png",
+          "shiny": true
+        },
+        {
+          "name": "Druddigon",
+          "pokeapiId": 621,
+          "sprite": {
+            "pokeapiId": 621,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/621.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/621.png",
           "shiny": true
         },
         {
@@ -791,8 +831,7 @@
           "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/996.png",
           "shiny": true
         }
-      ],
-      "incompleteNote": "Leek Duck: only Pokémon revealed in the Daydream Destinations season announcement are listed. This list is incomplete, and rarity tiers are unconfirmed."
+      ]
     },
     {
       "id": "12km",
