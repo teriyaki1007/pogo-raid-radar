@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2026-12-14",
-    "asOfLabel": "14 Dec 2026 ~10:30 PM HKT (Champions Celebration 1★/3★ ended in UTC+5:30+; Max Monday Dynamax Eevee ended in UTC+6:30+; December Community Day ended worldwide; Adventure Sync eggs updated)",
+    "asOf": "2026-12-15",
+    "asOfLabel": "15 Dec 2026 ~6:30 AM HKT (Champions Celebration 1★/3★ ended in UTC-2+; Max Monday Dynamax Eevee ended in UTC-1+; January 2027 raid schedule added)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
       "urgent": true,
-      "text": "Evening refresh 14 Dec 2026 ~10:30 PM HKT: Pokémon Champions Celebration Event, including event 1★ Bagon, Litten, and Frigibax and 3★ Raichu, Garchomp, and Rillaboom, ends Mon 14 Dec 8:00 PM local. As of ~10:30 PM HKT Mon 14 Dec, that window has ended in UTC+5:30 and east, including Hong Kong, India, and zones further east; it stays LIVE until 8:00 PM local in UTC+5 and west. Special Backgrounds on raid encounters end with that event window, not with the extra 5★/Mega day. No published 1★/3★ replacement is listed yet for after Mon 14 Dec 8:00 PM local (Leek Duck current bosses still show the Champions 1★/3★; Winter Holiday event 1★/3★ start Tue 22 Dec 10:00 AM local). Mega Gengar and Pokémon Champions Celebration 5★ (Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago) stay LIVE worldwide through Tue 15 Dec 10:00 PM local; the daily 5★ order is still unannounced (Leek Duck). December Community Day 2026 (Sat 12 and Sun 13 Dec, 2:00–5:00 PM local) and the Buddy Bisharp → Kingambit window (through Sun 13 Dec 9:00 PM local) have now ended worldwide. Max Monday Dynamax Eevee (Mon 14 Dec 6:00 AM–9:00 PM local) has ended in UTC+6:30 and east, including Hong Kong, and stays LIVE until 9:00 PM local in UTC+6 and west. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Later windows otherwise unchanged (Ho-Oh + Mega Skarmory Wed 16–Tue 22 Dec; Lugia + Mega Glalie Wed 23–Tue 29 Dec; Therians + Mega Falinks Wed 30 Dec–Tue 5 Jan 2027; Clone Special Raid Day Sat 19 Dec; Winter Holiday raids Tue 22–Mon 28 Dec; New Year's 2027 raids Tue 29 Dec–Mon 4 Jan 2027). Eggs: Leek Duck eggs chart is now Updated Dec 13, 2026. Adventure Sync pools now list 5 km Chingling, Happiny, Sableye, Tyrogue, and Maschiff, and 10 km Gible, Toxel, Druddigon, Drampa, and Frigibax. Other distance pools unchanged. Upcoming New Year's 2 km Eggs still noted. Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
+      "text": "Morning refresh 15 Dec 2026 ~6:30 AM HKT: Pokémon Champions Celebration event 1★ Bagon, Litten, and Frigibax and 3★ Raichu, Garchomp, and Rillaboom (ended Mon 14 Dec 8:00 PM local) have now ended in UTC-2 and east, including Hong Kong; they stay LIVE until 8:00 PM local Monday in UTC-3 and west. No published 1★/3★ replacement is listed yet (Leek Duck current bosses still show the Champions 1★/3★; Winter Holiday event 1★/3★ start Tue 22 Dec 10:00 AM local). Max Monday Dynamax Eevee (Mon 14 Dec 6:00 AM–9:00 PM local) has ended in UTC-1 and east, including Hong Kong, and stays LIVE until 9:00 PM local Monday in UTC-2 and west. Mega Gengar and Pokémon Champions Celebration 5★ (Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago) stay LIVE worldwide through Tue 15 Dec 10:00 PM local; the daily 5★ order is still unannounced. Next: Ho-Oh 5★ + Mega Skarmory Wed 16 Dec 6:00 AM local. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. New from the official January 2027 Content Update (14 Dec) + Leek Duck: January raid schedule added — Mega Latios Wed 6–Tue 12 Jan (Raid Hour Wed 6 Jan), Shadow Palkia 5★ Wed 6 Jan–Tue 2 Feb, Super Mega Raid Day Sat 9 Jan 2–5 PM (boss not announced), Mega Latias Wed 13–Tue 19 Jan (Raid Hour Wed 13 Jan), Raikou/Entei/Suicune 5★ + Mega Mawile Wed 20–Tue 26 Jan (Raid Hour Wed 20 Jan), Reshiram 5★ + Mega Steelix Wed 27 Jan–Tue 2 Feb (Raid Hour Wed 27 Jan), Super Mega Raid Day Sat 30 Jan 2–5 PM (boss not announced). GO Hub notes the official schedule lists no separate 5★ bosses for Jan 6–19. Eggs unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -251,6 +251,42 @@
       {
         "name": "Leek Duck — December Community Day 2026",
         "url": "https://leekduck.com/events/december-communityday2026/"
+      },
+      {
+        "name": "Pokémon GO — January 2027 Content Update",
+        "url": "https://pokemongo.com/news/monthly-content-update-jan2027"
+      },
+      {
+        "name": "GO Hub — January 2027 Events",
+        "url": "https://pokemongohub.net/post/event/pokemon-go-january-2027-events/"
+      },
+      {
+        "name": "Leek Duck — Mega Latios (Jan 2027)",
+        "url": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/"
+      },
+      {
+        "name": "Leek Duck — Mega Latias (Jan 2027)",
+        "url": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/"
+      },
+      {
+        "name": "Leek Duck — Mega Mawile (Jan 2027)",
+        "url": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/"
+      },
+      {
+        "name": "Leek Duck — Mega Steelix (Jan 2027)",
+        "url": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/"
+      },
+      {
+        "name": "Leek Duck — Shadow Palkia (Jan 2027)",
+        "url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
+      },
+      {
+        "name": "Leek Duck — Raikou, Entei, Suicune 5★ (Jan 2027)",
+        "url": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/"
+      },
+      {
+        "name": "Leek Duck — Reshiram 5★ (Jan 2027)",
+        "url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/"
       }
     ],
     "disclaimer": "Raid Radar is an unofficial fan project and is not affiliated with Niantic, The Pokémon Company, or Nintendo. Data compiled from community and official sources as of the as-of date. Egg hatch rates and many shiny odds are unpublished."
@@ -4576,7 +4612,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC+5 and west)",
+      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
       "windowStart": "2026-12-08T10:00:00",
       "windowEnd": "2026-12-14T20:00:00",
       "shiny": true,
@@ -4593,7 +4629,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/371.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/371.png",
-      "notes": "Event 1★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC+5 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Dragon. Weak to Ice, Dragon, and Fairy. Hundo 660 (826 Windy) — Leek Duck Champions Celebration page. Easy solo.",
+      "notes": "Event 1★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Dragon. Weak to Ice, Dragon, and Fairy. Hundo 660 (826 Windy) — Leek Duck Champions Celebration page. Easy solo.",
       "types": [
         "Dragon"
       ],
@@ -4638,7 +4674,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC+5 and west)",
+      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
       "windowStart": "2026-12-08T10:00:00",
       "windowEnd": "2026-12-14T20:00:00",
       "shiny": true,
@@ -4655,7 +4691,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/725.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/725.png",
-      "notes": "Event 1★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC+5 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Fire. Weak to Water, Ground, and Rock. Hundo 591 (739 Sunny) — Leek Duck Champions Celebration page. Easy solo.",
+      "notes": "Event 1★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Fire. Weak to Water, Ground, and Rock. Hundo 591 (739 Sunny) — Leek Duck Champions Celebration page. Easy solo.",
       "types": [
         "Fire"
       ],
@@ -4700,7 +4736,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC+5 and west)",
+      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
       "windowStart": "2026-12-08T10:00:00",
       "windowEnd": "2026-12-14T20:00:00",
       "shiny": true,
@@ -4718,7 +4754,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/996.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/996.png",
-      "notes": "Event 1★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC+5 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Dragon/Ice. Weak to Fighting, Rock, Steel, Dragon, and Fairy. No double weakness. Hundo 712 (891 Windy/Snow) — Leek Duck Champions Celebration page. Easy solo.",
+      "notes": "Event 1★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Dragon/Ice. Weak to Fighting, Rock, Steel, Dragon, and Fairy. No double weakness. Hundo 712 (891 Windy/Snow) — Leek Duck Champions Celebration page. Easy solo.",
       "types": [
         "Dragon",
         "Ice"
@@ -4766,7 +4802,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC+5 and west)",
+      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
       "windowStart": "2026-12-08T10:00:00",
       "windowEnd": "2026-12-14T20:00:00",
       "shiny": true,
@@ -4783,7 +4819,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/26.png",
-      "notes": "Event 3★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC+5 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Electric. Weak to Ground. Hundo 1247 (1558 Rainy) — Leek Duck Champions Celebration page. Easy solo/duo.",
+      "notes": "Event 3★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Electric. Weak to Ground. Hundo 1247 (1558 Rainy) — Leek Duck Champions Celebration page. Easy solo/duo.",
       "types": [
         "Electric"
       ],
@@ -4826,7 +4862,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC+5 and west)",
+      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
       "windowStart": "2026-12-08T10:00:00",
       "windowEnd": "2026-12-14T20:00:00",
       "shiny": true,
@@ -4844,7 +4880,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/445.png",
-      "notes": "Event 3★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC+5 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Dragon/Ground. Ice is a double weakness; also weak to Dragon and Fairy. Hundo 2264 (2830 Windy/Sunny) — Leek Duck Champions Celebration page.",
+      "notes": "Event 3★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Dragon/Ground. Ice is a double weakness; also weak to Dragon and Fairy. Hundo 2264 (2830 Windy/Sunny) — Leek Duck Champions Celebration page.",
       "types": [
         "Dragon",
         "Ground"
@@ -4890,7 +4926,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC+5 and west)",
+      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
       "windowStart": "2026-12-08T10:00:00",
       "windowEnd": "2026-12-14T20:00:00",
       "shiny": true,
@@ -4907,7 +4943,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/812.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/812.png",
-      "notes": "Event 3★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC+5 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Grass. Weak to Fire, Ice, Poison, Flying, and Bug. Hundo 1899 (2374 Sunny) — Leek Duck Champions Celebration page. Easy solo/duo.",
+      "notes": "Event 3★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Grass. Weak to Fire, Ice, Poison, Flying, and Bug. Hundo 1899 (2374 Sunny) — Leek Duck Champions Celebration page. Easy solo/duo.",
       "types": [
         "Grass"
       ],
@@ -6450,7 +6486,7 @@
       "id": "dec9-raid-rotation",
       "when": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "title": "Gym rotation from Wed 9 Dec (Mega Gengar + Champions 5★) (LIVE worldwide)",
-      "impact": "Mega Gengar in Mega Raids and Pokémon Champions Celebration 5★ (Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago) from Wed 9 Dec 6:00 AM through Tue 15 Dec 10:00 PM local (official + Leek Duck + GO Hub). As of this 10 Dec ~10:30 PM HKT refresh, that rotation is LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. The 5★ bosses are a seasonal rotation with scheduled appearances; the daily order has not been announced (Leek Duck). Raid Hour Wed 9 Dec 6:00–7:00 PM local — all Champions 5★ can appear (GO Hub December Raid Hour schedule + Leek Duck Champions 5★ page) — has now ended worldwide, including the Americas, Alaska, Hawaii, and remaining western time zones. The previous Regidrago 5★ / Mega Slowbro rotation has ended worldwide after 10:00 PM local Tue 8 Dec. Event 1★/3★ (Bagon, Litten, Frigibax / Raichu, Garchomp, Rillaboom) end Mon 14 Dec 8:00 PM local: as of ~10:30 PM HKT Mon 14 Dec they have ended in UTC+5:30 and east, including Hong Kong, and stay LIVE until 8:00 PM local in UTC+5 and west. No published 1★/3★ replacement is listed yet. Special Backgrounds on raid encounters are only during the Celebration event window through Mon 14 Dec 8:00 PM local, not the extra 5★/Mega day through Tue 15 Dec.",
+      "impact": "Mega Gengar in Mega Raids and Pokémon Champions Celebration 5★ (Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago) from Wed 9 Dec 6:00 AM through Tue 15 Dec 10:00 PM local (official + Leek Duck + GO Hub). As of this 10 Dec ~10:30 PM HKT refresh, that rotation is LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. The 5★ bosses are a seasonal rotation with scheduled appearances; the daily order has not been announced (Leek Duck). Raid Hour Wed 9 Dec 6:00–7:00 PM local — all Champions 5★ can appear (GO Hub December Raid Hour schedule + Leek Duck Champions 5★ page) — has now ended worldwide, including the Americas, Alaska, Hawaii, and remaining western time zones. The previous Regidrago 5★ / Mega Slowbro rotation has ended worldwide after 10:00 PM local Tue 8 Dec. Event 1★/3★ (Bagon, Litten, Frigibax / Raichu, Garchomp, Rillaboom) end Mon 14 Dec 8:00 PM local: as of ~6:30 AM HKT Tue 15 Dec they have ended in UTC-2 and east, including Hong Kong, and stay LIVE until 8:00 PM local Monday in UTC-3 and west. No published 1★/3★ replacement is listed yet. Special Backgrounds on raid encounters are only during the Celebration event window through Mon 14 Dec 8:00 PM local, not the extra 5★/Mega day through Tue 15 Dec.",
       "urgent": true
     },
     {
@@ -6462,9 +6498,9 @@
     },
     {
       "id": "pokemon-champions-celebration-2026",
-      "when": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC+5 and west)",
-      "title": "Pokémon Champions Celebration Event (ended in UTC+5:30+; live in UTC+5 and west)",
-      "impact": "Official + Leek Duck: event 1★ Bagon, Litten, and Frigibax and 3★ Raichu, Garchomp, and Rillaboom from Tue 8 Dec 10:00 AM through Mon 14 Dec 8:00 PM local. As of this 14 Dec ~10:30 PM HKT refresh, that 1★/3★ window has ended in UTC+5:30 and east, including Hong Kong; it stays LIVE until 8:00 PM local Monday in UTC+5 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only. No published 1★/3★ replacement is listed yet for after this window. Champions 5★ and Mega Gengar are a separate gym rotation through Tue 15 Dec 10:00 PM local, still LIVE worldwide (see that event).",
+      "when": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
+      "title": "Pokémon Champions Celebration Event (ended in UTC-2+; live in UTC-3 and west)",
+      "impact": "Official + Leek Duck: event 1★ Bagon, Litten, and Frigibax and 3★ Raichu, Garchomp, and Rillaboom from Tue 8 Dec 10:00 AM through Mon 14 Dec 8:00 PM local. As of this 15 Dec ~6:30 AM HKT refresh, that 1★/3★ window has ended in UTC-2 and east, including Hong Kong, Europe, Africa, and eastern South America; it stays LIVE until 8:00 PM local Monday in UTC-3 and west (the Americas from UTC-3 westward, including Alaska and Hawaii). Shiny-eligible; raid encounters may have a Special Background during this event window only. No published 1★/3★ replacement is listed yet for after this window (Leek Duck current bosses still show the Champions 1★/3★). Champions 5★ and Mega Gengar are a separate gym rotation through Tue 15 Dec 10:00 PM local, still LIVE worldwide (see that event).",
       "urgent": true
     },
     {
@@ -6476,9 +6512,9 @@
     },
     {
       "id": "max-monday-eevee-dec14",
-      "when": "Mon 14 Dec 6:00 AM – 9:00 PM local (ENDED after 9:00 PM local Monday in UTC+6:30 and east, including Hong Kong; still LIVE until 9:00 PM local Monday in UTC+6 and west)",
-      "title": "Max Monday: Dynamax Eevee (ended in UTC+6:30+; live in UTC+6 and west)",
-      "impact": "Featured Dynamax Eevee in Max Battles Mon 14 Dec 6:00 AM–9:00 PM local (Leek Duck events). As of this 14 Dec ~10:30 PM HKT refresh, the window has ended after 9:00 PM local Monday in UTC+6:30 and east, including Hong Kong. It stays LIVE until 9:00 PM local Monday in UTC+6 and west. Power Spots refresh more frequently, and additional Power Spots are active on Mondays. Source: Leek Duck Max Mondays events list.",
+      "when": "Mon 14 Dec 6:00 AM – 9:00 PM local (ENDED after 9:00 PM local Monday in UTC-1 and east, including Hong Kong; still LIVE until 9:00 PM local Monday in UTC-2 and west)",
+      "title": "Max Monday: Dynamax Eevee (ended in UTC-1+; live in UTC-2 and west)",
+      "impact": "Featured Dynamax Eevee in Max Battles Mon 14 Dec 6:00 AM–9:00 PM local (Leek Duck events). As of this 15 Dec ~6:30 AM HKT refresh, the window has ended after 9:00 PM local Monday in UTC-1 and east, including Hong Kong. It stays LIVE until 9:00 PM local Monday in UTC-2 and west. Power Spots refresh more frequently, and additional Power Spots are active on Mondays. Source: Leek Duck Max Mondays events list.",
       "urgent": true
     },
     {
@@ -6556,6 +6592,83 @@
       "when": "Wed 30 Dec 6:00–7:00 PM local (upcoming)",
       "title": "Raid Hour: Therian Tornadus, Thundurus, and Landorus (upcoming)",
       "impact": "Denser 5★ Therian Tornadus, Thundurus, and Landorus raids Wed 30 Dec 6:00–7:00 PM local (Leek Duck). The Therian 5★ window runs through Tue 5 Jan 2027 10:00 PM local.",
+      "urgent": false
+    },
+    {
+      "id": "mega-latios-jan6",
+      "when": "Wed 6 Jan 2027 6:00 AM – Tue 12 Jan 2027 10:00 PM local (upcoming)",
+      "title": "Mega Latios in Mega Raids (upcoming)",
+      "impact": "Mega Latios in Mega Raids, Wed 6 Jan 2027 6:00 AM through Tue 12 Jan 2027 10:00 PM local (official January 2027 Content Update + Leek Duck). Shiny Latios possible. Raid Hour Wed 6 Jan 6:00–7:00 PM local. GO Hub notes the official schedule lists no separate 5★ bosses for Jan 6–19.",
+      "urgent": false
+    },
+    {
+      "id": "raid-hour-mega-latios-jan6",
+      "when": "Wed 6 Jan 2027 6:00–7:00 PM local (upcoming)",
+      "title": "Raid Hour: Mega Latios (upcoming)",
+      "impact": "Mega Latios Raid Hour, Wed 6 Jan 2027 6:00–7:00 PM local (Leek Duck + GO Hub January schedule).",
+      "urgent": false
+    },
+    {
+      "id": "shadow-palkia-jan6",
+      "when": "Wed 6 Jan 2027 6:00 AM – Tue 2 Feb 2027 10:00 PM local (upcoming)",
+      "title": "Shadow Palkia 5★ Shadow Raids (upcoming)",
+      "impact": "Shadow Palkia in five-star Shadow Raids, Wed 6 Jan 2027 6:00 AM through Tue 2 Feb 2027 10:00 PM local (official January 2027 Content Update + Leek Duck). Replaces Shadow Dialga, whose package ends Tue 5 Jan 2027. GO Hub lists Shadow Palkia hundo 2280 / 2850 weather-boosted. Shadow raid hundo 1/1000 (IV floor 6/6/6). Shadow 1★/3★ for this package not yet published.",
+      "urgent": false
+    },
+    {
+      "id": "super-mega-raid-day-jan9",
+      "when": "Sat 9 Jan 2027 2:00–5:00 PM local (upcoming)",
+      "title": "Super Mega Raid Day (upcoming; boss not announced)",
+      "impact": "Super Mega Raid Day, Sat 9 Jan 2027 2:00–5:00 PM local (Leek Duck: “Stay tuned for more details”). Featured Mega not announced yet.",
+      "urgent": false
+    },
+    {
+      "id": "mega-latias-jan13",
+      "when": "Wed 13 Jan 2027 6:00 AM – Tue 19 Jan 2027 10:00 PM local (upcoming)",
+      "title": "Mega Latias in Mega Raids (upcoming)",
+      "impact": "Mega Latias in Mega Raids, Wed 13 Jan 2027 6:00 AM through Tue 19 Jan 2027 10:00 PM local (official January 2027 Content Update + Leek Duck). Shiny Latias possible. Raid Hour Wed 13 Jan 6:00–7:00 PM local. GO Hub notes the official schedule lists no separate 5★ bosses for Jan 6–19.",
+      "urgent": false
+    },
+    {
+      "id": "raid-hour-mega-latias-jan13",
+      "when": "Wed 13 Jan 2027 6:00–7:00 PM local (upcoming)",
+      "title": "Raid Hour: Mega Latias (upcoming)",
+      "impact": "Mega Latias Raid Hour, Wed 13 Jan 2027 6:00–7:00 PM local (Leek Duck + GO Hub January schedule).",
+      "urgent": false
+    },
+    {
+      "id": "legendary-beasts-mega-mawile-jan20",
+      "when": "Wed 20 Jan 2027 6:00 AM – Tue 26 Jan 2027 10:00 PM local (upcoming)",
+      "title": "Raikou, Entei, and Suicune 5★ and Mega Mawile (upcoming)",
+      "impact": "Raikou, Entei, and Suicune in five-star raids and Mega Mawile in Mega Raids, Wed 20 Jan 2027 6:00 AM through Tue 26 Jan 2027 10:00 PM local (official January 2027 Content Update + Leek Duck). All shiny-eligible. Raid Hour Wed 20 Jan 6:00–7:00 PM local features Raikou, Entei, and Suicune.",
+      "urgent": false
+    },
+    {
+      "id": "raid-hour-legendary-beasts-jan20",
+      "when": "Wed 20 Jan 2027 6:00–7:00 PM local (upcoming)",
+      "title": "Raid Hour: Raikou, Entei, and Suicune (upcoming)",
+      "impact": "Raikou, Entei, and Suicune Raid Hour, Wed 20 Jan 2027 6:00–7:00 PM local (Leek Duck + GO Hub January schedule).",
+      "urgent": false
+    },
+    {
+      "id": "reshiram-mega-steelix-jan27",
+      "when": "Wed 27 Jan 2027 6:00 AM – Tue 2 Feb 2027 10:00 PM local (upcoming)",
+      "title": "Reshiram 5★ and Mega Steelix (upcoming)",
+      "impact": "Reshiram in five-star raids and Mega Steelix in Mega Raids, Wed 27 Jan 2027 6:00 AM through Tue 2 Feb 2027 10:00 PM local (official January 2027 Content Update + Leek Duck). Both shiny-eligible. Raid Hour Wed 27 Jan 6:00–7:00 PM local features Reshiram.",
+      "urgent": false
+    },
+    {
+      "id": "raid-hour-reshiram-jan27",
+      "when": "Wed 27 Jan 2027 6:00–7:00 PM local (upcoming)",
+      "title": "Raid Hour: Reshiram (upcoming)",
+      "impact": "Reshiram Raid Hour, Wed 27 Jan 2027 6:00–7:00 PM local (Leek Duck + GO Hub January schedule).",
+      "urgent": false
+    },
+    {
+      "id": "super-mega-raid-day-jan30",
+      "when": "Sat 30 Jan 2027 2:00–5:00 PM local (upcoming)",
+      "title": "Super Mega Raid Day (upcoming; boss not announced)",
+      "impact": "Super Mega Raid Day, Sat 30 Jan 2027 2:00–5:00 PM local (Leek Duck: “Stay tuned for more details”). Featured Mega not announced yet.",
       "urgent": false
     }
   ]
