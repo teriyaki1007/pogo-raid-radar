@@ -1,7 +1,7 @@
 {
   "iso2": "CW",
   "name": "Curaçao",
-  "updatedAt": "2026-12-14T17:04:18+08:00",
+  "updatedAt": "2026-12-14T23:07:36+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,16 +30,28 @@
   ],
   "headlines": [
     {
+      "title": "Germany won the match but Curaçao won our hearts: 24 World Cup memes for people who now identify as a proud Curaçao citizen",
+      "source": "Yahoo News Singapore",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wUHFmSWlfUWhJWWZiYkdlZzdVWmNUbUpHc1FSM3FVa2FVMXJMSHZXSVpseHVxSUNiQVg0QWFBdkFKU0d4ME9GT3BVbzBXbzRnTUlNR1dpbm16MWNNUDBlckZQLWVxOFdUODRoMFZOc01Qc1ZX?oc=5",
+      "publishedAt": "2026-12-14T21:30:00+08:00"
+    },
+    {
+      "title": "SOAB Seeks Young Caribbean Professionals to Strengthen Public Administration in Curaçao",
+      "source": "Curaçao Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORHAzYjZJT3YtWXc1eUNfZjIyQWR3S2tpM0t3VXJyYnFxRlIwZERWbkx3MThERWw0VDdOand2UWZLaUd3YzZhRTh5MFk1NXBoZHBPS3FZNFR2RmFSMG5WdVFSVHBDN0taQll1SWN1UnJZQk1QQTVIRERybUlKYnd1WXRGM3Rrd0RRMXRVcGsyLUZjYjR5Q0dIUzBBeUR5TmZFekptREV1YzY0RXUxUmExb09zSnlmN3hESzhYQ2ZsWjFEWW9qWHNfWlVCMA?oc=5",
+      "publishedAt": "2026-12-14T20:17:58+08:00"
+    },
+    {
+      "title": "Healthcare and Education Reforms in Curaçao Face Delays as Country Package Deadline Approaches",
+      "source": "Curaçao Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRU11ZGZMYXVKcXN2aWxhXzFZMFBfNFNBT3lNZVJFUC1jR2NkclVVWG96SW50OTJqaEYya2Z3WGtkSEJEUlRuOVZXYkI5UElHR1FyeTJoZmdhS05VRGFpTXhkXzd1aWZWMjc2Q2V4MlpaMGJiNjd0M2t0ckUwakgyZHMtSW9HczUwU29fQmVPa0VzZzU1S3JPRVo2WVdmTTJPd3M5aEJVd1R4M3FoTURKWGc2eEp5WVR0UXdmVEJ1ZTZBcnBFbm9mR0dxbHZ0Q095b19yMDZLUGY?oc=5",
+      "publishedAt": "2026-12-14T20:16:16+08:00"
+    },
+    {
       "title": "Fewer than 15% of Curaçao’s care homes have licences, ombudsman finds",
       "source": "Antigua News",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS2VpUG5kR0dHOVYyRXlLLTdTNHRyclFha1RYRjFQZldNdkYyV0xJazVBdFFGMkdYTFN6RURfb1pIZDFRSWFTaEJfa2o2MEg3UUNXcG0xOEt2eTdHTHRwU3k0T1RXYTVDQ3pqNTZfZXotbUl5QVJEUXUyYlZoNzc4NjNlXzJsTENKQzVOb01palFQOUU?oc=5",
       "publishedAt": "2026-12-14T13:16:01+08:00"
-    },
-    {
-      "title": "Traffic and Transport Department Urges Greater Attention to Trailer Safety on Curaçao’s Roads",
-      "source": "Curaçao Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQXBTdUlhSE5BWHl6eWJ6SHhUTlZ1MzFvN0d2eWtFVDMzRUxNT2JzaWprQ3JRWkhEMXF6d25VS0NsSEVycFhUbXNnSUxXeHJjLUI1anM0T1JlWGxzTVl3UWh2cm9OTXpIcUM4ZkUwUzBNTjZ1SU5Za3RHSGNsTU9vRFVmM3RHcFREalJvQnRWVU9qWmhnY3ZwTWp4TXpKMTlzQi1ZekhibjhFRE9FVm1zWTlGd2o4Z2JIVTdhMEdZVXdKYnVjemwyX2FOUnJBQ0hqa1E?oc=5",
-      "publishedAt": "2026-12-11T16:00:00+08:00"
     },
     {
       "title": "Curaçao and PAHO/WHO Chart a Path Forward for AI, Cybersecurity and Telehealth",
@@ -64,18 +76,6 @@
       "source": "DIVE Magazine",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT3JCN2xsN21Ic2U1MV9mc2NfVGxGUFh0akpRNWxXZEppZGRibWRWVkpEdElhclJmM2p2Nm1EV2FGT0MySEpJcDR0LUtDdUlNM1VuZE5YMlNNVzRjcVZ5VWV4M094RFpCb0FlRklEdVVPbXZSLVRaQVZpeklzdHMxZjM3eW5WYkVTZlFkZlAxY3MwVzZjUFZGV2N0UWhMMUQ4VGRwWUd0VF8tYmc?oc=5",
       "publishedAt": "2026-12-04T23:10:19+08:00"
-    },
-    {
-      "title": "Curaçao welcomes the region’s air navigation leaders",
-      "source": "ATC Network",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQzJXb2hZRGpOMUNtS2ZwWGFZNkE4dkdYRXdYRFNEMEFJdUt6TjM4Y3NEY0FpUF9rYlBOOHNtSHprMUtMTzBFanA3LUs3QlZlUkRZeXdPeDFRbFVOTHM0ZW9YMUtPVlQ1ZTlQMzBhTEpXSVNXblRScmhiWk1HXzZaalVscXAxT2ZlS1JMZUVlMTRMRzcySE1SVA?oc=5",
-      "publishedAt": "2026-12-03T03:14:56+08:00"
-    },
-    {
-      "title": "Curaçao Advances Mental Health Care with a New Cohort of Local mhGAP Trainers",
-      "source": "Pan American Health Organization (PAHO)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSU9pQWpZUE1EaTNpTUtXbmdUTHhtMHNmLVBlQ2RVb2pOdDNVX0dmZjF1TzZtOEZEbkJoMTlVRkZEUTFBY3Zob0QtQ1lTZWYzdVdpV2NiMXhzMmtvcFhpUEZuWDlncFdFZUcwaTlydks1TzhCVmJPcjZYRmtfeEEyOWdKdWhZeUd2WU1scS0yS05LekFUZnpUTWFKNl9zTE9XUlRiWWRwLTI5U0U?oc=5",
-      "publishedAt": "2026-11-25T16:00:00+08:00"
     }
   ]
 }
