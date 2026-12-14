@@ -1,7 +1,7 @@
 {
   "iso2": "NC",
   "name": "New Caledonia",
-  "updatedAt": "2026-12-14T23:07:36+08:00",
+  "updatedAt": "2026-12-15T05:11:14+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,18 @@
   ],
   "headlines": [
     {
+      "title": "Glencore sells New Caledonia nickel stake for just $1",
+      "source": "Canadian Mining Journal",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRHN4UVdyOWtvNWEwenIybDZ1U21lS2VIRkhwTVVTMXJDZ0tTRDRyLXB5XzRZbktIU0lKRW44OGtYMGQ3ZWVwZjFUWXRLdUticF9FbWxEVUlzTU13WFBtbVNJLWRMeXk1WmdtbHIyUFEzTkFvU0hSTktZS1JjaVpZMGNPZm15THZlT2stZkJtTHlNYUIyRDYxNnZoXzY?oc=5",
+      "publishedAt": "2026-12-15T01:09:20+08:00"
+    },
+    {
+      "title": "New Caledonia: the Pacific territory waits on a French election",
+      "source": "Lowy Institute",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaG5fTVRENl8zbnpCR1h0QVhzSmpvUkRGYjdIdWZNVmJXUndwUUNBdG9OWWdtU21CRjAxYkNTT0FOVmNTTnBXYm91aTRxUUQtaWVDTUZONlJxUU5OM0NyWHNZSWRka21wSWFIVGRZS2tPMVVIYmpBYmMtUHdhQlJpN1FpemYyOEtFUTY4RHc0NURHZkV3WFZqajgxeXMzemVYdjdOQ0J5RW1kZllV?oc=5",
+      "publishedAt": "2026-12-15T00:00:00+08:00"
+    },
+    {
       "title": "New Caledonia's independence movement backs Mélenchon for president",
       "source": "RFI",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY01QU2EtVDdjRWhHdDdhZmhWc1JXM2dCV1JBblJZU29BSWxscDJ2UkEyWnRacnNhVkhiem5teWw3WGx0alBjRXFBUjd0VjZGV1Nub0xUVkoxbnJObEhYdTh6aDgzRlg2M1RTZlBhRndRRWZJTHBrVGQ0eEVReHJRQ3h5N1lIejlBMm1zdG5BX1RCR3dPRlVOQklwRTl1X1REMWJFeXMwUG1qak5OeUFwU1N3ZUF1QQ?oc=5",
@@ -49,15 +61,9 @@
     },
     {
       "title": "Beyond the beaches: The undiscovered side of New Caledonia",
-      "source": "SMH.com.au",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRExmVmFyNEZ0UjZaZGlic1hUVi04eGRSQ3dZRWdVR2JJdmZRaEsxbm1wTU5wUVQtMHg1QmVlaDVOd2VDY19KbW0ySUR5UkpOMTBySzd2bnZuOWpiRWQyVTNMMnUwNk5McTJDd3hGSnhZVU10RWtMRjVweVJQelpoMHRxb25xd0d0NVlXVVU2b3I5Yk5sa015WDlkS2QyRGkyZ2RFbkF4NlZaV2gwd0M3XzcyX2NpYVlhcTlSUUtQVVE?oc=5",
-      "publishedAt": "2026-12-14T02:00:00+08:00"
-    },
-    {
-      "title": "Glencore sells New Caledonia nickel stake for just $1",
-      "source": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaVJYTzh2R3BObEhOSk02dnpEeGVmeHVseXZJbzg4YkVabDNCdTdnRjVFZXdvZ1N2UlFFY1FMM1N1eUFHVWF3OUgzY3AwZFZrWGtmMVRjT2FfTjJjMWxWWHkyeUZuaWRvd3RGeFZ4VDBKc1V3bjNPcklkbDRyTGlLb0tn?oc=5",
-      "publishedAt": "2026-12-12T00:35:56+08:00"
+      "source": "شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sanJMZXFVX1hBcHd3SmRhc0kxN1JmZ1JRc3k4ZUMwTXlZZ2RxaERSeXhnS0pabkQzM2NpZHRKUmpPa0x3aEhWT1ZyWGxZelVHVzg4?oc=5",
+      "publishedAt": "2026-12-14T02:05:37+08:00"
     },
     {
       "title": "Glencore exits New Caledonia nickel business",
@@ -70,12 +76,6 @@
       "source": "blue News",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDF2OUJNeldYM1RPaXk3MjNuYjB3YUtsNHViOFp2MVg2dFRuZ2VyaHR6UHltelNiLUZ3X0Z2Yk53bk9qQzdOUXZhX3lZbzRxYWx6bGNGUUtJcWZCd2Q0cXZINVFYYnMwSlpqbXRWU2pUbXc1SFY4Q3gtaVNhVzBWdnJxTU1Kd25PM0UwSkxQRXNJeVljQ3l4M2kwRQ?oc=5",
       "publishedAt": "2026-12-11T19:11:00+08:00"
-    },
-    {
-      "title": "Glencore cedes stake in idled New Caledonia nickel plant to partner SMSP",
-      "source": "Mining Weekly",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU01QcE85RlFHOWpKOWk0LWdwUG53ektZU1phZG13SlBqRGRVMEp5dE9SbndhN0pQUjZ4LVhHV1E3UzdERUFFTjZaTE1OTG1BV2NLNWlxdFM0eFoyZURqbFdXZWZGd3piOWM2WmRfd3FnNEhVVFlKWFdDU3pqX3JCY0JWc21Oc3RBZUswZHpMNDFXeGlTS1YyZm9LMHRlN2NsSW5wQ19oMnhtTjdlZ1N2NU5YcDNyN05nZ2Yycw?oc=5",
-      "publishedAt": "2026-12-11T16:52:00+08:00"
     }
   ]
 }

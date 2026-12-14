@@ -1,7 +1,7 @@
 {
   "iso2": "IS",
   "name": "Iceland",
-  "updatedAt": "2026-12-14T23:07:36+08:00",
+  "updatedAt": "2026-12-15T05:11:14+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,52 +30,52 @@
   ],
   "headlines": [
     {
+      "title": "Iceland store approved despite refusal advice",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNem1WNVBwdlVlOW5TZ1Y3MWYtaDBXS1JoOEFCS0dHWDYzbTAyQU56c1lZVmRXQzhlcGQ0ZjZ6czVDbTZOX0dLTUVQSjdRbzJKZG14TjZnQ1RMMkF2NEwyalhyLWIyWnVtTXZ2dThiaWhUeGtJYmZZNmNqbDRfOGpNWGdMNGRJdW81dDk3ZVltem5ielZha3NfUGUxTQ?oc=5",
+      "publishedAt": "2026-12-15T01:36:41+08:00"
+    },
+    {
+      "title": "Isle of Man Iceland store approved despite refusal advice",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lUkxkSlB3R3VFTTRQQmVTcnkxTThfYWF4U3dVd09hNkpoNVh1Z1k3cEFxZ2tuOEtBa2xDZXhxRGlEaG1mdGhkU0d6U1MzTVFMeHZkV3FOVkZqM1NuYlE?oc=5",
+      "publishedAt": "2026-12-15T01:36:35+08:00"
+    },
+    {
+      "title": "Iceland given green light for new supermarket despite refusal recommendation",
+      "source": "Isle of Man Today",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdjRNbkJ4VmVCZlllZDQxREMtWTJRZTZSRzJPU1JUODBzM3ZvZnRpR1V2aDdGMTNHMHFwUEJacEFreEpXOGZ0NXZhU21GWXVEZ1ItR0trSUdUWTRTUjlLd1Z2QWptN3hNZ0w1RzZaMFU3cnFBTkY1X280SlctWmZJeVI4ZUk1VEh2SVhldXJoYXJBRUdwajhLUmJPUUxJcTg3SXQybFBLMEtnYk40RTBNaGpSQmFOLTV0RUlNYTRqOGEwS3J1Z0E?oc=5",
+      "publishedAt": "2026-12-15T01:00:30+08:00"
+    },
+    {
+      "title": "A funky-looking aero bike from Iceland could be entering the pro peloton in 2027",
+      "source": "Cycling Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbzNEWnd5cUllRWtMbi0zVVZPQjBnR2IteWRPa0x4UXgxbzJXTFZZa3VwYUpvS1o5ZVhoRThIVG1lY3ctVDdaWnYzM0xJS2lvWG5YczNyXzhqS0xNbWptV01Rby1UeUtuZE1yX0VEN1pncktIVFNKTWxGZm1uS0VRelZvNUVlb29XbmgxUnVySVoyNnFrNHRJcFItYTNKM01QOUZnaTJROG9aU0pnZGIxYVAtYXY2WGdU?oc=5",
+      "publishedAt": "2026-12-15T00:48:30+08:00"
+    },
+    {
+      "title": "Iceland’s state-owned power company appoints first-ever woman CEO",
+      "source": "IceNews - Daily News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakZfOTY5UEhhWFVfak9BM3J1OWRvblRUSDU1NVBUSm1yNzhpSXpqMnM2TXVLM1JnZ1hrUjF1VkEwT1JoTHREQXVJOTBZV1RyQ0s4dkxEc0w5ankwdWRoZ0J1WGdIcUNUNHZkaG9KdDVqMTc0Y1FCS0ZJS1VETFBndGhPWENpaHVzWXgzR2p2VDNlWTFXUkt3cGxsQQ?oc=5",
+      "publishedAt": "2026-12-15T00:31:22+08:00"
+    },
+    {
+      "title": "Island mums CAN go to Iceland!",
+      "source": "3FM Isle of Man",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xU2xkRXVWYTRua2h0eFVQMWlvT3JMWlZ4VUJvOW01SDVMS2lrWmRKUWF0OUF6SzdDRGFFTEtrbHJoVVYwaHdtS0dkQ3JnbDdndml2X0xjcEhnaE04UDVwUG5JTy1SdlBVdk9VZDRZM1EyTlRRTVNza2VsTHhiUQ?oc=5",
+      "publishedAt": "2026-12-14T23:30:00+08:00"
+    },
+    {
+      "title": "Plans for Iceland warehouse approved despite refusal recommendation",
+      "source": "Manx Radio",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUFc5NjNPMGNSX0tKdHgtbXVSS2djd3hqeEFNd01Vb0NtdkZiamVKR29Fc1dtRUNRUlM5VHJWS0RMaW93c0kzeFVtQ2VTdWNRemc1Q1dhY2hBd0JJazdTVlMtWmd3Q2xBcVZveDVPUjRabkVyVTVUWnpfV1ZfZXJVdnptUW9sa3VjUjZCaFZwaWpZZERoWmJjWUdMdEgyRi1wU1cwVlJ3ZTE4aXp3THFFQ05vZVp1VGs?oc=5",
+      "publishedAt": "2026-12-14T23:27:00+08:00"
+    },
+    {
       "title": "Record funding for affordable housing in Iceland",
       "source": "mbl.is",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMmtUcktfZ05jbTNyOHRUdDBOallhZ0lsN0ktbzJ4dHNNVlYwbDN1emUzSFFiQ2xiaUVyLVJNei1xQmN6alF2VnNnZUcwekJXV2tMOUFOaUpQejQ3OTR4YzBwRURka1RtQVlDLTBvaUZXWGNpWGVoamJ1RXBfUDBadmJRYnpzZWt6MHMwSk5nRzc1am01cFVpRW5jSUhENFNpWWxKZDEzUnZSbWZh?oc=5",
       "publishedAt": "2026-12-14T21:45:00+08:00"
-    },
-    {
-      "title": "Iceland-Serbia | Women's Under-17 2027",
-      "source": "UEFA.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ycXVLQS1XUzhlQy1vZTY1VFhSN2UyMFRNckRWeV9XeERJM1hiMW9tQWNUTmd3RkpTSHhOYUNVMjBGSWppakViYkxGdGg4NWdkclFHT3NyQW9GNEVFSG90c2RLMmhwUS0xMmxHeEVrUnNYbmF2VWxV?oc=5",
-      "publishedAt": "2026-12-14T20:36:17+08:00"
-    },
-    {
-      "title": "Iceland worker sues for unfair dismissal after being sacked for giving customers pensioner discounts",
-      "source": "The Independent",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDEwVFE4d0lvRmhkT3FIVlAwc29kS21BLWd6WWk3cmRycFctTFJxVzFqQVNJbTVJQ2ItMENpZUdjakNfUWpYZ0N3X2NJbm1rQkNFV3lUWElzMHR4UUZybVpwM0luQkVoazlXNVh1MjM3V0FJQllDSXJ4eTFfeFRFLU5ZNVY5aEJMc0RWb1dlNGNNUl96a0hSR3Z2dzdCZjVsZ21CZQ?oc=5",
-      "publishedAt": "2026-12-14T19:33:00+08:00"
-    },
-    {
-      "title": "Iceland appeals court adds six months to jail term for ex-boss of whitefish exporter Saemark",
-      "source": "Undercurrent News",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb3AzRW5zSXgzSFliLTNtZ3M3VThjQXAyVXVZbE9OU2NiSEVXazlwbk83VlpWRk9LdnhiNFNmcTBFU2tRMnJkN3V4OVppSVZKdlIwSmxmWVNhTENJcGZYNHlsVDQwejI4VFo0S3ZVeVBBVGNacGkweDJTVVIzb01xYTdPWHdVYjhubndQdzRFTHhFZmNVOElRRkcyTGpnTjdUam5PZEQ4NDdQaE5vdnp0WkdYcXZDM09hdDU1OFVQUEZNVkZlTzdKaUNLRkg2b25XS2ln?oc=5",
-      "publishedAt": "2026-12-14T18:31:00+08:00"
-    },
-    {
-      "title": "First Woman Named to Lead Iceland’s National Power Company",
-      "source": "Iceland Review",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaXBqUGduRExfOUEtRjRuLXpYb012b2tkalRST3JPczlZV001eWxxQVBab3FZUjlxbWgtQmQ0bHNzaG1Fb0tqRm4zMlN6RHVwYXJsSkVnQnVkS3RRbFZoODFLNlFzMnFLanBiQnpMX0JQaU0tZDRIalk5d0xULVYwR3lRWQ?oc=5",
-      "publishedAt": "2026-12-14T15:00:00+08:00"
-    },
-    {
-      "title": "Iceland for the photographically curious",
-      "source": "IndulgExpress",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV1FfQTFBMV9pdy1UaTV2ZGs0Y1ZMRkR6aDlSX3M4ZTR0NGo3UFNkRngyZVBKUXpaOTVQemQ1NmpQMi1odVM3NUc0SVdHbEFPWURlX1YyeUpQcTQwTjlFLUhaV1Rrb0pLbF9vTVQ0TERjWG04MzhQb2ptbkhyQ0w0aUJLYXBzbmNfMTVhVGVhb1Z0c1HSAaABQVVfeXFMT3lJQ1d1UERwZDd1ZE9GSjNMN2FwbnF0WXBmNVY4c0pSbGNNZUtXZmxlYzFpaERITi1QUEZpV2pPSlNUZWxmMEd5Qk5ob3ZzUnlUazFOUDI5cUZKXy1tR1RuOWowcGVZZEQ3RUtuVzM1UnFCczRZamJVTkdLSlFSZjlJV2t4OWtsOUZnb2FIcWxzVzVzLVpXeE5nN3Z6MWJRTg?oc=5",
-      "publishedAt": "2026-12-14T00:29:43+08:00"
-    },
-    {
-      "title": "30 m/s Gusts Put South Iceland Drivers on Alert",
-      "source": "Iceland Review",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZjY2dXdwT0NjbjdHajFaMEQ2RG9lRGtUUW9UTGM1Z0JkQzQzblB4OVJCcFNTSDIwSzBUTHc1aU4yOEloMDJpdWNocEN6eUxhTmhqMTFtT0dZMUhzY19MUWh3NkdYem1uNXZBS21ONTQ4SVZTQ1Zmc3hidFRrUFNTS2NiSTNKVmgtbW9VYlhkLTQ1c0NoZUNJdE9NRUE?oc=5",
-      "publishedAt": "2026-12-13T15:00:00+08:00"
-    },
-    {
-      "title": "France face Iceland in Women’s World Cup",
-      "source": "Egyptian Gazette",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS0FJb1VBQi0wTXdkNFlhYzRsc2xpNlpQSVB1VjNWLUNQdVZiQU96dUxzUWp5NDQ5ZkxaTllzcG5JNHlWMmcxcGpaS1o2YmhvWXNtcF9XcVhUb0tyV3dmb0RhUkxiSnRRU0RNSTNyR1hmTEQ1dy1QSF80MF9FSXp1VUd3?oc=5",
-      "publishedAt": "2026-12-12T16:09:56+08:00"
     }
   ]
 }

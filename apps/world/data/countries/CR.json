@@ -1,7 +1,7 @@
 {
   "iso2": "CR",
   "name": "Costa Rica",
-  "updatedAt": "2026-12-14T23:07:36+08:00",
+  "updatedAt": "2026-12-15T05:11:14+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,16 +30,34 @@
   ],
   "headlines": [
     {
+      "title": "How Costa Rica’s Biological Corridors Are Helping Protect Endangered Tapirs",
+      "source": "The Tico Times",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZHlmek1YVnFyWmpfc2RDS2kwd2xtdUdGRWF5ZGhwMEpSSThnaDFHVS1vVUM3UGM1UmN2Q2lCYm96RGI4Wi1hYVRsU2Z4RkhDRWlDZ1B3RmUxVVZxcHp1d1FwS3JhNE43Qy1MQmZIeTNCc3dvX2JUUktMZVhMYnN4Vg?oc=5",
+      "publishedAt": "2026-12-15T05:00:00+08:00"
+    },
+    {
+      "title": "Oses Campos wins stage 3 of the 2026 Vuelta a Costa Rica (men)",
+      "source": "3bikes.fr",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUlVkalZMc1ZKYkRoM1VSZF93eENTc0FlMzQwQnl0Y3FFNVVLNGZ5UHp1VVF6VWJxaWw2X1BSaHM3Um9DNkc3alFPWlA2elFRYmNRbVNDVnA4Y1FsQXZrZGxCZ2s5UnlmaXQxUTVPOVhtYk9rdVRMYXZOVXh6UnJzQjZsQXF1ZGRBMEdnM3hSLXVwMWsweDZXcWlvWHJsQQ?oc=5",
+      "publishedAt": "2026-12-15T03:03:41+08:00"
+    },
+    {
+      "title": "Costa Rica Took In 600 U.S. Deportees in 2026 and 216 Are Still Here",
+      "source": "The Tico Times",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YZ1ZHeWNqTmo1UFdVVFFmQVRLREp3VVAwVVFwYTNhU1l2VjdvUzY3MVlpSTRKWEZnRkhfb2tCMDJYd1c3b0dTZWdYRndKbGVrM2dMWTVHeURUUTlYLUQ4TnN2TS1mbUJQZ2NkYzFtc012LUk?oc=5",
+      "publishedAt": "2026-12-15T03:00:00+08:00"
+    },
+    {
+      "title": "Nelipak Opens 60,000-Square-Foot Healthcare Packaging Manufacturing Facility in Costa Rica",
+      "source": "citybiz",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjhYWTVTbWpNVVQ1SXRLTUQxYnpwS0VmTkJaMm1jU3c5bV8wR2taaXVUQ2J0bEhfRlc2ZTNBRDhhd2RfR0lPUGZlVC1rZUR6aC01U3lBWmgxNTNDcUV5NjBJS2c2QzI4UFpsVnQzd1BWa0NETllRSzNaTXZmRlE5V1hkelZwN0JsZTBCMTVYR3hSczRfM0ZtTHlwOThib2t6aFRRcXNFM0c1VDNSTE5rUmhYLWF3cU1SMV9VR2J4M2ZTYWM4NWdz?oc=5",
+      "publishedAt": "2026-12-15T01:58:04+08:00"
+    },
+    {
       "title": "Millicom exits Costa Rica as company expands its fiber network in Central America",
       "source": "Data Center Dynamics",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbGhfUXpzZC1SX1VTbzB0WFp5dmVGWVpweTNwRDI1TC12TExxcmtabFBuMGU2OXBzRTlUVTlwVDBxWk91b2I1NThKWE9WZmZpb212aGRNemRQdlFWMFhLcFhJZkpCZ3YzUHBzRHROckNDSHBnN3ZSRkxfT3IxY2dENnlHdHJ6d3BlRnludVJPNmlqYUl4UTFWelRpZTg0OUVYQkJLQndSSDhHX0wtdVZyaUptc3dqV0ZmcWFVN0o2VQ?oc=5",
-      "publishedAt": "2026-12-14T23:03:47+08:00"
-    },
-    {
-      "title": "Heat Returns to Costa Rica as Liberia Heads for 36°C Today",
-      "source": "The Tico Times",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlN0hOY0Vkb0ZWVHBIT1hsQ3BmclRBRGxsRm1aU0hFaDBXbEtPMzE4Sm9ySC1CcUVKbWFMcExuYnZvNVMxWVdyNzFDOW1PNXpXdWdFRjlBODZGa01vNXEtSXU5b3RPRnhCeXVMelBXejMzMmtjbVVPQ0haZEw?oc=5",
-      "publishedAt": "2026-12-14T23:00:00+08:00"
+      "publishedAt": "2026-12-14T23:12:05+08:00"
     },
     {
       "title": "Nelipak Healthcare Packaging Opens New Manufacturing Facility in Grecia, Costa Rica",
@@ -58,24 +76,6 @@
       "source": "Telecompaper",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2YwdlJSQkxPajVvY0I1RndTV18zSUo5a2JZNWxtc3Y1RmZwdk82Y1VHQlBGd3gtdmZ5X1I3Q2RLWlNIVUhFOUw2ZXN1ZHYyTDV2YjJ4aEJxQ1RHS1YtRElhc3AzOGIyaXFYaVlUdWRfbkpnMEpDZkNQWEtJTk9SaXRNWVVFbGpha0lSUlpLRzdKd1l4TzJjYjJvQQ?oc=5",
       "publishedAt": "2026-12-14T20:32:58+08:00"
-    },
-    {
-      "title": "Claro tops Costa Rica mobile performance ranking",
-      "source": "Telecompaper",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWEUyMFNNTEd0T05OMmE3QlhYbmFLckVnY0lTY1RXaG1ncUx3TFhLcmFDSjU0cG5jNGZRTjI4VGlsTENxQzB1MEhHOFhCZTAyVFBuUGtFYXdLc3V5a2RVZHNSa2FSeVlZa2wtUTVRaVliWl9iUWRtZTJoVHJhV1RnS0JGeTZfTHU0NXI0aTRXb2R0WGlQWUE?oc=5",
-      "publishedAt": "2026-12-14T19:11:55+08:00"
-    },
-    {
-      "title": "Beat the winter bike-riding blues with a Costa Rican motorcycle tour",
-      "source": "Visordown",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFVJMlhUQ2UxYlN3alVXRUdfdkV1dEQtSUpkbk5kZmJGNGRSVVNQQUg0LTZQaENkVnpFQWRXbTdRZlBTSFdjTnF3Rk9uVWZLdmw4emUwNDdWUzZDelppM3VBRlk0STlOSFRmeXdnRTdnYWtZcjlMTjA2VWFPdWpfYUNLSnJZWGE3ZVkwc0tlSUttZw?oc=5",
-      "publishedAt": "2026-12-14T17:42:21+08:00"
-    },
-    {
-      "title": "Dos Vistas: a Costa Rican home between two horizons",
-      "source": "DesignWanted",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVlgyalFVUUJpYWVUR3N4WGZySDV1Q1hveXlQUV8wcEZFVGZiZXRxb2F4dC0zeW8wUnNFWmJtc3BxLWE4dUZET3lxcmlHb1B4SDNINEIzMFFQeGw0WFZJUzVFdEUyQ0hRTUE3TA?oc=5",
-      "publishedAt": "2026-12-14T17:34:00+08:00"
     }
   ]
 }
