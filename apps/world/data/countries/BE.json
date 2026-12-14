@@ -1,7 +1,7 @@
 {
   "iso2": "BE",
   "name": "Belgium",
-  "updatedAt": "2026-12-14T05:11:06+08:00",
+  "updatedAt": "2026-12-14T11:05:25+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,42 @@
   ],
   "headlines": [
     {
+      "title": "Cloudflare 1.1.1.1 Stops Working in Belgium on 2 January",
+      "source": "Digital Boom",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rZ0JybVJwTnlReDl2cWVjMUpuVG1BTmloblJoUTVoQmR0SGd0LVpWUlRlMXNPTThNNVVja1lzT0FKZmJnNm5KN1ljREZPYXRYMldpNDN0VTM2T2NSZVo5LVRNdFA?oc=5",
+      "publishedAt": "2026-12-14T10:39:50+08:00"
+    },
+    {
+      "title": "PM Modi to visit Belgium on 16 December during four-nation tour",
+      "source": "News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2ZDd2d5ZS1ZWFRGekp6YmQybEV3a1pYRU5iSDRGM3ZGUnc3ckFkOE02aktJbGxvUzYxQXhvdVBpLVJKNFp4aG9WNkhDS2hKZG9VbHEtelZZUnhnNnM0cVQwX1o2R3I4bFY1Z3BDSkdwMVF5bnVtY29EQlQzT2dpd3p4N2NrSldJSjU3ejN4QXg0d1E?oc=5",
+      "publishedAt": "2026-12-14T09:06:37+08:00"
+    },
+    {
+      "title": "Today: 🇧🇪 Belgium Closes Application Window for Eurovision Young Musicians 2027",
+      "source": "Eurovoix",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVWNsRlEwci1PSUdUU2NvT3VNT3FOc2NXd3hWcWJnLXgyakU0M1lUU1ZXb3d5SVBmUWp0eVE5YTJCeGVJVExzUm11Z1hpZVN2c2J0al8zeVNDQTJhYWYzdXNYYlRoNS15eTRNZzVER2F3RTBTaUZzN2lPNHRIU3VVMXdONlhKTXZhdEZzOFdYX0E4WHpoTlhiTWxYWUlJdnhqeFdtRw?oc=5",
+      "publishedAt": "2026-12-14T08:12:05+08:00"
+    },
+    {
+      "title": "Cloudflare to Withdraw 1.1.1.1 DNS Service From Belgium on January 2 · cyber.hendryadrian.com",
+      "source": "Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5IaTNYNFNOekNRdkNPSXNGc0lRRGF1d3p4eklsSWxTUGpvR0pXemFvV3JXRjJwX2xjXzdN?oc=5",
+      "publishedAt": "2026-12-14T05:30:24+08:00"
+    },
+    {
+      "title": "Cloudflare to Pull 1.1.1.1 DNS Resolver From Belgium on January 2",
+      "source": "ShiftDelete.Net",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04S1MtTFRCQVo0MkRnS3FwWjRHZ2pfa3I4REpkUjV6UV9KVHBoYmFheUdKQThRWWliNjMwbmszMHlvaVlUN1F3SE5oTGdTYTc4R1VicnpCNkJyMXFVMUM3N3FJZkx2LVhqMHRTQU9JeUV5TS0takM4?oc=5",
+      "publishedAt": "2026-12-14T00:56:09+08:00"
+    },
+    {
+      "title": "Belgium’s political crisis puts fiscal reform at risk",
+      "source": "ing think",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaEFEcks0VnpKRllkQUFSdGRucmlDR3RhUlhhdXVTc1NsY3FYTl9nUGxLNW9yZlZfemZ3aVZzTy15ejc0d2JMZ3V3bTFZbnFfd0RBbmdseW82MU94SGtoV3I1dHdlRE14Y3FMVGJ0ZEtMNHhJdFV3bHJaX0RMNEZrcXZwSnNJbXREbjVNdw?oc=5",
+      "publishedAt": "2026-12-14T00:55:11+08:00"
+    },
+    {
       "title": "New museum in Belgium traces the history of cats",
       "source": "Taipei Times",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RWndNUXBfZnNKMUVCS3BzVkZraEZ0R013ZDg3SUJwZ3BtbG5Xa3FVUTdMOUllcGNWWHJ2VFR5MXNSaEVGRkdWT3lsand6VzdReGc4N2hxZ0hOdUV3V2tUWXl4a2MzZ25pWThCNzkzYTdKRUhxYXVGeA?oc=5",
@@ -40,42 +76,6 @@
       "source": "BleepingComputer",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWTZQeTRMNUF3NkR1NnVGQ2xjY0dRQXhia2NqejEwWDBVbU1QS2xraWREZWNJRXVxR2tTNUR5N3gyd3FpQW9hYTFMd2FhN0J2czY2THNqY0FzdkZtcENtSzJCeGotYVFHMjJXMGNuV3dWa01WdURLZ1ZKdXpKUjZ0VXVwLW1VbDhKNjR0eEdUX3lEb1JJRjEtb204WkZnZ0R4UjVjbzdXNWFyVWJoODZxaw?oc=5",
       "publishedAt": "2026-12-13T23:26:13+08:00"
-    },
-    {
-      "title": "Belgium: Rwandan diaspora elects new leadership, sets out priorities",
-      "source": "igihe",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEdmX0RxSTY2RTRNVEJyVWY3SGRPY0tBS3lEbEF2ZjF4cDJiNlM0b2EycTgxUDd6eDdpbjdjamVzdlBkX3dWODBiTDgwTWE5MV85bWxhVjhoZHl3VUVUV25zU3JsVGl1NkRpUTFQN1RtanJDbWducGNDd1p4SFh6eXJ4Y29LV1gxT29QTERtQmk1LUZmdVZ4WE1UT2ZVcGxMYXk1Qk00cw?oc=5",
-      "publishedAt": "2026-12-13T23:22:05+08:00"
-    },
-    {
-      "title": "Stelling and McCoist Question Germany, Belgium at 2026 World Cup",
-      "source": "Football.com",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wNG5aSWxUYjJ6XzdDUE96SEY5THZWZks3RmFXMVJ5LS1TUU95ZGtNeTVGaGhiTVZCTFQ4aV93UGhwZ2dlRGdYaktjSDV3TW1l?oc=5",
-      "publishedAt": "2026-12-13T23:05:23+08:00"
-    },
-    {
-      "title": "Kazakhstan and Belgium put business at the heart of the Middle Corridor",
-      "source": "EU Reporter",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdkNlYkdWejBDTkJlU3pneFRYemVaN0lrTDZ6eFdkcEdKUUQzR3RJR2RuRjhrSUdIQUdLMFZXY0FFTUtMMHlWT01OU0dVNmRISFpGczgtb3FsbEZCcjdxNEJjWklGUFFXRVR2SnFkOWtsZzVaQXJEdFJvTldkYXk3MmRWbmx3Z3NpeXgtdGZnS2IyMkZ5NXlWX05OWDVJY05CRjVaNjVnU0s4am9sY1V1WGhaZWFmNmJqbDNoMVR4Q2dfZGlw?oc=5",
-      "publishedAt": "2026-12-13T22:28:37+08:00"
-    },
-    {
-      "title": "The Cat Museum in Belgium.. A journey through history and a direct encounter with dozens of cats",
-      "source": "arabcanadanews.ca",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbUxDbHNOWXZiOUR0TjJNaEFCT0xGOTloRWd4MUd4elk1SXM0RE1ZUFl5LWRHdFRwT3BoVVpsejM5N1JTZ011OWI3XzN4ZTZuZzNXS3VQbGttNmtHRE01azhWdk8yVkJNeF9Db1hYQWdWNEVTSjlwSlUyVWVEQWpGSTA1NTZOMU9Sb2c4UFduNkdLRVpydWVCU3RwdGstLWdFZFVuenVEQkd5TmxhNTNZWS03QzNHTzVLWW1fNjl6RUZtckxnZ0lLeEhMRQ?oc=5",
-      "publishedAt": "2026-12-13T21:43:30+08:00"
-    },
-    {
-      "title": "Belgium's nuclear future to be decided by June 2027",
-      "source": "The Brussels Times",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVmFEbG5PcWRGa1N6VjE3WlIzMGItSUotc1JuTGtjdmRxb1NEbWloamlUZkR0UlFIZXVsTnpPeW9BOVBONXNpUGVRcE1ZNTB0OTJTWENCZFBMODdQR2tCWkhsdVoycHp6OFhJc3RweEtUNS1pVFdXZVBiX0M5S3ZYeVFWb2NJRVphQzRzczN3UVhjZThWSV8teEJFaUdBdw?oc=5",
-      "publishedAt": "2026-12-13T21:41:15+08:00"
-    },
-    {
-      "title": "Trains adapt new schedule across Belgium",
-      "source": "The Brussels Times",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdER6dWYxTzdmNnp6MkIzb0JnS0xzbkZVR3M1enM0YTBaaWllN3VkX3JfTVZSWjFtbk1JU25GZUpkQTFnZEpFcWlKcDlSMXhEWVNRcHdPb2EyTXJncEFXTWF6UE5JNkZPNERLNUxDNFdybnFnZmJPam1rRTNBNngxV3c4UDV2Z1Q0dVRPc2Z5OW8?oc=5",
-      "publishedAt": "2026-12-13T21:41:15+08:00"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "iso2": "ET",
   "name": "Ethiopia",
-  "updatedAt": "2026-12-14T05:11:06+08:00",
+  "updatedAt": "2026-12-14T11:05:25+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,24 @@
   ],
   "headlines": [
     {
+      "title": "Ethiopia border crisis: Sudan puts 2 claims to the UN",
+      "source": "DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwOTRkVWhPcnZCaWFlQ0hTVnd3OWFRX21lV1RQY2lWRUx1cktTa3pVbUxrbUZHSmdCNENfX1NaOHBJWC1JcWRMa2pPczNWWkg5UW9zTkp0SlJIc1Fxb3NaenpMZ0oyUHp6d1Y5dkxmWkZobnI3Q0E?oc=5",
+      "publishedAt": "2026-12-14T09:56:00+08:00"
+    },
+    {
+      "title": "Algiers Agreement at 26: Eritrea's crisis call on Ethiopia",
+      "source": "DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wdHpsa2FSTEtQbVZySFFMN240aFg0RHVxY2VoWUs0YURrTUZYdGthUUhvY0Zlb2dTaGtrMWMyczNaZVYxajNpby1FUWVxeWhlYmhBWC1Wd3F5ZUFXWll5c01GMDFyM2JUdk9mejZ5OE15MGUyRlpBOEh3?oc=5",
+      "publishedAt": "2026-12-14T09:08:00+08:00"
+    },
+    {
+      "title": "AI-Made Image Falsely Presented as TDF War Trophies in Northern Ethiopia",
+      "source": "MultiFactCheck",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnZkdnpISlJYMnh1d2VFajEwOE1lWUxuYmxwS1RUcXBYdEo2TFdOSUZRN2k4a1B6TmI3RV9Mb29xaHVycVk2dWVuVnE2c1MtLXBmLVF0NGFnU194SFRleWxDbzdMS1ZPNmc1NmRoTFlJT1BoLUNiOU83MW94emJNUVV2dklnRzRySzFEWU1pMXl2NDh2cmczbFNnR211SHdWa2c?oc=5",
+      "publishedAt": "2026-12-14T06:21:40+08:00"
+    },
+    {
       "title": "Ethiopian site reveals oldest evidence of elephant butchery",
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcldRcE50Z0RyTFU3dkNHMWh6cmxBbEpDLTFycHdrLVJnaDF4Vkh6dF9pZ19mT0tuVjdwbWFCOUxVN2xGZ0liYUp1R2hOMFQyREdranpPXzdSa2NwQXVhN19maDczQkRNUFMxV29KVGNBLWVVNzhNZ2ZBY2RJbThuUtIBlAFBVV95cUxNWWRaUjkyZ29LRVRPVkpOTlZpb3dka0E1Ti1DeW5kZjh4SFpIbFBhQnVON3NOY1R5WXh2eWppWGgxbjNXbWMwSWZ1SGVjSDFFNG5xTVRqS2V6Y0lLdXJJU3U3RlphWFpUY1FwQlQzR2tyVEI1MUQtaFFBWWZsTHA1T25SdXZ5b3hFdUNCY2YzbFhpRU1V?oc=5",
@@ -54,28 +72,10 @@
       "publishedAt": "2026-12-14T03:20:42+08:00"
     },
     {
-      "title": "Ethiopia e-visa breach risk: 1.3mn applications exposed",
-      "source": "DNE Africa",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzYmNIamJrQ2RxdEc2NGlxZkZNa3NKR2NmMkFaenR2RzJyT2w2aFFBM1VaRnp0M1NCU05FMk1CVU1SaUdWTHlGZW9oeVVhdjdQU24yaThDaERQUzF5RlpOTkEwa19EaVZkMjc2MHRvWQ?oc=5",
-      "publishedAt": "2026-12-14T01:38:00+08:00"
-    },
-    {
-      "title": "Ethiopia border crisis: Sudan puts 2 claims to the UN",
-      "source": "DNE Africa",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwOTRkVWhPcnZCaWFlQ0hTVnd3OWFRX21lV1RQY2lWRUx1cktTa3pVbUxrbUZHSmdCNENfX1NaOHBJWC1JcWRMa2pPczNWWkg5UW9zTkp0SlJIc1Fxb3NaenpMZ0oyUHp6d1Y5dkxmWkZobnI3Q0E?oc=5",
-      "publishedAt": "2026-12-14T01:38:00+08:00"
-    },
-    {
       "title": "Pope Leo XIV Names 7 New Cardinals, Including Ethiopia’s Addis Ababa Archbishop and Archbishop of Saurimo in Angola",
       "source": "ACI Africa",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVFNHVExFX1VCWVFUZ0xITTI3VXE4V2FqcEItY1hNODZidHg5ZHh0dHBvbnVsZk5qZ25RSHpBQUQ1TmJZYjFhMEpLQTNjcDViQXFOUU1RdHdVUkpZVjBtdkR5eVUwX2VSZVF4bC1LQjdDempGVVVkX241WEhwRTZIcmwydzNjeWVOeDBfaWhOVkVnSmdkcndmUVhhNzlDcUI3MUthZ05ub2pfOVZLNkF4Qmh6Z01GNlRkN3p3VjlOdEwwRndBOGFXc1k3Nk1sU0xIQlJpVDRaLU9iWEpvUS1ESUdIZDLSAeoBQVVfeXFMTzhqUVRFQThPSW5XS0VDdTh2Q2JxMW85MVJlanl2dXJVYWkyOExSUHdOOFVCa3JFQ2tLd1JXT0JRWVhRaHhrWmxmMDQ0V3hmNVFGUlZqanQ3enVEV3hIcmhvcU9xakdJcldSYm5Ba2g3ZEtldWlIb2t2dEpzSENNcE82U3Exb1VRZzM3Nk1rOUtZYnh3cUV1d2Q1Zk9sLWY4UnNaamZORnVzVXpYUXBhaU1hWVA5ZXJia0dFQmRWaVBfVXpEZWpYeEc0NE1FeHFyNjJkWmdDZFBnNS1RanB1NU9NLUpOZ2dOX2xB?oc=5",
       "publishedAt": "2026-12-14T01:34:09+08:00"
-    },
-    {
-      "title": "US Reaffirms Support for Ethiopia-Eritrea Peace Deal",
-      "source": "Voice of Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11U0MyRXBCZ1FZLVktUVRUanA1T2dnZDVoWjBtLXoxMkdZeFJXWHpPcERETmFUWlNyck1vTG42Z3BXTFYzc29nX1c2SzhsZzl6N2NaamZLNWVoX3dkQ3JkOHVEQkV4OWZxdzZPeUU2N3FaWHdiV1lWdVZPNjM?oc=5",
-      "publishedAt": "2026-12-13T23:03:20+08:00"
     }
   ]
 }
