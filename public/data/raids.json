@@ -1,12 +1,12 @@
 {
   "meta": {
     "asOf": "2026-12-15",
-    "asOfLabel": "15 Dec 2026 ~6:30 AM HKT (Champions Celebration 1★/3★ ended in UTC-2+; Max Monday Dynamax Eevee ended in UTC-1+; January 2027 raid schedule added)",
+    "asOfLabel": "15 Dec 2026 ~10:30 PM HKT (December 15 Raid Lineup 1★/3★ published; Mega Gengar + Champions 5★ ended in UTC+8+; Champions 1★/3★ and Max Monday Dynamax Eevee ended worldwide)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
       "urgent": true,
-      "text": "Morning refresh 15 Dec 2026 ~6:30 AM HKT: Pokémon Champions Celebration event 1★ Bagon, Litten, and Frigibax and 3★ Raichu, Garchomp, and Rillaboom (ended Mon 14 Dec 8:00 PM local) have now ended in UTC-2 and east, including Hong Kong; they stay LIVE until 8:00 PM local Monday in UTC-3 and west. No published 1★/3★ replacement is listed yet (Leek Duck current bosses still show the Champions 1★/3★; Winter Holiday event 1★/3★ start Tue 22 Dec 10:00 AM local). Max Monday Dynamax Eevee (Mon 14 Dec 6:00 AM–9:00 PM local) has ended in UTC-1 and east, including Hong Kong, and stays LIVE until 9:00 PM local Monday in UTC-2 and west. Mega Gengar and Pokémon Champions Celebration 5★ (Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago) stay LIVE worldwide through Tue 15 Dec 10:00 PM local; the daily 5★ order is still unannounced. Next: Ho-Oh 5★ + Mega Skarmory Wed 16 Dec 6:00 AM local. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. New from the official January 2027 Content Update (14 Dec) + Leek Duck: January raid schedule added — Mega Latios Wed 6–Tue 12 Jan (Raid Hour Wed 6 Jan), Shadow Palkia 5★ Wed 6 Jan–Tue 2 Feb, Super Mega Raid Day Sat 9 Jan 2–5 PM (boss not announced), Mega Latias Wed 13–Tue 19 Jan (Raid Hour Wed 13 Jan), Raikou/Entei/Suicune 5★ + Mega Mawile Wed 20–Tue 26 Jan (Raid Hour Wed 20 Jan), Reshiram 5★ + Mega Steelix Wed 27 Jan–Tue 2 Feb (Raid Hour Wed 27 Jan), Super Mega Raid Day Sat 30 Jan 2–5 PM (boss not announced). GO Hub notes the official schedule lists no separate 5★ bosses for Jan 6–19. Eggs unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
+      "text": "Evening refresh 15 Dec 2026 ~10:30 PM HKT: New 1★/3★ pool published — the December 15 Raid Lineup: 1★ Sableye, Meditite, Timburr, and Yamask and 3★ Wobbuffet, Chimecho, and Hisuian Braviary, Tue 15 Dec 6:00 AM – 8:00 PM local (Leek Duck raid manifest + GO Hub current raids). As of ~10:30 PM HKT Tue 15 Dec, it has ended in UTC+5:30 and east, including Hong Kong and India; it stays LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; and it has not started yet until 6:00 AM local Tuesday in UTC-9 and west (Alaska, Hawaii, and further west). Mega Gengar and Pokémon Champions Celebration 5★ (Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago) end Tue 15 Dec 10:00 PM local: as of ~10:30 PM HKT they have ended in UTC+8 and east, including Hong Kong, and stay LIVE until 10:00 PM local Tuesday in UTC+7 and west. Next: Ho-Oh 5★ + Mega Skarmory Wed 16 Dec 6:00 AM local (not live anywhere yet). Pokémon Champions Celebration 1★ Bagon, Litten, and Frigibax and 3★ Raichu, Garchomp, and Rillaboom have now ended worldwide after 8:00 PM local Mon 14 Dec, and Max Monday Dynamax Eevee has ended worldwide after 9:00 PM local Mon 14 Dec. No 1★/3★ pool is published for after the Dec 15 lineup until Winter Holiday event 1★/3★ start Tue 22 Dec 10:00 AM local, apart from Clone Special Raid Day Sat 19 Dec. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Later windows unchanged, including the January 2027 schedule. Eggs unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -287,6 +287,14 @@
       {
         "name": "Leek Duck — Reshiram 5★ (Jan 2027)",
         "url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/"
+      },
+      {
+        "name": "Leek Duck — December 15 Raid Lineup (raid manifest)",
+        "url": "https://leekduck.com/raid-bosses/"
+      },
+      {
+        "name": "GO Hub — Current Raids",
+        "url": "https://pokemongohub.net/post/guide/current-go-raids/"
       }
     ],
     "disclaimer": "Raid Radar is an unofficial fan project and is not affiliated with Niantic, The Pokémon Company, or Nintendo. Data compiled from community and official sources as of the as-of date. Egg hatch rates and many shiny odds are unpublished."
@@ -4609,10 +4617,10 @@
       "catchForm": null,
       "tier": "1",
       "tierLabel": "1★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
+      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-12-08T10:00:00",
       "windowEnd": "2026-12-14T20:00:00",
       "shiny": true,
@@ -4629,7 +4637,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/371.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/371.png",
-      "notes": "Event 1★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Dragon. Weak to Ice, Dragon, and Fairy. Hundo 660 (826 Windy) — Leek Duck Champions Celebration page. Easy solo.",
+      "notes": "Event 1★. Pokémon Champions Celebration (official + Leek Duck). ENDED worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Dragon. Weak to Ice, Dragon, and Fairy. Hundo 660 (826 Windy) — Leek Duck Champions Celebration page. Easy solo.",
       "types": [
         "Dragon"
       ],
@@ -4661,7 +4669,7 @@
         }
       ],
       "countersSource": "type-based (easy 1★ solo)",
-      "highlight": true
+      "highlight": false
     },
     {
       "id": "litten-champions-dec8",
@@ -4671,10 +4679,10 @@
       "catchForm": null,
       "tier": "1",
       "tierLabel": "1★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
+      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-12-08T10:00:00",
       "windowEnd": "2026-12-14T20:00:00",
       "shiny": true,
@@ -4691,7 +4699,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/725.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/725.png",
-      "notes": "Event 1★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Fire. Weak to Water, Ground, and Rock. Hundo 591 (739 Sunny) — Leek Duck Champions Celebration page. Easy solo.",
+      "notes": "Event 1★. Pokémon Champions Celebration (official + Leek Duck). ENDED worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Fire. Weak to Water, Ground, and Rock. Hundo 591 (739 Sunny) — Leek Duck Champions Celebration page. Easy solo.",
       "types": [
         "Fire"
       ],
@@ -4723,7 +4731,7 @@
         }
       ],
       "countersSource": "type-based (easy 1★ solo)",
-      "highlight": true
+      "highlight": false
     },
     {
       "id": "frigibax-champions-dec8",
@@ -4733,10 +4741,10 @@
       "catchForm": null,
       "tier": "1",
       "tierLabel": "1★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
+      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-12-08T10:00:00",
       "windowEnd": "2026-12-14T20:00:00",
       "shiny": true,
@@ -4754,7 +4762,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/996.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/996.png",
-      "notes": "Event 1★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Dragon/Ice. Weak to Fighting, Rock, Steel, Dragon, and Fairy. No double weakness. Hundo 712 (891 Windy/Snow) — Leek Duck Champions Celebration page. Easy solo.",
+      "notes": "Event 1★. Pokémon Champions Celebration (official + Leek Duck). ENDED worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Dragon/Ice. Weak to Fighting, Rock, Steel, Dragon, and Fairy. No double weakness. Hundo 712 (891 Windy/Snow) — Leek Duck Champions Celebration page. Easy solo.",
       "types": [
         "Dragon",
         "Ice"
@@ -4789,7 +4797,7 @@
         }
       ],
       "countersSource": "type-based (easy 1★ solo)",
-      "highlight": true
+      "highlight": false
     },
     {
       "id": "raichu-champions-dec8",
@@ -4799,10 +4807,10 @@
       "catchForm": null,
       "tier": "3",
       "tierLabel": "3★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
+      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-12-08T10:00:00",
       "windowEnd": "2026-12-14T20:00:00",
       "shiny": true,
@@ -4819,7 +4827,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/26.png",
-      "notes": "Event 3★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Electric. Weak to Ground. Hundo 1247 (1558 Rainy) — Leek Duck Champions Celebration page. Easy solo/duo.",
+      "notes": "Event 3★. Pokémon Champions Celebration (official + Leek Duck). ENDED worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Electric. Weak to Ground. Hundo 1247 (1558 Rainy) — Leek Duck Champions Celebration page. Easy solo/duo.",
       "types": [
         "Electric"
       ],
@@ -4849,7 +4857,7 @@
         }
       ],
       "countersSource": "type-based (easy 3★)",
-      "highlight": true
+      "highlight": false
     },
     {
       "id": "garchomp-champions-dec8",
@@ -4859,10 +4867,10 @@
       "catchForm": null,
       "tier": "3",
       "tierLabel": "3★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
+      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-12-08T10:00:00",
       "windowEnd": "2026-12-14T20:00:00",
       "shiny": true,
@@ -4880,7 +4888,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/445.png",
-      "notes": "Event 3★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Dragon/Ground. Ice is a double weakness; also weak to Dragon and Fairy. Hundo 2264 (2830 Windy/Sunny) — Leek Duck Champions Celebration page.",
+      "notes": "Event 3★. Pokémon Champions Celebration (official + Leek Duck). ENDED worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Dragon/Ground. Ice is a double weakness; also weak to Dragon and Fairy. Hundo 2264 (2830 Windy/Sunny) — Leek Duck Champions Celebration page.",
       "types": [
         "Dragon",
         "Ground"
@@ -4913,7 +4921,7 @@
         }
       ],
       "countersSource": "type-based",
-      "highlight": true
+      "highlight": false
     },
     {
       "id": "rillaboom-champions-dec8",
@@ -4923,10 +4931,10 @@
       "catchForm": null,
       "tier": "3",
       "tierLabel": "3★",
-      "category": "current",
+      "category": "ended",
       "isShadow": false,
       "isMega": false,
-      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
+      "window": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-12-08T10:00:00",
       "windowEnd": "2026-12-14T20:00:00",
       "shiny": true,
@@ -4943,7 +4951,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/812.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/812.png",
-      "notes": "Event 3★. Pokémon Champions Celebration (official + Leek Duck). ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Grass. Weak to Fire, Ice, Poison, Flying, and Bug. Hundo 1899 (2374 Sunny) — Leek Duck Champions Celebration page. Easy solo/duo.",
+      "notes": "Event 3★. Pokémon Champions Celebration (official + Leek Duck). ENDED worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; raid encounters may have a Special Background during this event window only (through Mon 14 Dec 8:00 PM local). Grass. Weak to Fire, Ice, Poison, Flying, and Bug. Hundo 1899 (2374 Sunny) — Leek Duck Champions Celebration page. Easy solo/duo.",
       "types": [
         "Grass"
       ],
@@ -4977,6 +4985,471 @@
         }
       ],
       "countersSource": "type-based (easy 3★)",
+      "highlight": false
+    },
+    {
+      "id": "sableye-dec15",
+      "name": "Sableye",
+      "form": null,
+      "species": "Sableye",
+      "catchForm": null,
+      "tier": "1",
+      "tierLabel": "1★",
+      "category": "current",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Tue 15 Dec 6:00 AM – 8:00 PM local (December 15 Raid Lineup; ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west))",
+      "windowStart": "2026-12-15T06:00:00",
+      "windowEnd": "2026-12-15T20:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 843,
+      "cpL25": 1054,
+      "weather": [
+        "Fog"
+      ],
+      "sprite": {
+        "pokeapiId": 302,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/302.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/302.png",
+      "notes": "1★ in the December 15 Raid Lineup, Tue 15 Dec 6:00 AM – 8:00 PM local (Leek Duck raid manifest + GO Hub current raids; gameinfo’s current 1★ list shows only Meditite, Yamask, and Timburr). ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west). Shiny-eligible (Leek Duck shiny icon). Dark/Ghost — Fairy is a double weakness (its only weakness). Hundo 843 (1054 Fog) — Leek Duck. Easy solo.",
+      "types": [
+        "Dark",
+        "Ghost"
+      ],
+      "weakTo": [
+        "Fairy 2×"
+      ],
+      "counters": [
+        {
+          "name": "Mega Gardevoir",
+          "moves": "Charm / Dazzling Gleam"
+        },
+        {
+          "name": "Mega Rayquaza",
+          "moves": "Dragon Tail / Dragon Ascent"
+        },
+        {
+          "name": "Enamorus (Incarnate)",
+          "moves": "Fairy Wind / Dazzling Gleam"
+        },
+        {
+          "name": "Xerneas",
+          "moves": "Geomancy / Moonblast"
+        },
+        {
+          "name": "Shadow Gardevoir",
+          "moves": "Charm / Dazzling Gleam"
+        },
+        {
+          "name": "Tapu Koko",
+          "moves": "Volt Switch / Nature’s Madness"
+        }
+      ],
+      "countersSource": "GO Hub Sableye raid guide",
+      "highlight": true
+    },
+    {
+      "id": "meditite-dec15",
+      "name": "Meditite",
+      "form": null,
+      "species": "Meditite",
+      "catchForm": null,
+      "tier": "1",
+      "tierLabel": "1★",
+      "category": "current",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Tue 15 Dec 6:00 AM – 8:00 PM local (December 15 Raid Lineup; ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west))",
+      "windowStart": "2026-12-15T06:00:00",
+      "windowEnd": "2026-12-15T20:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 396,
+      "cpL25": 495,
+      "weather": [
+        "Cloudy",
+        "Windy"
+      ],
+      "sprite": {
+        "pokeapiId": 307,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/307.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/307.png",
+      "notes": "1★ in the December 15 Raid Lineup, Tue 15 Dec 6:00 AM – 8:00 PM local (Leek Duck raid manifest + GO Hub current raids). ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west). Shiny-eligible (Leek Duck shiny icon). Fighting/Psychic — weak to Flying, Ghost, and Fairy. Hundo 396 (495 Cloudy/Windy) — Leek Duck. Easy solo.",
+      "types": [
+        "Fighting",
+        "Psychic"
+      ],
+      "weakTo": [
+        "Flying",
+        "Ghost",
+        "Fairy"
+      ],
+      "counters": [
+        {
+          "name": "Mega Gengar",
+          "moves": "Shadow Claw / Shadow Ball"
+        },
+        {
+          "name": "Mega Banette",
+          "moves": "Hex / Shadow Ball"
+        },
+        {
+          "name": "Mega Alakazam",
+          "moves": "Confusion / Dazzling Gleam"
+        },
+        {
+          "name": "Mega Charizard Y",
+          "moves": "Wing Attack / Blast Burn"
+        },
+        {
+          "name": "Mega Pidgeot",
+          "moves": "Wing Attack / Brave Bird"
+        },
+        {
+          "name": "Gengar",
+          "moves": "Shadow Claw / Shadow Ball"
+        }
+      ],
+      "countersSource": "GO Hub Meditite raid guide",
+      "highlight": true
+    },
+    {
+      "id": "timburr-dec15",
+      "name": "Timburr",
+      "form": null,
+      "species": "Timburr",
+      "catchForm": null,
+      "tier": "1",
+      "tierLabel": "1★",
+      "category": "current",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Tue 15 Dec 6:00 AM – 8:00 PM local (December 15 Raid Lineup; ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west))",
+      "windowStart": "2026-12-15T06:00:00",
+      "windowEnd": "2026-12-15T20:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 751,
+      "cpL25": 939,
+      "weather": [
+        "Cloudy"
+      ],
+      "sprite": {
+        "pokeapiId": 532,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/532.png",
+      "notes": "1★ in the December 15 Raid Lineup, Tue 15 Dec 6:00 AM – 8:00 PM local (Leek Duck raid manifest + GO Hub current raids). ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west). Shiny-eligible (Leek Duck shiny icon). Fighting — weak to Psychic, Flying, and Fairy. Hundo 751 (939 Cloudy) — Leek Duck. Easy solo.",
+      "types": [
+        "Fighting"
+      ],
+      "weakTo": [
+        "Psychic",
+        "Flying",
+        "Fairy"
+      ],
+      "counters": [
+        {
+          "name": "Mewtwo",
+          "moves": "Confusion / Psystrike"
+        },
+        {
+          "name": "Hoopa (Unbound)",
+          "moves": "Confusion / Psychic"
+        },
+        {
+          "name": "Alakazam",
+          "moves": "Confusion / Psychic"
+        },
+        {
+          "name": "Espeon",
+          "moves": "Confusion / Psychic"
+        },
+        {
+          "name": "Gardevoir",
+          "moves": "Charm / Psychic"
+        },
+        {
+          "name": "Togekiss",
+          "moves": "Charm / Dazzling Gleam"
+        }
+      ],
+      "countersSource": "GO Hub Timburr raid guide",
+      "highlight": true
+    },
+    {
+      "id": "yamask-dec15",
+      "name": "Yamask",
+      "form": null,
+      "species": "Yamask",
+      "catchForm": null,
+      "tier": "1",
+      "tierLabel": "1★",
+      "category": "current",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Tue 15 Dec 6:00 AM – 8:00 PM local (December 15 Raid Lineup; ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west))",
+      "windowStart": "2026-12-15T06:00:00",
+      "windowEnd": "2026-12-15T20:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 561,
+      "cpL25": 701,
+      "weather": [
+        "Fog"
+      ],
+      "sprite": {
+        "pokeapiId": 562,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/562.png",
+      "notes": "1★ in the December 15 Raid Lineup, Tue 15 Dec 6:00 AM – 8:00 PM local (Leek Duck raid manifest + GO Hub current raids). ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west). Shiny-eligible (Leek Duck shiny icon). Unovan Yamask, Ghost — weak to Ghost and Dark. Hundo 561 (701 Fog) — Leek Duck. Easy solo.",
+      "types": [
+        "Ghost"
+      ],
+      "weakTo": [
+        "Ghost",
+        "Dark"
+      ],
+      "counters": [
+        {
+          "name": "Mega Chandelure",
+          "moves": "Hex / Ominous Wind+"
+        },
+        {
+          "name": "Dawn Wings Necrozma",
+          "moves": "Psycho Cut / Moongeist Beam"
+        },
+        {
+          "name": "Mega Gengar",
+          "moves": "Lick / Shadow Ball"
+        },
+        {
+          "name": "Shadow Darkrai",
+          "moves": "Snarl / Foul Play"
+        },
+        {
+          "name": "Mega Mewtwo Y",
+          "moves": "Psycho Cut / Shadow Ball"
+        },
+        {
+          "name": "Mega Absol",
+          "moves": "Snarl / Brutal Swing"
+        }
+      ],
+      "countersSource": "GO Hub Yamask raid counters database",
+      "highlight": true
+    },
+    {
+      "id": "wobbuffet-dec15",
+      "name": "Wobbuffet",
+      "form": null,
+      "species": "Wobbuffet",
+      "catchForm": null,
+      "tier": "3",
+      "tierLabel": "3★",
+      "category": "current",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Tue 15 Dec 6:00 AM – 8:00 PM local (December 15 Raid Lineup; ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west))",
+      "windowStart": "2026-12-15T06:00:00",
+      "windowEnd": "2026-12-15T20:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 586,
+      "cpL25": 733,
+      "weather": [
+        "Windy"
+      ],
+      "sprite": {
+        "pokeapiId": 202,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/202.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/202.png",
+      "notes": "3★ in the December 15 Raid Lineup, Tue 15 Dec 6:00 AM – 8:00 PM local (Leek Duck raid manifest + GO Hub current raids). ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west). Shiny-eligible (Leek Duck shiny icon). Psychic — weak to Bug, Ghost, and Dark. Bulky; high-level trainers can solo, otherwise bring 2+ (GO Hub). Hundo 586 (733 Windy) — Leek Duck.",
+      "types": [
+        "Psychic"
+      ],
+      "weakTo": [
+        "Bug",
+        "Ghost",
+        "Dark"
+      ],
+      "counters": [
+        {
+          "name": "Mega Gengar",
+          "moves": "Lick / Shadow Ball"
+        },
+        {
+          "name": "Dawn Wings Necrozma",
+          "moves": "Psycho Cut / Moongeist Beam"
+        },
+        {
+          "name": "Shadow Darkrai",
+          "moves": "Snarl / Foul Play"
+        },
+        {
+          "name": "Mega Chandelure",
+          "moves": "Hex / Ominous Wind+"
+        },
+        {
+          "name": "Mega Absol",
+          "moves": "Snarl / Brutal Swing"
+        },
+        {
+          "name": "Mega Beedrill",
+          "moves": "Bug Bite / Fell Stinger+"
+        }
+      ],
+      "countersSource": "GO Hub Wobbuffet raid guide (updated 14 Dec 2026)",
+      "highlight": true
+    },
+    {
+      "id": "chimecho-dec15",
+      "name": "Chimecho",
+      "form": null,
+      "species": "Chimecho",
+      "catchForm": null,
+      "tier": "3",
+      "tierLabel": "3★",
+      "category": "current",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Tue 15 Dec 6:00 AM – 8:00 PM local (December 15 Raid Lineup; ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west))",
+      "windowStart": "2026-12-15T06:00:00",
+      "windowEnd": "2026-12-15T20:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 1291,
+      "cpL25": 1614,
+      "weather": [
+        "Windy"
+      ],
+      "sprite": {
+        "pokeapiId": 358,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/358.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/358.png",
+      "notes": "3★ in the December 15 Raid Lineup, Tue 15 Dec 6:00 AM – 8:00 PM local (Leek Duck raid manifest + GO Hub current raids). ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west). Shiny-eligible (Leek Duck shiny icon). Psychic — weak to Bug, Ghost, and Dark. Soloable, but lower-level trainers may want a friend (GO Hub). Hundo 1291 (1614 Windy) — Leek Duck.",
+      "types": [
+        "Psychic"
+      ],
+      "weakTo": [
+        "Bug",
+        "Ghost",
+        "Dark"
+      ],
+      "counters": [
+        {
+          "name": "Mega Gengar",
+          "moves": "Lick / Shadow Ball"
+        },
+        {
+          "name": "Dawn Wings Necrozma",
+          "moves": "Shadow Claw / Moongeist Beam"
+        },
+        {
+          "name": "Shadow Darkrai",
+          "moves": "Snarl / Foul Play"
+        },
+        {
+          "name": "Mega Absol",
+          "moves": "Snarl / Brutal Swing"
+        },
+        {
+          "name": "Mega Chandelure",
+          "moves": "Hex / Shadow Ball"
+        },
+        {
+          "name": "Mega Beedrill",
+          "moves": "Bug Bite / Fell Stinger+"
+        }
+      ],
+      "countersSource": "GO Hub Chimecho raid counters guide (updated 14 Dec 2026)",
+      "highlight": true
+    },
+    {
+      "id": "hisuian-braviary-dec15",
+      "name": "Hisuian Braviary",
+      "form": "Hisuian",
+      "species": "Braviary",
+      "catchForm": null,
+      "tier": "3",
+      "tierLabel": "3★",
+      "category": "current",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Tue 15 Dec 6:00 AM – 8:00 PM local (December 15 Raid Lineup; ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west))",
+      "windowStart": "2026-12-15T06:00:00",
+      "windowEnd": "2026-12-15T20:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 1608,
+      "cpL25": 2010,
+      "weather": [
+        "Windy"
+      ],
+      "sprite": {
+        "pokeapiId": 10240,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10240.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10240.png",
+      "notes": "3★ in the December 15 Raid Lineup, Tue 15 Dec 6:00 AM – 8:00 PM local (Leek Duck raid manifest + GO Hub current raids). ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west). Shiny-eligible (Leek Duck shiny icon). Psychic/Flying — weak to Rock, Electric, Ice, Ghost, and Dark. Soloable for high-level trainers with prepared teams (GO Hub). Hundo 1608 (2010 Windy) — Leek Duck.",
+      "types": [
+        "Psychic",
+        "Flying"
+      ],
+      "weakTo": [
+        "Rock",
+        "Electric",
+        "Ice",
+        "Ghost",
+        "Dark"
+      ],
+      "counters": [
+        {
+          "name": "Shadow Thundurus (Therian)",
+          "moves": "Volt Switch / Wildbolt Storm"
+        },
+        {
+          "name": "Dawn Wings Necrozma",
+          "moves": "Psycho Cut / Moongeist Beam"
+        },
+        {
+          "name": "Mega Gengar",
+          "moves": "Lick / Shadow Ball"
+        },
+        {
+          "name": "White Kyurem",
+          "moves": "Ice Fang / Ice Burn"
+        },
+        {
+          "name": "Mega Raichu Y",
+          "moves": "Thunder Shock / Wild Charge"
+        },
+        {
+          "name": "Shadow Zekrom",
+          "moves": "Charge Beam / Fusion Bolt"
+        }
+      ],
+      "countersSource": "GO Hub Hisuian Braviary raid guide (updated 14 Dec 2026)",
       "highlight": true
     },
     {
@@ -4990,7 +5463,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": true,
-      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west)",
       "windowStart": "2026-12-09T06:00:00",
       "windowEnd": "2026-12-15T22:00:00",
       "shiny": true,
@@ -5008,7 +5481,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png",
-      "notes": "Mega Gengar in Mega Raids, Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (Leek Duck). LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Catch form: Gengar. Shiny-eligible. Hundo 1644 (2055 Fog/Cloudy) — GO Hub Mega Gengar raid guide. Ghost/Poison. Weak to Ghost, Dark, Ground, and Psychic. Plan 2–3 trainers with strong counters (GO Hub).",
+      "notes": "Mega Gengar in Mega Raids, Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (Leek Duck). ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west. Catch form: Gengar. Shiny-eligible. Hundo 1644 (2055 Fog/Cloudy) — GO Hub Mega Gengar raid guide. Ghost/Poison. Weak to Ghost, Dark, Ground, and Psychic. Plan 2–3 trainers with strong counters (GO Hub).",
       "types": [
         "Ghost",
         "Poison"
@@ -5055,7 +5528,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west)",
       "windowStart": "2026-12-09T06:00:00",
       "windowEnd": "2026-12-15T22:00:00",
       "shiny": true,
@@ -5072,7 +5545,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/380.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/380.png",
-      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Dragon/Psychic. Weak to Ice, Dragon, Fairy, Bug, Ghost, and Dark. Hundo 2006 (2507 Windy) — Leek Duck + GO Hub. GO Hub recommends 7+ trainers.",
+      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Dragon/Psychic. Weak to Ice, Dragon, Fairy, Bug, Ghost, and Dark. Hundo 2006 (2507 Windy) — Leek Duck + GO Hub. GO Hub recommends 7+ trainers.",
       "types": [
         "Dragon",
         "Psychic"
@@ -5125,7 +5598,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west)",
       "windowStart": "2026-12-09T06:00:00",
       "windowEnd": "2026-12-15T22:00:00",
       "shiny": true,
@@ -5142,7 +5615,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/381.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/381.png",
-      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Dragon/Psychic. Weak to Ice, Dragon, Fairy, Bug, Ghost, and Dark. Hundo 2178 (2723 Windy) — Leek Duck + GO Hub. GO Hub recommends 2–4 trainers.",
+      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Dragon/Psychic. Weak to Ice, Dragon, Fairy, Bug, Ghost, and Dark. Hundo 2178 (2723 Windy) — Leek Duck + GO Hub. GO Hub recommends 2–4 trainers.",
       "types": [
         "Dragon",
         "Psychic"
@@ -5195,7 +5668,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west)",
       "windowStart": "2026-12-09T06:00:00",
       "windowEnd": "2026-12-15T22:00:00",
       "shiny": true,
@@ -5213,7 +5686,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/485.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/485.png",
-      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Fire/Steel. Ground is a double weakness; also weak to Fighting and Water. Hundo 2145 (2681 Sunny/Snow) — Leek Duck + GO Hub.",
+      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Fire/Steel. Ground is a double weakness; also weak to Fighting and Water. Hundo 2145 (2681 Sunny/Snow) — Leek Duck + GO Hub.",
       "types": [
         "Fire",
         "Steel"
@@ -5259,7 +5732,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west)",
       "windowStart": "2026-12-09T06:00:00",
       "windowEnd": "2026-12-15T22:00:00",
       "shiny": true,
@@ -5277,7 +5750,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/638.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/638.png",
-      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Steel/Fighting. Weak to Fighting, Ground, Fire, Flying, Psychic, and Fairy. Hundo 1727 (2159 Snow/Cloudy) — Leek Duck + GO Hub. GO Hub: 2–4 trainers with level 30+ counters.",
+      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Steel/Fighting. Weak to Fighting, Ground, Fire, Flying, Psychic, and Fairy. Hundo 1727 (2159 Snow/Cloudy) — Leek Duck + GO Hub. GO Hub: 2–4 trainers with level 30+ counters.",
       "types": [
         "Steel",
         "Fighting"
@@ -5326,7 +5799,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west)",
       "windowStart": "2026-12-09T06:00:00",
       "windowEnd": "2026-12-15T22:00:00",
       "shiny": true,
@@ -5344,7 +5817,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/639.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/639.png",
-      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Rock/Fighting. Weak to Fighting, Ground, Steel, Water, Grass, Psychic, and Fairy (GO Hub lists these at 160%, not a double weakness). Hundo 2113 (2641 Partly Cloudy/Cloudy) — Leek Duck + GO Hub. GO Hub: 2–3 trainers with strong counters.",
+      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Rock/Fighting. Weak to Fighting, Ground, Steel, Water, Grass, Psychic, and Fairy (GO Hub lists these at 160%, not a double weakness). Hundo 2113 (2641 Partly Cloudy/Cloudy) — Leek Duck + GO Hub. GO Hub: 2–3 trainers with strong counters.",
       "types": [
         "Rock",
         "Fighting"
@@ -5394,7 +5867,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west)",
       "windowStart": "2026-12-09T06:00:00",
       "windowEnd": "2026-12-15T22:00:00",
       "shiny": true,
@@ -5411,7 +5884,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/640.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/640.png",
-      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Grass/Fighting. Flying is a double weakness; also weak to Psychic, Fire, Fairy, Ice, and Poison (GO Hub). Hundo 1727 (2159 Sunny) — Leek Duck + GO Hub.",
+      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Grass/Fighting. Flying is a double weakness; also weak to Psychic, Fire, Fairy, Ice, and Poison (GO Hub). Hundo 1727 (2159 Sunny) — Leek Duck + GO Hub.",
       "types": [
         "Grass",
         "Fighting"
@@ -5460,7 +5933,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west)",
       "windowStart": "2026-12-09T06:00:00",
       "windowEnd": "2026-12-15T22:00:00",
       "shiny": true,
@@ -5477,7 +5950,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/894.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/894.png",
-      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Electric. Weak only to Ground. Hundo 1602 (2002 Rainy) — Leek Duck + GO Hub. GO Hub: duo possible with strong counters; otherwise 3–4 trainers.",
+      "notes": "Pokémon Champions Celebration 5★. Scheduled appearance in the Champions Celebration 5★ rotation; the daily order has not been announced (Leek Duck). ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Electric. Weak only to Ground. Hundo 1602 (2002 Rainy) — Leek Duck + GO Hub. GO Hub: duo possible with strong counters; otherwise 3–4 trainers.",
       "types": [
         "Electric"
       ],
@@ -5520,7 +5993,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "window": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west)",
       "windowStart": "2026-12-09T06:00:00",
       "windowEnd": "2026-12-15T22:00:00",
       "shiny": true,
@@ -5537,7 +6010,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/895.png",
-      "notes": "Pokémon Champions Celebration 5★ scheduled appearance, separate from the previous Regidrago 5★ window that ended Tue 8 Dec 10:00 PM local. The daily order has not been announced (Leek Duck). LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Dragon. Weak to Ice, Dragon, and Fairy. Hundo 1699 (2124 Windy).",
+      "notes": "Pokémon Champions Celebration 5★ scheduled appearance, separate from the previous Regidrago 5★ window that ended Tue 8 Dec 10:00 PM local. The daily order has not been announced (Leek Duck). ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west. Shiny-eligible; Special Background only during the Celebration event through Mon 14 Dec 8:00 PM local. Dragon. Weak to Ice, Dragon, and Fairy. Hundo 1699 (2124 Windy).",
       "types": [
         "Dragon"
       ],
@@ -6484,9 +6957,9 @@
     },
     {
       "id": "dec9-raid-rotation",
-      "when": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
-      "title": "Gym rotation from Wed 9 Dec (Mega Gengar + Champions 5★) (LIVE worldwide)",
-      "impact": "Mega Gengar in Mega Raids and Pokémon Champions Celebration 5★ (Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago) from Wed 9 Dec 6:00 AM through Tue 15 Dec 10:00 PM local (official + Leek Duck + GO Hub). As of this 10 Dec ~10:30 PM HKT refresh, that rotation is LIVE worldwide after 6:00 AM local Wed 9 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. The 5★ bosses are a seasonal rotation with scheduled appearances; the daily order has not been announced (Leek Duck). Raid Hour Wed 9 Dec 6:00–7:00 PM local — all Champions 5★ can appear (GO Hub December Raid Hour schedule + Leek Duck Champions 5★ page) — has now ended worldwide, including the Americas, Alaska, Hawaii, and remaining western time zones. The previous Regidrago 5★ / Mega Slowbro rotation has ended worldwide after 10:00 PM local Tue 8 Dec. Event 1★/3★ (Bagon, Litten, Frigibax / Raichu, Garchomp, Rillaboom) end Mon 14 Dec 8:00 PM local: as of ~6:30 AM HKT Tue 15 Dec they have ended in UTC-2 and east, including Hong Kong, and stay LIVE until 8:00 PM local Monday in UTC-3 and west. No published 1★/3★ replacement is listed yet. Special Backgrounds on raid encounters are only during the Celebration event window through Mon 14 Dec 8:00 PM local, not the extra 5★/Mega day through Tue 15 Dec.",
+      "when": "Wed 9 Dec 6:00 AM – Tue 15 Dec 10:00 PM local (ENDED after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; still LIVE until 10:00 PM local Tuesday in UTC+7 and west)",
+      "title": "Gym rotation from Wed 9 Dec (Mega Gengar + Champions 5★) (ended in UTC+8+; live in UTC+7 and west)",
+      "impact": "Mega Gengar in Mega Raids and Pokémon Champions Celebration 5★ (Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago) from Wed 9 Dec 6:00 AM through Tue 15 Dec 10:00 PM local (official + Leek Duck + GO Hub). As of this 15 Dec ~10:30 PM HKT refresh, that rotation has ended after 10:00 PM local Tue 15 Dec in UTC+8 and east, including Hong Kong; it stays LIVE until 10:00 PM local Tuesday in UTC+7 and west. The 5★ bosses are a seasonal rotation with scheduled appearances; the daily order has not been announced (Leek Duck). Next: Ho-Oh 5★ + Mega Skarmory Wed 16 Dec 6:00 AM local. Event 1★/3★ (Bagon, Litten, Frigibax / Raichu, Garchomp, Rillaboom) have ended worldwide after 8:00 PM local Mon 14 Dec. The December 15 Raid Lineup 1★/3★ ran Tue 15 Dec 6:00 AM–8:00 PM local. Special Backgrounds on raid encounters were only during the Celebration event window through Mon 14 Dec 8:00 PM local, not the extra 5★/Mega day through Tue 15 Dec.",
       "urgent": true
     },
     {
@@ -6498,9 +6971,16 @@
     },
     {
       "id": "pokemon-champions-celebration-2026",
-      "when": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED after 8:00 PM local Mon 14 Dec in UTC-2 and east, including Hong Kong; still LIVE until 8:00 PM local Monday in UTC-3 and west)",
-      "title": "Pokémon Champions Celebration Event (ended in UTC-2+; live in UTC-3 and west)",
-      "impact": "Official + Leek Duck: event 1★ Bagon, Litten, and Frigibax and 3★ Raichu, Garchomp, and Rillaboom from Tue 8 Dec 10:00 AM through Mon 14 Dec 8:00 PM local. As of this 15 Dec ~6:30 AM HKT refresh, that 1★/3★ window has ended in UTC-2 and east, including Hong Kong, Europe, Africa, and eastern South America; it stays LIVE until 8:00 PM local Monday in UTC-3 and west (the Americas from UTC-3 westward, including Alaska and Hawaii). Shiny-eligible; raid encounters may have a Special Background during this event window only. No published 1★/3★ replacement is listed yet for after this window (Leek Duck current bosses still show the Champions 1★/3★). Champions 5★ and Mega Gengar are a separate gym rotation through Tue 15 Dec 10:00 PM local, still LIVE worldwide (see that event).",
+      "when": "Tue 8 Dec 10:00 AM – Mon 14 Dec 8:00 PM local (ENDED worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "title": "Pokémon Champions Celebration Event (ENDED worldwide)",
+      "impact": "Official + Leek Duck: event 1★ Bagon, Litten, and Frigibax and 3★ Raichu, Garchomp, and Rillaboom from Tue 8 Dec 10:00 AM through Mon 14 Dec 8:00 PM local. As of this 15 Dec ~10:30 PM HKT refresh, that 1★/3★ window has ended worldwide after 8:00 PM local Mon 14 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible; raid encounters may have had a Special Background during this event window only. A replacement 1★/3★ pool, the December 15 Raid Lineup (1★ Sableye, Meditite, Timburr, and Yamask; 3★ Wobbuffet, Chimecho, and Hisuian Braviary), ran Tue 15 Dec 6:00 AM–8:00 PM local (see that event). Champions 5★ and Mega Gengar are a separate gym rotation through Tue 15 Dec 10:00 PM local (see that event).",
+      "urgent": false
+    },
+    {
+      "id": "dec15-raid-lineup",
+      "when": "Tue 15 Dec 6:00 AM – 8:00 PM local (ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west))",
+      "title": "December 15 Raid Lineup: 1★ Sableye, Meditite, Timburr, Yamask and 3★ Wobbuffet, Chimecho, Hisuian Braviary (ended in UTC+5:30+; live in UTC+5 through UTC-8; not started in UTC-9 and west)",
+      "impact": "Replacement 1★/3★ pool after the Pokémon Champions Celebration: 1★ Sableye, Meditite, Timburr, and Yamask and 3★ Wobbuffet, Chimecho, and Hisuian Braviary, Tue 15 Dec 6:00 AM – 8:00 PM local (Leek Duck raid manifest “December 15 Raid Lineup” + GO Hub current raids; GameWith and pokemongo-get also report the 1★/3★ change). All seven show a shiny icon on Leek Duck. As of this 15 Dec ~10:30 PM HKT refresh, the window has ENDED after 8:00 PM local Tue 15 Dec in UTC+5:30 and east, including Hong Kong; still LIVE until 8:00 PM local Tuesday in UTC+5 through UTC-8; not yet started until 6:00 AM local Tuesday in UTC-9 and west (Alaska UTC-9, Hawaii, and zones further west). Mega Gengar and the Champions 5★ run alongside through Tue 15 Dec 10:00 PM local. No 1★/3★ pool is published for after Tue 15 Dec 8:00 PM local until Winter Holiday event 1★/3★ start Tue 22 Dec 10:00 AM local, apart from Clone Special Raid Day on Sat 19 Dec. Timing caveat: a Japanese pokemongo-get post titles this lineup as running until about 9:30 PM local; Leek Duck’s manifest lists 8:00 PM local, which is used here.",
       "urgent": true
     },
     {
@@ -6512,10 +6992,10 @@
     },
     {
       "id": "max-monday-eevee-dec14",
-      "when": "Mon 14 Dec 6:00 AM – 9:00 PM local (ENDED after 9:00 PM local Monday in UTC-1 and east, including Hong Kong; still LIVE until 9:00 PM local Monday in UTC-2 and west)",
-      "title": "Max Monday: Dynamax Eevee (ended in UTC-1+; live in UTC-2 and west)",
-      "impact": "Featured Dynamax Eevee in Max Battles Mon 14 Dec 6:00 AM–9:00 PM local (Leek Duck events). As of this 15 Dec ~6:30 AM HKT refresh, the window has ended after 9:00 PM local Monday in UTC-1 and east, including Hong Kong. It stays LIVE until 9:00 PM local Monday in UTC-2 and west. Power Spots refresh more frequently, and additional Power Spots are active on Mondays. Source: Leek Duck Max Mondays events list.",
-      "urgent": true
+      "when": "Mon 14 Dec 6:00 AM – 9:00 PM local (ENDED worldwide after 9:00 PM local Monday, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "title": "Max Monday: Dynamax Eevee (ENDED worldwide)",
+      "impact": "Featured Dynamax Eevee in Max Battles Mon 14 Dec 6:00 AM–9:00 PM local (Leek Duck events). As of this 15 Dec ~10:30 PM HKT refresh, the window has ended worldwide after 9:00 PM local Monday, including the Americas, Alaska, Hawaii, and remaining western time zones. Power Spots refresh more frequently, and additional Power Spots are active on Mondays. Source: Leek Duck Max Mondays events list.",
+      "urgent": false
     },
     {
       "id": "ho-oh-mega-skarmory-dec16",
