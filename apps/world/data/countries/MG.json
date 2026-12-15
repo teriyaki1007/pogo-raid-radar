@@ -1,7 +1,7 @@
 {
   "iso2": "MG",
   "name": "Madagascar",
-  "updatedAt": "2026-12-15T23:02:29+08:00",
+  "updatedAt": "2026-12-16T05:08:53+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,28 +30,40 @@
   ],
   "headlines": [
     {
+      "title": "Sexual and reproductive healthcare by air: Drones transform health supply delivery in Madagascar",
+      "source": "United Nations Population Fund",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX2R0aDBIWExseVV3NzB0c084el9Cbk1HVlNRTjVEX0VhanJwNEhmNFRYSV9aWVRqVUJQb2Z5aW5JWFU5UEJuTWs1bmQwcmo4c0dlMGl4VG9oNFkweGhjWUxtYWF5LWszdldzWmtpNjZEcEhRQlpHTm1oMzhJODdmRjlRTk9wUzY3dVlrZFpEVk9nSWJHTFQtbUQ5OGhsdHh2YWxxLTZvM0Z4YmdEMzBfU3BzaDR0WjA?oc=5",
+      "publishedAt": "2026-12-16T03:22:10+08:00"
+    },
+    {
+      "title": "Madagascar diesel tax rises to 503 ariary a litre in 2027 budget",
+      "source": "DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EdWNFYm43M09vX2Vab3RaMlFzaTB2UHA1d0ZXRzlDY2lnd09yRFZOOTFxS2VjQjE5Q083RUU5OC1ja1RkTTZocFRCOGd5SmtJNENCNlMwR0trVU0tY1JtZi1fLXBmVUJhZEZpcWl3eDdyZzVxdHJR?oc=5",
+      "publishedAt": "2026-12-16T01:48:00+08:00"
+    },
+    {
+      "title": "Exploring Madagascar’s Untold Past",
+      "source": "Archaeology Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzJWVGpNR09lVEp4NTVONWtyYVhLUGdad0hfOHZ5NzlvUWhHSHFjcmNRTUNfYlhCemNqenY3OUxBbEpDT0VPbjFLMU9NVjNGT0E1MDJDM19Sc19aR1lSYTBvcGZDMGxsTG90QVFKaEZnMUdhcUNBT29HbG1fWV9ob0FEM3RYZXFWMldnRk5B?oc=5",
+      "publishedAt": "2026-12-15T23:17:16+08:00"
+    },
+    {
       "title": "Madagascar bill: local data hosting, open telecoms market",
       "source": "Socialnetlink",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS1otSWxWSFlRakkwSTZTYkc3Ul9vZUhBOVJkLWFVWEwzS3VqV280SndtdGgyQjZqalhxQXM0SGhVWU1HNUsxZWtvWUozbFI5OXlKejE2WFQ3R0ozbEVrVnJaS1huVTRFTm9MUnY4bTd2SXFwRkthY19YVjhpOEREVzdLaV95a21zUWVCdGdrMXRsbmo2VUNFaEo3R1VEbThzZ2JWZG5pelVvVVk?oc=5",
       "publishedAt": "2026-12-15T18:34:56+08:00"
     },
     {
-      "title": "Exploring Madagascar’s Untold Past",
-      "source": "Archaeology Magazine",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzJWVGpNR09lVEp4NTVONWtyYVhLUGdad0hfOHZ5NzlvUWhHSHFjcmNRTUNfYlhCemNqenY3OUxBbEpDT0VPbjFLMU9NVjNGT0E1MDJDM19Sc19aR1lSYTBvcGZDMGxsTG90QVFKaEZnMUdhcUNBT29HbG1fWV9ob0FEM3RYZXFWMldnRk5B?oc=5",
-      "publishedAt": "2026-12-15T17:12:20+08:00"
-    },
-    {
-      "title": "USD4.84M DFC investment for Madagascar rare earth mine",
+      "title": "USD4.84M investment for rare earth mine in Madagascar",
       "source": "African Mining Online",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVkh0dzExNElmd2I3eVdtVXlrbWRmLV9UaEx0U2tTUG1YbDZBRjlZQmJ3dG50MGJDRzFXenlJTjk5cllGZnpiNU5vUlFCX2R2REdaMkhOZTRhYjZGRFRkbVBma1VKQXAxVDRRMUpZaktJYVBHZDlSYW04MzRabzhYT0RRQUJGZENHVGVhZFg0d0FhUG1KclA3ZFFuRGxtQQ?oc=5",
       "publishedAt": "2026-12-15T14:01:17+08:00"
     },
     {
-      "title": "DEEP Madagascar Challenge Fund Academic Workshop",
-      "source": "Data & evidence to end extreme poverty",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVktRzFPZkRRYTA2YklJUUhaeHh2NmhCdm5CNTVrN1dKYV9fYjhYTExEUkpiVXNFd3gwV21RYWU0Wlc3VUJiNzU3aHdWZU1Db3lQSXp4RDdvdjVQX3pwWmU2N0RSbnRiUkFJZFBNNDhZSE9lWm51YW9ERWZPdjljZTBLSmdaOHJRSnhHM3c2WVlTTGFVNEY0a2VVTQ?oc=5",
-      "publishedAt": "2026-12-15T01:46:24+08:00"
+      "title": "Madagascar ragwort reaches Wairarapa, 65% milk loss risk",
+      "source": "B2B News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMnhpUTZoTy10NmtmZUo1SjZsRERsazcyOS1aeEs4SHY2dEJOZFRkeUY1aHVsRXkzbEZJS3JvWGM0bVh2Q1FyQ01yaktzNzN1QmpFNE1sX0hqMHA0SENtTUs3aHUyQzRteGx4TlI3N2tkMWExUExRVkRtOWdtQng3cFVfUFhpRGJFcWh4TUtxTF9WcS1n?oc=5",
+      "publishedAt": "2026-12-15T09:45:27+08:00"
     },
     {
       "title": "'Farming's biggest threat': Calls for more help to stop Madagascar ragwort spread",
@@ -64,18 +76,6 @@
       "source": "Earth.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWUUtQ2o0WnhHSmFnbE5uVG5Jd1M3NmFSUmRGblN0eEZUWi15M1dFc1VleXZ6MlNMQ2tfUWlpUHJoOUNQZ2Q1QnE3ZWJTZkxsb25qTml2amhJbl9SclVia1Y4YkF3NFJPUUx4NzdqVW5CWmFYZzRpcFhvbVJqQ0VaeE5YZzlRZXV1RlFDcW1GYV9NbGs?oc=5",
       "publishedAt": "2026-12-14T01:33:29+08:00"
-    },
-    {
-      "title": "Extinct Dwarf Hippos May Have Once Floated All The Way From Africa To Madagascar, Over 400 Kilometers Away",
-      "source": "IFLScience",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeW9aVk0ydFpDYUNaUktCTnNzMWZLdjNoNENXRkM4WDlkelN3RDlXY0NCVDVQNEIxdkJtR2FDLWhacThodnBJYnU2WE96c3dJdVFwTFlWakRyM25sTzhJUVhlRnA1bWRBVXN2eVVRSnA0bGIxRzVtMzBsYmdwTkZ5Q2VUT3ZHMkxzMkRHaVlrVVpUQjAwWVctWFUxbmdwVXQzVTZBMjY1RGY3dE5hVmU2eEFVUlZBdTR2VGpvQ1Q0U0p3R1gteU1SNVlPNEExaGlVczVkVw?oc=5",
-      "publishedAt": "2026-12-12T18:34:22+08:00"
-    },
-    {
-      "title": "The lawyer who fled Madagascar while fighting for her father",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZkU4WURIUHlmLVd2Q1FUQXFmQ19CcExBTmM2b0JtdE9PNHhTQzdmQmF0QVY4ajlUNlVkeHprY0VhdnBLVDB4MnZpTUJyUExWSkxLMzlNaDFxRkhhdlpIc1p1eHVGTmk0X3dDSXN3QUE5cmJzbk84ajVkczhQMnZNNUxUUWd3SWxweXlxckZFcVpPOVBkbV95WG5GTVVLY3owaEtGLWVZSnpzQUFtMVBBbHhVSFJBQWvSAbwBQVVfeXFMT24xOXZKYjdCLXlNaDZ1dHV1WXgzRW9uMWR2ZHFpX1RIQUlZbm1YT2NCYUl0UWgySUp2bUJRbTV2dy1WN3ZXS1BINFJRQnJILXpDUm00VUE5aHVjcG1WSGtKUV9LT3FRSzNVWS1KaElkTTJGRHJ0a1VfYTEza3B1SFZaeDRFa3FIcGcxOUtCdlpZOTBfejE4MGFjNjBHZDV4Z3dKTWp2VC15U3Nvc3pVTFRPRzM2YUl6YjBUVGo?oc=5",
-      "publishedAt": "2026-12-12T17:25:53+08:00"
     }
   ]
 }
