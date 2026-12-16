@@ -1,7 +1,7 @@
 {
   "iso2": "AT",
   "name": "Austria",
-  "updatedAt": "2026-12-16T05:08:53+08:00",
+  "updatedAt": "2026-12-16T11:11:04+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,18 @@
   ],
   "headlines": [
     {
+      "title": "Paper by rail to Spain from Czechia and Austria",
+      "source": "RAILMARKET.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMVkydUptU0MtOGtNWkNwOTdaRkZ0cWlmTml6bUV1QWw3dnA3ejZVcVIxLTg3OU5FcUg3bk5HdWt0ZGJyT09tWXVPdmRWMWlDNV8zRTJKR0hYdWZuaFpGQW0zTFpPN0VCa19SWHpMNzNLLTRQUmFUOXhKSTE1X1JJOGVEdzQ0cDRDc0x5d2pCNkNmNmQyWlNIOHIzUkNrQ0NLLWlhaVlJbFI5Y2wwVTdjWWJB?oc=5",
+      "publishedAt": "2026-12-16T07:45:35+08:00"
+    },
+    {
+      "title": "Austria's SPARFELL to resume Challenger 3500 operations",
+      "source": "ch-aviation",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORW5hX0s0QlFDVktGVjluTGUzeENqNjZpQlMtYnJHRndvOHl2S2d6WGdvRWRFbWZVNV9pUG9lMjJaMnhVWWRkUlowSkM3R2RNcm5LYTNTbVE3N19vSzdKeGJIYXRpUjAxTWpXQVdTQUp6SktEWlAzYXR4WnZCbmVxOHNCVEF4SGhTR0hfUDAxWEJPUTZ4MkZWTjVB?oc=5",
+      "publishedAt": "2026-12-16T04:18:14+08:00"
+    },
+    {
       "title": "Man City v Austria Wien: vital 8pm European decider",
       "source": "Dave.Sport",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YTTBOOVZFWWgxV0NjNDJwY0FQNUlic1Y2X1hzR1Z0NWlRQ3c2WVJ1Z2NXaTZMQVkxaVdabkN5QW41WnBIaDhTUDZsWC1wRzRLR1YzV05Rei13OXNWZ05JZ3JtdklSRDVWSXBFR1dIMGl2eUk?oc=5",
@@ -48,12 +60,6 @@
       "publishedAt": "2026-12-16T03:00:00+08:00"
     },
     {
-      "title": "A Romanian caregiver was arrested in Austria after three vulnerable people reported thefts and fraud",
-      "source": "Informat.ro",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXJXRDFORzFOaGUxcFdhSEY5UXlYWmVOQ1ZWdmljRENfWURwY1A3OFBydmp1NGFvcFk5bTZVcHZNMTZYWTZuSnYtUWlKLTU5RndQeTl4VHRLdXpsMzFvYVZLbWV3S0o5VkVEeUh6c3Jsc1lrLWFtdlNtQ25OWUdFcWs3cWNmZ29HVkhoUFk1Mm9FMlhtbHZlY2IwSEhydw?oc=5",
-      "publishedAt": "2026-12-16T02:45:08+08:00"
-    },
-    {
       "title": "Women's Champions League: Manchester City vs Austria Wien Match Preview",
       "source": "The Mancunion",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcll5dmZDelhMd2I3aWdEVTFlYVBHY3ZjeGJjLUtnY0VDV0hhdmNwQm95NkdCaVpvRVBya0VlTktTbGNoSS1XaksxWE1fbVpBMjBXRVY5SW16THEtclpjX1E5UUR5SGhPTlVndUJFbEtOM19aTmhJWGx3X1pfUGxFTG5IQkxTXzZPN1pxaGdZbUFfWU02ejJ3Z1V2Q2dyeGlpWGc?oc=5",
@@ -70,12 +76,6 @@
       "source": "Manchester City FC",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc3pQdTJ1UzVBNVFnYWF0cVA1dE4zM3Bmcktnd2huUVdEckRBRmJKN2lhRXVRRUJqUFhHcXZaY3hWXzRJeF9LbjV4NmZuaHlGclROUlEyWmpTN2ZxUmtFM1JySjVqci0wNm4wV2ZydmlaUHg2ckpTZ3ZMRzJXaTRCTzMzX3MybDdmTnpBaEh0ZUVIdFh2b256RE5lQ1Q5Q2s?oc=5",
       "publishedAt": "2026-12-16T02:01:51+08:00"
-    },
-    {
-      "title": "New Ski Festival THE LINE Launches in the Austrian Alps This December",
-      "source": "FTN news",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEpESTJPdkV4U3hGS3F1cjJnTWJkRDdldnQzdkEwVzFYLW1Nd0NFQXV1MzV1ZWNKOE94b1Q4Q3lCbUVySjJlU2I4cTR1amJILUlVV1h1LUlyTXdKbU5CUDlUaFhmby0xMWc0MlhTMXVZek9uejFwT3FKeG5lOTBHSDVoZ3N1UXo1UHFrcW95d1NaemgzU3ktUWJxOFp3dzhJTUZ6ZXN0SWFZaG1Ia1N3Vy1FYw?oc=5",
-      "publishedAt": "2026-12-16T01:53:58+08:00"
     }
   ]
 }

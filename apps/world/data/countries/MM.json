@@ -1,7 +1,7 @@
 {
   "iso2": "MM",
   "name": "Myanmar",
-  "updatedAt": "2026-12-16T05:08:53+08:00",
+  "updatedAt": "2026-12-16T11:11:04+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,40 @@
   ],
   "headlines": [
     {
+      "title": "Myanmar Daily Life",
+      "source": "Bluefield Daily Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0R2QVZkVThoOXEwR3JfX3JvYzRsNGFyVFl2VlJCaEt6S1NqS1BPNVdlNXZpa1RsZDd1bzFSQmREM0k3SHd0YjJ6TGpCaEI1SF9TbjNwQkZqQzh0VDFfUGQtSDhEcmlaUk9DbWE0enlrbGdJSUw5OXhnZXBleFl4UkJZY05Md19Pd1poU2FrS3Z3aXhCRFdGemVVMTJmckc5WVVTbTNzVTlTV3RmMzBUeGhLWi0?oc=5",
+      "publishedAt": "2026-12-16T10:47:13+08:00"
+    },
+    {
+      "title": "Running through history in Myanmar’s ancient Bagan",
+      "source": "Asia News Network",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWJSSTVscnJHXzFRa05hLUc4U1V2cUVKdVJyeXhmc3czdXhZMDVuRzdaNXhNN3pfS21JTGF2ZktPSEhvdVppVDBvQjJmQ2diQ1ZoS2d5bUIwM2lnM0R3RkpHRlFRd1UzTy1RNjd4cVBjTzZsZVNBQzdlb3Q2cGZnUw?oc=5",
+      "publishedAt": "2026-12-16T10:42:30+08:00"
+    },
+    {
+      "title": "Taking Myanmar’s Pulse in 2026: Vital Signs Are Weak, but Will to Recover is Not",
+      "source": "fulcrum.sg",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdWlXNWI0dXhOY00yNU85ZlZtQXd5eTlJbHVRVWd6MnNETzdfZHhXSy1yVEFid01XWEVxYjNaNndhMGd1aC1EZ2dkeGJFLUUzUC1BMy1xOUxtcmF5bURURU9NMi1lUlN3TEhZMERHcnhWcDB5MzdJSkpjeDcyemp0eTN6U1U3OUJKcjdoNVY2N0RtSDlMRkVRMnkxelh6LWtnLTBLY19na2x5ejBsN3lDdnFGRGJzQmd1NlE?oc=5",
+      "publishedAt": "2026-12-16T09:00:00+08:00"
+    },
+    {
+      "title": "US Charges Chinese National With Supplying Network Services to Myanmar Crypto Scam Ring",
+      "source": "bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sVmpzMGxIXzl6bmEzazlpbHF2WFIwQ1lYUWY0UUJndWtNM05jcGdLZUY0NThyeFp2a3Zna0Q1cjVCUmgyMExUVGc3aDJLR2pCLWZOcg?oc=5",
+      "publishedAt": "2026-12-16T07:39:40+08:00"
+    },
+    {
+      "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
+      "source": "The Block",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa3FFaThaOGY3QXBwSWxQYXhwRk81ZTVFdWxxTUxLc0c3aHlPUXpJZDE5RUJJejMwQnE2Qk1CdjQ4LXhuMTd0NWJuVjdCR2VjY2ZnbVJFVEZVVnZNdW14VWpRcjUwRzFlcE5IZUxRTlh0QkxPOWJhejRBUGN1T2hMZlhEemNaeUhSc0JHRGFwVHlLTVkzd19pdUc5X3Fja0NOLWZ5N0NUa2pvYWR2cEtzV1gwRE9aTnMzQ1BUSlhjS2VINFlvTW9uZkRDREtRSUEtZEE?oc=5",
+      "publishedAt": "2026-12-16T05:56:00+08:00"
+    },
+    {
       "title": "US Sanctions Laos Mobile in Myanmar Crypto Scam Case",
       "source": "The Defiant",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2NlTzhUMDJOQ0hfZHUxYlk1anBvSWdBcmUwR3FFUFB4X0U5d3pBQTYwX3AyTEF3b2U5MWN6TVpXSlVOczh5dEtDcjVpSF84VXJLcnUzcFZLaTVYWFQ3RlYyNm1oMjJTbUJRWWM1ZVE2TzZYUlUwMURCNmpTZi12a2RFYkl3MEpEMzBaaWoxVmFib01x?oc=5",
-      "publishedAt": "2026-12-16T04:06:55+08:00"
+      "publishedAt": "2026-12-16T04:54:23+08:00"
     },
     {
       "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
@@ -46,36 +76,6 @@
       "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRnN0TExVNWJiV05jYjI0VGlFemFXTDhod19yRHdKdUtFcGV0QzJ1dG9aR1lMcVNVYmRTQVZWOUV3aGZVdjBkSXpra3pRWVJZbXlmQjBUbHRlVFRhTEZITEp1UkJ2RVNSMXdiMm5kY2tkNk9pLUY1U2NTSzMyakVLNGJPOWxPWEo1?oc=5",
       "publishedAt": "2026-12-16T02:50:49+08:00"
-    },
-    {
-      "title": "Where Does Myanmar Stand With ASEAN?",
-      "source": "Foreign Policy",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX0pXZWwxcnYxYlp6cncybks0NXVZZ2RldEFuc0FWUThTYjNyRjQ3S0pRTWFfQ2JsektsYzNBdTNWX3hZbXlBcDdBN1ZzY3RmQ0l3VGRIMXd0N3R4M05sSWE2YjMtYk5PRTJ0SzlOdHNqWVBSN0dLT2JsMjVMcV9ZR2J3NmxaWnowSHM4Y1czZGllQkpjVGdZ?oc=5",
-      "publishedAt": "2026-12-16T00:54:31+08:00"
-    },
-    {
-      "title": "Myanmar opium survey 2026: Cultivation, production and implications",
-      "source": "International Drug Policy Consortium (IDPC)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZUlDX1oyeURGTXoya05PU2IwM1k3UzI1bEgxb2w1cWYyemVaTnRpbV9qV0p6MUNtemViNjhacnVxZmd3YUtQLU1saHlOcG04Z0Vja1ZJdVRwV2ZROENvZXVDRUN1SE5EZUxfeFpvLUU0d0dzSzdmeE1GTGo4T2RhRzJoOFQtRVVTM0VIOWJwaUh3Rk5xYnVBZTZBNU8yR0Z1cUYyOTBn?oc=5",
-      "publishedAt": "2026-12-16T00:49:27+08:00"
-    },
-    {
-      "title": "More than 500 Myanmar pastors pledge to put disciple-making first at national conference in Yangon",
-      "source": "www.christiandaily.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2pCY0Z1SmFmb1FJQ3doYXZqanRrMHNTWlBLc21ZMHd0cTg5ekRnTVFoaDNxOV8zckZCM2V2MFlCaEE0c0VjNDh4T0pmeXVjcUtySkdaSWF6YnFaMGNGQ1Vicy0yd1ZDZjJoXzhkNWRTRWtKQVNUWkVsNkZTLWV4aklWamR6bmFBbjM5YVRldWpwb01TZGl3eDFwVWNzRVU?oc=5",
-      "publishedAt": "2026-12-16T00:33:56+08:00"
-    },
-    {
-      "title": "Myanmar army chief urges Arakan Army to abandon armed struggle",
-      "source": "New Age BD",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0RaQmxVZnEzSVN5b0tQbHdLZ1lqaFNab2NnXzlZYW5sUDlCMkJqSjVDRzZ2X0dJdnBwc0RoRG1oNktfRElGMmpDUDF5WkJnUWpiY0ppRXpDLVV0VGFtNUV0M1BUYUhHNjJDU3EwZldGWDRYNXVMckU3NHZieDUwRFFuaWVMaGl1SFJrS3pBWDgxbHR5ZUxzVkk2QmdOenVnTTR6Z3dWc0JYeFZ4QThR?oc=5",
-      "publishedAt": "2026-12-15T23:35:00+08:00"
-    },
-    {
-      "title": "Myanmar’s military offer negotiations while pursuing offensives",
-      "source": "AsiaNews",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWGRlUGJvUEpZT1JFQXVKVkNJTGlsTlZBUTRpcWMyYUc5c0lFXzVVTzlKMFVKT3hQNGZGb2tlWUtRQW4zSk5GT2dFdDdpRnZtczZLNjBfZ2hSVzF1ZHF4ZmxIdTNVNmhPZm9mcTUzV0dOSzBFYXRzQzZ5YnBubzNnTDcwSVFnRk9nTFhqSmFGbDlEeXlaT3lQbTlwQl9OZGprUG9LenNHLW5QTnRYb0Z2MGNTc2c?oc=5",
-      "publishedAt": "2026-12-15T22:48:21+08:00"
     }
   ]
 }
