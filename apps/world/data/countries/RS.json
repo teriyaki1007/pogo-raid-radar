@@ -1,7 +1,7 @@
 {
   "iso2": "RS",
   "name": "Serbia",
-  "updatedAt": "2026-12-16T23:08:57+08:00",
+  "updatedAt": "2026-12-17T05:05:10+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,34 +30,40 @@
   ],
   "headlines": [
     {
+      "title": "Blasts have shaken the town near this Serbian explosives factory for decades – but this time was different",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUxDV08wTVo1T2lkQmlYSHRUWDZSd3cySHpVVUdzZEZselRubEhPbGhuZGxtcllXc3BWcklTZTVVZ2RmZmdHRXVPYkJrd01fMm81aks5N3BGbUxuMHdZemxUUTI1N2VlMzdlS09KYXFlcmJ2S0FjdFhDMTEtUzV3Z3c2SXI4Mjl6dHowVDg1bTZwa1BfTzRuR29SX2R2VlZndkktbHBfTUVNUWl3?oc=5",
+      "publishedAt": "2026-12-17T04:30:00+08:00"
+    },
+    {
+      "title": "Video. Serbia: Rescuers comb through shattered homes after deadly factory blasts",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXlCUGlVOVN2alIxX3dvOFZhbGJZOVVRRmtPNHJCeGg0RXpUbUNnN05pZEZJa3JJQTBLcktDVkJRWmFUbm1ldldtdkJXV3ZmTjNpTVhtU3l3UEZQZk9mV3VhaXkzYkJSemwzU0tJQzczTDN4dE1yV1JHSTRLWF9Oc2Y5anhsNGtsODV0VDBtbGFQRmFqRV82SlZtcVRYZHdHRXNuRFBhbHdjNFdJeXBXTHVDY1M?oc=5",
+      "publishedAt": "2026-12-17T03:09:31+08:00"
+    },
+    {
+      "title": "Serbia Continues Search Operations Amid Debris, Four Days After Deadly Blasts",
+      "source": "Balkan Insight",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3ZyMzVXbUFxVzR2REZZeUswR29Yc2trQkFWNU1rOFVWWUxzeDQzVVN5N3RNSnRpSzU4LWZLeDROdDJhQTBnenZvX0Y4ZmFmSGZsS1ZuYjBXVkpBUkRDN1lBc2o2U1F5eEZ4NnFDUzUzdmI1dUFFSV96Vm1LSTM0VGc4TFRGZDRJOGJJMndnbnJNQ21TbGVnYWxvTzFqNXlpOUhXUmJCVHlsTzAzYzFIMzlKd1ZXcktL?oc=5",
+      "publishedAt": "2026-12-17T00:35:07+08:00"
+    },
+    {
+      "title": "Deadly Serbian Factory Blast Fuels Suspicions Of Russian Sabotage",
+      "source": "Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzQxc3lZeW9vamE4WENORTIzV0hQRl95UHJyNW9IOXZCYldKTkdYYUVUNTFic0dzRVcycnJlUXpVaENaU0xha1JrNzRWV0RiSkplOHJWQTRwTmFsbmxQWGt3OTVRTkVpRUFpZXJ1T29lVXBwcHNYaXBUaTFYeHA3aXBtV2V4RGfSAYoBQVVfeXFMTTBRYUpkNkRjTDlSbmRJdDhiVVQ2VUI3TFZyMUZxMjdIN0oweURuMFQtNE9DQS11cUVKU1JjWHhnOVJDVXNzNk1LZzd4dzg1bVVibm1wN01vVUxRa1VnN2JTLXA0ZVBUOUZPRm1GczR4eGJPU21HckpoLVQ5MjFmRVBZUzlheE8zYUhR?oc=5",
+      "publishedAt": "2026-12-16T23:33:12+08:00"
+    },
+    {
+      "title": "President von der Leyen and Commissioner Kos to visit Serbia following explosion in Barič",
+      "source": "Enlargement and Eastern Neighbourhood",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObXFfOFFmcVdyUWhVcW5ILXhaR2l5MUFldVdKZlBJbFAxb2hVSVJTRmo4WlRDWkRkZlJWODBHdVJndndLa0lQT0FiM240YjRtMktoM0ZGak9ndm5zNkhUVnZ1akZvTmRHNk1yQS1IRXdjRkUzNVM1azZUSER3Z0gtZVNqVEZoZjRXZ19HWEtDR0MzTktGeDcyeURNVlFBMFdpUmhKYUtjWUNHMGhySGFtV1cyS25qZXdrRVVuSXlOSUh6NldsV2ZXN05nQXUyQWM4?oc=5",
+      "publishedAt": "2026-12-16T23:29:39+08:00"
+    },
+    {
       "title": "Serbia Blast",
       "source": "The Herald Journal",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY0dUMElYOGlsamFVSkcwc09DVnEwN0NmUXBkLWFDYmxzOUJZZXhWRGhuQTBrWFdUVHY1V0o4bW5rLWxUSWNBMnNwYmdQMFdmTFFwakItTnowWlVGMlRfeVBaQW9kOWxqdWxnemFVa05zQ0Q0UFZONndnZ1BPZUVUUjUzN2VMOUtaZDE3NmhGdVluSW90ZDdqRi1qYmpldw?oc=5",
       "publishedAt": "2026-12-16T20:48:11+08:00"
-    },
-    {
-      "title": "Blasts have shaken the town near this Serbian explosives factory for decades – but this time was different",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUxDV08wTVo1T2lkQmlYSHRUWDZSd3cySHpVVUdzZEZselRubEhPbGhuZGxtcllXc3BWcklTZTVVZ2RmZmdHRXVPYkJrd01fMm81aks5N3BGbUxuMHdZemxUUTI1N2VlMzdlS09KYXFlcmJ2S0FjdFhDMTEtUzV3Z3c2SXI4Mjl6dHowVDg1bTZwa1BfTzRuR29SX2R2VlZndkktbHBfTUVNUWl3?oc=5",
-      "publishedAt": "2026-12-16T20:44:00+08:00"
-    },
-    {
-      "title": "Rescuers continue searching site of Serbian arms factory blast as EU sends help",
-      "source": "Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNV3MyQVpzTU1uU2ZuOWNOZThqM2d6bnFMX1NZbnJOLS1YdVJhdFdjSkdZMTJxczU4czFDMHNGY05lVjNZLWFlMVdTaUtpVUluY2c1Qi1fc2JQTkZGZ0xXUzFFLVBQUTQ1cC1rTURKVUtLOThkYWg2SGdpamVpRXJocWQ4c3YyM3JVa3QyNmhSbU1hWTE2SkR1WWw2MkYxNHBWTnFBR1Zzckd5Z2ZHelpJeGxTLUE3VU92WGQyQTZSOFdmcjFDcTR1RjZzcXRWbzUxYjdSTlpmeTJTNG5obHlqbVNsdjNxek0wdmlHRUliRi0tTkJWbXdOeDhRNndlSEF1czdIZnduMA?oc=5",
-      "publishedAt": "2026-12-16T20:37:08+08:00"
-    },
-    {
-      "title": "Volleyball Federation of Serbia Appeals for Global Solidarity After Barič Tragedy",
-      "source": "FIVB",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN3hZVjdNY0JIcEI5X0t1OF9IRXhaZzcxanpQYTdrM1ZMbWJBUmhHeG5IUWZyRkVBTjdCM0swQ1Fna3RiRnJkNmpIaVh4U0xPVHpSV0JyeFdHWl9CMXdiZWdRNFp0M1pKR3c0b0FNcTE1amJiT3JYTzRGM3pscmVVZHlidlJJS09vTUw2dVVLRHB0NkIzb0otTGxNcVJNLWlVZjJfUmpR?oc=5",
-      "publishedAt": "2026-12-16T19:55:37+08:00"
-    },
-    {
-      "title": "Euroleague moves Maccabi versus Efes game from Cyprus to Serbia",
-      "source": "Eurohoops",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUnRxcGhLRVpTTkpUNVdoTmlLTUpQZE5QYWxoQTB4enpuNVJPd1hXTVJJcGJZZS1VZ0xQVF95NGxPV25GVV9hck5mLUJ3UGQtR3NqeFdRb2s5anBSX21vTE9GTGZRUHJvYkVoM0FUdThrNnR0bFJwNV96el9QbklGNFRMQlBhQXZ2enVQRG9qNUFMVF9MWkJNQ0FubVM2alVuM05J?oc=5",
-      "publishedAt": "2026-12-16T17:03:00+08:00"
     },
     {
       "title": "Serbia needs answers, not speculation",
@@ -66,16 +72,10 @@
       "publishedAt": "2026-12-16T17:00:36+08:00"
     },
     {
-      "title": "Explosion in Serbia cost Europe a Significant Chunk of TNT Production",
-      "source": "Technology Org",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWZRVkd1WkNQZVBkZU5LY1lYZUMyV2hnNWhrVnpLZUhCajFaVllYMWNpTkdIb0haQldDa0lUT1FJcV9fRUllYVA2cUxueUpNbXNOYXVSWkphQnVVSjVnVEJXNGZldUk5SUlOZkJ3WmEzVGRIZHNYak5CbVFVdS02LWtUVHBac25ZMnRNR2NDbnlPNHdyZ1IwWjln?oc=5",
-      "publishedAt": "2026-12-16T16:56:30+08:00"
-    },
-    {
-      "title": "Serbia deals with the aftermath of the deadly factory blast in Baric amid a historic political transition",
+      "title": "Serbia: How the funeral of Ratko Mladic is dividing a nation",
       "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVG1HWk9nZDdyXzJsdnhlbWxVMlpKbWUwXzFXQjRPRjJZNkcyaC1udDJhVi1IeUg2eTdTQWp3dExvZDZiTjVFNEF1OGNPaU90Q21lX1VLZXVvbDV4djI3NzlHeHIzX2J4dlhCVUVNNXl2cjhVM1MtYU5FNTVVVm5vQnBGRnBDMmgyNEdOTnEwV2ZaUTlSLXd0cWt0RjfSAZwBQVVfeXFMUHhDeG01TmJZUEZkRU1OU3lnV1F2UDVtU0l3WVdrNkZZaTlJenJ0bU1VYkZYZUVOc2F2Mlh3S1BUMk9nSDdBdzFqcDB3dldWdU1adWlHSkYySzAyUjBMeHRxLVEycU1zYm5uUFloVGRrWGVvZTg4UVdEQnp3V2NUUm9rNmN1S3dqcFJMcTh2TDFHR3M1R0RmMTJ2akMt?oc=5",
-      "publishedAt": "2026-12-16T12:20:17+08:00"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaHF2LUg5UERCS2lxcXJDRWpLUV9YZ3V3R1NTVm1vNHR3b2ZOelFxazJ0WFlJcWg1X0s5TFB2MHhQdUxYVmo0cFk4MUNCSnYwMmtjQ1UtbUZqMjd1Yk5TcGNQSmU0dkhwcERrRWFqaUx2VlZweGdVZmt3WGVlY0h6SDFDNHpxcDU4WUF0UU42NGgyOWgzUEJV0gGXAUFVX3lxTFA5X1NtZF9Jb1ViRWlXdlQwYVlRdEc3QVJzbXdVWUs5am14Q1g2cngxR2x2T3NYQkZIRWJOX2hQTm56RlhQWEE4U3NzSEZmVHhROGJPTXhLRFhuVXpJaUo0YkQxU29NRHA2U3ZmZVBzV3YxRHhXeEplZFpQU09nN3k5d3FyZzdSTWQ2SXhEclZwVW5VamJzRjQ?oc=5",
+      "publishedAt": "2026-12-16T12:02:14+08:00"
     }
   ]
 }

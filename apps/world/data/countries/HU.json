@@ -1,7 +1,7 @@
 {
   "iso2": "HU",
   "name": "Hungary",
-  "updatedAt": "2026-12-16T23:08:57+08:00",
+  "updatedAt": "2026-12-17T05:05:10+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,42 @@
   ],
   "headlines": [
     {
+      "title": "Hungarian businessman wanted in COVID ventilator scandal returns from Bali, is detained immediately",
+      "source": "Daily News Hungary",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MNkc0bnFlUnAzVmZRZEQxUElEa09ENGg4OVI2akp5cVN2YXMyV3dTUmlSZVc3VXEzUTBiamhJQTloeWF2MEctWHZ1NEl3Y25kTkQtRVpQVEJGWDJEd2JxanNTVndBQ0FXa2pSWGpqOU81WjhYM0RwSEQ5RVQtZw?oc=5",
+      "publishedAt": "2026-12-17T04:34:00+08:00"
+    },
+    {
+      "title": "Polish PM Tusk pledges to get Slovakia, Hungary to drop EU membership veto for Ukraine, Moldova",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWgxR2RNc2Y3MHNKM3dEZHlycFZrUkNxYTFlSHdJdXREVEhvYngxdXJBaU0zSEpid05qS25TV0djZGlBcTE4VGdxZ3VlVFNCX1E1bUFVUWxlNTRCY3ZkNXFOdjJpbzJMT3A0N21KN0ZLLXBvVkJlVUllbzlONTQyMEcxMGdpVUI4UGluUnVmU3RVMkwycDVfaHYwN003cGtOdVJ0d25vM0xyb0c5WjRDc0pjMl80UktocGZRMXFTYw?oc=5",
+      "publishedAt": "2026-12-17T04:06:30+08:00"
+    },
+    {
+      "title": "Eight Hungarian startups join EIT's first booster cohort for new markets",
+      "source": "Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcTh6eEZhV1N1a2ZRRi1tdG5GQmpWYnlBY3pSTmdSMkJkVVEzZEFrai1uQ2s2U3JycWswZU42QkZPQUhyT21PRUxUY2FHV1VYNFlYaW1JSHJ6bk9oYTdNSmU1dURoNGM0akRtelJNR3dDX1VlQzdCYk44UDVvS3lZUE1XTGZHVEI5Xzk4Q2Rna09fLV9rQjRNLXBCaDNOcnVUaDZ4MzNwRFc3dw?oc=5",
+      "publishedAt": "2026-12-17T03:32:56+08:00"
+    },
+    {
+      "title": "Magyar announces major change to Hungary's migration policy – But one thing will stay the same",
+      "source": "Daily News Hungary",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmTGxRdmxwMzNIaDVjOFBweUtGMFlJNnpIejJtaEVsMldYdldHN01OMlVVYWxPZU5fY3FXdk5TeHBIN2lJb2tCSmtmS3JJR3F1cHptZ3JiMk5QRmV0UkE1U2xLTnNSazBoa2tuc21IYXZHNE5TbS1NQw?oc=5",
+      "publishedAt": "2026-12-17T03:14:00+08:00"
+    },
+    {
+      "title": "EP Ties Ending Hungary’s Article 7 to Migration Pact and Further Reforms",
+      "source": "Hungarian Conservative",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVTUxTC1ZVHAzcUVNRldWVzFHMGg2OTd0UVdJOVlvaktOeGU1Q0x2NDNrekdIdTUzc0p5Y296Q0tuamx0c0J0SGQ0LWRUMXplZjJvaUdOeVhuZ0tVTllXaVhTbVZkSjlDMWliaUVBV1RhWWdWVldOd2lkM2RkWlNBRTcxdXNvZmxqbzlxMzJBMTFfT2FuQVFTelFiUnhDeDFxMjZUSmczdlVjRVFlYUE?oc=5",
+      "publishedAt": "2026-12-17T02:23:13+08:00"
+    },
+    {
+      "title": "‘Dune: Part Three’ Filming Hub Hungary Reassures Hollywood With Tax Incentive Pledge",
+      "source": "IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hT1dLdGRFQTZNSkxKd25BTVBUWFlsSDZldDhuQkJpbVFxQW1tUHQ3dzUwOG1iUFlLX0RhNl84VkpwWkhYMmNpZ0FqalZVeG1kS1IzMDRIRS1jbURack41WWh2Z1JTM2JOZ1E?oc=5",
+      "publishedAt": "2026-12-17T02:22:38+08:00"
+    },
+    {
       "title": "Hungary's Reformers Weigh Fast Justice Against Due Process",
       "source": "Legis1",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2Zk9hd19SdndfYjlMQWZwVktfenU2NHlSNGFLbTZLZVQ0ZjhYMjNycHptM3NyOW1VS3d1dS1PakxpTHdrTGl3NGVJazBDNE9lLUItSnZ1RTZ5T3AybHhEMzJ3OVJUNDFpb2VUVzBhRE56Tm9SaGhFdU9Fcw?oc=5",
@@ -39,43 +75,7 @@
       "title": "British Embassy Roasted over Terror Warning for Hungarian Christmas Markets",
       "source": "Hungarian Conservative",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdGNCcENBTWx1S2RMdUNvQ2UtcDhOcmxDUkctVThwVW9qN3RNc2JuUllZMVdYODN6aEtodDAxVkEyXy10SEowMFN3OTZwRHNsaVBKMG1DOFJSUWVtNi1MN0h0SGVlQ1plR002NEhoa25yakFmeFgydTd0YkUtVHRrMjFnZUVBNm43TkppOUxOTlgtU1psTnZOMWFiYUVYcE9QdnVYR0RRWTVGR3BzWDc5ZG1Nb0t4ZktEdWZn?oc=5",
-      "publishedAt": "2026-12-16T22:18:47+08:00"
-    },
-    {
-      "title": "Hungary wants Hollywood to keep rolling, with $192 million for its 2027 film incentive",
-      "source": "Digg",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HY3BGVEZMRnpJLUhqMTd6U0xpRlhsTS16NTk5YTRoMkN1VUNxN2U0elNxTjRWSGp2Z3RuYWZMaUdlcDJNYnlmMkFiNG0wdnpQ?oc=5",
-      "publishedAt": "2026-12-16T22:10:40+08:00"
-    },
-    {
-      "title": "Hungary and Slovakia face a costly Russian gas break",
-      "source": "montelnews",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQm4yR2x3VEhzT0twTVkyaVpveS1KMVpmNmY1Z2F5d1RCV2pqV2Y3amo5TGJNdWlzb1lRaUhOMlZpaTZmVS1EaFRReVItN1dodi1hSWQwQXRSaXJ1TkZJVTlBWGdoU3NwV0pqakRGMVI3U2VuUnprY25PbzQxNUpTWks5RUNvbVk3MHRqc1R6MjhqVk1H?oc=5",
-      "publishedAt": "2026-12-16T22:09:29+08:00"
-    },
-    {
-      "title": "Lambiase regrets his Hungary 2024 radio messages to Verstappen",
-      "source": "Formula Live Pulse",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOamtOc05uZURBamJqRGRSekI3b3MyZzdzM25vbzkwbURqNHFjUVVKYVRCUjVFbzVKOUNhRFVXaUlJdjJiNlE2b2I3WXRtS0hDSUFpb0Z1Sng0TTFoSFIxNjRvTUdPNnBYTS1hZmJzc3oybzltbjBFOFp2VE1ncjZJVVZ2RDFzRWxyNjh3aQ?oc=5",
-      "publishedAt": "2026-12-16T21:37:31+08:00"
-    },
-    {
-      "title": "Ukraine, Hungary introduce cross-border electricity auctions",
-      "source": "pv magazine Global",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXlXTl9sdDFsLXJYeXc5YllWQXFEMklRQXhFY0hzVk84cTFKbnZJRzhvWW5HZEFlQ0htUHRGdUJkS0FmVzh5cS16VmVzNVlJWl9TcHlLWVlVSk9NSXVHRmhlUG1rNEpkNHB3T1J4dlNYcFZlRUNmM3FOdmhOV0V2S3I2bnRaYUc4LTFBMnktZ1RxajJLa3FnQWFnSUhNS2p4?oc=5",
-      "publishedAt": "2026-12-16T21:22:50+08:00"
-    },
-    {
-      "title": "‘Dune: Part Three’ Filming Hub Hungary Names New Film Institute Chief After $184M Incentive Boost",
-      "source": "Deadline",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZUpCQk1iN2VBT1RKSWNWbFUtdy1FSWtNR1VDNkpWQ0Y4ZmlScXJ4VURTdlJXeW1vOHN3T0U1eDlUMHpSZ1hVNW1HZUgzMFdlbzFVd003YTNpM0h4UUxqcUViZ2lScnRXSlpael95R0tZNHIyUmFMdU45TUtqZVJvOC1PQUdjTzUyX3F5V3FZZWtyVDBPemtrWQ?oc=5",
-      "publishedAt": "2026-12-16T21:22:00+08:00"
-    },
-    {
-      "title": "Nayax Strengthens Payment Infrastructure in Hungary Through Partnership With SimplePay",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRVRVYmlWVXQ1ZmwyVWZIOXR0aGNLanJuWWNXMk5HWkk0LUdJTDhzckJGSkUwS05FWjNpTjlxVS1sUUFmR01kX1dyQnRFR2hublhLTUo2RmQwZkpYQ3hzbU1md0cyREg2SDhHZl9tNFhiNVNhSkFTUm50UVJRb2E1VXJQSkxQOHBjQ3RySUhqbUtpSVljcFVPNlliSkdZTmFlRXdSNTdudDlENnFOSWliSlZuV1JUakEzY3ZIbFR3WFZjVjdzcUgyQ0gxS0R3MUtsLTVqeXdZSVRWWUMwYkZoLW9VZEFIMDVfMkNDXw?oc=5",
-      "publishedAt": "2026-12-16T20:42:09+08:00"
+      "publishedAt": "2026-12-16T22:30:06+08:00"
     }
   ]
 }

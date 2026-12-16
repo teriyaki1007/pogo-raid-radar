@@ -1,7 +1,7 @@
 {
   "iso2": "GF",
   "name": "French Guiana",
-  "updatedAt": "2026-12-16T23:08:57+08:00",
+  "updatedAt": "2026-12-17T05:05:10+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -26,10 +26,16 @@
   ],
   "headlines": [
     {
-      "title": "Bat Bites Widespread in French Guiana Mining Camp Rabies Investigation",
-      "source": "Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcWJtejY1YnRERUV5S3pralFPcExfdWdNdEZQQVRKUVJCYWZ0bmdUNDI0VU1kUFhUYVlXa2dlcDczcUxjV3RXdVhia2Z2dndqOUxPekN1QkdoZ21BWDZkNTNEZkFiRFJzZHdTNkpjZldtb05OSzJ5Tk93ZmpuOHJScUdOd21kSkM1NXlHM2trcFpwQjVvVVowR0hpZw?oc=5",
-      "publishedAt": "2026-12-15T18:08:52+08:00"
+      "title": "New agreements for next decade of launches at Europe’s Spaceport in French Guiana",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSDVBWEhIaUFHQnF5SmFLSGFiWHdDX29RTlQzZkQwUzdaR2RwVWhTZTJNZG90aE9mUWVIQ09IX2NzOFpETzh2REROU21OOVZQT2paWW10cTU0WjhQQ2xxYW5zTC1tR3c1cDJ5c2JwbHcwTDQwOWJBbm5ScUFaWlRueVBVUmtHZFI2N2xSODNUcWpkekFZblZZbkpYdmJHQjVZUzU5LUs5bENUYzItSXNSXzdBTDNNdHFPVzdEMkgyU05hOHFiRkk2MVFyV0F5alRQWEF2TGQ2elZNUWdyWnhRaWpCX3hNVkNaTmdwbWQ4Q09LaWt1M3BzOThfTGZGNmllWF9TUmpR?oc=5",
+      "publishedAt": "2026-12-16T17:33:05+08:00"
+    },
+    {
+      "title": "French Guiana 2024 Squad",
+      "source": "ESPN",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUUppSTg2cEJ5dHdZV3VJM0xMOEZNTW9nY0JYRDI5RjAtTV9nbWZJX0tDdndBLTRLVDlBSk9vUklNRTZ0MDItRm9JckdjeWtGUFl3djJkRnEtQ0dMb3pZblVzdnlOWmxkV0NtYktyLTJ6TndkcF9abUlwWHdnRThOd1NXTHRGZndPLXhXT1dZdw?oc=5",
+      "publishedAt": "2026-12-16T08:27:39+08:00"
     },
     {
       "title": "Rabies outbreak in French Guiana highlights barriers to care in remote mining camps",
@@ -44,12 +50,6 @@
       "publishedAt": "2026-12-12T14:57:49+08:00"
     },
     {
-      "title": "Europe’s Spaceport in French Guiana",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSnJNcXJZdnkyNzQwd0xEUndJOFhSSFhkYlBjRDVmUm15aW5JcG5iQk1qd3BKWURNZ0k4eFpkdVRaTlR1SVJ5LXlwbGNKUHpmVERuaGMyRkktWHFBSWFJRHZjOTgzVDQ0WmF4TTBxb2FZWG01c1N4dnZ1U3paN2JjYi1HaDBiVkFybW1uV1dITmpHeDJLY1RjYnZoNEZ2a2ZzaDRTTzFLcGtmQWRnZTlkUzNUczFQcnFa?oc=5",
-      "publishedAt": "2026-12-12T11:25:07+08:00"
-    },
-    {
       "title": "A new digital bridge across the Atlantic: French Guiana gains its first direct submarine cable connection to continental Europe and Brazil",
       "source": "EEAS",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZkpSSkRackhSVHRVa252UTJUNmMyMHdYYjFYYWwtTTNWOXR6UE9NOGk5N1V1ZlE2X1lTdlAyZFB3NHNRRkU2N1o0WndRblBHZFJOYy1mWGUzckg2a1dNNi0yTkVKWXdZRmhnOWNBckJ2RTZxRmk0TE9xSlc2Um8xeUFFZTczcjE0NDE5VWFPR3MyRU5UdWtEXzZsRDhkdnhsaXpDSFVMWjRZZDJvOGFoaXZMb0RGV0gyLUlSeWttNHFWVG9kY3E5QXp0NFZ5QQ?oc=5",
@@ -62,16 +62,16 @@
       "publishedAt": "2026-12-11T14:06:56+08:00"
     },
     {
-      "title": "French Guiana 2024 Squad",
-      "source": "ESPN",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSTZINWtxXzhzUGZPY1ZkaUxYeVhvWl9CN3dJZnNIdEt3SXd6Uk1JMlNpRkFWWFB4TXhoZlpaLVRsYkdXYzNYcDNMSGIxZUt2YkVsYk9DcktZdHpKQ19NLXFQaW9sZ0V5OHdldVhDbldoUlkxc2hjODhtbzNheWNzeE5aY3doNW8wUlE?oc=5",
-      "publishedAt": "2026-12-11T04:16:44+08:00"
-    },
-    {
       "title": "Cayenne Felix Eboue (CAY) (SOCA) arrivals, departures, routes and reviews",
       "source": "Flightradar24",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLW9OWXNSZzNpNGlKVDBvcklwNXpUOVhsTUF0OU5ObWxZUldoOVFmaUF2VDhiWDNOWXNQXzNDRW1lMXBTQjdJNmZYdWh3NzFHNUlObjBlNTJ0V25oME5lSnZ6eHNoMHhjdklaQmtCS3pXYWs0eXd5Tl9OSkhPXzAwdA?oc=5",
       "publishedAt": "2026-12-08T15:44:52+08:00"
+    },
+    {
+      "title": "Amerindians who died in Paris' 'human zoo' arrive home in French Guiana 134 years later",
+      "source": "Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORDE1aXVtanhhclVwbmxJSE0yMkRVTlVaUkN2NUEyVHphcXFfeXRTV19va1lZTXMxa0dlRW9mYU9QUWtUNUh4WVF6cnJ3aWZ3RGV6VlF1SXF0YkJOcE9jQzE1cG8xT2tmS0ppa05PTnlQdEJ2ZkI4cVVWOEFxSFVWenllamIwenRkUHpmUEpuUXNPYTZlTHRZdUVsYWV1eHJUQ0lpTl93OWRDcTNmWGlYUlpVeUxISlc3T1Y2d3Q3dk5LVWMwSGc2TmNxOXdhUnlKbllGZG9TOW9rNTBCejNfbEUtcHFtbDY0RE41cDJQcF9uN21QMU5VbUFacWs0NWNPMFE0?oc=5",
+      "publishedAt": "2026-12-07T09:20:22+08:00"
     }
   ]
 }

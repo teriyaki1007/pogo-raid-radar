@@ -1,7 +1,7 @@
 {
   "iso2": "MO",
   "name": "Macau",
-  "updatedAt": "2026-12-16T23:08:57+08:00",
+  "updatedAt": "2026-12-17T05:05:10+08:00",
   "facts": [
     {
       "label": "Population",
@@ -26,6 +26,12 @@
   ],
   "headlines": [
     {
+      "title": "Macau, Taipa New Year’s Eve countdowns set for Dec 31",
+      "source": "The Macau Post Daily",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hNm1FY1VwRU5rcUJtdno5dW91RE80UDJaY1RjUVREdG90TXpzakwtSFotTjFlbmoxYmtXQ3FjSEtwMUgydUREZ2JLSW5jT3RlYkVF?oc=5",
+      "publishedAt": "2026-12-17T02:27:39+08:00"
+    },
+    {
       "title": "Macau's casino dilemma: More day trippers, fewer whales (MLCO)",
       "source": "Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZW11aWpLd0FXN2JkRk5ZN042QmduLUI3R0hDUjNkMGFuZk1PUFkwWkRFZlJneDdDbENHT05vOU1EN3Y0eHZxcEtfdXpQeWtPWGJuMFhaWTc2aHRGTjFXSWEzRUlqeW84VWIxbjluWFBwcFVKZThDRmg0WjRYMWZ3MEl0M19iNlQzUDVBSV8zaGNUWkdD?oc=5",
@@ -44,12 +50,6 @@
       "publishedAt": "2026-12-16T15:52:37+08:00"
     },
     {
-      "title": "Macau chief executive: Fifth plenum’s guiding principles have important practical relevance for Macau",
-      "source": "联合早报",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWDBGU0NnTm4xazNaV3U2WVJPTWJ5aTBTSzAyeFVWUGREMjNFV1dDZE5mVmhjMkZ1cHRVMGNfOUJvNkFDcDBtUFZtdVFvQkVNOExzYTk5MVlpWW1WT0h4NHAyQ3dHMlNCdTZIWTBycDNLdTg3d015V3ZKRGhRZE02VEJjbUtxbjNUbjlQWW40anRqMU1ncVZJQk4xSWkyTkx4blZIZ01fV19UQVFrSDVfZGlCN3pqd2FsWkpyZHBIYlR3eG5pYm1VQ2QzQlhvMGJE?oc=5",
-      "publishedAt": "2026-12-16T12:43:11+08:00"
-    },
-    {
       "title": "China anti-graft drive and ‘fading’ of consumer wealth hitting Macau casino industry: analysts",
       "source": "GGRAsia",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXFFNVo3emtydmhkaDBJd2o0SG1ULTNTbDJhNWppcTJIVjlBaEFQNjV6bDR4czJlN2QtRGU0ZlViX3M1Q2lHNGJHU2x2cFBUQ3ZrYzI5ck52SDE2WHczY3doVHBrQ2lWVnA4UUZMY0pZQTV3Qk0tSVBYekVVbUFBcEMySEVJQVpGSmo1OUVnTlFqWEdYWFhFbG9yYktfaVNYZlVnOE5JaFJMdW5nTUhIc05fd0dmQQ?oc=5",
@@ -62,16 +62,16 @@
       "publishedAt": "2026-12-16T11:00:13+08:00"
     },
     {
-      "title": "2026 Macau Int’l Kart Grand Prix ends with 4 IAME Asia champions",
-      "source": "The Macau Post Daily",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zeURfTm1lVE1yY0lpRHdyTUZIREFnY25pdTJrTzA5RzQ2cjRoS1BWYWRGMnpCeFlBUzVYVXl4NThBX0F1TGczdU1iMUE4ZEVkRDJB?oc=5",
-      "publishedAt": "2026-12-16T03:05:24+08:00"
-    },
-    {
       "title": "Special Report – Macau’s 25-year anti-money laundering quest",
       "source": "Macau Business",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMVZoY0NuMXg4aDlPb1FTQW1nMkc4Nko0U1BFRjFGSlc4YW1IeFRVbEZIdlRncktSaXJzajlndnNTTjBfTnQxd0xNNHg2UWRYVVBVVjU0WlFvOHY5Q0Y2TVRFVW91ZGlxVVVIcjNlRWc3cVVBbVhhc2FaWGNKSG1ybmhvYldZTmNMbjZFUA?oc=5",
       "publishedAt": "2026-12-16T00:20:38+08:00"
+    },
+    {
+      "title": "Hong Kong Gold Exchange adds Ant Bank Macau chairman ahead of platform roll-out",
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOW9hYkV1ZXV0N25KZm1EZTBTcUY5UEk5c0tDNTIwY3VWODhHTGdiY0hOcU8xTEE1UkZQRE84dndRYTdRZk1PRXR5Q1cwcnF3U1J5YWEtZHRMa3d3R182VlZXSTVVQ2RLbjFJWE81U1N4MWhEMTBCb3NWN2VWbHp3V1hrSTBDUzVSYXltOEZLazVjbGpvRXpQN0hld0F2WUdkWkFoeHRwSUY2R0ItMk9JNk1wLTVPWVVMREtvbUQ2YW1SLTE0VDM0Yi1RUnluYnJiRjlOVmwwMXNVQm5vZUHSAd4BQVVfeXFMTjVlU1pyMnh6SG5PZkhRU1hhZEFWRXZiZlJEUmdwMDdGUXFFNThhUG0yYl9rZURNbWRrY2RTVkRQU0xoM2gyc2Z5R3VLVUg0Z2h2b01wLXZXQkhLVXZVQ0Y3c1lhOGZmRjE5RmxSRzQwb01Yb1BBZ2FrVk1PdTl3MU81dUstNXRvcmliams5X1VzM19iekZUT0owUHVnckV1VXNrOU5LLVR4akZlNlpYNEdVOVdaNXZJYmU4NENBOWZXS01mVEZLU1RuOTJ1YzB0RnhGZDRnajFyU2VDcHlB?oc=5",
+      "publishedAt": "2026-12-15T17:00:32+08:00"
     }
   ]
 }
