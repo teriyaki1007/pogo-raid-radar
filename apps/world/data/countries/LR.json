@@ -1,7 +1,7 @@
 {
   "iso2": "LR",
   "name": "Liberia",
-  "updatedAt": "2026-12-16T11:11:04+08:00",
+  "updatedAt": "2026-12-16T17:04:00+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,28 @@
   ],
   "headlines": [
     {
-      "title": "Liberia Targets Measurable Education Results",
+      "title": "Boakai Touts Liberia’s Diplomatic Gains",
+      "source": "The New Dawn Liberia",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NbUtJSVAwNjVWZ3FyeUlqckxodWVJRURBdzBRQnJoM000LTVNS0gxTTJ1WmZQR1NfZXRPenVqU0JDaVVQMkdWQ3VJUVl4eWdxQm5ZbXlxSndyekNSNl9ZUEM5M2xUQVAydmM5NEFicTZwLThDN2NDdC13S1Y5Zw?oc=5",
+      "publishedAt": "2026-12-16T15:17:08+08:00"
+    },
+    {
+      "title": "Liberian Journalist Celebrates Liberian Authors",
       "source": "liberianobserver.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObFpjWUJNUnE2RDNyU2JRa3B4RjdoS0NleFVNaWRPUUtLS1pDSEJTZ1F5NVIzOHd6YXdsZVd2RkNGRGlnSjF3UHZrVFVYX3RLWFZhbWtvUXp2R3k4TWM4cDYzN2xJNHkxSUdZNTV2MnVhSjNIcVlkSDdyVEtpLTlpRGQtVHN3Z2E1d3M3TmY2T2ZQTVZCaHB4TUZHRGdxSi1TZldUb0F6Nml4YWhqaHNId01BcGZjbW81eUs1enRRRHZMQkxQTVk1QTZSTlY?oc=5",
-      "publishedAt": "2026-12-16T03:41:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS3VOOVpPN2ZlZmVjekUySWdmTGFyeHltZzVOYmIxVnBLMjRvM3JpSlllN2IzcEpTQ1VETG9iOHM1eWhGSmtGa2t6RzRDM1dPNkZNc2lHUEFFYWN6LVIyTk1FeG5mOWpNTmUxb2J1a1pOcWJXLVJnMVNVOFlQaW95SlJwMFQ5STBLWWlTczdhUG92bFBDdXJaMl9ZcllZSncxeTZ2dnloMWdyVFFIZlNBd1QtQWVKaTNIZ2N6RTdscWJlbXN2U2VKUFdwbWFnR0U0?oc=5",
+      "publishedAt": "2026-12-16T15:09:00+08:00"
+    },
+    {
+      "title": "World Bank Urges Liberia to Boost Food Production, Cut Imports",
+      "source": "The New Dawn Liberia",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMm0taEF6eEV5T1FEQnpLX0YtcnIwWnJUMDJWY05pQnNHYlFSbUpqRndDUUJmSjFsVjdNNzBHdWpKVHg4eUZLT1ZBeFhsaXVQRTFyZlE4Vk92b2JaQUJIeGxENF8xcFJBR1I2ZzBzRU1fRGVVOHZ3REk2dEdJNXBwWEFZX1VrY3FKUU9ieXJkN0lYU0FrblBXRmEyQXU?oc=5",
+      "publishedAt": "2026-12-16T15:05:40+08:00"
+    },
+    {
+      "title": "Liberia, The Gambia Explore Digital Reforms to Boost Revenue Mobilization, Trade",
+      "source": "liberianobserver.com",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMUZ5MjQxZEltZjJxY3Joa1Nxb2psdWEyeVJfLVhWdGNFbFBkd2JoWk9FeUhSTW5TaDc5dUgtLW9oMTIwbUYzdnBvY1lfTHVlRVdOTXB6SmpxbE5HQXIweE95b0hrZjMwTzVlLTROdEhZdkptcTR0Mm5FNWhmRmpZclhOUTB5cVUySjBXTFJ3aFhWa3puRDdDcHFBTjdxLW5UVS1mSTdXQ1dNZXpRZU5qUGpFdDhRajZrWjZ6YUJDWUJLRlFXa3BiOUNoQVNmdldCODlWaXpVMDVESDJGam12WmpUSnVvOFVnV3hsMUlybWR6dFBEa2dWSU1sNVh1ZFk?oc=5",
+      "publishedAt": "2026-12-16T14:30:00+08:00"
     },
     {
       "title": "Liberia warns of recurring machinery space deficiencies during PSC inspections",
@@ -58,24 +76,6 @@
       "source": "Front Page Africa",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaU8wTS00d3B2bTVfNW52UHBMNjM3aTdzZnRLdmRuZnpxRUVvTFBib3NVNUI2a3p4VEJCWEtCQmlmY0psekozQWE5c19iWHc0WlREREhfNVVTUVVDVWlEX0NjdHdybUZYdi0wOF93YkthcXA0ZDV6cEtsTThsODFaSkhPVUk3cWZ3VWZjS3JveTEzYXJXcWRyVjBBR05IVVZvS0pfbUtfUVRLYkNnbnRLRTlrM3ZLTUhRb3RDcDYxRkk?oc=5",
       "publishedAt": "2026-12-15T23:24:11+08:00"
-    },
-    {
-      "title": "Liberia Security Council Presidency Restores UNOWAS Future",
-      "source": "The Executive Mansion",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU1Rma01DbjYzOUx5YWlhek9CbjNVRE1KUE9pRjEwQ0JyWFBuOEVHclcyak1DbE5HYUJvUEZEbzY3ajI2Nm01YUJINDhKS2tiNkxqQi1QMFJCSG5CRUxsRWZaaEZ1bUFlTElvcnRwQUZaRXZNLVllVEFiajNvU3d6eG9yMU5pZzdONUpzcTFid2loS2w4UDVDOFpKMFVaWlJjREdXLWlkT3hCdw?oc=5",
-      "publishedAt": "2026-12-15T20:00:00+08:00"
-    },
-    {
-      "title": "Ghana’s first female military nurse recounts experience during Liberia’s civil war",
-      "source": "GhanaWeb",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT1Z0aVdJWGJMcWEtUU1WbUZEXzhjZ0ZWdktJc25pSzlGb21laFRHY0FnTGhSc01HNzJ3S2p4SUFnNzAtNnRrVUJacEJfdkNydVBadXoxSDVMblpINTVlak50elpySHBiRFI2c3NudElHVmt5cm5VVjR6dVlNVEZTcjliZU1fWk5CR05kc0hFUmVvdnZwMm1EYU9rcVdmYTJWOTFXNXhkZG5YNVhLa09wcFZ5TWJlSmVIaTkyN1hhTV9La0RETDQ3eHhFaTRUclFSakZNelc2ZjI?oc=5",
-      "publishedAt": "2026-12-15T19:17:19+08:00"
-    },
-    {
-      "title": "Liberia highlights historic UN Security Council presidency at diplomatic briefing in Kuwait",
-      "source": "Times Kuwait",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT1ExdVB4bjgwWlBfZEdoZHhvZElDeFhQQ3RHV0prbEtUWlJYNmNBZnk1TDJUaWxCb3RxMGFKVkQ2TElabC1yVUJCM216eHhGVm9BLVROYUV4dkVLczVMMGdxOWU0YW4wOEhYOE5ScUdUektUYk5GblJyMnBHU3RlcVBuWmNOcXlraDFWMVZKdDJGMmFVUzEwX19kOFF5cHB4S3E1Ym5iMHpPVXZzSmxGSU1yaFZEUzg?oc=5",
-      "publishedAt": "2026-12-15T18:16:04+08:00"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "iso2": "SY",
   "name": "Syria",
-  "updatedAt": "2026-12-16T11:11:04+08:00",
+  "updatedAt": "2026-12-16T17:04:00+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,16 +30,28 @@
   ],
   "headlines": [
     {
-      "title": "Syria authorises SpaceX to provide Starlink internet services",
-      "source": "The New Arab",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbjJSWDhuRWREeVJic2pwSDF6c1M4czdzQ0p1dFJUYzE3TkxiOFBBTXVLWnJ6aG1FSWxmckZKWVhGWHNjQ0s0UnpBYWlpd255MGczbkFlT2tFU3k1VTR6ZjNjQVhQbVU0bjNOamtodm50eGt2aGhsOGhjekxNYktESU5Ob01DRGhrX0ZzMGtYalXSAZYBQVVfeXFMUGpFY1hKd05Eb0gzV24xV0k0dkhERFlJdEhidHpBNFhqd25paVpQWFhqVXZtVHpaN2dkVkdSaWRJXzJuZDdJYU83YXZDbU9KaVhwUHhvcTZDakJRMW1Mckg3cThrdU1EMzZaYmRQSU5sSHBVY1JnUlJUUzBwbnFyd3p5RWdVbmlZU0NZbGxHRVJOekZPOFpR?oc=5",
-      "publishedAt": "2026-12-16T08:57:06+08:00"
+      "title": "Syria arrest of ISIS figure raises hopes of answers over Kasasbeh’s fate",
+      "source": "The Arab Weekly",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVWJfdlZ0b2lIbVlKaktkLTNSOEhMZ2xCNUw3TVlMNEZ4RzJvazJ6b2VzNy0zZDZ4MzRSVVFvaWF4YjFHLXhMNmU5ZjFPNV8tY09sX0U0UE1vWjB0aU83MVlKME9aUzNrejgxWUpfam5uZGtNUFRMdE81Wld1V3Vsc3JFa2J1WHdCMmdzblZTRkdCdjAyc3c?oc=5",
+      "publishedAt": "2026-12-16T16:12:34+08:00"
     },
     {
-      "title": "Syria licenses Starlink for nationwide service, state media reports",
-      "source": "Digg",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HQ1JKUHltbTB4eG4zb1NDb21WQ0ZDbURkZW44dkl1NHVWMFdFYTg0d0JSQlJqN2F3SnBaRFMyU25kcDVrSmxERFFaaTFwbXEyTFE?oc=5",
-      "publishedAt": "2026-12-16T06:20:52+08:00"
+      "title": "Syria expects 'gestures of goodwill' from Gadi Eisenkot government before negotiation",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxNkgyVGhFVjZaeEtLQWJHa0VZbmtIdy1wMEh1X1hHRllMQkpYMkNLMmpTeHE4a0dGN2pfaWdZYlU0c0QteXlPeXEtM1diLV9yTEZPX3FRNWJEUFB2?oc=5",
+      "publishedAt": "2026-12-16T14:58:12+08:00"
+    },
+    {
+      "title": "Syria expects 'gestures of goodwill' from Eisenkot government before initiating negotiations",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdDBjVDVNRko0TDZtUVg4NlZOcFRpTnBha3cweWZFZFhjbGZxQjQ4elh5N0dHVlNweExVdTFqQXE5Y0tyZm0zeXNfNmJfTDZ1MzhMSWtjVlJraEJ4cHBmZVdIQ0N4aFA3UnB5bFFBU3RWS1ZVeGhMTWVaZFVrbmpYWUNfZ3J5dVVydXBnU0ZPNzEtUUwyVTZQRXVhN0dtdw?oc=5",
+      "publishedAt": "2026-12-16T14:58:00+08:00"
+    },
+    {
+      "title": "Syria as Regional Transit Hub for Energy: Challenges and Viability",
+      "source": "Bloomsbury Intelligence and Security Institute (BISI)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1Y0NkJvMWFnZVAyd2lWX3ZYbm5IeHpXaGFtUDNRTmtRS1NhZmNlZHlZZWFqSUJqVDB4OWhjQzU2TnhpSEJuemFqMmEwWWl2cm9YU3FMVHJsT3NOUGJ6cmNnSzFiajlaS2RXU0VhUUR4cnpjSFNlZkRnUXNYd2tObTEzQzJZQUlQbnVIY1R3NzlKeEkwU0NaTA?oc=5",
+      "publishedAt": "2026-12-16T14:06:12+08:00"
     },
     {
       "title": "Syria Export Control Restrictions Eased",
@@ -64,18 +76,6 @@
       "source": "Al-Monitor",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ1Q1dFl6YTBsdjcxbWhnUkhxYmZGSzBBWng2ekFRSHJBa25VdEUxYjF2bkZWeHZkc1dwRWRmZUhodE81dUoxa2RNNVR1U1dyR3dScFkyTzZjbWptLUpOQnAxQWNwUUwzMlpPTGx4QjNBVXlzZTlSam01ZktRVTItclVQZ2c3dTAteWJBWmlCOTQ4Nk9tNUlnWUttbw?oc=5",
       "publishedAt": "2026-12-16T01:59:06+08:00"
-    },
-    {
-      "title": "Syria Says Captured ISIS Leader Close to Former Chief Baghdadi",
-      "source": "ASHARQ AL-AWSAT English",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3prVUZwakVwdUgyZFItejJFUjk1elJvNUh5NHB1Q0I1YTVhZzVZUURGOUY5cG1Ic1M3VmJHQWd5TFZxejZHMUlUYWZZRVZtZ0huTi1RM0JLM1YxN1ZtZks2RXhSQWctZkx3dzlYRXR5aWo4ZTE4Q1Z6QWJWdi1BNnBsLVlZbENHZmxQdnZUNEVIZHRMeVEtSk9yS0ZTdEhfZE9PQWJZZEY?oc=5",
-      "publishedAt": "2026-12-16T01:15:00+08:00"
-    },
-    {
-      "title": "Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors",
-      "source": "Boston Herald",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVJ0MldlTU5SZTBZTFRrYzdKaFhSUEdzVWpmVVVRLXJzT2NSdlJady1TS3otajF2QnliY2NaQUFtYjlIVHdpbTRlWmVPaThIZUk0bDR1VHNCM0tFQ0dqenFBam8zVWdHZHNJX3NYazF5UzNmQVZkVEF6Ui05QV8xdG1kNGZheU1UTFE?oc=5",
-      "publishedAt": "2026-12-16T00:22:23+08:00"
     }
   ]
 }
