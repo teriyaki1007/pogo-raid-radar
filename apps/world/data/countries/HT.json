@@ -1,7 +1,7 @@
 {
   "iso2": "HT",
   "name": "Haiti",
-  "updatedAt": "2026-12-17T11:07:02+08:00",
+  "updatedAt": "2026-12-17T17:11:47+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,34 @@
   ],
   "headlines": [
     {
+      "title": "UN Calls for Investigation After Gang Crackdown in Haiti Kills Nearly 300",
+      "source": "globalpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1ptRDFRY1JVLWhhNlU5Z3F4RTFTNlpZS0tsdXlJYTFFTERleFU4YXFpdTBrZU85NENwc3UzbXlLNWxQN2xCLU5pVGFCV2RFbkhraExIOTY1N0Z4WHpqYzdKMFBuMC0xWE9FUHZOOGk5RGx4OWI4eVVIeXFKc3dHM05LWkdjSFJjdU1DZUUyU0l4cFVsUHJtaEFLbWJWWi01RDZpZFlpSGQ?oc=5",
+      "publishedAt": "2026-12-17T17:07:56+08:00"
+    },
+    {
+      "title": "Little Haiti Caribbean Brings Haitian Cuisine to Jackson",
+      "source": "tippahnews.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa0JhcFR0d0prb0l4b2NLZmMtRDNQYXJ1bENzT3kxdmFFNGgzX3pQR3Nra2trM280N1JQUFl2eWpYeVk3QWJPdTYyQldBdHlqdkFiN19xZG1HODNkOGdHSHBSbjJkWno1U2pNdTJRSWUzQ0FpTXU0MVdyTjRIcU9OZTJXV2JmNjNLR2hUWVk0bmRmQXI0WWR0VHkwZWY0UQ?oc=5",
+      "publishedAt": "2026-12-17T14:15:58+08:00"
+    },
+    {
+      "title": "How Haitian culture has established a home with arts org in Fort Greene, Brooklyn",
+      "source": "New York Amsterdam News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWm12OXpGSng4NEgtZE1oalFhYWo5N1l0WU4xY0xJMlR0cUJFb1F2M3p5M1lfNWduRjdhS2FwdHE4dDAxNmJLeGFDNllrTXdYTDVTSFhOMGRTSVdheEVCMFNQemJJTTBQUUdCSTJwdTM3V3BWYTVJWURlM3VEcnZPVUpwTkZ5QWU1b2lZc0N6R3dsSFphZC1lNUJZeWJzbFBtQVJYaHpqMC01a205UjVZbGlkUjVYUWRlVWk0cnJMZHk?oc=5",
+      "publishedAt": "2026-12-17T13:00:00+08:00"
+    },
+    {
       "title": "Haiti Security",
-      "source": "goSkagit",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTBPaUJORWkySmhyTnRQVzUtTFhvTGZPZlZzSkNNcTdZYWRVcUtqYlB6djFleldjOUIydldrcmUwSWZWb0FmdEEyajVvWVdldVFBeGZLU01XQjFPT1ZHTHM2RE5LVEV6WE1TS1BPSU9KdGtVczFUVG9STjE1YUY4ZnB3Z2JuVlZSZWVoVlJRX21uSGo0bnVVSFVoMnZhYzQ?oc=5",
-      "publishedAt": "2026-12-17T10:16:26+08:00"
+      "source": "The Herald Journal",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajcyMlprMDZVMGVUYXdIMHhvSmYxLTE5UmhDWHIwOU1LRXZPMDNGQ0xZWWlSeVVGM1M3U3paR2JLVmp4dHk1R3ltSXdLbEF1X3lLeWRpUm9HRE9OSGRxMXU1Y0xSbkRFNmg4cGhicnhUNHJWTGF6a05rcFU3XzNVTG1UTy12OUtiZWl5dUpMZjJ3N044M0NCblV2T3BUcnJC?oc=5",
+      "publishedAt": "2026-12-17T12:37:26+08:00"
+    },
+    {
+      "title": "Haiti violence displaces over 30,000 as humanitarian crisis deepens",
+      "source": "MedyaPress",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUlJsTWFFY1RDVTI2WmNzNXhwdzUyd29pZW9HREoyOG83SGVFeW5hQVFHaHNJbkwwdVgxcFlYNFJaZ3VNTlRfWXphbVp3VzBYQldpLVF2VnVkRkdXM3dMeTQwWEdrYmx2ZGNDUGk0MVdjem82djlXYlZpUzg0a3gyMGJxR1YtakphUGl3b2tsai1IWk1T?oc=5",
+      "publishedAt": "2026-12-17T09:11:15+08:00"
     },
     {
       "title": "Haiti can ban sanctioned candidates from long-delayed elections, European panel rules",
@@ -52,30 +76,6 @@
       "source": "ChurchLeaders",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRW1Ya2NEaWtKUXZiNFVuSWZDVUZTUnpsNUdDenQwaktQTW03cnhzaENNbkxxb2JTWHdvZWhtTDZzOGliWUljVE4wUG1VSnVaTkl2UGp2aGRabUw2Sy15SEN4NmREa2xsVTFOX0VzdHBnRmVhZTdqWGRlUjlWbXBIMUJydFFWM1NLbXI2WnFVcm0tSmZfY3ZDdUp0anJhZGZLR1lvZXBCYw?oc=5",
       "publishedAt": "2026-12-17T06:34:12+08:00"
-    },
-    {
-      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-      "source": "UN News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42OXNCOXFPemJnb1F3WkZCVTFSa0g1aDNDS1hqUzB3S1JpMmRtUkpmOWlSQWc0bTc2YVExd25MTmpiaUxvNUlFbFUzRnBpcUdtUzNnYnM1WQ?oc=5",
-      "publishedAt": "2026-12-17T05:40:10+08:00"
-    },
-    {
-      "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbFdINEhYU0l4c0lEM2hmX0FxYVVLTXNSSkhFaXJLdThScUtzUWhwNUVtYzRJZFNzZ3pjUTlDR1A3SzhmX1lDRmpOTW1ZbDZUaTVGLVM3ajBvNm41Q2MwSlMyb3c1eWg2bGNFczZETkVEdkFNa3c1aVk5LUJkMUpfaVkyVlhyVl9FYjRmbHU3d1V5X1dZbXVV?oc=5",
-      "publishedAt": "2026-12-17T04:51:08+08:00"
-    },
-    {
-      "title": "Former missionary sentenced to 33 years in prison for sexually abusing boys in Haiti",
-      "source": "LiveNOW from FOX",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rblN4dzN0Rmc3X1dfcFhuTkptRklZYVAycGlBR1JGX1Zldi1ydW15YlZoSUxtRWJTLVdkdEZlR29YYnZBVDhhX29ONHBRbFQ0bGtveXpXaWc2WVI5d1QzcVlVSEQwVDlTVTBLM3JsQ3F0MTdC0gF6QVVfeXFMTWpqd09xR2l4aURka3RYTm9NaVRkaExfWlpyd3JWQkdyZnFocXJHekJzTEJ2MjctUC1scWNVdzFBT1lJY2N0R3BNN0o3R3Mxbm5xYUJJM3VnUkRtZV9rdmVHUkdMel96QTBudzJOMjlfYXBxbUJLSmJnZkE?oc=5",
-      "publishedAt": "2026-12-17T03:13:07+08:00"
-    },
-    {
-      "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFBFdjdLcWIwYUlrQjd1OFA1eDZ2MHQ1aDFWZGp0RDd5NzZTcHVveGdNdXVnZGtEQmlQRjhhVWM0WlNTSjk3QmIxTlRfR01URTh2MFFvY1hKa29SejBhdmZUa0lPSzNXNFU1V2NNMUYxd1J6emY4QzZiRDk5SHhwMEl5RlZ5QTFMLWZla0RR?oc=5",
-      "publishedAt": "2026-12-17T03:04:18+08:00"
     }
   ]
 }
