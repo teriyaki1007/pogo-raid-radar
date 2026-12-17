@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2026-12-17",
-    "asOfLabel": "17 Dec 2026 ~10:30 PM HKT (Ho-Oh Raid Hour ended worldwide; Ho-Oh 5★ + Mega Skarmory and 1★/3★ still live worldwide)",
+    "asOf": "2026-12-18",
+    "asOfLabel": "18 Dec 2026 ~6:30 AM HKT (Froslass Super Mega Raid Day announced for Sat 9 Jan 2027; Ho-Oh 5★ + Mega Skarmory and 1★/3★ still live worldwide)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
       "urgent": true,
-      "text": "Evening refresh 17 Dec 2026 ~10:30 PM HKT: Ho-Oh 5★ + Mega Skarmory are now LIVE worldwide after 6:00 AM local Wed 16 Dec, including Hong Kong, the Americas, Alaska, Hawaii, and remaining western time zones, through Tue 22 Dec 10:00 PM local. The 1★/3★ pool listed with that lineup (Leek Duck raid manifest + GO Hub): 1★ Hisuian Growlithe, Bronzor, Helioptile, and Dedenne and 3★ Alolan Golem, Magneton, and Alolan Marowak, is likewise LIVE worldwide; the manifest entry ends Tue 22 Dec 10:00 AM local, when Winter Holiday event 1★/3★ start. Ho-Oh Raid Hour (Wed 16 Dec 6:00–7:00 PM local) has now ended worldwide after 7:00 PM local Wed 16 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. The December 15 Raid Lineup 1★/3★ (Tue 15 Dec 6:00 AM – 8:00 PM local) has now ended worldwide after 8:00 PM local Tue 15 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Mega Gengar and Pokémon Champions Celebration 5★ (Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago) have now ended worldwide after 10:00 PM local Tue 15 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Later windows unchanged, including Clone Special Raid Day (Sat 19 Dec) and the January 2027 schedule. Eggs unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
+      "text": "Morning refresh 18 Dec 2026 ~6:30 AM HKT: New announcement — Froslass Super Mega Raid Day is set for Sat 9 Jan 2027 2:00–5:00 PM local, with Mega Froslass (Ice/Ghost) debuting in Super Mega Raids (official + Leek Duck + GO Hub, published 17 Dec). Current gym rotation unchanged overnight: Ho-Oh 5★ + Mega Skarmory stay LIVE worldwide through Tue 22 Dec 10:00 PM local, with 1★ Hisuian Growlithe, Bronzor, Helioptile, and Dedenne and 3★ Alolan Golem, Magneton, and Alolan Marowak through Tue 22 Dec 10:00 AM local, when Winter Holiday event 1★/3★ start. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Tomorrow: Clone Special Raid Day (Sat 19 Dec) — Clone 1★ Pikachu and 3★ Venusaur, Charizard, and Blastoise ~6:00 AM–2:00 PM and 5:00–9:00 PM local, Armored Mewtwo 5★ 2:00–5:00 PM local; daily Remote Raid limit 20 from Fri 18 Dec 2:00 AM to Sun 20 Dec 1:59 AM PST. Eggs unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -315,6 +315,18 @@
       {
         "name": "Pokebattler — Ho-Oh Raid Research",
         "url": "https://www.pokebattler.com/raids/guides/HO_OH"
+      },
+      {
+        "name": "Pokémon GO — Froslass Super Mega Raid Day",
+        "url": "https://pokemongo.com/en/news/froslass-super-mega-raid-day-2027"
+      },
+      {
+        "name": "Leek Duck — Froslass Super Mega Raid Day",
+        "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+      },
+      {
+        "name": "GO Hub — Super Mega Froslass Raid Day",
+        "url": "https://pokemongohub.net/post/event/super-mega-froslass-raid-day/"
       }
     ],
     "disclaimer": "Raid Radar is an unofficial fan project and is not affiliated with Niantic, The Pokémon Company, or Nintendo. Data compiled from community and official sources as of the as-of date. Egg hatch rates and many shiny odds are unpublished."
@@ -7334,6 +7346,77 @@
       ],
       "countersSource": "GO Hub Stantler / Fighting-type counters (db.pokemongohub.net/pokemon/234/counters), applied to Shadow Stantler (same typing)",
       "highlight": true
+    },
+    {
+      "id": "mega-froslass-smrd-jan9",
+      "name": "Mega Froslass",
+      "form": "Mega",
+      "species": "Froslass",
+      "catchForm": "Froslass",
+      "tier": "super-mega",
+      "tierLabel": "Super Mega Raid Day",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": true,
+      "window": "Froslass Super Mega Raid Day · Sat 9 Jan 2027 2:00–5:00 PM local (upcoming)",
+      "windowStart": "2027-01-09T14:00:00",
+      "windowEnd": "2027-01-09T17:00:00",
+      "shiny": true,
+      "shinyRate": "increased chance (official); no rate published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 1166,
+      "cpL25": 1457,
+      "weather": [
+        "Snow",
+        "Fog"
+      ],
+      "sprite": {
+        "pokeapiId": 478,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/478.png",
+      "notes": "Upcoming Sat 9 Jan 2027 2:00–5:00 PM local (official + Leek Duck + GO Hub, announced 17 Dec 2026). Mega Froslass debut (Ice/Ghost). Catch form: Froslass with Mega Level 1 unlocked. Hundo 1166 (1457 Snow/Fog) — GO Hub event page; catch range 1102–1166 / 1377–1457 boosted. Super Max Level eligible; Ice-type Weather Ball+ while Mega Evolved (Trainer Battles 50 power / Raid Battles 125 power, scales with Mega Level). Up to six free Raid Passes from Gym Photo Discs (14 with the US$4.99 ticket). No double weakness — weak to Fire, Rock, Ghost, Steel, and Dark.",
+      "types": [
+        "Ice",
+        "Ghost"
+      ],
+      "weakTo": [
+        "Fire",
+        "Rock",
+        "Ghost",
+        "Steel",
+        "Dark"
+      ],
+      "counters": [
+        {
+          "name": "Zacian (Crowned Sword)",
+          "moves": "Metal Claw / Behemoth Blade"
+        },
+        {
+          "name": "Zamazenta (Crowned Shield)",
+          "moves": "Metal Claw / Behemoth Bash"
+        },
+        {
+          "name": "Dusk Mane Necrozma",
+          "moves": "Metal Claw / Sunsteel Strike"
+        },
+        {
+          "name": "Mega Blaziken",
+          "moves": "Fire Spin / Blast Burn"
+        },
+        {
+          "name": "Mega Delphox",
+          "moves": "Fire Spin / Blast Burn"
+        },
+        {
+          "name": "Shadow Reshiram",
+          "moves": "Fire Fang / Fusion Flare"
+        }
+      ],
+      "countersSource": "GO Hub Super Mega Froslass Raid Day — Best Mega Froslass Counters (top 6)",
+      "highlight": false,
+      "event": "Froslass Super Mega Raid Day"
     }
   ],
   "events": [
@@ -7739,8 +7822,8 @@
     {
       "id": "super-mega-raid-day-jan9",
       "when": "Sat 9 Jan 2027 2:00–5:00 PM local (upcoming)",
-      "title": "Super Mega Raid Day (upcoming; boss not announced)",
-      "impact": "Super Mega Raid Day, Sat 9 Jan 2027 2:00–5:00 PM local (Leek Duck: “Stay tuned for more details”). Featured Mega not announced yet.",
+      "title": "Froslass Super Mega Raid Day (upcoming)",
+      "impact": "Mega Froslass (Ice/Ghost) debuts in Super Mega Raids on Sat 9 Jan 2027 2:00–5:00 PM local (official + Leek Duck + GO Hub, announced 17 Dec). Catch Froslass with Mega Level 1 unlocked; hundo 1166 (1457 Snow/Fog) (GO Hub). Increased shiny chance (no rate published). Mega Froslass can reach Super Max Level and use Ice-type Weather Ball+ while Mega Evolved (Trainer Battles 50 / Raid Battles 125 power, scales with Mega Level). Up to six free Raid Passes from Gym Photo Discs (14 with the US$4.99 ticket, which also adds Rare Candy XL chance plus 5,000 XP/Stardust). Daily Remote Raid limit 20 from Fri 8 Jan 4:00 PM to Sat 9 Jan 2027 8:00 PM PST. Global Challenge Fri 8 Jan 5:00 PM – Sat 9 Jan 8:00 PM PST boosts Mega Froslass from Mon 11 Jan to Sun 24 Jan 12:00 PM PST. Timed Research rewards a Premium Battle Pass and a Houndoom encounter. Weak to Fire, Rock, Ghost, Steel, and Dark; no double weakness.",
       "urgent": false
     },
     {
