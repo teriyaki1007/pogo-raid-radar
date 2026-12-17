@@ -1,7 +1,7 @@
 {
   "iso2": "ET",
   "name": "Ethiopia",
-  "updatedAt": "2026-12-17T05:05:10+08:00",
+  "updatedAt": "2026-12-17T11:07:02+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,40 @@
   ],
   "headlines": [
     {
-      "title": "US ambassador travels to Ethiopia’s Tigray to press for dialogue",
-      "source": "DNE Africa",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WbGZyaTJ0VmpPT2l4dmN0WkVkYjVjdmVkdG14ZEE3Xy1IQXJrdWhWRzk4S0ZtT1ZObWtWT05qUm1idzBqZHhqWTdoRktqQ2d4OHVrS2l1OVFJa2c4RDhlMzJ5MVM0UG5aMC1BY09R?oc=5",
-      "publishedAt": "2026-12-17T04:54:32+08:00"
+      "title": "Rihanna joins Mottley’s drive for 1.5 billion climate signatures, with Ethiopia’s COP32 as the deadline",
+      "source": "Ethiopian Business Review",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUjQxc1hweXNvVy02WTFUMDRhTzVMOTRrZ2lNeFhUWWI3R3BtaWFSSEg3RmVHRFlsNy1JR3J4YUh6WlE0UDdCYnRkOGRmQms4bzJHQU4yY2o0UVByaDZQNTVNSU9lUERXYWNGZHBnRndDcFhtd3BvRlVYLXlfaHF5X1Q2SExBWmEtQ0pDeW9CaUg5d19BMjNab1VYczVLVHFscHNhZzZ0M1ZqdDJPWUV5amJCLVhPNWJ0LXFDY3FTU2ZfWUNDV2tjSXpOcHdsb29yR2xr?oc=5",
+      "publishedAt": "2026-12-17T10:03:32+08:00"
+    },
+    {
+      "title": "Ethiopian Migrants Abused At Every Border, HRW Reports",
+      "source": "Eurasia Review",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS0oyVHBDb0NlU0diY2JUdW1qaUpKamx0REJUWU5Sc0d4bDZzVG5mdXMwOV9ZV29fblptdDI4aFRabjB6V0FqQmdnalFNaml3RmdQQzVDVVBLMjRLMHlwbkkxd3owYVZjNTRlQWhFam1UNkg5SUFHTlJoVFhZSnh4bUlZbFo4TGJWQ09xTkdXSjIwOU5FU3k5aA?oc=5",
+      "publishedAt": "2026-12-17T09:43:00+08:00"
+    },
+    {
+      "title": "In Ethiopia, most young adults can read and write, while most older adults cannot",
+      "source": "Our World in Data",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXppbnJFLWZfUVZxaHJqZHZjRlFoWnNNSE5SdGpPeHJiTnI5dFBWX0UwSHZMZy1CWjQ1ZjBOQTZYREF2aFJ0QzZkOXVlZWs4dlFsWlFuT2w5a1ZjNDNqMWx1RDU5bVFsTWNoMG5rcEg1cE5pYWU2cmh6cER3YVZvbGN3Wkx2R1psYzRrekRXbWdUMnVjVnpuWnh5dktHVC1JUmpnZllqSXE5VFFjZExwSU9jZl96Q0lEMUhGTA?oc=5",
+      "publishedAt": "2026-12-17T08:07:12+08:00"
+    },
+    {
+      "title": "Sudanese army says it thwarted drone attack launched from Ethiopia on Gedaref",
+      "source": "Sudan Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4dXJyc0lwTFVBZGwzMFEzcWpnQWRFMXVnQTZUeWo3VTZaYUxuNExZaTZDMkotUDVkU2lveE1GeGJYYUEtdnJFZGQ2T0gtWmtn?oc=5",
+      "publishedAt": "2026-12-17T06:52:20+08:00"
+    },
+    {
+      "title": "Moody's lifts Ethiopia's ratings on completion of debt restructuring",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGNYY2NIeWhZRkx2UkU5VG9rMjc1X3cxQ2RLWHkzRldhUkZneVFqRk5ESnJ6NU5YVHRDWkdfQUhBcDhTckI2Z0xBRlpmOG5jV0NlZWZicXh1OWVWYXVWd1VBamg4T3ZIa2ZuY2ZMSXR3cDA3WTZkM3FmUzRQQ1RpTFpxSU5NdHh2aUJhN0hGRXdWRnF4LUhCQUtXTEFOWmhwWG1XSGNtMS1lcDlYaFE?oc=5",
+      "publishedAt": "2026-12-17T06:20:45+08:00"
+    },
+    {
+      "title": "RSF Drones Target Sudan City Near Ethiopia",
+      "source": "ASHARQ AL-AWSAT English",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUGc1TGlZTzlwYkRUX3VFTnNqM0JxOU5VVlQ2Z016aU9MYjlld1F1bjAyNXBsQkt0VnlvOEtQYkVDejJkVExpZEsxUWdMQXNueE1pLVNxc1BJRzZKR3F4a08tN3BQTTg3UE5uLTJfUUl1dTJqQ0NmNEpvdmhxcUktTmwzZVJjWnEyX0J0aG5FeEZfdw?oc=5",
+      "publishedAt": "2026-12-17T04:48:15+08:00"
     },
     {
       "title": "TRT Afrika - G7 'deeply concerned' over Ethiopia-Sudan border tensions",
@@ -46,36 +76,6 @@
       "source": "Sudan Tribune",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpY3ZaNlVHa3ZSRWdNb09uNVpCRnF0Q0x1TWZ4NF9DTzdBODl4UzhwX200Y2VMQkd1R3dCd2M4OGNLTXZObHI1U0ZmWWNLZElf?oc=5",
       "publishedAt": "2026-12-17T04:30:28+08:00"
-    },
-    {
-      "title": "Rihanna joins Mottley’s drive for 1.5 billion climate signatures, with Ethiopia’s COP32 as the deadline",
-      "source": "Ethiopian Business Review",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUjQxc1hweXNvVy02WTFUMDRhTzVMOTRrZ2lNeFhUWWI3R3BtaWFSSEg3RmVHRFlsNy1JR3J4YUh6WlE0UDdCYnRkOGRmQms4bzJHQU4yY2o0UVByaDZQNTVNSU9lUERXYWNGZHBnRndDcFhtd3BvRlVYLXlfaHF5X1Q2SExBWmEtQ0pDeW9CaUg5d19BMjNab1VYczVLVHFscHNhZzZ0M1ZqdDJPWUV5amJCLVhPNWJ0LXFDY3FTU2ZfWUNDV2tjSXpOcHdsb29yR2xr?oc=5",
-      "publishedAt": "2026-12-17T04:00:55+08:00"
-    },
-    {
-      "title": "#Video_News:-G7 and partners warn of military build-up along Ethiopia-Sudan border, urge restraint\n\nwatch",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVWhwdjNRbXlLQWlXYVdTZmpxS2NCcUtUV2l2YWs5SXg0clZ5R2RzV2VsWUF4TzdEcmJ3eGJOUTJJNElnZHpfRVRob0wwWWpQcVJRZDRwZmtScFVDVTRLTUxiLU1mWmFMdG94V3dHZ2Q4LUNVNW5TZkJ5Nm80MF9PVG5LamRUd19QVkF4ZW8yTGwySXJSTGdfTEFkZDBRSnV5QUFZWEhZcERpclFqWDZ3M0VLNUpPTFl1OHItYnhCajc3bXdqNVVHTnJEV0ROclV4YnN4Z0lEN1p3Mk1aUGc0?oc=5",
-      "publishedAt": "2026-12-17T03:13:13+08:00"
-    },
-    {
-      "title": "The Horn of Africa’s Dangerous New Alignment: How Sudan, Ethiopia and Eritrea Could Reshape Red Sea Security",
-      "source": "Modern Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0hoaUJTSHdGUVJwVGdwZkp1YUhsTVFHSlhDdGhMVzhNdlVMbXhDcEZOV0JDOHRvdTluQWdDWnZ6VHY4SUctQ25oMTVmZnNDT1RkR3FwWnpJQzhSQnE1TERIaENJMkRoa2UzaE5pSFQ2dWtGTDBjRWdEcE5iMmVicFRtRUpDTUFJWTJWV2xuZXFheTZ5U3EzWg?oc=5",
-      "publishedAt": "2026-12-17T03:07:53+08:00"
-    },
-    {
-      "title": "G7 'deeply concerned' over Ethiopia-Sudan border tensions",
-      "source": "TRT World",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uWUZneGJWeF9URzA2TWtsdC16aEx2M2t5YWhYRWxzTVlrRjBxVG1HWnVfWEJzZnpEcEoybHpaUFVQZ21wNmZHNGs2NFJiY1VZUXF6MFdNejE?oc=5",
-      "publishedAt": "2026-12-17T02:53:42+08:00"
-    },
-    {
-      "title": "Body Measures Predicted Testicular Traits in 20 Ethiopian Crossbred Bulls",
-      "source": "Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWpXOXVuTkN4ZUJILXU0ZGMwZ0FVZDZxUW5vVDRUT0Y4TmVpOTlQYVRuaTRNek9xNjJkTDZZVlFfMmdqQmRWUmt1cEt3QkFabGNvVUpLdHF6ZjNlZEJRRGlhS25Ba3RTWVhpdjN6bENITEN4bE1oMDRYQ3VGMzBEX0FMNllQY2FyWWluLTRPVDE4NmxnRGNDaVBZQkgtS1U?oc=5",
-      "publishedAt": "2026-12-17T01:46:23+08:00"
     }
   ]
 }
