@@ -1,12 +1,12 @@
 {
   "meta": {
     "asOf": "2026-12-18",
-    "asOfLabel": "18 Dec 2026 ~6:30 AM HKT (Froslass Super Mega Raid Day announced for Sat 9 Jan 2027; Ho-Oh 5★ + Mega Skarmory and 1★/3★ still live worldwide)",
+    "asOfLabel": "18 Dec 2026 ~10:30 PM HKT (Gigantamax Inteleon Special Max Battle makeup announced for Sun 17 Jan 2027, GMT+8–GMT+14; Ho-Oh 5★ + Mega Skarmory and 1★/3★ still live worldwide)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
       "urgent": true,
-      "text": "Morning refresh 18 Dec 2026 ~6:30 AM HKT: New announcement — Froslass Super Mega Raid Day is set for Sat 9 Jan 2027 2:00–5:00 PM local, with Mega Froslass (Ice/Ghost) debuting in Super Mega Raids (official + Leek Duck + GO Hub, published 17 Dec). Current gym rotation unchanged overnight: Ho-Oh 5★ + Mega Skarmory stay LIVE worldwide through Tue 22 Dec 10:00 PM local, with 1★ Hisuian Growlithe, Bronzor, Helioptile, and Dedenne and 3★ Alolan Golem, Magneton, and Alolan Marowak through Tue 22 Dec 10:00 AM local, when Winter Holiday event 1★/3★ start. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Tomorrow: Clone Special Raid Day (Sat 19 Dec) — Clone 1★ Pikachu and 3★ Venusaur, Charizard, and Blastoise ~6:00 AM–2:00 PM and 5:00–9:00 PM local, Armored Mewtwo 5★ 2:00–5:00 PM local; daily Remote Raid limit 20 from Fri 18 Dec 2:00 AM to Sun 20 Dec 1:59 AM PST. Eggs unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
+      "text": "Evening refresh 18 Dec 2026 ~10:30 PM HKT: New announcement — Gigantamax Inteleon returns in a Special Max Battle makeup event on Sun 17 Jan 2027 2:00–5:00 PM local, only in GMT+8 to GMT+14 time zones (includes Hong Kong), for Trainers affected by technical issues on 5 Dec (official published ~8:00 AM HKT 18 Dec + Leek Duck + GO Hub). Original ticket holders in affected regions get their ticket automatically; no new tickets sold. Daily Remote Raid limit 20 from Sat 16 Jan 4:00 PM to Sun 17 Jan 2027 1:00 AM PST. Gym rotation unchanged today: Ho-Oh 5★ + Mega Skarmory stay LIVE worldwide through Tue 22 Dec 10:00 PM local, with 1★ Hisuian Growlithe, Bronzor, Helioptile, and Dedenne and 3★ Alolan Golem, Magneton, and Alolan Marowak through Tue 22 Dec 10:00 AM local, when Winter Holiday event 1★/3★ start. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Tomorrow: Clone Special Raid Day (Sat 19 Dec) — Clone 1★ Pikachu and 3★ Venusaur, Charizard, and Blastoise ~6:00 AM–2:00 PM and 5:00–9:00 PM local, Armored Mewtwo 5★ 2:00–5:00 PM local; daily Remote Raid limit 20 is now active, from Fri 18 Dec 2:00 AM (6:00 PM HKT) to Sun 20 Dec 1:59 AM PST. Froslass Super Mega Raid Day Sat 9 Jan 2027 2:00–5:00 PM local. Eggs unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -327,6 +327,18 @@
       {
         "name": "GO Hub — Super Mega Froslass Raid Day",
         "url": "https://pokemongohub.net/post/event/super-mega-froslass-raid-day/"
+      },
+      {
+        "name": "Pokémon GO — Gigantamax Inteleon Special Max Battle Event",
+        "url": "https://pokemongo.com/news/gmax-inteleon-returns"
+      },
+      {
+        "name": "Leek Duck — [Makeup] Gigantamax Inteleon Max Battle Day",
+        "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
+      },
+      {
+        "name": "GO Hub — Gigantamax Inteleon Special Max Battle Event",
+        "url": "https://pokemongohub.net/post/event/gigantamax-inteleon-special-max-battle-event/"
       }
     ],
     "disclaimer": "Raid Radar is an unofficial fan project and is not affiliated with Niantic, The Pokémon Company, or Nintendo. Data compiled from community and official sources as of the as-of date. Egg hatch rates and many shiny odds are unpublished."
@@ -7417,6 +7429,72 @@
       "countersSource": "GO Hub Super Mega Froslass Raid Day — Best Mega Froslass Counters (top 6)",
       "highlight": false,
       "event": "Froslass Super Mega Raid Day"
+    },
+    {
+      "id": "gmax-inteleon-makeup-jan17",
+      "name": "Inteleon",
+      "form": "Gigantamax",
+      "species": "Inteleon",
+      "catchForm": "Gigantamax",
+      "tier": "max6",
+      "tierLabel": "GMax ★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Gigantamax Inteleon Special Max Battle makeup · Sun 17 Jan 2027 2:00–5:00 PM local · GMT+8 to GMT+14 only (upcoming)",
+      "windowStart": "2027-01-17T14:00:00",
+      "windowEnd": "2027-01-17T17:00:00",
+      "shiny": true,
+      "shinyRate": "Shiny Gigantamax Inteleon may be encountered (Leek Duck); rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 1693,
+      "cpL25": 1693,
+      "weather": [
+        "Rainy"
+      ],
+      "sprite": {
+        "pokeapiId": 818,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/818.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/818.png",
+      "notes": "Upcoming makeup event, Sun 17 Jan 2027 2:00–5:00 PM local, only in time zones GMT+8 through GMT+14 (includes Hong Kong) — compensation for technical issues during the Sat 5 Dec Gigantamax Inteleon Max Battle Day (official + Leek Duck + GO Hub, announced 18 Dec 2026). Six-star Max Battles at Power Spots (not a gym raid). Catch CP 1614–1693 (hundo 1693); Max Battle catches are not weather-boosted (GO Hub). Pure Water — weak to Grass and Electric. Plan large groups (GO Hub: ~10–40 trainers). Bonuses 2:00–5:00 PM local: Max Particle collection limit 1,600; all Power Spots host Gigantamax Battles; more frequent refreshes; additional Power Spots; 8× Max Particles from Power Spots; up to three Special Trades. 12:00 AM–5:00 PM local on 17 Jan: 2× Max Particles from exploring and 1/4 adventuring distance for Max Particles (after collecting Nearby particles). Trainers in affected regions who bought the original ticket automatically receive the same ticket, Timed Research, and bonuses; no new tickets for sale. Daily Remote Raid limit 20 from Sat 16 Jan 4:00 PM to Sun 17 Jan 2027 1:00 AM PST.",
+      "types": [
+        "Water"
+      ],
+      "weakTo": [
+        "Grass",
+        "Electric"
+      ],
+      "counters": [
+        {
+          "name": "Gigantamax Rillaboom",
+          "moves": "Scratch / G-Max Drum Solo"
+        },
+        {
+          "name": "Gigantamax Toxtricity",
+          "moves": "Spark / G-Max Stun Shock"
+        },
+        {
+          "name": "Gigantamax Venusaur",
+          "moves": "Vine Whip / G-Max Vine Lash"
+        },
+        {
+          "name": "Dynamax Zapdos",
+          "moves": "Thunder Shock / Max Lightning"
+        },
+        {
+          "name": "Dynamax Electivire",
+          "moves": "Thunder Shock / Max Lightning"
+        },
+        {
+          "name": "Dynamax Raikou",
+          "moves": "Thunder Shock / Max Lightning"
+        }
+      ],
+      "countersSource": "GO Hub — How to Beat Gigantamax Inteleon (Max Battle roles: GMax Rillaboom attacker; Dynamax Palkia tank; Dynamax Blissey healer)",
+      "highlight": false,
+      "event": "Gigantamax Inteleon Special Max Battle Event (makeup)"
     }
   ],
   "events": [
@@ -7838,6 +7916,13 @@
       "when": "Wed 13 Jan 2027 6:00–7:00 PM local (upcoming)",
       "title": "Raid Hour: Mega Latias (upcoming)",
       "impact": "Mega Latias Raid Hour, Wed 13 Jan 2027 6:00–7:00 PM local (Leek Duck + GO Hub January schedule).",
+      "urgent": false
+    },
+    {
+      "id": "gmax-inteleon-makeup-jan17",
+      "when": "Sun 17 Jan 2027 2:00–5:00 PM local · GMT+8 to GMT+14 only (upcoming)",
+      "title": "Gigantamax Inteleon Special Max Battle Event — makeup (upcoming; GMT+8–GMT+14 only)",
+      "impact": "Newly announced 18 Dec 2026 (official ~8:00 AM HKT + Leek Duck + GO Hub). Gigantamax Inteleon returns to six-star Max Battles at Power Spots on Sun 17 Jan 2027 2:00–5:00 PM local, only in GMT+8 to GMT+14 time zones, as a makeup for Trainers affected by technical issues on Sat 5 Dec. Shiny Gigantamax Inteleon may be encountered (Leek Duck; rate not published). Catch CP 1614–1693 (hundo 1693). Weak to Grass and Electric. Bonuses: Max Particle collection limit 1,600; all Power Spots host Gigantamax Battles; Power Spots refresh more frequently; additional Power Spots; 8× Max Particles from Power Spots; up to three Special Trades; 2× Max Particles from exploring and 1/4 adventuring distance for Max Particles 12:00 AM–5:00 PM local on 17 Jan (after collecting Nearby particles). Original ticket holders in affected regions automatically receive the same ticket, Timed Research, and bonuses; no new tickets will be sold. Daily Remote Raid limit 20 from Sat 16 Jan 4:00 PM to Sun 17 Jan 2027 1:00 AM PST.",
       "urgent": false
     },
     {
