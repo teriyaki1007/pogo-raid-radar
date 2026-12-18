@@ -1,7 +1,7 @@
 {
   "iso2": "KP",
   "name": "North Korea",
-  "updatedAt": "2026-12-18T23:11:30+08:00",
+  "updatedAt": "2026-12-19T05:04:19+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,40 @@
   ],
   "headlines": [
     {
+      "title": "North Korea says Japan readying to become 'war state' with nuclear-powered subs",
+      "source": "Japan Today",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT2NuMklIVlB3S0ExUDNRZ1dGVnNWVm1sckZBaFVkMmd2R1lhR2czQUxSa3FuM0N3ck5lWWhUaDMtYzc4QlNBV1FtaEVoM2FQZkV4ODdEQlc1VzFTakJLQk01bE9OZzhnS2VreG9IUGw4YXpDTGRkVmdDOVR4M0E0b1EwY21xMGdoazk5LXJGUzF4dGdhNnR6M25TRWplaVVucmdxSG91NmtSaWxRa3B3MlNqNC1LemxIY1JkMg?oc=5",
+      "publishedAt": "2026-12-19T04:30:00+08:00"
+    },
+    {
+      "title": "North Korean Hackers Hid Behind Sham Employer ‘CITA Lab’ to Hit Crypto Firms, FBI Says",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0VqTTA2M0VCa21Sc25MSi1UZlRuUkVKc3I3TEQ3dXNkbWt3U2lDdTFYY0pkNXcwb1hmM05RaDdFMmNRMUd3YUNNSEs2STlBLWY2Wkd3X1ViV1UzU3Zfb3ZfaEp4LW5kWDUtRU92bTMwcldvTjBucmVJV0g0eTl1UzZudVgxS2FwWElWNDluSDE1QQ?oc=5",
+      "publishedAt": "2026-12-19T03:15:00+08:00"
+    },
+    {
+      "title": "FBI says North Korean hackers ran a fake blockchain company",
+      "source": "Daily Voice Of Asia",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ3FrTm1ncVlJdFp0b0xjOVhIbzBXVmVneG5BcFQ5UzhEbkRMODQyM2V3WnJabFpUbmdEa3hpX2tLUDVsODlRRHNiaUFFeW5NQm56Q29vdG04OGhJY3dGUVIwTXYtUTFxUWdmbi1rNC1EZEJqeTBwWXFFU0ZBUXVqNTQzWFotYlRxUDJUbjdldzdlLXc4b0NaTld5SQ?oc=5",
+      "publishedAt": "2026-12-19T02:39:12+08:00"
+    },
+    {
+      "title": "UN Secretary-General Says International Community Treated North Korea More Leniently Than Iran on Nuclear Issues",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUVNMSFd1TVE4QW5PZWtpSmVKTWVXazZ0WVhOZUIwLTMyc2VzZGl3dnBIR2RnM0ZEWWVfRFdpUEMyM2lDWnRmLUhyVnNTdWtCZHI5SlBHRm0xekl5MGRSTTVjN0g5NnNIYi1CY3dad1JHM25wamtNcW5QQlIzdmJTUTd5dHc?oc=5",
+      "publishedAt": "2026-12-19T00:00:24+08:00"
+    },
+    {
       "title": "North Korea’s Looming Undersea Threat",
       "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MUFVNaU00RUhZU0l0WGgxc0FtdWo4eTRvaXBTbGFxeFRIN3FsUHFLbVoxd1YxeDlPcmxIR0dNcVBMNHZJR0o5Q2JGcVhFU24tTFlXVEpDNmhVOTc4VWxmVHBKYXFId3hnamVncWRXZ0hxdC04Q1ZQUw?oc=5",
-      "publishedAt": "2026-12-18T23:00:34+08:00"
+      "publishedAt": "2026-12-18T23:24:39+08:00"
+    },
+    {
+      "title": "North Korea Accuses Japan of Becoming a ‘War State’ with Nuclear-Powered Submarines",
+      "source": "Modern Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEZMMjU4blU4YVBVNTZTX2Zib0lzQk9kOUYwQ3VlVjI4ZjVFQ0FfLXJ6YjhCSndibGZMUWxVNVZzOTE4djMwcS1IVXNNY0hRNGJJRkhEeEx4NUtPT3Z5NG5Pd1E1LWE3R0pieHNZN0o0clJWZEhSWVB2ZG4teDhmdVNJTTdIUTBkUExJNGVQeWZORWh1eVZBXzVuNnZuU283U0g1Q0ptR1U1Xy1ZaWh3a3FoY0Rnc1J1N3FHUw?oc=5",
+      "publishedAt": "2026-12-18T23:06:09+08:00"
     },
     {
       "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
@@ -45,37 +75,7 @@
       "title": "North Korea orders top scientists to fix its factories",
       "source": "데일리NK",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzgwY3FuN1BGNEU5MkhqT0ZCNDRra2ZkX1RqRlBISjRZelQ2S0FtaFRuVW9wclV1X280NkI2OWh4NV9lVHZVUTdtVXk3bTU0S0xoTGlHaXptUlRDeXRjSEdkTENaSDJleVhodFhoNjRfMDd5TVE3NVBlZ3MxVC1UTDlocFJyVmFOM3FUOTJR?oc=5",
-      "publishedAt": "2026-12-18T22:20:11+08:00"
-    },
-    {
-      "title": "Japan Announces Record Military Build‑Up, North Korea Calls It a ‘War State’",
-      "source": "Forth.News",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WQ2tzbnVGal9iSkVuOURuNy1ra045aHpRS1FGT3l6T00wT2R3R3d3VlRfa21sV3RBUUs4RjBzNExmUC01NUxFeS14RXNaVUl2enVPa21DUk00N1I1ci1ydU1B?oc=5",
-      "publishedAt": "2026-12-18T22:11:19+08:00"
-    },
-    {
-      "title": "FBI Says North Korea’s Crypto Thefts Near $8 Billion",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWlhwQllxN2xPQV9OSEl6Q19xRTRDMkF2OEx6UnVKcjF0V3dVdGIxWmpqcHdTa0kyR1p2RlVJZC1lRjQ4U2dDdmVXS3dlLXloV2N0YWFFdldpaU1zNE5UY25WcUNkYXByVU93MTJSajZaMlNjVkpkbDFwOXk4SDgzdW54UFgzNXBz?oc=5",
-      "publishedAt": "2026-12-18T21:57:00+08:00"
-    },
-    {
-      "title": "Cryptocurrency thefts exceed $10bn in 2026 as North Korea-linked hackers blamed",
-      "source": "Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR3VMckgzNEtEVjUyajBiQmM0UmpILXIwOWtDek50aTFTclBVTXRWYkJpbE9MSk4yS1RQdy1jRnpyQmpVQVBTem1hRGJBTHVPamFWNnVmVzB1bW13UWpVS1pOUWpsWjdQWnpEY25mNkFaY3lWVHNvaEJQSEh1U3JOdDl2c0Q3YWhxaG0tRG5fcTJoVk0tNTdCdXhvd9IBmgFBVV95cUxPUXYwZW9MTEFFM19jV09Zb29ZanduTmRuY3pGTTg1aW5jMkpvT19BVU5kcVJHNW92a1lOODdwXy1JcExHSGNTcHFVN1VpZjh2ZURHLThGZ1dLRF9MUFlJakRsQkxEYllRVkpKVk1qOGFpY2R6OXhKWk9EaUhxSEFveHpLU2xvV0t5cnRYakg4OGlycVFMLW8xVldn?oc=5",
-      "publishedAt": "2026-12-18T21:31:00+08:00"
-    },
-    {
-      "title": "FBI Says North Korea's TraderTraitor Ran Fake \"CITA Lab\" Firm to Target Crypto DevOps Staff",
-      "source": "Disruption Banking",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPck8wSVEwQW9tcWlhUGVqZDdCa2tXQ2RSQ1NxX0pFdVViSlNteWVyUVNEaXNrM0VQVzRyS0JQenRfVTFaZmFPeHk4X2M4cnB6eUtKT01pZmpFdG4tVTY1WEc1ckpRcGJnZUNsaVRkdUtwbTBUd3Z5MFhTNVZqd3htRWZfbDVvNmhKRFIyV2lLWDZHZzJtX0xlN3p2R0FnT0U4UnFfUGFSRU1SNzNYcWNqaDNlbnhqMlZ3WlBOYTl1Yzh0OWVseHZNUHBPVW9tOGc?oc=5",
-      "publishedAt": "2026-12-18T21:25:46+08:00"
-    },
-    {
-      "title": "North Korean leader Kim Jong-un pays tribute to his late father Kim Jong-il",
-      "source": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObm5wbTVsdjVCenZDYnpDQ3Q3bFUxWENQdVoxYTcyakFXUk5tXy0yWlFUa1UwNWdqVlBvSzlFNXFFaTdYcEdQTEE0UjBZWXhoQmQwbWdOVWFTZ0Y1SEpDSXlOYzJSb3NZLXlhYW15M3ZZX1ZIOTlZdzlKc0ROZjY5Y3plMTFpWmFGOWdBc1NXQVFrYkRMZ0hhYVZJcE1tNWV0S0d5eFczdFR4eXE1LWhqUGln?oc=5",
-      "publishedAt": "2026-12-18T21:23:11+08:00"
+      "publishedAt": "2026-12-18T22:24:34+08:00"
     }
   ]
 }

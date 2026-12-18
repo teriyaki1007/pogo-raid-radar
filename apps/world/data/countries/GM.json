@@ -1,7 +1,7 @@
 {
   "iso2": "GM",
   "name": "Gambia",
-  "updatedAt": "2026-12-18T23:11:30+08:00",
+  "updatedAt": "2026-12-19T05:04:19+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,42 @@
   ],
   "headlines": [
     {
+      "title": "IMF Completes Sixth Gambia ECF Review, Third RSF Review",
+      "source": "Mirage News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2tEcVJOWjl2UjBudmhZOHdDTTNwZ2FRUHkzdTlIQUNCd3FuT0EyTV9HZlpkOXp1Q3F2OVV0UjlwUXZ0THh5S2FPOEZIeG9oUEZXV1ZhbEQ2MF9uTVJwc2pfejVyQVg4NEktQk1fSjRhazJmeWRCOFc2NzVLQW1nMUc5ZTJVbzlpenVV?oc=5",
+      "publishedAt": "2026-12-19T04:17:00+08:00"
+    },
+    {
+      "title": "The Gambia reaffirms its support for the Sahara autonomy plan in Rabat",
+      "source": "Yabiladi.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTk52S0FLYi1fdnZ2UXo3R1BUemJuQTI5REVyanFzQ3dGVy1xdHpIYWlPNXU0c25HdjVQX3ZXQU55bHBiaXlwTE9Zei05bl9Kb3ctbDRyck1wdjdHOS1nNEc5NDczVWlXbmlTT21LNnMyTnpxTk9pMFphVE1wSjVsR2diZWxZR1o2aTRLbFNZLVdreUlUcnUxUw?oc=5",
+      "publishedAt": "2026-12-19T01:45:47+08:00"
+    },
+    {
+      "title": "The Gambia Republic Reiterates Steadfast Position in Support of Morocco’s Sovereignty over Sahara, Autonomy Initiative",
+      "source": "diplomatie.ma",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONW1JaGNkQ0RPYlk5LV9ESG9UVnZLcmhsejNBTmthTXJpUU9fMFZjdFp6M1l1aERURUNwUXplcF9wQlQ4Wm9ObHNLdGJ0ZzJZZmVsN2dOaW9tc3FVODlCdFlTaUFILWNla0RvZzM2SWZEMG1RMjFNeTBDd0xxYTdyM3FrWS10OFJtZk1pNkRjWjNjYkxNQjFnQWV5VXhKU3NNd3JfUFFGNzV2WGNTUzFGVTZXSnRDR3paUjFuYnQ2U25kR2FOQ3NCVHdqTlNYaDE1TmRpaWg2bw?oc=5",
+      "publishedAt": "2026-12-19T01:04:13+08:00"
+    },
+    {
+      "title": "The Gambia reaffirms its firm support for the Moroccan character of the Sahara and for autonomy",
+      "source": "Atalayar",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWlgtQW5wSl8yZWhvVEZ2MW1wVUVObDY1dzRwQnhUUGR6R2ttRUVQWWxjQThCcGVkMDlTYlFNd1AydUdVNmQzZkZ3dWJHN2JmNGlfdVlfZFQwaGZzTGhocXRmUkNjdklPSGJ2YXR6NTh4Vmg5VE1jWTl4Qk1kMDFqdG5QcTlSZTJCWjJuRTctcmNHWVFOVHpTTzRneTN2c2NNRkIzZDFXRGFqd3NOaFAzWlQ5bFo1YWI1RUNULUc2UXF3WDFMd296NXNyWEV1ZlA4VHBCNjdpOVFTYWlaMDVBVEptbXlTcHR6T3pZekk1MA?oc=5",
+      "publishedAt": "2026-12-19T00:57:15+08:00"
+    },
+    {
+      "title": "Gambia Renews Support for Morocco’s Sovereignty Over Western Sahara",
+      "source": "Morocco World News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWENZeDVXZ2pBaDBVci0zN3h6cDRrQ1Mzc19BVFFwejNFM3pwUk1LbE1rU3NKT3p5cnd6ZVRtRlR5Q0dMQTZ3ZU5tUU5MdXdYRkR5VTEwYmF1b0xlZHJyX0I4YVZkSFRTVk1qOE1jNTNfelZJNkJjNEZoSTBueGN0NjFNTldzdC1FN2pfTFp4cjhQOEhPZ2k4VHpCbjdLVjdhaHpqSXdSeWxHOURCcmFOYTluTXlOZw?oc=5",
+      "publishedAt": "2026-12-19T00:17:36+08:00"
+    },
+    {
+      "title": "The Gambia v. Myanmar: the ICJ’s Finding on Discriminatory Nationality Law",
+      "source": "EJIL: Talk!",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXNDMExlNkVpOTl5dFRRcWxmOUhFa0FlLW9LTFAxRlBEM0RodEstd1E2OEZDS3B0RDZUby0xYzhGYklRS3ZhaTBTQ3NMeGJIako3c2NLTFBsVEhpb08zaTE3RXEtc3ZkSHJoMXY0a2phWG1VTzlCdzU5TmRPSllUT294c3pqbGJzTjB1V0hPd1lCbnVyZ3VSNVEwOFYxdw?oc=5",
+      "publishedAt": "2026-12-18T23:37:45+08:00"
+    },
+    {
       "title": "Gambia election left Barrow with a thinner mandate, study says",
       "source": "DNE Africa",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aS1VNdTVfN3hfRHQzNkUzMkVsVFpjQkZPbzVwOW43UWwxUWdJcHBnSXNocWdjd1ZubHBlZHZXUmRkU1dtRzBIRkRtLTJvOGMzemFhcE5ZS3RSYjdxdHk1WDltaHBSSWtxS25TaGRESXJBNGQt?oc=5",
@@ -40,42 +76,6 @@
       "source": "Foroyaa",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX0xMSXZGR2pVdkVXaHZGQ0FnbzU4ZlJjTFYyeG1EcTVhT2JxalZjOUlDZ3BnQWtvZmowdmRvZVpVangzQXZfaUpYS2phSV9ySS15Z0Vac0RQRXN2UXVuanlJTVlMQmNUMG5oR3F6Y1pmRjVkNHZOQ3V1YXFJM0JTaG94d1djdExrZ3FvVjRqMk5tOTd0Uk9DSjhfRlRDNkxKTGRqM0R4QkRiUFhX?oc=5",
       "publishedAt": "2026-12-18T21:33:08+08:00"
-    },
-    {
-      "title": "Read Gambia Foundation hosts Prof Sallah for an inspiring evening at Alliance Française today",
-      "source": "The Point.gm",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU1U2QmtFNWRDdDRVYjNOSml0QWtDN1BlSk40SDZaQl91cC1IY21VbGd0NFlQY2d1azRCNHU4Mi15ajJxYnZObzYydHkycWotbVVYSUdzRlMyN0sxOFM3SE9VUGljeTRwSmduTFhKS0dyS2JtNHRsQnNVRGlFYXRGeW9sS1RacktUbUNmNHFOR0NaTVJoaExmNG5sTWF1a2NjdHhHd3pST1FjODFoOUtXQjRMLXRUbDgzT1c3NlNwNm1jZFpjMzQtbmtDTE44QmpibTRV?oc=5",
-      "publishedAt": "2026-12-18T20:39:23+08:00"
-    },
-    {
-      "title": "Gambia’s Electoral Map And The Question Of Equal Representation: What Does The 2026 Voter Register Reveal About The 53 National Assembly Constituencies?",
-      "source": "standard.gm",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQmtPdEpiaWVZaDMxMmRhU0M4eEd6NjA5d19vdHFhVTFCZ244R0ZhVXQtWW5rNnZMWUFWY0tXdjFCMTJYaTlLWXd0YWZRYkgzVkFJNllYMWptUm0wM1hIbGNEZ3V2Z1IxeWZnN3JaLWFOV1EwR2lEOUFhMC1IVThMczBLV2NyYTRBa3BMUGNXYkE0SHpVdFdqTDl4UVl4MElvNDZrQWRhZDdpNVdLSmdXNzJ3SU9IY0M5VGZKV0toMWszRjdyRC1uMTJMSEFaNkppQTNjejV2VVN5V1RWUk1WdmtsaDFLRmJKTVExUmNiSngzUEhub3pQNDF5Mms1M2s?oc=5",
-      "publishedAt": "2026-12-18T18:44:00+08:00"
-    },
-    {
-      "title": "Ambassador Xiao Yewen Meets With Gambian Interior Minister Sanyang",
-      "source": "Africa.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM1pMMzF5M2pDZnYzS3cwSVZvSGhEdlhaNng0V3l5WUFmSUhjMUp1TEZ3SWVvbTU1UkxOVUpnZXBfU2EwZEFjTUNxa1lLUnp1ODVmRGhUazJINmFWcjJCOERqV3A4VE5BVUxJb0VhZmRSZUdtOG9jNFZBQ2pBeEVOc3ZLb1NoVnItcV9Kb2VRWnV1aWM?oc=5",
-      "publishedAt": "2026-12-18T17:49:40+08:00"
-    },
-    {
-      "title": "The Gambia, the Democracy That Rings: Barrow Wins a Third Term in the Marble Vote",
-      "source": "Focus On Africa",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTDIxdDhDOENYUHZERmdQYkN6VjdVLVJEcmdBd1N2RjQyQzlGOEdZUmU0SnlqNGp5NzA5VkdhMzhxRkhwQkl4OW1rYU92VjhqNTFoaF9YVlVJRDhHZVZrRW1IYVJ3TWFtbGFZME4ycExNaFVnU2pONTdjNnA3VmowWnBOY00zaWdOOHdpMktnakRXVlJ0RHRqb1JuVTExTkRWbWZXMXVnVENVb2lzSWJz?oc=5",
-      "publishedAt": "2026-12-18T16:34:35+08:00"
-    },
-    {
-      "title": "Enforcement, jus cogens and the Veto: The Future of the ICJ’s Gambia v. Myanmar Judgement",
-      "source": "Opinio Juris",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTUE0N1J0SlA2TWE4VHVScElvNl9fXzljWVVNMjJDOVVSYkg3MmhiZXN2M2J6YnNZWi02TmVtNEFnVGVHUXVrQnN4VEp2cER3MFZ3NDhMaEF6YmZISklDM2dGSDdnNFhJdkdPTUZLeTYzTXNkb0NpX25ydGo3X2Nndy1pRGZsN0NoVTU4a0dXdVFEbC1OM3hScXJYLUY3OFM3cVNIQm81eWFlaXEyQVRtSTRLaGhoU2lrMWpuVXFR?oc=5",
-      "publishedAt": "2026-12-17T21:00:45+08:00"
-    },
-    {
-      "title": "Gambia: RSF calls on re-elected President Adama Barrow to accelerate press freedom reforms",
-      "source": "RSF",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWGFpeVhpQzRDNUFYdlJTckZ4eGZGbFVhTzlKcXUwQ0tVTWNHdjIwNG1zVEhsVG1vejlBYV91dmVKWUhMRGFFWEZRX2xHLUZKNnREZXJaQWFoTDRFVnBlR0IyTTdLemt4dkZfamV5OXc0ak5BTzB3aEo3MDZzeUt5eENobVZHdFBNWXMxRlNwWl9aaEZfVm94X0V4aE1Qa1pzWk9iWA?oc=5",
-      "publishedAt": "2026-12-17T19:25:57+08:00"
     }
   ]
 }
