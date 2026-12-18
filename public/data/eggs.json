@@ -1,7 +1,7 @@
 {
   "meta": {
-    "asOf": "2026-12-14",
-    "asOfLabel": "14 Dec 2026 ~10:30 PM HKT (Leek Duck eggs chart Updated Dec 13: Adventure Sync lists filled in)",
+    "asOf": "2026-12-19",
+    "asOfLabel": "19 Dec 2026 ~6:30 AM HKT (current pools unchanged, Leek Duck still Updated Dec 13; upcoming Chingling Hatch Day and Winter Marathon 5 km Eggs noted)",
     "season": "Daydream Destinations",
     "seasonWindow": "Tue 1 Dec 2026 10:00 AM – Mon 1 Mar 2027 10:00 AM local",
     "sources": [
@@ -32,6 +32,14 @@
       {
         "name": "Leek Duck — New Year's 2027",
         "url": "https://leekduck.com/events/new-years-2027/"
+      },
+      {
+        "name": "Pokémon GO — Chingling Hatch Day",
+        "url": "https://pokemongolive.com/news/chingling-hatch-day-2026"
+      },
+      {
+        "name": "Pokémon GO — Winter Marathon: Warming Up",
+        "url": "https://pokemongolive.com/news/winter-marathon-warming-up-2027"
       }
     ],
     "notes": [
@@ -906,5 +914,5 @@
     }
   ],
   "eventEggs": [],
-  "eventEggsNote": "No event egg override is published for Tropical Paradise (official event page + Leek Duck). Daydream Destinations seasonal distance pools apply to eggs obtained after 10:00 AM local Tue 1 Dec and are now live worldwide. Egg contents are fixed at pickup — eggs obtained before the season start still hatch the previous Twilight Trails pool. Upcoming: New Year's 2027 (Tue 29 Dec 10:00 AM – Mon 4 Jan 2027 8:00 PM local; official published 7 Dec + Leek Duck) lists these Pokémon from 2 km Eggs: Pichu, Cleffa, Igglybuff, Togepi, Tyrogue, Smoochum, Elekid, Magby, Azurill, Wynaut, Budew, Chingling, Bonsly, Happiny, Munchlax, Riolu, Mantyke, and Toxel. Current Daydream Destinations seasonal pools are unchanged until that window; egg contents are fixed at pickup."
+  "eventEggsNote": "No event egg override is published for Tropical Paradise (official event page + Leek Duck). Daydream Destinations seasonal distance pools apply to eggs obtained after 10:00 AM local Tue 1 Dec and are now live worldwide. Egg contents are fixed at pickup — eggs obtained before the season start still hatch the previous Twilight Trails pool. Upcoming: New Year's 2027 (Tue 29 Dec 10:00 AM – Mon 4 Jan 2027 8:00 PM local; official published 7 Dec + Leek Duck) lists these Pokémon from 2 km Eggs: Pichu, Cleffa, Igglybuff, Togepi, Tyrogue, Smoochum, Elekid, Magby, Azurill, Wynaut, Budew, Chingling, Bonsly, Happiny, Munchlax, Riolu, Mantyke, and Toxel. Current Daydream Destinations seasonal pools are unchanged until that window; egg contents are fixed at pickup. Upcoming: Chingling Hatch Day (Sat 26 Dec 2026 11:00 AM – 5:00 PM local; official + Leek Duck) — Chingling hatches much more frequently from 2 km Eggs, with an increased chance of hatching Shiny Chingling, 2× Candy from hatching Eggs, 1/2 Egg Hatch Distance, and an increased chance of receiving 2 km Eggs from PokéStops. Upcoming: Winter Marathon: Warming Up (Tue 5 Jan 10:00 AM – Mon 11 Jan 2027 8:00 PM local; official published 16 Dec) lists these Pokémon from 5 km Eggs: Galarian Farfetch’d, Tyrogue, Riolu, and Clobbopus (Shiny Clobbopus debut). Egg contents are fixed at pickup."
 }

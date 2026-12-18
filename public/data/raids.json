@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2026-12-18",
-    "asOfLabel": "18 Dec 2026 ~10:30 PM HKT (Gigantamax Inteleon Special Max Battle makeup announced for Sun 17 Jan 2027, GMT+8–GMT+14; Ho-Oh 5★ + Mega Skarmory and 1★/3★ still live worldwide)",
+    "asOf": "2026-12-19",
+    "asOfLabel": "19 Dec 2026 ~6:30 AM HKT (Clone Special Raid Day today; Gone Fishing event raids announced for 19–25 Jan 2027; Ho-Oh 5★ + Mega Skarmory paused where Clone day is underway)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
       "urgent": true,
-      "text": "Evening refresh 18 Dec 2026 ~10:30 PM HKT: New announcement — Gigantamax Inteleon returns in a Special Max Battle makeup event on Sun 17 Jan 2027 2:00–5:00 PM local, only in GMT+8 to GMT+14 time zones (includes Hong Kong), for Trainers affected by technical issues on 5 Dec (official published ~8:00 AM HKT 18 Dec + Leek Duck + GO Hub). Original ticket holders in affected regions get their ticket automatically; no new tickets sold. Daily Remote Raid limit 20 from Sat 16 Jan 4:00 PM to Sun 17 Jan 2027 1:00 AM PST. Gym rotation unchanged today: Ho-Oh 5★ + Mega Skarmory stay LIVE worldwide through Tue 22 Dec 10:00 PM local, with 1★ Hisuian Growlithe, Bronzor, Helioptile, and Dedenne and 3★ Alolan Golem, Magneton, and Alolan Marowak through Tue 22 Dec 10:00 AM local, when Winter Holiday event 1★/3★ start. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Tomorrow: Clone Special Raid Day (Sat 19 Dec) — Clone 1★ Pikachu and 3★ Venusaur, Charizard, and Blastoise ~6:00 AM–2:00 PM and 5:00–9:00 PM local, Armored Mewtwo 5★ 2:00–5:00 PM local; daily Remote Raid limit 20 is now active, from Fri 18 Dec 2:00 AM (6:00 PM HKT) to Sun 20 Dec 1:59 AM PST. Froslass Super Mega Raid Day Sat 9 Jan 2027 2:00–5:00 PM local. Eggs unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
+      "text": "Morning refresh 19 Dec 2026 ~6:30 AM HKT: TODAY is Clone Special Raid Day (Sat 19 Dec). The event day (midnight–11:59 PM local) is underway in UTC+2 and east, including Hong Kong, and starts at midnight local later today in UTC+1 and west. Clone 1★ Pikachu and Clone 3★ Venusaur, Charizard, and Blastoise (~6:00 AM–2:00 PM and 5:00–9:00 PM local) are LIVE in UTC+8 and east, including Hong Kong, and start later this morning in UTC+7 and west. Armored Mewtwo 5★ (2:00–5:00 PM local, caught knowing Psystrike) has not started anywhere yet. Leek Duck: seasonal Mega, five-star, and Shadow Raids won’t take place during Clone Special Raid Day — so Ho-Oh 5★, Mega Skarmory, and the Shadow Dialga package are paused where the event day is underway and return after 11:59 PM local tonight, still scheduled through Tue 22 Dec (Ho-Oh/Skarmory) and Tue 5 Jan 2027 (Shadow Dialga). Shiny Armored Mewtwo and Shiny Clone Pokémon are not available. Up to six free Raid Passes from Gym Photo Discs; daily Remote Raid limit 20 through Sun 20 Dec 1:59 AM PST. New announcement (official published ~5:00 AM HKT 19 Dec + Leek Duck + GO Hub): Gone Fishing, Tue 19 Jan 10:00 AM – Mon 25 Jan 2027 8:00 PM local — 1★ regional Tatsugiri (Curly in Europe/Middle East/Africa, Droopy in the Americas, Stretchy in Asia-Pacific; Shiny Tatsugiri debut) and 3★ Pyukumuku and Dondozo. Eggs: current pools unchanged (Leek Duck still Updated Dec 13); upcoming Chingling Hatch Day (Sat 26 Dec) and Winter Marathon 5 km Eggs (5–11 Jan 2027) now noted. Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -339,6 +339,22 @@
       {
         "name": "GO Hub — Gigantamax Inteleon Special Max Battle Event",
         "url": "https://pokemongohub.net/post/event/gigantamax-inteleon-special-max-battle-event/"
+      },
+      {
+        "name": "Pokémon GO — Gone Fishing",
+        "url": "https://pokemongolive.com/news/gone-fishing-2027"
+      },
+      {
+        "name": "Leek Duck — Gone Fishing",
+        "url": "https://leekduck.com/events/gone-fishing-2027/"
+      },
+      {
+        "name": "GO Hub — Gone Fishing Event",
+        "url": "https://pokemongohub.net/post/event/gone-fishing-january-2027/"
+      },
+      {
+        "name": "Leek Duck — Clone Special Raid Day",
+        "url": "https://leekduck.com/events/clone-special-raid-day-2026/"
       }
     ],
     "disclaimer": "Raid Radar is an unofficial fan project and is not affiliated with Niantic, The Pokémon Company, or Nintendo. Data compiled from community and official sources as of the as-of date. Egg hatch rates and many shiny odds are unpublished."
@@ -7495,6 +7511,333 @@
       "countersSource": "GO Hub — How to Beat Gigantamax Inteleon (Max Battle roles: GMax Rillaboom attacker; Dynamax Palkia tank; Dynamax Blissey healer)",
       "highlight": false,
       "event": "Gigantamax Inteleon Special Max Battle Event (makeup)"
+    },
+    {
+      "id": "tatsugiri-curly-gone-fishing-jan19",
+      "name": "Tatsugiri",
+      "form": "Curly Form · regional",
+      "species": "Tatsugiri",
+      "catchForm": null,
+      "tier": "1",
+      "tierLabel": "1★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Tue 19 Jan 2027 10:00 AM – Mon 25 Jan 2027 8:00 PM local (Gone Fishing event; upcoming) — Curly Form in Europe, the Middle East, and Africa",
+      "windowStart": "2027-01-19T10:00:00",
+      "windowEnd": "2027-01-25T20:00:00",
+      "shiny": true,
+      "shinyRate": "Shiny debut (first time in Pokémon GO); rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 1569,
+      "cpL25": 1962,
+      "weather": [
+        "Windy",
+        "Rainy"
+      ],
+      "sprite": {
+        "pokeapiId": 978,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/978.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/978.png",
+      "notes": "Upcoming Gone Fishing event 1★, Curly Form Tatsugiri in Europe, the Middle East, and Africa (official + Leek Duck + GO Hub, announced 19 Dec 2026). Shiny Tatsugiri debut. Hundo CP 1569 / 1962 weather-boosted (Leek Duck). Dragon/Water — weak to Dragon, Fairy, and Electric. Easy solo.",
+      "types": [
+        "Dragon",
+        "Water"
+      ],
+      "weakTo": [
+        "Dragon",
+        "Fairy",
+        "Electric"
+      ],
+      "counters": [
+        {
+          "name": "Mega Gardevoir",
+          "moves": "Charm / Dazzling Gleam"
+        },
+        {
+          "name": "Togekiss",
+          "moves": "Charm / Dazzling Gleam"
+        },
+        {
+          "name": "Mega Altaria",
+          "moves": "Dragon Breath / Moonblast"
+        },
+        {
+          "name": "Zacian (Crowned Sword)",
+          "moves": "Metal Claw / Play Rough"
+        },
+        {
+          "name": "Primarina",
+          "moves": "Charm / Moonblast"
+        }
+      ],
+      "countersSource": "type-based meta picks (Fairy/Dragon attackers); no boss-specific guide checked",
+      "highlight": false,
+      "event": "Gone Fishing 2027"
+    },
+    {
+      "id": "tatsugiri-droopy-gone-fishing-jan19",
+      "name": "Tatsugiri",
+      "form": "Droopy Form · regional",
+      "species": "Tatsugiri",
+      "catchForm": null,
+      "tier": "1",
+      "tierLabel": "1★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Tue 19 Jan 2027 10:00 AM – Mon 25 Jan 2027 8:00 PM local (Gone Fishing event; upcoming) — Droopy Form in the Americas",
+      "windowStart": "2027-01-19T10:00:00",
+      "windowEnd": "2027-01-25T20:00:00",
+      "shiny": true,
+      "shinyRate": "Shiny debut (first time in Pokémon GO); rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 1569,
+      "cpL25": 1962,
+      "weather": [
+        "Windy",
+        "Rainy"
+      ],
+      "sprite": {
+        "pokeapiId": 978,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/978.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/978.png",
+      "notes": "Upcoming Gone Fishing event 1★, Droopy Form Tatsugiri in the Americas (official + Leek Duck + GO Hub, announced 19 Dec 2026). Shiny Tatsugiri debut. Hundo CP 1569 / 1962 weather-boosted (Leek Duck). Dragon/Water — weak to Dragon, Fairy, and Electric. Easy solo.",
+      "types": [
+        "Dragon",
+        "Water"
+      ],
+      "weakTo": [
+        "Dragon",
+        "Fairy",
+        "Electric"
+      ],
+      "counters": [
+        {
+          "name": "Mega Gardevoir",
+          "moves": "Charm / Dazzling Gleam"
+        },
+        {
+          "name": "Togekiss",
+          "moves": "Charm / Dazzling Gleam"
+        },
+        {
+          "name": "Mega Altaria",
+          "moves": "Dragon Breath / Moonblast"
+        },
+        {
+          "name": "Zacian (Crowned Sword)",
+          "moves": "Metal Claw / Play Rough"
+        },
+        {
+          "name": "Primarina",
+          "moves": "Charm / Moonblast"
+        }
+      ],
+      "countersSource": "type-based meta picks (Fairy/Dragon attackers); no boss-specific guide checked",
+      "highlight": false,
+      "event": "Gone Fishing 2027"
+    },
+    {
+      "id": "tatsugiri-stretchy-gone-fishing-jan19",
+      "name": "Tatsugiri",
+      "form": "Stretchy Form · regional",
+      "species": "Tatsugiri",
+      "catchForm": null,
+      "tier": "1",
+      "tierLabel": "1★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Tue 19 Jan 2027 10:00 AM – Mon 25 Jan 2027 8:00 PM local (Gone Fishing event; upcoming) — Stretchy Form in Asia-Pacific",
+      "windowStart": "2027-01-19T10:00:00",
+      "windowEnd": "2027-01-25T20:00:00",
+      "shiny": true,
+      "shinyRate": "Shiny debut (first time in Pokémon GO); rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 1569,
+      "cpL25": 1962,
+      "weather": [
+        "Windy",
+        "Rainy"
+      ],
+      "sprite": {
+        "pokeapiId": 978,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/978.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/978.png",
+      "notes": "Upcoming Gone Fishing event 1★, Stretchy Form Tatsugiri in Asia-Pacific (official + Leek Duck + GO Hub, announced 19 Dec 2026). Shiny Tatsugiri debut. Hundo CP 1569 / 1962 weather-boosted (Leek Duck). Dragon/Water — weak to Dragon, Fairy, and Electric. Easy solo.",
+      "types": [
+        "Dragon",
+        "Water"
+      ],
+      "weakTo": [
+        "Dragon",
+        "Fairy",
+        "Electric"
+      ],
+      "counters": [
+        {
+          "name": "Mega Gardevoir",
+          "moves": "Charm / Dazzling Gleam"
+        },
+        {
+          "name": "Togekiss",
+          "moves": "Charm / Dazzling Gleam"
+        },
+        {
+          "name": "Mega Altaria",
+          "moves": "Dragon Breath / Moonblast"
+        },
+        {
+          "name": "Zacian (Crowned Sword)",
+          "moves": "Metal Claw / Play Rough"
+        },
+        {
+          "name": "Primarina",
+          "moves": "Charm / Moonblast"
+        }
+      ],
+      "countersSource": "type-based meta picks (Fairy/Dragon attackers); no boss-specific guide checked",
+      "highlight": false,
+      "event": "Gone Fishing 2027"
+    },
+    {
+      "id": "dondozo-gone-fishing-jan19",
+      "name": "Dondozo",
+      "form": null,
+      "species": "Dondozo",
+      "catchForm": null,
+      "tier": "3",
+      "tierLabel": "3★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Tue 19 Jan 2027 10:00 AM – Mon 25 Jan 2027 8:00 PM local (Gone Fishing event; upcoming)",
+      "windowStart": "2027-01-19T10:00:00",
+      "windowEnd": "2027-01-25T20:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 1712,
+      "cpL25": 2140,
+      "weather": [
+        "Rainy"
+      ],
+      "sprite": {
+        "pokeapiId": 977,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/977.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/977.png",
+      "notes": "Upcoming Gone Fishing event 3★ (official + Leek Duck + GO Hub, announced 19 Dec 2026). Shiny-eligible. Hundo CP 1712 / 2140 weather-boosted (Leek Duck). Pure Water — weak to Electric and Grass.",
+      "types": [
+        "Water"
+      ],
+      "weakTo": [
+        "Electric",
+        "Grass"
+      ],
+      "counters": [
+        {
+          "name": "Xurkitree",
+          "moves": "Thunder Shock / Discharge"
+        },
+        {
+          "name": "Zekrom",
+          "moves": "Charge Beam / Wild Charge"
+        },
+        {
+          "name": "Therian Thundurus",
+          "moves": "Volt Switch / Wildbolt Storm"
+        },
+        {
+          "name": "Kartana",
+          "moves": "Razor Leaf / Leaf Blade"
+        },
+        {
+          "name": "Mega Sceptile",
+          "moves": "Fury Cutter / Frenzy Plant"
+        },
+        {
+          "name": "Shadow Magnezone",
+          "moves": "Spark / Wild Charge"
+        }
+      ],
+      "countersSource": "type-based meta picks (same Electric/Grass picks as the earlier Pyukumuku 3★)",
+      "highlight": false,
+      "event": "Gone Fishing 2027"
+    },
+    {
+      "id": "pyukumuku-gone-fishing-jan19",
+      "name": "Pyukumuku",
+      "form": null,
+      "species": "Pyukumuku",
+      "catchForm": null,
+      "tier": "3",
+      "tierLabel": "3★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Tue 19 Jan 2027 10:00 AM – Mon 25 Jan 2027 8:00 PM local (Gone Fishing event; upcoming)",
+      "windowStart": "2027-01-19T10:00:00",
+      "windowEnd": "2027-01-25T20:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": 784,
+      "cpL25": 980,
+      "weather": [
+        "Rainy"
+      ],
+      "sprite": {
+        "pokeapiId": 771,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/771.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/771.png",
+      "notes": "Upcoming Gone Fishing event 3★ (official + Leek Duck + GO Hub, announced 19 Dec 2026). Shiny-eligible. Hundo CP 784 / 980 weather-boosted (Leek Duck). Pure Water — weak to Electric and Grass.",
+      "types": [
+        "Water"
+      ],
+      "weakTo": [
+        "Electric",
+        "Grass"
+      ],
+      "counters": [
+        {
+          "name": "Xurkitree",
+          "moves": "Thunder Shock / Discharge"
+        },
+        {
+          "name": "Zekrom",
+          "moves": "Charge Beam / Wild Charge"
+        },
+        {
+          "name": "Therian Thundurus",
+          "moves": "Volt Switch / Wildbolt Storm"
+        },
+        {
+          "name": "Kartana",
+          "moves": "Razor Leaf / Leaf Blade"
+        },
+        {
+          "name": "Mega Sceptile",
+          "moves": "Fury Cutter / Frenzy Plant"
+        },
+        {
+          "name": "Shaymin (Sky)",
+          "moves": "Magical Leaf / Grass Knot"
+        }
+      ],
+      "countersSource": "type-based (easy 3★; same picks as Pyukumuku Dec 1)",
+      "highlight": false,
+      "event": "Gone Fishing 2027"
     }
   ],
   "events": [
@@ -7815,10 +8158,10 @@
     },
     {
       "id": "clone-special-raid-day-dec19",
-      "when": "Sat 19 Dec (all day local; clone raids ~6:00 AM–2:00 PM and 5:00–9:00 PM; Armored Mewtwo 2:00–5:00 PM) (upcoming)",
-      "title": "Clone Special Raid Day (upcoming)",
-      "impact": "Official + Leek Duck: Clone 1★ Pikachu and Clone 3★ Venusaur, Charizard, and Blastoise approximately 6:00 AM–2:00 PM and 5:00–9:00 PM local; Armored Mewtwo in 5★ raids 2:00–5:00 PM local, caught knowing Psystrike. Official says Shiny Armored Mewtwo and Shiny Clone Pokémon are not available. Up to six free Raid Passes from Gym Photo Discs midnight–11:59 PM local. Daily Remote Raid limit 20 from Fri 18 Dec 2:00 AM to Sun 20 Dec 1:59 AM PST (Leek Duck). Optional ticket listed at US$4.99 (or local equivalent).",
-      "urgent": false
+      "when": "Sat 19 Dec (all day local; clone raids ~6:00 AM–2:00 PM and 5:00–9:00 PM; Armored Mewtwo 2:00–5:00 PM) (TODAY — event day underway in UTC+2 and east; clone raids live in UTC+8 and east)",
+      "title": "Clone Special Raid Day (TODAY)",
+      "impact": "Official + Leek Duck: Clone 1★ Pikachu and Clone 3★ Venusaur, Charizard, and Blastoise approximately 6:00 AM–2:00 PM and 5:00–9:00 PM local; Armored Mewtwo in 5★ raids 2:00–5:00 PM local, caught knowing Psystrike. Official says Shiny Armored Mewtwo and Shiny Clone Pokémon are not available. Up to six free Raid Passes from Gym Photo Discs midnight–11:59 PM local. Daily Remote Raid limit 20 from Fri 18 Dec 2:00 AM to Sun 20 Dec 1:59 AM PST (Leek Duck). Optional ticket listed at US$4.99 (or local equivalent). As of 19 Dec ~6:30 AM HKT: the event day is underway in UTC+2 and east, including Hong Kong, and starts at midnight local later today in UTC+1 and west. Clone raids are live in UTC+8 and east; Armored Mewtwo (2:00–5:00 PM local) has not started anywhere yet. Leek Duck: seasonal Mega, five-star, and Shadow Raids won’t take place during Clone Special Raid Day.",
+      "urgent": true
     },
     {
       "id": "max-monday-alolan-sandshrew-dec21",
@@ -7923,6 +8266,13 @@
       "when": "Sun 17 Jan 2027 2:00–5:00 PM local · GMT+8 to GMT+14 only (upcoming)",
       "title": "Gigantamax Inteleon Special Max Battle Event — makeup (upcoming; GMT+8–GMT+14 only)",
       "impact": "Newly announced 18 Dec 2026 (official ~8:00 AM HKT + Leek Duck + GO Hub). Gigantamax Inteleon returns to six-star Max Battles at Power Spots on Sun 17 Jan 2027 2:00–5:00 PM local, only in GMT+8 to GMT+14 time zones, as a makeup for Trainers affected by technical issues on Sat 5 Dec. Shiny Gigantamax Inteleon may be encountered (Leek Duck; rate not published). Catch CP 1614–1693 (hundo 1693). Weak to Grass and Electric. Bonuses: Max Particle collection limit 1,600; all Power Spots host Gigantamax Battles; Power Spots refresh more frequently; additional Power Spots; 8× Max Particles from Power Spots; up to three Special Trades; 2× Max Particles from exploring and 1/4 adventuring distance for Max Particles 12:00 AM–5:00 PM local on 17 Jan (after collecting Nearby particles). Original ticket holders in affected regions automatically receive the same ticket, Timed Research, and bonuses; no new tickets will be sold. Daily Remote Raid limit 20 from Sat 16 Jan 4:00 PM to Sun 17 Jan 2027 1:00 AM PST.",
+      "urgent": false
+    },
+    {
+      "id": "gone-fishing-2027",
+      "when": "Tue 19 Jan 2027 10:00 AM – Mon 25 Jan 2027 8:00 PM local (upcoming)",
+      "title": "Gone Fishing event raids (upcoming)",
+      "impact": "Official (published ~5:00 AM HKT 19 Dec 2026) + Leek Duck + GO Hub: event 1★ regional Tatsugiri — Curly Form in Europe, the Middle East, and Africa; Droopy Form in the Americas; Stretchy Form in Asia-Pacific (Asia-Pacific includes Hong Kong) — and 3★ Pyukumuku and Dondozo, Tue 19 Jan 10:00 AM through Mon 25 Jan 2027 8:00 PM local. Shiny Tatsugiri debuts; all announced raid Pokémon can be Shiny (rate not published). Tatsugiri hundo CP 1569 (1962 weather-boosted, Windy/Rainy); Pyukumuku 784 (980, Rainy); Dondozo 1712 (2140, Rainy) (Leek Duck). Overlaps Raikou, Entei, and Suicune 5★ and Mega Mawile (Wed 20–Tue 26 Jan 2027). Wishiwashi debuts in Party Play encounters.",
       "urgent": false
     },
     {
