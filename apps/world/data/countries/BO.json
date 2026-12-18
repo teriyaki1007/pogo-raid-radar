@@ -1,7 +1,7 @@
 {
   "iso2": "BO",
   "name": "Bolivia",
-  "updatedAt": "2026-12-18T05:08:46+08:00",
+  "updatedAt": "2026-12-18T11:03:48+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,36 @@
   ],
   "headlines": [
     {
+      "title": "'It's too late': mercury used in gold mining poisons Bolivian community",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMHZjRFduMzdpYzd0Q2dodTRlM1JzRC1hdzV1WEJENnREcjJqSG9pc204SGIwLWxFc1JpT0ZWb3UxWktVYWxTQUxCX0dkWG1OOXJoWGQ2cUJKaEJwN2YzSFNzZldmdXpxNUoxdXktRGh4S0twWS02UjNuX2t6WjVtelNhTFVDbGhmZXJXTndB?oc=5",
+      "publishedAt": "2026-12-18T10:40:00+08:00"
+    },
+    {
+      "title": "ACNUR Bolivia: Hoja Informativa Estadística - Junio 2026",
+      "source": "ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOEF1MGFtM0Q4Y0lkN0JrWE1DYU9uTlpMbzZhVFYtYlVmSG5iaGpPWUFUMWhYNjU2MGI5QTlIeHlfRWJ2YkxLRGdqY25XODBYYUw2aERMejl6b09lZGx6bXBxWmpweERJcTFfdjRHR1FvdlcyeFJQT2VKMVMwS0k0RDBkOW5JUVBRdjREMTR0Nk5VR0VQUjVPUHFzSDdNZjR6aVlzT2hObFJlb29GS3dZ?oc=5",
+      "publishedAt": "2026-12-18T09:17:56+08:00"
+    },
+    {
+      "title": "IMF Completes First Review of Bolivia's 36-Month Loan Program",
+      "source": "Mirage News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0lBZGxXWGtodVhyS2J0QjQza21HQUNBVXB3dzhVR0FzUWl1LUdNTzkxSzNhZjRVUUxWNEV4RmotUkVTdmlxWU5jc3lJUDVnYVN3elFSSUt5SWgwdC1UUnQ0UEkzU2FZVmd6aEx2enQzYUlzWnBxYmFHNlA4Z2ZMYmZpckxTOEZnMS1v?oc=5",
+      "publishedAt": "2026-12-18T07:40:00+08:00"
+    },
+    {
+      "title": "IMF Completes Bolivia’s First Review and Clears About $214 Million",
+      "source": "Securities.io",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTZWdFR2Z2xiRjNsUFBqWXkwUzJaSFlfNGdjZHpKbTdiLUppYmRvaGxwWThIcWdSOWJFZzVnTklwdVJwRjFRUXZWZ1lhMGRXSFJMclZLZEd2UVp1MTAxUklfZ1h1UThzNjBGdUNtVnVlZTVHeWt2X21SazVNSTVMYVA4Qm10UXU1cGNSeVBXbUxIcFNRaGc?oc=5",
+      "publishedAt": "2026-12-18T07:26:03+08:00"
+    },
+    {
+      "title": "IMF clears $214 million disbursement to Bolivia",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX2RsTjFuZ1lNUmJyRC1TS2pzai1iYllaUmRyb0pGX3ZzVElUXzY0X1o0azJqczJWUDdKZDdZQ3pDVFNjY2NlS0phVUVmcmh6ZTB6bm01OW51MFNYY3RDaHhDX0I5VzY1V25IMWZTZGNTQ1c5UFExbTN5M1hqREQ3MjZuNTdrRVBsNXN2Y2IzNmFWYzlkYnEyR202cEhpV2l3TGZRaG1TZTFNSS1VMU43Y1V4Q20taFk?oc=5",
+      "publishedAt": "2026-12-18T06:52:03+08:00"
+    },
+    {
       "title": "Pamela Stalls Obituary - Bolivia, NC",
       "source": "Dignity Memorial",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVNtWUhpQWVqUHNhc0ZOeWJFN0MxRzNkS0ZZc21RWlVVb1ByeDVjQUVRVWxqZkgxMXZ3THlGSWo3SkdULXJ4UlZMUDRPZmJPYlBqX1otZWVGeXJPbnhMeFVNc2hPT3ZiTHY2UWZ2OXlGelJNV1dOWnQ1b21vRmJvUlJR?oc=5",
@@ -42,40 +72,10 @@
       "publishedAt": "2026-12-18T02:21:28+08:00"
     },
     {
-      "title": "Bolivia and Chile push new energy integration route and strategic projects",
-      "source": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1hkakRHeGw4LXFjNmhRc2RyQnhVTEsyV0RFMkp4YnZ0NjJYZXI5eElJYmFtOE40OW5iMG1LUVNFNGZpQmt6b1o1Tm9udlhXQ01FWWZBeU9GaDRRSW9WR1ZiMmczUVJlX0JyZ1B3RXdxZjlCVXRpWGRKYnRfTnNSU3FfNjFsQU83MWFOTG5LRGFEclNnam1XMVhsS1Z4d3p1VVFaUFl4b0NTaWdVVnc?oc=5",
-      "publishedAt": "2026-12-18T00:34:56+08:00"
-    },
-    {
       "title": "Bolivia's legislature faces a key vote on its year-end recess while Vice President Edmand Lara remains in Miami",
       "source": "Latin Times",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHlrQmZ3X19IZGFxQy1aczY1T3RJYlpfa3BSRHJ4a19BZjFzN2dFYzRVUVV1Mk82ZWgwNjIyMVZQNUVaUkM2NjlBLWZGRUg2Tm9tanJpbVgybm81Z1lIUWNDckQ2QzRaMUc3UTBpNzJ3WjJPWTJXOHQ1WkxHLWdnejV6ay03eUhIU3lzaTc5MkZzMTFjZVlTYQ?oc=5",
       "publishedAt": "2026-12-18T00:20:39+08:00"
-    },
-    {
-      "title": "Tesla Cybertruck Shields Father and Daughter From Gunfire During Terrifying Attack in Bolivia",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMzJHYXFMVnlFZno0UjZBQ0ZHT1Fwd0RyQzNTbDlEODJVRm84QnBWaDkyTWd6cHBSbHl1ZUJYRzAzd3dDMTdfUExwQVJoQ2Z3aHFjX3l0RmRLdUFRU3VKQ0JETDBqVGdUekJyOWplMjVMYWxVSnZGOTlkbUFkd2NHMjZzZElFbDhBb0xUTUNoUWNaN2ZUaGhyNXhwcDVxdw?oc=5",
-      "publishedAt": "2026-12-18T00:13:17+08:00"
-    },
-    {
-      "title": "Metalero Initiates Fieldwork in the San Cristobal Region of Bolivia and Conducts Ground Geophysics in British Columbia",
-      "source": "Investing News Network",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNzl1aWVEcGVITkdrZ2xLQ1d5Nm51ZmdMN0IxUFV0RGlubklEdHBBRWF1bWtTVnhNaXhocm9wTkYyb1FLak9CNkRqQWlFZTdOWjU0RFRJT3RZbGJFY0J4OWN6THFWbzNLTUNQZDZQMTdTQVRkRWc1Si1MZWtCTEk0UzJPWFNoTHdBbkN6cF8tTHVmRWRDa2JvTU9XTzd6QWJBRHNoQXRXanlrX2lHMmFHVGhGanNaVUtGRER4bUVKZWhXUk1XNDBUTXlvOWJyM0VxTmxHeGtScWJGSzVQeUE?oc=5",
-      "publishedAt": "2026-12-17T23:03:25+08:00"
-    },
-    {
-      "title": "Bolivia Passes Investment Bill to Move Away From State-Led Model",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEJhTlB1ZHk5aU9XTDBqS1VZWHdCcURHUGJsZzlpS0dBNjk5RTFCQkEzMlJsRl8tc3N0VzIzZ1IwX3F1NnUzRFZBZGc0RFA3S3Jfd3hvNU0yaC0tTHBJSDdKbWVKbWRmdXZ0bGFVYXhiMHhsdnRpTUpYY3BsbWlDWTJzQ0d5Q0RHVmlGNTlTb0EyQ0JGNFAyWDFHVlRQUTBheVVVY1pEelRWbzA0TEdjaC1DakRZZw?oc=5",
-      "publishedAt": "2026-12-17T22:11:07+08:00"
-    },
-    {
-      "title": "Metalero Mining Initiates Fieldwork in the San Cristobal Region of Bolivia and Conducts Ground Geophysics in British Columbia",
-      "source": "Junior Mining Network",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQRjZ4S1BmMjdNUFVLNGVvcHFVSFgwdUwxMWI0MUxrV0NNcDE2djNTc1hoS3lCVjBtdE9rc01QVHR2ZWlrRHpEYnlRVDBDN3RreklTaWJzaTY3YWttWnBRLUhJMktXMERnUlhIcmU3REVXMWxLNEMwRU9CU0RkcjQ2bmV5c2w0cjllR21GdEF5M2o3UkhLTkNJWWtnS1dqcFljcXZuNEs0VmcwdE9janpKWXM4Rmo4VnpkRTQtLXA0WWxXTmFYSlRyWUhIcUFuUllTT05nTVRIZnVSQ3k0cERJOFM2dmpob2R6M1VEQWJJNkNvN0dtLUtTZmJXaUJXcDhKRURhTWozVDhsZ1FsRGNxSExjQzFYM1drOWt5UW5QWGx5TVlmVGh6dGJQU19mN0tFbURHRGhLYlFQZ2t3Y1RHc2VR?oc=5",
-      "publishedAt": "2026-12-17T21:02:36+08:00"
     }
   ]
 }

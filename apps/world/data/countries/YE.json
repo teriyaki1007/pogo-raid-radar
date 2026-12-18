@@ -1,7 +1,7 @@
 {
   "iso2": "YE",
   "name": "Yemen",
-  "updatedAt": "2026-12-18T05:08:46+08:00",
+  "updatedAt": "2026-12-18T11:03:48+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,40 @@
   ],
   "headlines": [
     {
+      "title": "US Offers $10 Million Reward for Information on Al-Qaeda Leader in Yemen",
+      "source": "Yemen Online",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zR0NJU3NueHJmenpRSTBiU1JNN1BZTGIyOHI5NXM2YzVKTlNOd3Y2cG14b3FwMEtGZHNVMloyZmhDX3E3NGw5M3kyZHJoMWlQYUw3cGJ3RlhMQQ?oc=5",
+      "publishedAt": "2026-12-18T10:57:18+08:00"
+    },
+    {
+      "title": "UN Yemen Envoy Concludes Tehran Visit, Calls for Urgent De-escalation and Resumption of Peace Talks",
+      "source": "Yemen Online",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FRHZrQUg1bDdOTWsySXI4d3dfLXBNdWx0b0VGd083NlpiNXVyUThXRkxWRnd6QWlXVXFnSEhncjgwc3p1QVpjRXBROEhoTVYxUm1hRjYxT1lsdw?oc=5",
+      "publishedAt": "2026-12-18T10:27:12+08:00"
+    },
+    {
+      "title": "Today's top news: Security Council, Yemen, Sudan",
+      "source": "DPPA",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQMWVlemNaSDVDYUNQa0otcEk2VHA5WVY0cS1SU0Rwek4zc1lPWFJPeWZVM0VtS21JMWVYNU82bG5SajBYTzU3bnhIZFdPSXZMYkw1cDR4RGlkeVUtWU9NbXVsV2tMZGRuNFFmMkJKQjJEWHMtRkxtS3VxaTA?oc=5",
+      "publishedAt": "2026-12-18T06:50:58+08:00"
+    },
+    {
+      "title": "Protests in Yemen's Taiz as UN warns of humanitarian catastrophe",
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXVyRHRwRHFTTDdwX3MtVC1kM3FDMlg4dVUtWmVqY0pOVm9wUTlVUlF3T2o3ejdwRDFtTXZkd0xPdVdDN0pUcTJrdzg0VnpSMnRQSGVSMDlBbko2cHFLWEZwcHNyMWpDQjFTY2hESWxIZ3NyT3htaXBUNTNyM2pkYVVhUV9hdmc1Zl92MXVPX3QzQTJDSnVkOEx3SEdCMVVsV29NRWdEV21aTnAtVXgzYnQtLUhXek43?oc=5",
+      "publishedAt": "2026-12-18T04:57:35+08:00"
+    },
+    {
       "title": "‘Dawn of Yemen’: 749 Strikes Target Houthis",
       "source": "Al Arabiya English",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeFVRaDFqY0pYd3BPNE9aMWl4c2pBeXNtTFBoMWo1RDNSMS05U283UnFVUWhmNDNxb01sV3VGcjRtVmN0SENYSDNYU0EzZUZXTFUtOUdtRDlLc2txWTE4cXFISWhDNldPd3dlcTJ4MWdNZWEyMk1Qcm5ES1A5ZTdqdFhMbjF5UVh4XzVqZ1NfdWVpWVFDYUE4Zlp30gGfAUFVX3lxTE56OXN2Ry1MbjA5cHBmNXNPNUpjYTAzVFFXQThkN2MtRWFmUENLS2VpYy1TNTczTFJEYWplRUdkblZCTzRDODJUR3F0bjFqR0ZKZTh0eWh6bS03RGZlbWVfOXR2aVl4ZHVDZk01MzZvcDNRUm1id2g3WHF6Y3RKVzVhMkxITGlHa1UybTNXZUhNYy1abW93eXR2UlI1QXFWdw?oc=5",
       "publishedAt": "2026-12-18T03:41:31+08:00"
+    },
+    {
+      "title": "UN Yemen envoy urges de-escalation and detainee release in Tehran",
+      "source": "https://houseofsaud.com/",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3lqeDV5enJWazgyZkY4dDZSWEJ6RHRIcVU0N3FkT2s4T2I0VkpseWhBUmJuWlliWlB4Z1ZPcllIbDRKY2E0M0hJRFM2X2JoREhQOVZrbHJoMG42NEoxYTlKMDU1cWZfNkE2MVZqWnJuVnVnWWhHeUJOdHd0aDVkQjBPd29hU0ZYb0Rfb09RdE5Fdw?oc=5",
+      "publishedAt": "2026-12-18T03:11:38+08:00"
     },
     {
       "title": "Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo",
@@ -46,36 +76,6 @@
       "source": "Legis1",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4NS1xbllEZkpsR1RWbkZlX0VJbkpYbzM0WGp6MmNuRXI2MVZDYzRENmtIdV9fNmxmQ1BSQlZfdWtMVS05X1pFdHhmOTlLM3JZUWYxV2dKeFBYazFhTFFLX0JwZUdHeVFuVHhHQlZlX1N3WnRHNVE?oc=5",
       "publishedAt": "2026-12-18T01:45:02+08:00"
-    },
-    {
-      "title": "Shafaq News..Yemeni traveler reaches Iraq on 16-country camel journey",
-      "source": "شفق نيوز",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ3VyeDFod2dqMGlkcWJtQUpMbUsxb29kdGlBekFiMkpBb1JCMU5MT2FxeE0wSG5MN1FOS2JWdDVQQjRnNml3ajNXOVZNN2F3amMyWkF2VHpjWHRrTkNDTlNkM2Q5VkFoeTNGVGRtTWhaUndMM3BldHc1WTZEZ2ViaklUQUJveTdwT2R0OG5Jbw?oc=5",
-      "publishedAt": "2026-12-18T01:43:35+08:00"
-    },
-    {
-      "title": "Protesters in Yemen’s Taiz demand an end to Houthi blockade",
-      "source": "Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15WVdJbzFTYW5SeXd0ZTVNRG1RYmYtczRveFM5bTh6Y2tfNDZBWVVncEVONENoNW1XUkdRZnV0dlJibVhHbEhTYzRMbWJLc3FDa0d5Q0xGMHVKSFZzaXNrMNIBXEFVX3lxTE8xR2hyNDNIWTdWMFNOdWhqYVFPQWxoV3NLU041QTJTb2l5bjlaVk1EYzhEWENZRWpHemI4T1NrTVFBZkZSTF8yNXFFdHAyU0tOWjlqVmZwR0lseDU1?oc=5",
-      "publishedAt": "2026-12-18T01:40:00+08:00"
-    },
-    {
-      "title": "Saudi Arabia sends water and diesel aid to Yemen’s Taiz",
-      "source": "https://houseofsaud.com/",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQTdpNmtLZDR5aUt1MFRJOGxFckliSlZxdUF6dXdtdFVtRFgxd1F1QkRDRHJVNURmMnJ0UldDZnVoN0U1NXN5TDB2ZjhVcmdTSWNLLUV3OVdmUTAta1pyZmQ5cVE4MU9uTmQ3UmtYT3FvN3JyUkRMbXFIWURVREJiWDBhTGVvUnppQWc?oc=5",
-      "publishedAt": "2026-12-18T01:09:57+08:00"
-    },
-    {
-      "title": "Yemen's army says 163 Houthis killed in airstrikes as UN urges de-escalation",
-      "source": "US Muslims",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR19aWGJKZFVIWUNqeHBBdlJDUW5jcVNVT1JONzhrLWtoU1BueUVDWmZrUFQyZFRpWklkSTg5N1ltMFJuQ1FXUUhmNjRiNGdNczBRX1I1RFFWS2xSU2hmLW1jVnJoTkIwNkN1UXNkU0d3WUV1NDVmWDBlWDM0eS1FU3F6X2xEbXNLSU9sSmFYMVhJeFk4TkJrTnhHQ3FUWmxfaEt2WkVhSXJLVTIzMzhYRTZZZ9IBwwFBVV95cUxQZFM4aUtWS3dCVld2MFRGdW1PS3dRMkNGSXgzdnRVWC04bDBVNDlBWXFBcklraG92M0F1WmVlZXROZjRURl9wVTh5ZUx1Q2lCRlcyY1E0bWJfRndGV0U4WmJJVktBeG1qX21HZGE2Y3oxUW9LdGd3eGVxVEhOZm83S1UycWNrQTY2Um9Kd1Y1RGZ0cHFGWTdyY1J5TmFJMmhuT2tQZkxEYUpmVFFtV3AxM1pDeDJONHpHamZRNWRJQThSclU?oc=5",
-      "publishedAt": "2026-12-18T00:42:32+08:00"
-    },
-    {
-      "title": "Bombs, Hunger and Repression: Yemen’s Widening War Doubles Women’s Suffering",
-      "source": "Truthdig",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWnJLYjF1ODZBdk02NGZSTDIwZEhXUDFGR0tZcTNRM2tkcUR5TlJfOWFtQV9LTlBSOXZKOGlGMlRpSmlZdkVDeVJWenBTeVN3d0tQRlUxYmNLRFZKRXF0LTVzNWROT3FtdVZCSGdzZ0thUnd0S1VkYlE5TkdwdURpMUJFbWhZUHE1SENNTmQ1VzJaeVZMa2ZpczZtYUphRThSdktpeUJzay1Ibms?oc=5",
-      "publishedAt": "2026-12-18T00:36:15+08:00"
     }
   ]
 }
