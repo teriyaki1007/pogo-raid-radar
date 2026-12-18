@@ -1,7 +1,7 @@
 {
   "iso2": "EE",
   "name": "Estonia",
-  "updatedAt": "2026-12-18T11:03:48+08:00",
+  "updatedAt": "2026-12-18T17:05:18+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,36 @@
   ],
   "headlines": [
     {
+      "title": "Krister Kruusmaa: Estonia depends on Chinese AI more than we think",
+      "source": "ERR",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkt6eGVIOG9URjZwTm0xRG5lTDZKamh6amUyVnZVTnlxN2ttT0J3SjI4aUxFVlBQNFlycG1kcVdCUXE2V21UM3hobWdLbnlUS3lUdk1xMHZiVHRhS3ZLRTZhUVBWX0o2MkFqdVlqMkZWdEpDWEV3bndDOTdBSEt4dnN5aTFJNEFuY1hKenhYR1J2VnlhV01OWU43Z0Q?oc=5",
+      "publishedAt": "2026-12-18T16:19:00+08:00"
+    },
+    {
+      "title": "Bank of Estonia forecasts 2.6 percent economic growth for 2026",
+      "source": "ERR",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0Q4Tl9xZDZiNzZhTVBXNUpicEdEal80RC1wUmVOb1lkWUxoR1NrUHBfdjJwYmx2V3pNTVp6UnNCQVFTTjlhczVKc25MVy1tenJIY09CMnNkbW1GSzJOVU4tWXFLdHZ2czBsanFjbnRrVWV4R3pWWldnN1cteG5VbWtIemdfdDN2ampKMnk0VDYzRWp2eXhKdQ?oc=5",
+      "publishedAt": "2026-12-18T15:56:00+08:00"
+    },
+    {
+      "title": "From video games to the top of rallying in just five years – Estonian prospect’s incredible rise",
+      "source": "RallyJournal.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGViQWlGbWRhdXQ0bTg3Z0dFV1ZBN2xNTTNnWnVpZ185OS1TeHpPUXFqWFdwVWE1M25naENHUXpWa1VBYkVtdVhUOWNDNm85QmM4U00wTFVwekxMVEVWcmVMLTg1WE15TkIxeEF1bXRkOG5yd1JTMEp1QVE2QnkyNGpYSjBoRkVmejk0dkdTN3p6Tjk0M0pOMW9GbXZVdHpLX2FnSmprS29RUUlyNjhYZ1JidTB2NEtULXlF?oc=5",
+      "publishedAt": "2026-12-18T15:28:41+08:00"
+    },
+    {
+      "title": "Estonia's Mayeri buys Latvian cosmetics maker B2Y in Baltic push",
+      "source": "Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcWlocEtZeG9EZDFTdnFkdGZCc3RZYXdBSWs4amxMYi11YjhkY1YyR0VqRVlkOVhHbEwwUVEwT3ZoV1lmY0lWa0gyQWdnMldoUHYyZWxoOEloMEtQSkJ3WFFXb0ROaW5RU0V4SFhOS3FOeThNSFpCa0tQbG9fVHJRX3BlT1NyOEcwUHRIQ2FhbUdESUFFbXdma1NhTWRyZFk?oc=5",
+      "publishedAt": "2026-12-18T15:18:17+08:00"
+    },
+    {
+      "title": "NIB finances expansion of birch plywood production in Estonia",
+      "source": "Cision News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS1BIT296V3BRRUxNckxSQVlub3FMUU45eDBjV3FKN2JqaExaSFZfM2hncXA2T0lieUJHTEdqRUFyZkR6eWpqZE5VekY3YXFXaWUzNU5UWGk0ZnJIdGpfNHVhYnBNRDZwYTlqTWpMSzNtQXpGSXVyX3VtZUVLakZ4bkVJTlphT0ZhcXVfbUJ0N2ZkTHp1NzZKcHNNUUdfdUhDdXltSUFBU1Jod1JOM3F2WHA2dFJKVDZfTS04?oc=5",
+      "publishedAt": "2026-12-18T15:00:56+08:00"
+    },
+    {
       "title": "Estonia renews its 33-year partnership with the US state of Maryland",
       "source": "Estonian World",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR012R1FHVUlxV2xUc21mM1dXbU1YNUs3TTJwbG5pZ2ZPRUdRMzV3aHhmTG9nRjBKUFp5RGtldjFZYmdOc01YMWVONUQ4LU1DTWNoNUZRQzlsYkF0Qi11bnltU05ieWRRbmljZGkyTjRSaGpSSGQ5eXdkR0pVQmRQbjhYNUNRbG53ZzZGcFowQm1YOGlpMDFfUkNNSlc2cUtaZnVDaDFJRQ?oc=5",
@@ -46,36 +76,6 @@
       "source": "Informat.ro",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbWxvVUNGbTdKazJvbUd6M1Q3VXhJZzVtYjBJT0RPUXhTTU5xZWUtMGJFZGFWU1hLOGN5TjZzUWNIV0xiZ3FENjJ1X2QxNnU5M1Y2MEdYMUZHaERvbEplOC1RZDhXWWlsQklXZURQSGZROFV2TlpEblRCd3Nyb3RCMFAxc0xEcGVwZm1VLVgyWWNIZlVwelhJdFlBU3c1SXN5MW5NSA?oc=5",
       "publishedAt": "2026-12-18T02:33:19+08:00"
-    },
-    {
-      "title": "Eric Wynalda’s Estonian Adventure",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdUVzdHhpZURmNWtBUl9PR1JNT1BGQ3dtWU5MRF81ZFQ5Mk5FdmZTNHJXOHBnTzNoNVpWdGNJaFNGYmhLQ1pseTNKUTJSdEZXNDRpQS01b20wLXdVbmZPTTFPLTNZdVVKNjA0SVNiMTNXbU5IbU9kUTJwYlpMV0NxQ01heWl5b3N6XzUyeUd4d1A?oc=5",
-      "publishedAt": "2026-12-18T01:07:00+08:00"
-    },
-    {
-      "title": "Estonia restricts property purchases by Russians, Belarusians to counter hybrid operations",
-      "source": "The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS29VY1dTU3E4UDIzOWdXTnd1X201bkZydGZnUTBRQ1JGeWk2M2xGbHB1ZDY4aklsT3hLeHZsVzR5NjduV2J0eWszMDR1d1VIVnlEUkh1WFpsWEYyNFlURW01elJTX2Y3SVhtNktkTDhyUVg4Mm4zUzdlV3ppRjAta1VZanBBOUpqMGpjMnFCNjl2ZFcxendTazlGd3UxT0RzeE5RdElVT0xoZzAxbFVfelFNR29xWDJoN3c?oc=5",
-      "publishedAt": "2026-12-18T00:43:42+08:00"
-    },
-    {
-      "title": "Estonia bans Russians and Belarusians without long-term residence permits from buying real estate",
-      "source": "Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU9KNy1vTUxiU2c2TTFyZ2pxQ0ttNVVwa0l2VU82cVRBcmRLeHhwYjVmNEk4NUdZSWlVNTlRRW5Qc0JwUFFWcUFMXzNOaHlKLVdPWGtHcEk1MVZGaFVEUzA4dkdtMVJMZ3pmdG81VEt0VERFb0FOWTRHSFpPenFUdDA1VDRuOEZhbmQxNHRiYlJZY0lIWHdBMFlTX3EzWFhsYXpGWld6cXREUVY5SkhPTjJPVFRlWGcteHdSc9IBuwFBVV95cUxPamY2VkhadlNITXZOemRTVVlLaW9JbTVYT2NHZE5LN0NzbkltdDBudjE1UEd3ZnN4N0dIWjhRZ3NCWVVlVlJVMkFxcW85ck9yZ0NnU2ZBb3ZrWjdpZnpNY1RTQ0ZUZFRyZ1dNTlBldzJUdnFPcGRVQjVVdWpPRmVrOEVTZXgxS1F3d3lMV0pMQnJWZ2duOElaTTB2RzJ1M3ZwcUFrN2FHSUVUMzlseG82NG9BU3FlM1JNSDAw?oc=5",
-      "publishedAt": "2026-12-18T00:07:08+08:00"
-    },
-    {
-      "title": "Estonia Bans Property Sales to Russians and Belarusians Without Residency to Block Spy Bases",
-      "source": "UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVU9GTUtsZExQUFo0amVHZ0NRSEJ3TzdnTGFNVF9QVDgyQ3ByZFJYbVlIUmJBQ0gwdjBuNmsxODJnVFFCbkl3U0hPYXdKd1I1dkhxdjhvMWlqRE5pdHRaN2pPNnFTYmpoaktTbW96X1VUTUVUcUxTdDdGUHJBVlQyNE5sbV85LTlHZWp6RFRJYVcwVmFreGhwdE93cEVsRTYzNjZjWERxelJPWnh2SGl3d19NMXFSeXVsenlEaE4wU0JhLWVRWkQ3MmFn?oc=5",
-      "publishedAt": "2026-12-18T00:03:40+08:00"
-    },
-    {
-      "title": "Estonia bans Russian and Belarusian citizens from buying property",
-      "source": "Українська правда",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1czRMZmRpMVFHQVNUR2dEZld5T29TOFhONnZwSVAtSGZKVWtUYTFOcTF1eGhxRU9VckVmUFNFMjd1cGR4UDBKX3ZPZ2NENy1YVFZ1RG5ueGw4aGFtRHdZX0NlT3nSAXBBVV95cUxONDdVc2tIaUUtTDBWQkoxS3lVUEVXS1JHUmoxemtaQ2pTZTNUaXFPdXZaM1NnaEFOYl80NTZDRnBiQ0pDWjlBQk5lb0EzOV84YkU0Y1kwOTVxYTdKLXBfM1NYOTBVUDNGd21Za0dmLW9R?oc=5",
-      "publishedAt": "2026-12-17T23:22:00+08:00"
     }
   ]
 }
