@@ -1,7 +1,7 @@
 {
   "iso2": "VA",
   "name": "Vatican City",
-  "updatedAt": "2026-12-19T05:04:19+08:00",
+  "updatedAt": "2026-12-19T11:08:51+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -26,10 +26,40 @@
   ],
   "headlines": [
     {
+      "title": "'Friday Follies': Inside the Vatican's questionable reimagined Nativity scene",
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTUVZDWW92WHdKZldTLUxBMklaR2ZEWUV2WEktQ3ZSVmF1WDBPUEhmZmMtUkZ4alRfdDh0dWZocW5Sa1h1WC1JbFZQSmx4dTdaLXV2OTh3?oc=5",
+      "publishedAt": "2026-12-19T09:41:26+08:00"
+    },
+    {
+      "title": "Mariana BE’s Holy Land Calling: From a Letter to the Pope to the Vatican Stage",
+      "source": "National Catholic Register",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDZ1hIY3ZxVDJhQXMwVjhYR0lUcTdlc0lwdE5vblRhNnlzb0VJamdrWEV6ZkpJTTNiY1JvTW1LRFhkUUtRWUl4M05qNWdtaEpkbkJObWdHWW5EUmc3OUU2a2VOME5QZWIzTG9ZM2U5Wlc2d1Nna0E?oc=5",
+      "publishedAt": "2026-12-19T08:23:40+08:00"
+    },
+    {
+      "title": "Pope Leo XIV’s new Vatican Christmas traditions | One Nation Under God",
+      "source": "NewsNation",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclQya2p3NDhzZzRiQjFzODNNN1FSUDdnaEN5d0lkblJsR1BCZWlmNjB6azZxaVZCUFhvaXV6dlRENzg2Qk9IVG5WaGlNN0hGYWNyS3QyZ1Z5QWN3cVQxRXFfSGpaYkRvYVJNWGdvMjNBSVhPUGd5VGNucWNCLXkxRVdDUXJwNDBuZlJHTEw0S1VtT00xeDJVeXpqdGJVNGxPX2hvRFpuZFBNOVlNYzlJanpCaU80SDVfOVlqNDR2ZG_SAcYBQVVfeXFMTzRwdlhoQVVZejZUa2lWa2xYNHg5OWRkVy12VlpHamt0dkUtMDAtbEVXQ1RNelkwNDhsdEEwQktSY2liTnVZdDA5T0N2UHBRaW9NX0hpbVN5R050MmNFalZFcFFkdi03WjFpbnE3dWRIVWFpQTNXVy1CM3paa1gyMjJyUUV6Rm9ZNmJrazZXQTJDZU1ua21GY1FzZ2otN3h1eXVYaG1TLTJPd1Q2aXNES1VvSzlNRGRpZ2JYaTR5WkRuQmxWTjlB?oc=5",
+      "publishedAt": "2026-12-19T08:21:44+08:00"
+    },
+    {
+      "title": "Authority Without Coercion: What Holy See Diplomacy Teaches Christian Realists",
+      "source": "Providence Magazine",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYVdpZjllTnE3VW5oTEh0OUtHMnNEdkdDRF8ySE02TUVWMERSLTJGWEVxckNSTmp3ZFFscGY2TWp6akw0b0NwVzhtWGM3ZE5IbVRZMXduYW85d3ZxYXdmYXNRUVdfLXRZVkZmbEViRVJpY290NGk3WWotTXpWQUhjaG5DVXRsMEl3UTlMbXFqakhxd2ozWlhfQVlxcGZQcF82emtzRTM2ek5HdXJHSlRzNnRR?oc=5",
+      "publishedAt": "2026-12-19T07:29:50+08:00"
+    },
+    {
+      "title": "Did Pope Leo bless Tennessee football season? One fan took request to Vatican",
+      "source": "Knoxville News Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNREo1ZlIybVpybEFudVZPZkplVmNlNGttRGtQaTRud18xRG0yb1FGbDR1ZElZUFNUbHFXTnp6WUlRR1VOT1owbGxUcWJBZHU1dHBWaGlhQ3Z1QW11X0o0dm9BWElkU1lzYWUzcGkzUERLWk5VT2s5MUF6NWo2TEdtQkZIMld3MUdMOTNoZnlqbEJzamNCVFlvR1pYaU5rdk8wSkRHdElFeHc1NVFrUmZ3aVdOMkVqNmE4RW1idHlWcEhiSkNsVVRpcUwtSDg4YUNFa3QyQnpKb29MWjdDLWZsOVNiMFA2T0dGRG1z?oc=5",
+      "publishedAt": "2026-12-19T05:05:00+08:00"
+    },
+    {
       "title": "Rupnik accusers seek justice ahead of Pope Leo XIV's visit to Slovenia",
       "source": "National Catholic Reporter",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQlNraHRKdndJdjk1czBRQmRSeWZBVUNlUEJub2Z6eF9NYkIzeGdTLXhBMVl6azJWSVJmUzIwbWJ5MUl2VDRoZFZiQVVBbkpweW5lWWg0THc3OGxiN2Z6YzlsZXM0Mk1PZTkwY3phZ1JiQnZoeUxhMW9VY1Z5ZGxTTXNjck9kSEllNFdrWmpsS2R1My1NdVhZTWJjbTVUZw?oc=5",
-      "publishedAt": "2026-12-19T02:46:33+08:00"
+      "publishedAt": "2026-12-19T02:48:05+08:00"
     },
     {
       "title": "Read George Clooney Speech Following Vatican Honor",
@@ -38,40 +68,10 @@
       "publishedAt": "2026-12-19T02:44:00+08:00"
     },
     {
-      "title": "Commemorative plaque marks Pope Francis’ room at Santa Marta in Vatican",
-      "source": "EWTN News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3EzXzhlZjFfNU9WNGlrdC13dlNOeXFZemVyM2FXYlBuVk5JbnQ0cVIwLVRuNm5RYVdyQ0pOMDVWc1hGWTJpTlAwclVmUl9oZU9VOUduUnlndUR3WXZOWm5sNzY3bUVjUFEzbmh5a280OTlLMXpmdzJUSHNiS0RuVkhIaTg2elJjZi02SlpIdmdnSWZTR2ExYk1VQTQ3b1Fhb1BIdG13?oc=5",
-      "publishedAt": "2026-12-19T01:27:00+08:00"
-    },
-    {
-      "title": "Vatican Pope Christmas Concert",
-      "source": "Bluefield Daily Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONHdROEg3MUNnY0FaZUh2ZzVraHd2Mk9WNEV6MGFkOFJ0WGpOUlUzNUVUa2dNMHBVM01yaWstN1BpeDFaR0xvOWtMaXlIMm5ic3RNeVhmajhud2VvMkJNQ1VWSlExT0NfaTY3S3BCR3RjYjcwVDQwVl9pVkZUZGNxMWpCZ3hRRjZ6dnVPNzFrU0JpNnhvX0c4dTZieFU1TkVmLWNic1k0MGNDcEMwRFIxY3VraC1wVmtuOTl2dEF3SQ?oc=5",
-      "publishedAt": "2026-12-19T00:16:48+08:00"
-    },
-    {
-      "title": "Pope Leo XIV encourages children to ‘draw’ a more peaceful world",
-      "source": "EWTN News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRF9GU2xrMjlkeTBWUWhrY0R6WllOaU1fbjF2WlBoSUZ3TXN0TGd6Y1FaYWFGY2FkaUo2bFk0TUdzVDgxUDRZd01JWk1jaTA4eExKT2N6UVhvVDl5M0ZqWTNkLXluVGpDa3dIdGMxMHdlcE9nSnZmbC1RTjRaLWFGcm9xbk02SThOZ21hMkk3WllmZW81M2ZtWllB?oc=5",
-      "publishedAt": "2026-12-19T00:07:00+08:00"
-    },
-    {
-      "title": "Why the pope’s Curia address is one to watch",
-      "source": "America Magazine",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUnkxZDFSajg2cnFfeFVJOFlTd0J4R1VLb2NvaHQtZzVibG9Rd2JqUlVTYVBib2d0UmJGY1hIamRBLWdIVDNkSkt4VEt5RmJ4aFN3UVRhRXB6WjcyS0dMVzFzRXNQUFRvNlRKZVVSNXZwbTBFNnNQVG5DSXB3cHdhR2wxVWxmVlJzdnJDNHJaelpqenJObE1kbw?oc=5",
-      "publishedAt": "2026-12-18T23:55:07+08:00"
-    },
-    {
-      "title": "Kerala priest reimagines Nativity in Kathakali; painting selected for Vatican exhibition",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUWczUEJjSzZhNnJ2UXR4VXliMXdiMVFVaVgzMXFSSU4zTUs0VUtrWFdqZ214UVVHZGo4Q2xuVDEybjhPdjU5UTNGbFY2LXZPX2g5MEs0YXFZb3ZnZ3VNYURtc3Mwak5TN25LM3ZPdjE2UFVLeDFGVkZ6OTU2TUJEc1NoMTZQMVFGb2w3RXc3ZE9OcUl4bHE3eFloMzJDdjJOVi03Y1RXczducVRodm92Mm1JZWpvX3VtTXhWZVIyNFhYRkJEbUEzNFNxalpWV0xvYndPREoyR25Ld0VCbjhiY3ZRZlpaYUnSAewBQVVfeXFMUGFLSjdhNUpvVE11eWRkYmcwZmhsWnRHZ1V3Y1JxMUVMeUswWEdQUDJTTnFPVXpDWmxTOXQxTDMyVm5MMi0waXFtQnI0QmVHcnNBdDlZMkFLWVBQWlU1SVl5dDRQR2FETGV0aUtxSDl0MmJwaXk5MU5HYTgtdE1XbE5sVlBpdnFCMEVnZ05MNWtBelZaUGtqRldFZGpDU3VyRjJzTXdqaG01eVptVlZxRlNTeU5PV091YlZKTlcwRVJjZVlnT05rLVFCNGlVVy15cWlMc1RCLTZuZ2NqZlNWSEU3WHdYMnhQd29TRDc?oc=5",
-      "publishedAt": "2026-12-18T22:25:42+08:00"
-    },
-    {
-      "title": "VATICAN: Archbishop Tesfaye Among Seven New Cardinals Named by Pope Leo XIV",
-      "source": "AMECEA",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb3dsbDM4VG9vOVkzRENteHI5NVc2YlVDcnFyZXR4d0xfNjVzLW5lSU5BLVF3RnJTeFpWLUtlWDJFeFZDN0VKTi0tb2VqZlg5RWJPcnk4WTlyb0V5SEpOZXFnQ1I4OGh1dlRiOWpoN25ib1NYR3ZwTnNjcDlmeC1FMlB5U1diNTA2RFZoWERXV1FTZWN6TkVzb3BldUJuZlRlTm1nTjM0eGxiT1I3UTFSWFpTWDN5RjJMcDhnVGRPTWgxMi1IOXN3M0tR?oc=5",
-      "publishedAt": "2026-12-18T21:45:44+08:00"
+      "title": "Christmas village opens in northwestern Syria with Vatican ambassador in attendance",
+      "source": "US Muslims",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOER0N1BoWlExNVVheUR1RWEtMUFPb3BDTk9vNVB0cUFiOE5BQnF5OGdVVThkTVI3d1VUWEM0RnR4ZTZNVEt5RXBJcjk3Ukc1ajVKcjdDbGMzVDFrNWMzSV9IaVM3d1ZLdlFXY05MUFNvdDlKMnFZT285RVJLYlBpSUFfejlfZllPVVNaTEZnZWxGLU50TVhOUFp3Z2IwVndrQkJwRDZ2S3ZELURaTUNkVzN2Y2tySjVWT3ZmV1dn0gHOAUFVX3lxTE9kS3paaktMdlpLbVJDNi1RYXhrREVBeFFJWTVuZTdwbXRtcTliZDRxcnlFLW5Sbk16ay1USGxaSGJUT2h2eWNVbllER0FTQ0hUTHRqSlBmMTVUVmR6MGwwWmtadF8teWxsR1pob3FNYTFVQlhBc1RncjctMzF4UlB0OVpFbDBmaHMyRGVLRzR3Q1N3cEhtUm9XZUc5MjkxOVo5bldnNkI0LWREeWRveW9YQzUwZW01SnRyRkVOV2VDaFc3bTNoY0NJMkJOQkRB?oc=5",
+      "publishedAt": "2026-12-19T02:33:52+08:00"
     }
   ]
 }
