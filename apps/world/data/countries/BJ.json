@@ -1,7 +1,7 @@
 {
   "iso2": "BJ",
   "name": "Benin",
-  "updatedAt": "2026-12-19T11:08:51+08:00",
+  "updatedAt": "2026-12-19T17:07:55+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,30 @@
   ],
   "headlines": [
     {
+      "title": "Lawmaker raises alarm over Asari’s alleged plan to mobilise foreign fighters to invade Benin",
+      "source": "The Nation Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUEZFUUVXdUh0Y3RPTEtKRFJTUHg4ZTZySE9qd3F6TVFkQVFWWVFUU0pfWEFna0p0bDZYUEpQSXpoaUtacDVhVXJFdlB3RmpDOTRCV0xlOUdqd0tvN2RyNUI1SG01YmNBVHZqQ19vWTRIRFhjSkl3TERWblpqSUN6VlRodWZVS29WenlVTGVOWjZ4WjhZSW9iRmItNGRrYko4ZjkxUzEwX1pCMVFaanNET0k5MjYwSFFYZjBFTC1wbzRRQdIBxwFBVV95cUxPT0N3OUFyWnBMR0FEVnotdGF1ZUdUNGtEeWhXb244NnRTeXY1NDZsTzNnZXRRRlY3RGxUOVBfOUZNMXZCc1RIQU5GYXdxSmpFMnNUZ3ZxaXhYTnNIdzBtUE1ubmRzRzNYODZmbERYT1hraXZYb0Y3dWh5aFdpR3U5R0k1c21NRlRSNXhfY182S0owT2d4V3V6cEpGYjJjeHhXYlV3cEpwb0NTRzRHVzZTaUZXUE5OR3JmYnUycHAxTnJOYnBTZ1hR?oc=5",
+      "publishedAt": "2026-12-19T14:33:26+08:00"
+    },
+    {
+      "title": "Benin’s Roadside Food Joints: When Cheap Meals Come With Hidden Health Risks",
+      "source": "LEADERSHIP Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNUotQmdHNk5LckNmbDZ6Umgwd0VNdmlXUkg0V2REY3ZVM1I1ZklDbDZLbkJBZVNzSWo3T3RoVWxOZ25qNlVrUU91U3ZEaWxQRnB5NVdpSU85VURlQUVhVlQ3QVhfb3lLaVhRV1U4MXJzckFobUhhVVRWOU9yeXRvSGZwUFpIcnpYLVVEb05QamtuaGY5QW9hTjVfWHc0QQ?oc=5",
+      "publishedAt": "2026-12-19T13:40:18+08:00"
+    },
+    {
+      "title": "Lawmaker knocks Asari Dokubo for threatening Oba of Benin",
+      "source": "Blueprint Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkdtSW1kN1dtcEYwLXVoYVZ3VE4wVk96cW9HNTc0eXFHNlBUc19yMEdDWHJFdl9HM0l6MmtyM1RZTVRtNmxqWXVSc2pWS09LeUlDemVqUlhhREVtb2FiLVZZMnRwMjg0LXRBWDFyNDZlOEdKVTFXR05FLVFnVjJrWk5uanlJZw?oc=5",
+      "publishedAt": "2026-12-19T11:52:12+08:00"
+    },
+    {
+      "title": "Oba of Benin Awards Scholarships to Igue Festival Dancers",
+      "source": "Blueprint Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMnVFeF9HbWdmb3FRSlpjU1lNanhZbk00emJMS1B3cE1zdFBlZnNVTno0djVCYXNQWGltWTBQbUJnYnNZekN0a3I5Mkh2ajRnVTlrOXFCT0duMmpWR0FJNnVWSnlVeW1nd09LekgzV3hDZmZxZVUxOHhOMTB0N2d5QWxucw?oc=5",
+      "publishedAt": "2026-12-19T11:12:20+08:00"
+    },
+    {
       "title": "Yuletide: Residents Raise Alarm Over Rising Phone Theft, Pickpocketing In Benin",
       "source": "LEADERSHIP Newspapers",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMWNTVk54WUozM1NycDFsQm1DYXZ0SUpTX0JHOXR4dGRrSlUyYTh2dFUwUjJDcXAzRzdvTjJCZjhjRlJ6MS1sdUtzVVVZNVhEc0dpdi1hUEVaZGVQejdfRWxwWTVuclR4Y3BVZHVpQm1abmVLR3B1QlA3bzh6S1dyaWUybXd5LUhpMEdYb3dRclg3c2xuLTNHTnl4TGYyYnJYUUE?oc=5",
@@ -52,30 +76,6 @@
       "source": "Independent Newspaper Nigeria",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRFdsY0N2OXlOV0lobGJSNThoSW85cDZ0alNldldDVUUwR2RPZFByUDRGLU1kUXhPbHB0ck15bnRtZ2lJekd4U2M1UHo0eHFJWGVwUUJPaUU5UmtNcC1sTnN2ZVFZS3I3TDZ1YVdFTjVxdDNmdWs5ajJlY3dlNjBjTXRFbDVOckRRbGprZmRWOXk2LTVqNjQzSnZheUFhUi05REhDc0g3Q0c?oc=5",
       "publishedAt": "2026-12-19T04:46:09+08:00"
-    },
-    {
-      "title": "Benin: African Development Bank, AIIB and BOAD explore support for $3 billion water programme",
-      "source": "African Development Bank Group",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSDBzQmdWUTZYOXRUMUVzWG9RV25hUEs2SVFDT09reVJBZ3hNVzNTOFB3bWVnQmxOZWplMV9CT1J0ZmtOay1YSFFNNFh0N3NQM1Z1X0J4cG5DbHRfazJIWEQySHh3YUx6UDdRV2Q0bnRBTVhMZXNDSS1xZzJQV3ZkZFRRUGQ2VWEzakVScEtNcnY1cURTaHZac3l3MkdhcTRjY3lEMVJwSzYzZVdMMXc?oc=5",
-      "publishedAt": "2026-12-19T03:39:39+08:00"
-    },
-    {
-      "title": "Christmas shopping triggers traffic congestion in Benin City",
-      "source": "The Nation Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1hXdGRldFBkYVRJX1BlMWNfR3dLMXlxVFVwQnJpTjE0OUwweVFSY3ZpWjZnaGNSZnlTdmtfYW5wS2FMLXFTellLSVhrTW5jOEVxTFVsQTF6NWNXZmFyM2RHZHE5aTFUcS05TkMxbXBMM1p3OWdzQXliN3pBYTZoMEQ0R0ZjUThtdXpkOVM3VjUtSDZLR0HSAZsBQVVfeXFMTUpTaHpLbG9wWmtxWGFmV2dOT2xmenZWbDJXZ0hJT2tXU0RBLVBjQjM4bUZFRUw5ejFzV21qV0RheDNIcVh1WXRwbDRxeEFjTWpHOE4tOVlHNGhDVUpvQjU1dk10S3ZXMlZ5LVhrazZmV0hVS2s1YmlOeEtFenlCMVFNRDY0YUY4bTlHNTFNS1lkNUhhdWRWVGhtaDQ?oc=5",
-      "publishedAt": "2026-12-19T02:25:53+08:00"
-    },
-    {
-      "title": "Lawmaker raises alarm over Asari’s alleged plan to mobilise foreign fighters to invade Benin",
-      "source": "The Nation Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVd0aEpmaGkzaUlxQzI4YkUzRGZBTjVydEFMNFFYQkkxMURwNVBMVFE5b3FlTjVwNHlJc0FpTUtsdlhqUXpFNzBHR3VleGMxQlpGemVlUkxkMVJnTE9zOC16VVZRT2YtZ2kyT0tZOUZIRWw2Q2ExWEJ1MWlJX1o0MFVoZm9ESTRJNzE1Rmg5X2dRTUc0eERla0ZxVzRlOXUxazBhMXJJSGtRcjFPdkktdTdkdXlZT0FHWEhSTnpvRQ?oc=5",
-      "publishedAt": "2026-12-18T23:37:03+08:00"
-    },
-    {
-      "title": "Rep Osawaru demands Asari Dokubo’s arrest over alleged threat against Benin Palace",
-      "source": "The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT0QzUWtuR2RodnBDMmdna2xMWDhscFZGUjZMQXVzWDhibW4xaU9KMFIzMkhVOVFtNWVSODhNUHUwXzBYWXF6VmFNSGhrYUFXeklXN2kzN0I0QTVCM1BXNVF5cUJrSmlfUThHNURkeTVBd3dnNm9BYldHVG1vMG9lRkp5M1ZGbHFDS1ZRSkNKalVGTml5dWxUeWg3NWdyeGRRY1RoemFRU3RTcEhRcFJ1Q1NLemhQN0g3YUdFUWpB?oc=5",
-      "publishedAt": "2026-12-18T23:31:36+08:00"
     }
   ]
 }
