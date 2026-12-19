@@ -1,12 +1,12 @@
 {
   "meta": {
     "asOf": "2026-12-19",
-    "asOfLabel": "19 Dec 2026 ~6:30 AM HKT (Clone Special Raid Day today; Gone Fishing event raids announced for 19–25 Jan 2027; Ho-Oh 5★ + Mega Skarmory paused where Clone day is underway)",
+    "asOfLabel": "19 Dec 2026 ~10:30 PM HKT (Clone Special Raid Day ended in UTC+9:30+; evening clone raids ended in UTC+6:30+ and Armored Mewtwo ended in UTC+3+; Type: Null 5★ debut announced for Pokémon GO Tour: Alola, Feb 2027)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
       "urgent": true,
-      "text": "Morning refresh 19 Dec 2026 ~6:30 AM HKT: TODAY is Clone Special Raid Day (Sat 19 Dec). The event day (midnight–11:59 PM local) is underway in UTC+2 and east, including Hong Kong, and starts at midnight local later today in UTC+1 and west. Clone 1★ Pikachu and Clone 3★ Venusaur, Charizard, and Blastoise (~6:00 AM–2:00 PM and 5:00–9:00 PM local) are LIVE in UTC+8 and east, including Hong Kong, and start later this morning in UTC+7 and west. Armored Mewtwo 5★ (2:00–5:00 PM local, caught knowing Psystrike) has not started anywhere yet. Leek Duck: seasonal Mega, five-star, and Shadow Raids won’t take place during Clone Special Raid Day — so Ho-Oh 5★, Mega Skarmory, and the Shadow Dialga package are paused where the event day is underway and return after 11:59 PM local tonight, still scheduled through Tue 22 Dec (Ho-Oh/Skarmory) and Tue 5 Jan 2027 (Shadow Dialga). Shiny Armored Mewtwo and Shiny Clone Pokémon are not available. Up to six free Raid Passes from Gym Photo Discs; daily Remote Raid limit 20 through Sun 20 Dec 1:59 AM PST. New announcement (official published ~5:00 AM HKT 19 Dec + Leek Duck + GO Hub): Gone Fishing, Tue 19 Jan 10:00 AM – Mon 25 Jan 2027 8:00 PM local — 1★ regional Tatsugiri (Curly in Europe/Middle East/Africa, Droopy in the Americas, Stretchy in Asia-Pacific; Shiny Tatsugiri debut) and 3★ Pyukumuku and Dondozo. Eggs: current pools unchanged (Leek Duck still Updated Dec 13); upcoming Chingling Hatch Day (Sat 26 Dec) and Winter Marathon 5 km Eggs (5–11 Jan 2027) now noted. Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
+      "text": "Evening refresh 19 Dec 2026 ~10:30 PM HKT: Clone Special Raid Day (Sat 19 Dec) — the event day (midnight–11:59 PM local) has ENDED in UTC+9:30 and east, where it is already Sun 20 Dec, so seasonal Ho-Oh 5★, Mega Skarmory, and the Shadow Dialga package are back there. In UTC+6:30 through UTC+9, including Hong Kong (~10:30 PM) and Japan, the evening Clone 1★ Pikachu and Clone 3★ Venusaur, Charizard, and Blastoise window (5:00–9:00 PM local) and Armored Mewtwo 5★ (2:00–5:00 PM local) have ended, but the event day runs until 11:59 PM local, so seasonal Mega, five-star, and Shadow Raids stay paused there until after midnight local. Evening clone raids are still LIVE in UTC+3 through UTC+6. Armored Mewtwo 5★ (caught knowing Psystrike) is LIVE in UTC+0 through UTC+2. Morning clone raids (~6:00 AM–2:00 PM local) are LIVE in UTC−8 through UTC−1 and start at ~6:00 AM local in UTC−9 and west. Shiny Armored Mewtwo and Shiny Clone Pokémon are not available. Up to six free Raid Passes from Gym Photo Discs until 11:59 PM local; daily Remote Raid limit 20 through Sun 20 Dec 1:59 AM PST. New announcement (official published ~8:00 AM HKT 19 Dec + Leek Duck + GO Hub): Type: Null debuts in five-star raids during Pokémon GO Tour: Alola — in-person Kaohsiung and Los Angeles Fri 19–Sun 21 Feb 2027, and worldwide at GO Tour: Alola – Global Sat 27–Sun 28 Feb 2027 10:00 AM–6:00 PM local, with Tapu Koko, Tapu Lele, Tapu Bulu, and Tapu Fini 5★ on both days, Lunala 5★ Sat 27 Feb, Solgaleo 5★ Sun 28 Feb, costumed Pikachu 1★, and in-person 3★ Pyukumuku. Shiny Type: Null debuts. Next week unchanged: Winter Holiday event 1★/3★ from Tue 22 Dec 10:00 AM, Lugia 5★ and Mega Glalie from Wed 23 Dec 6:00 AM local. Eggs: current pools unchanged (Leek Duck still Updated Dec 13); upcoming GO Tour: Alola egg pools noted. Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -355,6 +355,22 @@
       {
         "name": "Leek Duck — Clone Special Raid Day",
         "url": "https://leekduck.com/events/clone-special-raid-day-2026/"
+      },
+      {
+        "name": "Pokémon GO — Type: Null and Silvally (GO Tour: Alola)",
+        "url": "https://pokemongo.com/news/type-null-and-silvally"
+      },
+      {
+        "name": "Leek Duck — Pokémon GO Tour: Alola - Global 2027",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+      },
+      {
+        "name": "Leek Duck — Pokémon GO Tour: Alola - Kaohsiung 2027",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+      },
+      {
+        "name": "GO Hub — Type: Null, Silvally, and Memory Shards",
+        "url": "https://pokemongohub.net/post/news/pokemon-go-tour-alola-type-null-silvally-memory-shards/"
       }
     ],
     "disclaimer": "Raid Radar is an unofficial fan project and is not affiliated with Niantic, The Pokémon Company, or Nintendo. Data compiled from community and official sources as of the as-of date. Egg hatch rates and many shiny odds are unpublished."
@@ -7838,6 +7854,837 @@
       "countersSource": "type-based (easy 3★; same picks as Pyukumuku Dec 1)",
       "highlight": false,
       "event": "Gone Fishing 2027"
+    },
+    {
+      "id": "type-null-tour-alola-in-person-feb19",
+      "name": "Type: Null",
+      "form": null,
+      "species": "Type: Null",
+      "catchForm": null,
+      "tier": "5",
+      "tierLabel": "5★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Fri 19 – Sun 21 Feb 2027, 9:00 AM – 5:00 PM venue local (in-person Pokémon GO Tour: Alola, Kaohsiung UTC+8 and Los Angeles PST only; upcoming)",
+      "windowStart": "2027-02-19T09:00:00",
+      "windowEnd": "2027-02-21T17:00:00",
+      "shiny": true,
+      "shinyRate": "Shiny debut (Leek Duck); rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": null,
+      "cpL25": null,
+      "weather": [],
+      "sprite": {
+        "pokeapiId": 772,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/772.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/772.png",
+      "notes": "Upcoming debut: Type: Null in five-star raids at the in-person Pokémon GO Tour: Alola events in Kaohsiung and Los Angeles, Fri 19–Sun 21 Feb 2027, 9:00 AM–5:00 PM venue local (official published ~8:00 AM HKT 19 Dec 2026 + Leek Duck + GO Hub). Shiny Type: Null debuts. Catch CP not yet published. Pure Normal — weak to Fighting. Memory Shards from Type: Null raids: ticket holders at the in-person events, all Trainers from Mon 22 Feb 2027.",
+      "types": [
+        "Normal"
+      ],
+      "weakTo": [
+        "Fighting"
+      ],
+      "counters": [
+        {
+          "name": "Mega Lucario",
+          "moves": "Force Palm / Aura Sphere"
+        },
+        {
+          "name": "Mega Mewtwo X",
+          "moves": "Counter / Dynamic Punch"
+        },
+        {
+          "name": "Mega Blaziken",
+          "moves": "Counter / Aura Sphere"
+        },
+        {
+          "name": "Keldeo",
+          "moves": "Low Kick / Secret Sword"
+        },
+        {
+          "name": "Terrakion",
+          "moves": "Double Kick / Sacred Sword"
+        }
+      ],
+      "countersSource": "type-based meta picks (Fighting attackers, same as Shadow Stantler); no Type: Null raid guide checked",
+      "highlight": false,
+      "event": "Pokémon GO Tour: Alola in-person 2027 (Kaohsiung / Los Angeles)"
+    },
+    {
+      "id": "pyukumuku-tour-alola-in-person-feb19",
+      "name": "Pyukumuku",
+      "form": null,
+      "species": "Pyukumuku",
+      "catchForm": null,
+      "tier": "3",
+      "tierLabel": "3★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Fri 19 – Sun 21 Feb 2027, 9:00 AM – 5:00 PM venue local (in-person Pokémon GO Tour: Alola, Kaohsiung and Los Angeles only; upcoming)",
+      "windowStart": "2027-02-19T09:00:00",
+      "windowEnd": "2027-02-21T17:00:00",
+      "shiny": true,
+      "shinyRate": "not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": null,
+      "cpL25": null,
+      "weather": [],
+      "sprite": {
+        "pokeapiId": 771,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/771.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/771.png",
+      "notes": "Upcoming in-person Pokémon GO Tour: Alola 3★ in Kaohsiung and Los Angeles, Fri 19–Sun 21 Feb 2027 (Leek Duck event pages). Pure Water — weak to Electric and Grass.",
+      "types": [
+        "Water"
+      ],
+      "weakTo": [
+        "Electric",
+        "Grass"
+      ],
+      "counters": [
+        {
+          "name": "Xurkitree",
+          "moves": "Thunder Shock / Discharge"
+        },
+        {
+          "name": "Zekrom",
+          "moves": "Charge Beam / Wild Charge"
+        },
+        {
+          "name": "Therian Thundurus",
+          "moves": "Volt Switch / Wildbolt Storm"
+        },
+        {
+          "name": "Kartana",
+          "moves": "Razor Leaf / Leaf Blade"
+        },
+        {
+          "name": "Mega Sceptile",
+          "moves": "Fury Cutter / Frenzy Plant"
+        },
+        {
+          "name": "Shaymin (Sky)",
+          "moves": "Magical Leaf / Grass Knot"
+        }
+      ],
+      "countersSource": "type-based (easy 3★; same picks as Pyukumuku Gone Fishing)",
+      "highlight": false,
+      "event": "Pokémon GO Tour: Alola in-person 2027 (Kaohsiung / Los Angeles)"
+    },
+    {
+      "id": "pikachu-elio-cap-tour-alola-global-feb27",
+      "name": "Pikachu",
+      "form": "Elio’s cap",
+      "species": "Pikachu",
+      "catchForm": "Pikachu wearing Elio’s cap",
+      "tier": "1",
+      "tierLabel": "1★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Sat 27 – Sun 28 Feb 2027 10:00 AM – 6:00 PM local (Pokémon GO Tour: Alola – Global; upcoming) — Pikachu wearing Elio’s cap",
+      "windowStart": "2027-02-27T10:00:00",
+      "windowEnd": "2027-02-28T18:00:00",
+      "shiny": true,
+      "shinyRate": "can be Shiny (Leek Duck); rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": null,
+      "cpL25": null,
+      "weather": [],
+      "sprite": {
+        "pokeapiId": 25,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+      "notes": "Upcoming GO Tour: Alola – Global 1★, Pikachu wearing Elio’s cap, both event days Sat 27–Sun 28 Feb 2027 (Leek Duck global event page). Can be Shiny. Costume does not change typing. Pure Electric — weak to Ground. Easy solo.",
+      "types": [
+        "Electric"
+      ],
+      "weakTo": [
+        "Ground"
+      ],
+      "counters": [
+        {
+          "name": "Primal Groudon",
+          "moves": "Mud Shot / Precipice Blades"
+        },
+        {
+          "name": "Shadow Groudon",
+          "moves": "Mud Shot / Precipice Blades"
+        },
+        {
+          "name": "Mega Garchomp",
+          "moves": "Mud Shot / Earth Power"
+        },
+        {
+          "name": "Landorus (Therian)",
+          "moves": "Mud Shot / Sandsear Storm"
+        },
+        {
+          "name": "Shadow Excadrill",
+          "moves": "Mud-Slap / Scorching Sands"
+        },
+        {
+          "name": "Shadow Mamoswine",
+          "moves": "Mud-Slap / High Horsepower"
+        }
+      ],
+      "countersSource": "GO Hub Pikachu counters (same as earlier costumed Pikachu 1★)",
+      "highlight": false,
+      "event": "Pokémon GO Tour: Alola – Global 2027"
+    },
+    {
+      "id": "pikachu-selene-beanie-tour-alola-global-feb27",
+      "name": "Pikachu",
+      "form": "Selene’s beanie",
+      "species": "Pikachu",
+      "catchForm": "Pikachu wearing Selene’s beanie",
+      "tier": "1",
+      "tierLabel": "1★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Sat 27 – Sun 28 Feb 2027 10:00 AM – 6:00 PM local (Pokémon GO Tour: Alola – Global; upcoming) — Pikachu wearing Selene’s beanie",
+      "windowStart": "2027-02-27T10:00:00",
+      "windowEnd": "2027-02-28T18:00:00",
+      "shiny": true,
+      "shinyRate": "can be Shiny (Leek Duck); rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": null,
+      "cpL25": null,
+      "weather": [],
+      "sprite": {
+        "pokeapiId": 25,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+      "notes": "Upcoming GO Tour: Alola – Global 1★, Pikachu wearing Selene’s beanie, both event days Sat 27–Sun 28 Feb 2027 (Leek Duck global event page). Can be Shiny. Costume does not change typing. Pure Electric — weak to Ground. Easy solo.",
+      "types": [
+        "Electric"
+      ],
+      "weakTo": [
+        "Ground"
+      ],
+      "counters": [
+        {
+          "name": "Primal Groudon",
+          "moves": "Mud Shot / Precipice Blades"
+        },
+        {
+          "name": "Shadow Groudon",
+          "moves": "Mud Shot / Precipice Blades"
+        },
+        {
+          "name": "Mega Garchomp",
+          "moves": "Mud Shot / Earth Power"
+        },
+        {
+          "name": "Landorus (Therian)",
+          "moves": "Mud Shot / Sandsear Storm"
+        },
+        {
+          "name": "Shadow Excadrill",
+          "moves": "Mud-Slap / Scorching Sands"
+        },
+        {
+          "name": "Shadow Mamoswine",
+          "moves": "Mud-Slap / High Horsepower"
+        }
+      ],
+      "countersSource": "GO Hub Pikachu counters (same as earlier costumed Pikachu 1★)",
+      "highlight": false,
+      "event": "Pokémon GO Tour: Alola – Global 2027"
+    },
+    {
+      "id": "pikachu-elio-hat-tour-alola-global-feb27",
+      "name": "Pikachu",
+      "form": "Elio’s hat",
+      "species": "Pikachu",
+      "catchForm": "Pikachu wearing Elio’s hat",
+      "tier": "1",
+      "tierLabel": "1★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Sat 27 – Sun 28 Feb 2027 10:00 AM – 6:00 PM local (Pokémon GO Tour: Alola – Global; upcoming) — Pikachu wearing Elio’s hat",
+      "windowStart": "2027-02-27T10:00:00",
+      "windowEnd": "2027-02-28T18:00:00",
+      "shiny": true,
+      "shinyRate": "can be Shiny (Leek Duck); rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": null,
+      "cpL25": null,
+      "weather": [],
+      "sprite": {
+        "pokeapiId": 25,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+      "notes": "Upcoming GO Tour: Alola – Global 1★, Pikachu wearing Elio’s hat, both event days Sat 27–Sun 28 Feb 2027 (Leek Duck global event page). Can be Shiny. Costume does not change typing. Pure Electric — weak to Ground. Easy solo.",
+      "types": [
+        "Electric"
+      ],
+      "weakTo": [
+        "Ground"
+      ],
+      "counters": [
+        {
+          "name": "Primal Groudon",
+          "moves": "Mud Shot / Precipice Blades"
+        },
+        {
+          "name": "Shadow Groudon",
+          "moves": "Mud Shot / Precipice Blades"
+        },
+        {
+          "name": "Mega Garchomp",
+          "moves": "Mud Shot / Earth Power"
+        },
+        {
+          "name": "Landorus (Therian)",
+          "moves": "Mud Shot / Sandsear Storm"
+        },
+        {
+          "name": "Shadow Excadrill",
+          "moves": "Mud-Slap / Scorching Sands"
+        },
+        {
+          "name": "Shadow Mamoswine",
+          "moves": "Mud-Slap / High Horsepower"
+        }
+      ],
+      "countersSource": "GO Hub Pikachu counters (same as earlier costumed Pikachu 1★)",
+      "highlight": false,
+      "event": "Pokémon GO Tour: Alola – Global 2027"
+    },
+    {
+      "id": "pikachu-selene-hat-tour-alola-global-feb27",
+      "name": "Pikachu",
+      "form": "Selene’s hat",
+      "species": "Pikachu",
+      "catchForm": "Pikachu wearing Selene’s hat",
+      "tier": "1",
+      "tierLabel": "1★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Sat 27 – Sun 28 Feb 2027 10:00 AM – 6:00 PM local (Pokémon GO Tour: Alola – Global; upcoming) — Pikachu wearing Selene’s hat",
+      "windowStart": "2027-02-27T10:00:00",
+      "windowEnd": "2027-02-28T18:00:00",
+      "shiny": true,
+      "shinyRate": "can be Shiny (Leek Duck); rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": null,
+      "cpL25": null,
+      "weather": [],
+      "sprite": {
+        "pokeapiId": 25,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+      "notes": "Upcoming GO Tour: Alola – Global 1★, Pikachu wearing Selene’s hat, both event days Sat 27–Sun 28 Feb 2027 (Leek Duck global event page). Can be Shiny. Costume does not change typing. Pure Electric — weak to Ground. Easy solo.",
+      "types": [
+        "Electric"
+      ],
+      "weakTo": [
+        "Ground"
+      ],
+      "counters": [
+        {
+          "name": "Primal Groudon",
+          "moves": "Mud Shot / Precipice Blades"
+        },
+        {
+          "name": "Shadow Groudon",
+          "moves": "Mud Shot / Precipice Blades"
+        },
+        {
+          "name": "Mega Garchomp",
+          "moves": "Mud Shot / Earth Power"
+        },
+        {
+          "name": "Landorus (Therian)",
+          "moves": "Mud Shot / Sandsear Storm"
+        },
+        {
+          "name": "Shadow Excadrill",
+          "moves": "Mud-Slap / Scorching Sands"
+        },
+        {
+          "name": "Shadow Mamoswine",
+          "moves": "Mud-Slap / High Horsepower"
+        }
+      ],
+      "countersSource": "GO Hub Pikachu counters (same as earlier costumed Pikachu 1★)",
+      "highlight": false,
+      "event": "Pokémon GO Tour: Alola – Global 2027"
+    },
+    {
+      "id": "type-null-tour-alola-global-feb27",
+      "name": "Type: Null",
+      "form": null,
+      "species": "Type: Null",
+      "catchForm": null,
+      "tier": "5",
+      "tierLabel": "5★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Sat 27 – Sun 28 Feb 2027 10:00 AM – 6:00 PM local (Pokémon GO Tour: Alola – Global; upcoming)",
+      "windowStart": "2027-02-27T10:00:00",
+      "windowEnd": "2027-02-28T18:00:00",
+      "shiny": true,
+      "shinyRate": "Shiny debut (Leek Duck); rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": null,
+      "cpL25": null,
+      "weather": [],
+      "sprite": {
+        "pokeapiId": 772,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/772.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/772.png",
+      "notes": "Upcoming worldwide debut: Type: Null in five-star raids on both days of Pokémon GO Tour: Alola – Global, Sat 27–Sun 28 Feb 2027 10:00 AM–6:00 PM local (official published ~8:00 AM HKT 19 Dec 2026 + Leek Duck). Shiny Type: Null debuts. Catch CP not yet published. Pure Normal — weak to Fighting. All Trainers can earn Memory Shards from Type: Null raids from Mon 22 Feb 2027.",
+      "types": [
+        "Normal"
+      ],
+      "weakTo": [
+        "Fighting"
+      ],
+      "counters": [
+        {
+          "name": "Mega Lucario",
+          "moves": "Force Palm / Aura Sphere"
+        },
+        {
+          "name": "Mega Mewtwo X",
+          "moves": "Counter / Dynamic Punch"
+        },
+        {
+          "name": "Mega Blaziken",
+          "moves": "Counter / Aura Sphere"
+        },
+        {
+          "name": "Keldeo",
+          "moves": "Low Kick / Secret Sword"
+        },
+        {
+          "name": "Terrakion",
+          "moves": "Double Kick / Sacred Sword"
+        }
+      ],
+      "countersSource": "type-based meta picks (Fighting attackers, same as Shadow Stantler); no Type: Null raid guide checked",
+      "highlight": false,
+      "event": "Pokémon GO Tour: Alola – Global 2027"
+    },
+    {
+      "id": "tapu-koko-tour-alola-global-feb27",
+      "name": "Tapu Koko",
+      "form": null,
+      "species": "Tapu Koko",
+      "catchForm": null,
+      "tier": "5",
+      "tierLabel": "5★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Sat 27 – Sun 28 Feb 2027 10:00 AM – 6:00 PM local (Pokémon GO Tour: Alola – Global; upcoming) — both days, alongside Type: Null",
+      "windowStart": "2027-02-27T10:00:00",
+      "windowEnd": "2027-02-28T18:00:00",
+      "shiny": true,
+      "shinyRate": "shiny icon shown on Leek Duck raid list; rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": null,
+      "cpL25": null,
+      "weather": [],
+      "sprite": {
+        "pokeapiId": 785,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/785.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/785.png",
+      "notes": "Upcoming GO Tour: Alola – Global 5★ on both days, Sat 27–Sun 28 Feb 2027, alongside Type: Null (Leek Duck global event page). Shiny-eligible (shiny icon on the Leek Duck raid list). Electric/Fairy — weak to Ground and Poison.",
+      "types": [
+        "Electric",
+        "Fairy"
+      ],
+      "weakTo": [
+        "Ground",
+        "Poison"
+      ],
+      "counters": [
+        {
+          "name": "Primal Groudon",
+          "moves": "Mud Shot / Precipice Blades"
+        },
+        {
+          "name": "Shadow Groudon",
+          "moves": "Mud Shot / Precipice Blades"
+        },
+        {
+          "name": "Mega Garchomp",
+          "moves": "Mud Shot / Earth Power"
+        },
+        {
+          "name": "Landorus (Therian)",
+          "moves": "Mud Shot / Sandsear Storm"
+        },
+        {
+          "name": "Shadow Excadrill",
+          "moves": "Mud-Slap / Scorching Sands"
+        },
+        {
+          "name": "Shadow Mamoswine",
+          "moves": "Mud-Slap / High Horsepower"
+        }
+      ],
+      "countersSource": "type-based meta picks; no boss-specific guide checked",
+      "highlight": false,
+      "event": "Pokémon GO Tour: Alola – Global 2027"
+    },
+    {
+      "id": "tapu-lele-tour-alola-global-feb27",
+      "name": "Tapu Lele",
+      "form": null,
+      "species": "Tapu Lele",
+      "catchForm": null,
+      "tier": "5",
+      "tierLabel": "5★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Sat 27 – Sun 28 Feb 2027 10:00 AM – 6:00 PM local (Pokémon GO Tour: Alola – Global; upcoming) — both days, alongside Type: Null",
+      "windowStart": "2027-02-27T10:00:00",
+      "windowEnd": "2027-02-28T18:00:00",
+      "shiny": true,
+      "shinyRate": "shiny icon shown on Leek Duck raid list; rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": null,
+      "cpL25": null,
+      "weather": [],
+      "sprite": {
+        "pokeapiId": 786,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/786.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/786.png",
+      "notes": "Upcoming GO Tour: Alola – Global 5★ on both days, Sat 27–Sun 28 Feb 2027, alongside Type: Null (Leek Duck global event page). Shiny-eligible (shiny icon on the Leek Duck raid list). Psychic/Fairy — weak to Ghost, Poison, and Steel.",
+      "types": [
+        "Psychic",
+        "Fairy"
+      ],
+      "weakTo": [
+        "Ghost",
+        "Poison",
+        "Steel"
+      ],
+      "counters": [
+        {
+          "name": "Dawn Wings Necrozma",
+          "moves": "Shadow Claw / Moongeist Beam"
+        },
+        {
+          "name": "Mega Gengar",
+          "moves": "Lick / Shadow Ball"
+        },
+        {
+          "name": "Shadow Darkrai",
+          "moves": "Snarl / Foul Play"
+        },
+        {
+          "name": "Dusk Mane Necrozma",
+          "moves": "Metal Claw / Sunsteel Strike"
+        },
+        {
+          "name": "Shadow Metagross",
+          "moves": "Bullet Punch / Meteor Mash"
+        },
+        {
+          "name": "Metagross",
+          "moves": "Bullet Punch / Meteor Mash"
+        }
+      ],
+      "countersSource": "type-based meta picks; no boss-specific guide checked",
+      "highlight": false,
+      "event": "Pokémon GO Tour: Alola – Global 2027"
+    },
+    {
+      "id": "tapu-bulu-tour-alola-global-feb27",
+      "name": "Tapu Bulu",
+      "form": null,
+      "species": "Tapu Bulu",
+      "catchForm": null,
+      "tier": "5",
+      "tierLabel": "5★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Sat 27 – Sun 28 Feb 2027 10:00 AM – 6:00 PM local (Pokémon GO Tour: Alola – Global; upcoming) — both days, alongside Type: Null",
+      "windowStart": "2027-02-27T10:00:00",
+      "windowEnd": "2027-02-28T18:00:00",
+      "shiny": true,
+      "shinyRate": "shiny icon shown on Leek Duck raid list; rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": null,
+      "cpL25": null,
+      "weather": [],
+      "sprite": {
+        "pokeapiId": 787,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/787.png",
+      "notes": "Upcoming GO Tour: Alola – Global 5★ on both days, Sat 27–Sun 28 Feb 2027, alongside Type: Null (Leek Duck global event page). Shiny-eligible (shiny icon on the Leek Duck raid list). Grass/Fairy — weak to Poison (double weakness), plus Fire, Ice, Flying, and Steel.",
+      "types": [
+        "Grass",
+        "Fairy"
+      ],
+      "weakTo": [
+        "Poison 2×",
+        "Fire",
+        "Ice",
+        "Flying",
+        "Steel"
+      ],
+      "counters": [
+        {
+          "name": "Dusk Mane Necrozma",
+          "moves": "Metal Claw / Sunsteel Strike"
+        },
+        {
+          "name": "Shadow Metagross",
+          "moves": "Bullet Punch / Meteor Mash"
+        },
+        {
+          "name": "Metagross",
+          "moves": "Bullet Punch / Meteor Mash"
+        },
+        {
+          "name": "Nihilego",
+          "moves": "Poison Jab / Sludge Bomb"
+        },
+        {
+          "name": "Mega Beedrill",
+          "moves": "Poison Jab / Sludge Bomb"
+        },
+        {
+          "name": "Mega Blaziken",
+          "moves": "Fire Spin / Blast Burn"
+        }
+      ],
+      "countersSource": "type-based meta picks; no boss-specific guide checked",
+      "highlight": false,
+      "event": "Pokémon GO Tour: Alola – Global 2027"
+    },
+    {
+      "id": "tapu-fini-tour-alola-global-feb27",
+      "name": "Tapu Fini",
+      "form": null,
+      "species": "Tapu Fini",
+      "catchForm": null,
+      "tier": "5",
+      "tierLabel": "5★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Sat 27 – Sun 28 Feb 2027 10:00 AM – 6:00 PM local (Pokémon GO Tour: Alola – Global; upcoming) — both days, alongside Type: Null",
+      "windowStart": "2027-02-27T10:00:00",
+      "windowEnd": "2027-02-28T18:00:00",
+      "shiny": true,
+      "shinyRate": "shiny icon shown on Leek Duck raid list; rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": null,
+      "cpL25": null,
+      "weather": [],
+      "sprite": {
+        "pokeapiId": 788,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/788.png",
+      "notes": "Upcoming GO Tour: Alola – Global 5★ on both days, Sat 27–Sun 28 Feb 2027, alongside Type: Null (Leek Duck global event page). Shiny-eligible (shiny icon on the Leek Duck raid list). Water/Fairy — weak to Electric, Grass, and Poison.",
+      "types": [
+        "Water",
+        "Fairy"
+      ],
+      "weakTo": [
+        "Electric",
+        "Grass",
+        "Poison"
+      ],
+      "counters": [
+        {
+          "name": "Xurkitree",
+          "moves": "Thunder Shock / Discharge"
+        },
+        {
+          "name": "Zekrom",
+          "moves": "Charge Beam / Wild Charge"
+        },
+        {
+          "name": "Shadow Zekrom",
+          "moves": "Charge Beam / Wild Charge"
+        },
+        {
+          "name": "Kartana",
+          "moves": "Razor Leaf / Leaf Blade"
+        },
+        {
+          "name": "Mega Sceptile",
+          "moves": "Fury Cutter / Frenzy Plant"
+        },
+        {
+          "name": "Nihilego",
+          "moves": "Poison Jab / Sludge Bomb"
+        }
+      ],
+      "countersSource": "type-based meta picks; no boss-specific guide checked",
+      "highlight": false,
+      "event": "Pokémon GO Tour: Alola – Global 2027"
+    },
+    {
+      "id": "lunala-tour-alola-global-feb27",
+      "name": "Lunala",
+      "form": null,
+      "species": "Lunala",
+      "catchForm": null,
+      "tier": "5",
+      "tierLabel": "5★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Sat 27 Feb 2027 10:00 AM – 6:00 PM local (Pokémon GO Tour: Alola – Global, Saturday only; upcoming)",
+      "windowStart": "2027-02-27T10:00:00",
+      "windowEnd": "2027-02-27T18:00:00",
+      "shiny": true,
+      "shinyRate": "can be Shiny (Leek Duck); rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": null,
+      "cpL25": null,
+      "weather": [],
+      "sprite": {
+        "pokeapiId": 792,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/792.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/792.png",
+      "notes": "Upcoming GO Tour: Alola – Global 5★ on Saturday 27 Feb 2027 only (Leek Duck global event page). Can be Shiny. Psychic/Ghost — Ghost and Dark are double weaknesses.",
+      "types": [
+        "Psychic",
+        "Ghost"
+      ],
+      "weakTo": [
+        "Ghost 2×",
+        "Dark 2×"
+      ],
+      "counters": [
+        {
+          "name": "Dawn Wings Necrozma",
+          "moves": "Shadow Claw / Moongeist Beam"
+        },
+        {
+          "name": "Mega Gengar",
+          "moves": "Lick / Shadow Ball"
+        },
+        {
+          "name": "Shadow Darkrai",
+          "moves": "Snarl / Foul Play"
+        },
+        {
+          "name": "Mega Tyranitar",
+          "moves": "Bite / Brutal Swing"
+        },
+        {
+          "name": "Mega Houndoom",
+          "moves": "Snarl / Foul Play"
+        },
+        {
+          "name": "Mega Chandelure",
+          "moves": "Hex / Shadow Ball"
+        }
+      ],
+      "countersSource": "type-based meta picks (Ghost/Dark attackers); no boss-specific guide checked",
+      "highlight": false,
+      "event": "Pokémon GO Tour: Alola – Global 2027"
+    },
+    {
+      "id": "solgaleo-tour-alola-global-feb28",
+      "name": "Solgaleo",
+      "form": null,
+      "species": "Solgaleo",
+      "catchForm": null,
+      "tier": "5",
+      "tierLabel": "5★",
+      "category": "upcoming",
+      "isShadow": false,
+      "isMega": false,
+      "window": "Sun 28 Feb 2027 10:00 AM – 6:00 PM local (Pokémon GO Tour: Alola – Global, Sunday only; upcoming); also in-person Kaohsiung and Los Angeles 19–21 Feb",
+      "windowStart": "2027-02-28T10:00:00",
+      "windowEnd": "2027-02-28T18:00:00",
+      "shiny": true,
+      "shinyRate": "can be Shiny (Leek Duck); rate not published",
+      "hundoRate": "1/216",
+      "ivFloor": "10/10/10",
+      "cpL20": null,
+      "cpL25": null,
+      "weather": [],
+      "sprite": {
+        "pokeapiId": 791,
+        "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/791.png"
+      },
+      "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/791.png",
+      "notes": "Upcoming GO Tour: Alola – Global 5★ on Sunday 28 Feb 2027 only (Leek Duck global event page); also listed for the in-person Kaohsiung and Los Angeles events 19–21 Feb. Can be Shiny. Psychic/Steel — weak to Fire, Ground, Ghost, and Dark; no double weakness.",
+      "types": [
+        "Psychic",
+        "Steel"
+      ],
+      "weakTo": [
+        "Fire",
+        "Ground",
+        "Ghost",
+        "Dark"
+      ],
+      "counters": [
+        {
+          "name": "Mega Blaziken",
+          "moves": "Fire Spin / Blast Burn"
+        },
+        {
+          "name": "Mega Delphox",
+          "moves": "Fire Spin / Blast Burn"
+        },
+        {
+          "name": "Mega Charizard Y",
+          "moves": "Fire Spin / Blast Burn"
+        },
+        {
+          "name": "Shadow Reshiram",
+          "moves": "Fire Fang / Fusion Flare"
+        },
+        {
+          "name": "Blacephalon",
+          "moves": "Incinerate / Mind Blown"
+        },
+        {
+          "name": "Primal Groudon",
+          "moves": "Mud Shot / Precipice Blades"
+        }
+      ],
+      "countersSource": "type-based meta picks; no boss-specific guide checked",
+      "highlight": false,
+      "event": "Pokémon GO Tour: Alola – Global 2027"
     }
   ],
   "events": [
@@ -8158,9 +9005,9 @@
     },
     {
       "id": "clone-special-raid-day-dec19",
-      "when": "Sat 19 Dec (all day local; clone raids ~6:00 AM–2:00 PM and 5:00–9:00 PM; Armored Mewtwo 2:00–5:00 PM) (TODAY — event day underway in UTC+2 and east; clone raids live in UTC+8 and east)",
-      "title": "Clone Special Raid Day (TODAY)",
-      "impact": "Official + Leek Duck: Clone 1★ Pikachu and Clone 3★ Venusaur, Charizard, and Blastoise approximately 6:00 AM–2:00 PM and 5:00–9:00 PM local; Armored Mewtwo in 5★ raids 2:00–5:00 PM local, caught knowing Psystrike. Official says Shiny Armored Mewtwo and Shiny Clone Pokémon are not available. Up to six free Raid Passes from Gym Photo Discs midnight–11:59 PM local. Daily Remote Raid limit 20 from Fri 18 Dec 2:00 AM to Sun 20 Dec 1:59 AM PST (Leek Duck). Optional ticket listed at US$4.99 (or local equivalent). As of 19 Dec ~6:30 AM HKT: the event day is underway in UTC+2 and east, including Hong Kong, and starts at midnight local later today in UTC+1 and west. Clone raids are live in UTC+8 and east; Armored Mewtwo (2:00–5:00 PM local) has not started anywhere yet. Leek Duck: seasonal Mega, five-star, and Shadow Raids won’t take place during Clone Special Raid Day.",
+      "when": "Sat 19 Dec (all day local; clone raids ~6:00 AM–2:00 PM and 5:00–9:00 PM; Armored Mewtwo 2:00–5:00 PM) (event day ENDED in UTC+9:30 and east; evening clone raids ended in UTC+6:30+, still live UTC+3 to UTC+6; Armored Mewtwo live UTC+0 to UTC+2)",
+      "title": "Clone Special Raid Day (event day ended in UTC+9:30+; evening clone raids ended in UTC+6:30+, live UTC+3 to UTC+6)",
+      "impact": "Official + Leek Duck: Clone 1★ Pikachu and Clone 3★ Venusaur, Charizard, and Blastoise approximately 6:00 AM–2:00 PM and 5:00–9:00 PM local; Armored Mewtwo in 5★ raids 2:00–5:00 PM local, caught knowing Psystrike. Official says Shiny Armored Mewtwo and Shiny Clone Pokémon are not available. Up to six free Raid Passes from Gym Photo Discs midnight–11:59 PM local. Daily Remote Raid limit 20 from Fri 18 Dec 2:00 AM to Sun 20 Dec 1:59 AM PST (Leek Duck). Optional ticket listed at US$4.99 (or local equivalent). As of 19 Dec ~10:30 PM HKT: the event day has ENDED in UTC+9:30 and east (already Sun 20 Dec local). In UTC+6:30 through UTC+9, including Hong Kong, the evening clone window and Armored Mewtwo have ended, and the event day ends at 11:59 PM local tonight. Evening clone raids are LIVE in UTC+3 through UTC+6; Armored Mewtwo is LIVE in UTC+0 through UTC+2; morning clone raids are LIVE in UTC−8 through UTC−1 and start ~6:00 AM local in UTC−9 and west. Official + Leek Duck: seasonal Mega, five-star, and Shadow Raids won’t take place during Clone Special Raid Day — Ho-Oh 5★, Mega Skarmory, and the Shadow Dialga package are back where the event day has ended and return elsewhere after 11:59 PM local tonight.",
       "urgent": true
     },
     {
@@ -8308,6 +9155,20 @@
       "when": "Sat 30 Jan 2027 2:00–5:00 PM local (upcoming)",
       "title": "Super Mega Raid Day (upcoming; boss not announced)",
       "impact": "Super Mega Raid Day, Sat 30 Jan 2027 2:00–5:00 PM local (Leek Duck: “Stay tuned for more details”). Featured Mega not announced yet.",
+      "urgent": false
+    },
+    {
+      "id": "go-tour-alola-in-person-raids-feb19",
+      "when": "Fri 19 – Sun 21 Feb 2027, 9:00 AM – 5:00 PM venue local (Kaohsiung UTC+8; Los Angeles PST) (upcoming; in-person ticketed venues only)",
+      "title": "Pokémon GO Tour: Alola in-person raids — Type: Null debut (upcoming; Kaohsiung and Los Angeles only)",
+      "impact": "Official (published ~8:00 AM HKT 19 Dec 2026) + Leek Duck + GO Hub: Type: Null debuts in five-star raids at the in-person Pokémon GO Tour: Alola events in Kaohsiung and Los Angeles, Fri 19–Sun 21 Feb 2027, 9:00 AM–5:00 PM venue local time. Leek Duck lists 5★ Type: Null, Solgaleo, and Lunala and 3★ Pyukumuku for the daytime events. Shiny Type: Null can be encountered (official: “If you’re lucky, you may encounter a Shiny one!”; rate not published). Trainers without a ticket can join Type: Null raids, but Memory Shards from Type: Null raids are only earned by ticket holders until Mon 22 Feb 2027. Separately ticketed Ultra Night (Kaohsiung 5:00–7:00 PM UTC+8; Los Angeles 6:00–8:00 PM PST) rotates nine Ultra Beasts through 5★ raids: Nihilego, Buzzwole, Pheromosa, Xurkitree, Celesteela, Kartana, Guzzlord, Stakataka, and Blacephalon (Leek Duck).",
+      "urgent": false
+    },
+    {
+      "id": "go-tour-alola-global-raids-feb27",
+      "when": "Sat 27 – Sun 28 Feb 2027 10:00 AM – 6:00 PM local (upcoming)",
+      "title": "Pokémon GO Tour: Alola – Global raids — Type: Null 5★ debut (upcoming)",
+      "impact": "Official (published ~8:00 AM HKT 19 Dec 2026) + Leek Duck: Type: Null debuts worldwide in five-star raids during Pokémon GO Tour: Alola – Global, Sat 27–Sun 28 Feb 2027, 10:00 AM–6:00 PM local. Leek Duck global raid list: 1★ Pikachu wearing Elio’s cap, Selene’s beanie, Elio’s hat, or Selene’s hat (both days); 5★ Type: Null, Tapu Koko, Tapu Lele, Tapu Bulu, and Tapu Fini (both days); 5★ Lunala Sat 27 Feb; 5★ Solgaleo Sun 28 Feb. Shiny Type: Null debuts; Solgaleo, Lunala, and the costumed Pikachu can also be Shiny (Leek Duck; rates not published). Ticket holders get up to 9 daily Raid Passes from Gym Photo Discs. All Trainers can earn Memory Shards from Type: Null raids from Mon 22 Feb 2027. Event eggs: Shiny Comfey debuts in 10 km Eggs (Leek Duck).",
       "urgent": false
     }
   ]
