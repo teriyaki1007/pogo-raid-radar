@@ -1,7 +1,7 @@
 {
   "iso2": "IS",
   "name": "Iceland",
-  "updatedAt": "2026-12-19T17:07:55+08:00",
+  "updatedAt": "2026-12-19T23:09:29+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,42 @@
   ],
   "headlines": [
     {
+      "title": "Air France flight to Miami diverted to Iceland after cargo hold alarm",
+      "source": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbU5QeGp2N2twSVlzRktXU1IzcUZRZDNESkd6Y3RyVkJlUllRdDZrRlBFX1VGUzVURDZSUERiQTFuUEdBVGx2QVVHQXV4WXphSEdiYWluQVE5S0tlWUlLMVozTnNsYWpBUTltckNfLUxBMHBUU21la0FBZ2laS2VUR2l4N055R2RjZzYwN3JqZ2F6NFd1VHFOMkNsYUJzMDdNV2NoT0J6LWFvV2lBQTJWTV80M2NYalU?oc=5",
+      "publishedAt": "2026-12-19T22:54:44+08:00"
+    },
+    {
+      "title": "Air France Paris-Miami flight AF92 diverted to Iceland after a cargo hold fire alarm; no fire found",
+      "source": "Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ3B1Y3EzbU5hWkltRGpIR0tOVDBPWU1CN3pZSnpRbTh6ZVdKQVNvT2hKMW4xeXR1RlpHeVhVZWxPQkN2VDBlNFhUdG9OS3l4M2x1RHRiZDlaWE01N3JnaXJtRzAwNTloSld0eGVnZEN2OE5kNDVjMzRia0RTdHVhZk1lXzBZajdPa3R2SXpFV19PcGgzNzlOWUtJRjNYN3NGRy1FMHEwc2NxM2FKdXA5X2hnZlZwMko3SnVn?oc=5",
+      "publishedAt": "2026-12-19T22:29:20+08:00"
+    },
+    {
+      "title": "Exploring the rugged landscapes of Iceland's South Coast",
+      "source": "Travel Weekly",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN0VzU05hZ3NRczF1Y3JjNW9Sb3dFbVQ1RGZYLUt6S0Jsbm5JSVZTb1RYRGhlZGE4WENEUy1fcFQxSUZQOEVudWlob0NXdmpERTNYalZkanBWeVlwSVRXQlBZQnh2ZkJEemwwcUhGRHBuV3dHN0R1UkczUEd2MVpoWHY5TQ?oc=5",
+      "publishedAt": "2026-12-19T22:18:20+08:00"
+    },
+    {
+      "title": "Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm",
+      "source": "NST Online",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObS13RUZwRW5GTGMwczFoMjFneTRBM0pBQVJZbFR6NTY3bDZKaXB5SzZwa21hYjVLRUtLb2RrSHVwTlRmdlJFalF1WG5pbnJ5dnk5RllZZzJxVGJlRUEyU0xveGJaZkFZR1haSE5aNFVWSFNfbUt0d2RxQWF4bl9EZmgtWGdSc3IyaV9CSTZBSjdjM2ZrdExuQzV1UXptRnpCZ0YteG5zYXNDYWxZZ3dtb1c0eGZBTmY1Y1djNtIBwgFBVV95cUxPeHVJMDRERjZ3b1JDRFdhVUoxU2xGVW1SSjFhRjQ5WmNjUDlaZnpNYlBkYllabmVQM1pEZEhpMmNTTGJvSW9CeGk0bDFSN242S2xyVi11bzgteTdTV1I0SW41N2NCX3ZFTHI1RXJqdHAxSlBncjRiSTNLTEF1QjItcmZZcE1vSmZ2eWEwRFFTbExpbzBEQjNOSzhKZnpob254NXhoZ2FFSE9td1lBVENtdE1DR0wyVHFJRG5rSUMzajBmZw?oc=5",
+      "publishedAt": "2026-12-19T21:06:54+08:00"
+    },
+    {
+      "title": "Iceland Ranks Fifth in European Living Standards Study",
+      "source": "Iceland Review",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVW11eXNvQ3MxX0t6WUJDQ0JOMEZHN2hWNWlnNDcxdV9TYU5YTHR6dW91R3ZnaUEzUndueUhQRDlCUEpXXzltOVVQZmczZk5ZTXpJTDVMOFM5Zk1qQU1GNTBBMEtwSUpsOUJsVzUxNWdwWUx2U24xWlRDY2NNUEp6T09yQTFlXzlZbFNoWQ?oc=5",
+      "publishedAt": "2026-12-19T21:00:17+08:00"
+    },
+    {
+      "title": "Air France Boeing 777 Bound for Miami Diverts to Iceland After Emergency Over Possible Fire",
+      "source": "AeroXplorer",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdnVRMEd4b296bldxLWduWFpYZGtqVEJHVUY3dzZrLWprekNSNGtmUDFJd3VGdV9hM3VCVHhneHpSMXdlb2xpaTh0VVFfX3NWMmJrWWRaSFh5RU1pWDc1NjdIdGJzM0cyQ0dndWNnQnJyZ1B6NWJ0N25MY09MQzZBRHJYUkQ3SzNxQk1ROWxGUzF5eVFUQzFUMGxHaUlXVV9FY1FhVlMwX18xSHhPUzlkSnV2emtOQUtSdXUwRTdrcTRHeHFfX3Zr?oc=5",
+      "publishedAt": "2026-12-19T17:37:01+08:00"
+    },
+    {
       "title": "Air France jet with 309 passengers lands safely in Iceland",
       "source": "Report.az",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcHczNkJkNnhFNFpRU05fM0REb0hrc19EV3RrWjFUaWdyWnVvNVRVdEZhanNrbG9RRGhBR1V5Y0dpaFhMSkZad3N4X000d1FPOFN5akQ1ekF0MkR2alpvUzRsbXdKVjNEU291QmJTQzdEYl9Va2dBSDR3cmlIdm9wMm1oYnhKV2p5aTdHcEJkM3MxMFBqYWlrWkF0OA?oc=5",
@@ -40,42 +76,6 @@
       "source": "Simple Flying",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEF3b0dsTHREQkxNVTgtcHZoVF90a2d6cjhRVTFhZmpJVUllVElFY09wdi13aXVqTDk1dVlmdzczem9mdWdpT3o2YXM5WjBUNmQ0N1hEWGhIU3lWQjZCdWY3dzBrY1pFQ1pJYjZjRXVQVnlJMzQ0S3VCNE5nMlNHZVR2TkQwMUEyYUdFa1Z6WQ?oc=5",
       "publishedAt": "2026-12-19T13:03:32+08:00"
-    },
-    {
-      "title": "The new five-star hotel that unlocks authentic Iceland",
-      "source": "The Times",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlUyRjV0bWx6QXY4RG9xSWdrVl8zRklUOGVXUXRsNUV5OFVvczB0M2VvcW5wbWc5dEhsUTN3NktlWDcyQ0FJc18yS2hiS2hvYnAwd0MzSHp6N3p4bFJxMVJGYjFvU0RxcjVsbmY3WGowa2ZaUU81YVNQdnZUamF1SXdGY2ZOYjRlWnhud0dlby1xTjI1N0g1S0ZR?oc=5",
-      "publishedAt": "2026-12-19T13:00:00+08:00"
-    },
-    {
-      "title": "Iceland’s 66°North Finally Made a Shoe, and It’s a GORE-TEX HOKA",
-      "source": "hiconsumption",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CRjRNMXRXY2VPeFFpdTlOYmg2ME8taUpvcjBVSE53Y3Rvcy1fMWp3VmxNUXZVLWMtMUk5dlpiU3cxNzFycHlWWHpnQnBsc3BnN2VBbGszOGFyUEExelU0ZFRSZHBXSU5WdkE?oc=5",
-      "publishedAt": "2026-12-19T08:29:36+08:00"
-    },
-    {
-      "title": "Air France Boeing 777 Diverted to Iceland After Emergency Alert During Transatlantic Flight Route",
-      "source": "KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0NPblkyRlRvX0dkUUtFRy16dDZmUHM0NmxZWW8zQkNxTXRTMno4R0VZakR0RWlZV0ViSk5Ob1RjVzZuRTVKQ2ZidThxaEF6YVVHRkZ0U2Rjdm82aERUM0d1MEdRal95dHl5VFlGcENuU3B5c1Z4MmJZT01IT19EcDZEX2g5cExEZi01VXJkV1dKYnYzcldIVHZEWkdJaTZvN21XaFRmVDhkSFlaTDJSYWZPOHhmUW0w?oc=5",
-      "publishedAt": "2026-12-19T08:16:05+08:00"
-    },
-    {
-      "title": "Iceland to Trial AI Skin Screening at Five Clinics",
-      "source": "Iceland Review",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWDlZbHBCeElJeF9Zb1JLZExYaERNNHBvUU9kYTNNVldLeFNrRFFKLXcyWFpPMWhWVkFZeEVBWFFyU1lIUEdfYV85WXh6RExwYUtGNjFXWTJKQUkyd0J0UnlPMnpSTjVsYXFFc3MyVWRicUxrbjlHcmhtTXpsRUEzRlZtMA?oc=5",
-      "publishedAt": "2026-12-19T07:00:00+08:00"
-    },
-    {
-      "title": "Iceland and Nordic Neighbours to Coordinate Travel Warnings",
-      "source": "Iceland Review",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWd6cU1KR0tQZXBTTVVFQkR2eGpPVzN2amxfUWo3ZGhCY1dHMWQtbC1ONmI2bk1KQnpBUng2bHN5VnhXdVBLTXpvd3p6dlRHSzVMSGdES0VHU2NRWlZUMTFhS3lzZFJBNUo4enAtV2FwUzVkcmQtU0ZpQ3NvSVU1VGNkT1A0R0twa1dVdnhSSEJiczRoODRn?oc=5",
-      "publishedAt": "2026-12-19T05:00:00+08:00"
-    },
-    {
-      "title": "Steve Bueckert (@thelensofsteve): \"Still dreaming of Iceland…. Be sure to read my article today to find out why! \"",
-      "source": "Substack",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iTk1URjROaGZ2ZmNLdFp6UXVMS2JaTjNheEV3RC1sTGFCMGdyVVZOTXNYVExTWTBlSXJCZ1hvdmc2dTgtZ0k0eFZEemlJeVdrY0tpQUxLRUhyMnkwdnJpM0VpVQ?oc=5",
-      "publishedAt": "2026-12-19T04:34:41+08:00"
     }
   ]
 }

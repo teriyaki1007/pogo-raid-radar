@@ -1,7 +1,7 @@
 {
   "iso2": "CO",
   "name": "Colombia",
-  "updatedAt": "2026-12-19T17:07:55+08:00",
+  "updatedAt": "2026-12-19T23:09:29+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,36 @@
   ],
   "headlines": [
     {
+      "title": "Colombia's Congress passes watered-down tax reform bill",
+      "source": "StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGZMSlhHdWV4Wlg1dnZZSDhqYWZ6bkZIQ2JkWDJTQ29ScS13NW9FeWxDdkREMDJrTUtncnJrdkkwaHJYNXNfUlBVVXZOU0x6WFRJZUdjMXYtZmVrWHQ4cU1qQ2Q0SjBWd2J1SWVTM1hlcC00SnVzNW9hZjE4Y1NtVEZEdFVXM0JoS25yaWtFTFMtWXd1N2FLbnBRVWdwT3l2T3ViTE0zb1NKZw?oc=5",
+      "publishedAt": "2026-12-19T23:05:00+08:00"
+    },
+    {
+      "title": "Colombia Tracks Amazon Deforestation but Loses the Trail of Gold",
+      "source": "LatinAmerican Post",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNkZKVDVhbW9rTlRxdXNRbnpiUmR5b3BmSmFLWHpfQ2FBUWx4d01iR3NmUHdaZndhODBhX2o0dG5wV1VEMk1vaE5XdktYVE5IQmxOQ0YwQzRoR2p4WEZ1d3VKejZlbEZMZm5MZWhOSlZ6cmxXa3pFQzlFQlhDV0x1N0dMUS1LVUVabGVDa2k1Wkw3LWh1OXEycmtFQUh2R1NCUVMxQWx2dHBXZw?oc=5",
+      "publishedAt": "2026-12-19T22:52:23+08:00"
+    },
+    {
+      "title": "He’s Only 21 and From Bogota — Meet Colombia’s First Valorant World Champion",
+      "source": "ColombiaOne.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFdYRWxoNUpCdEMtOTJhMU5xcDlhSXVmTzVZTW9ydEJNWDlZOWVaQ0VhbEJkVkgwM0xjenFLcmdBZ0xhOUp4ZllsMExiVk5Vak1LdU5LNXotRzRrU0tqZFNObkRHekY4VU9waUhldThteVdZRExpTGgxYjZYU2tCQlZvZmVyWW16bHhuOHNnb0l3VjRBb09J?oc=5",
+      "publishedAt": "2026-12-19T21:00:00+08:00"
+    },
+    {
+      "title": "Colombia’s House Approves Tax Reform and Revives a Wealth Tax on the Rich",
+      "source": "ColombiaOne.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaTBpd3N0eTZHTDJOUTJDWHE5amE0TWF6Y2pzZVNVa0NsaWhNQWgzdmk1NlBWQnJENXBkOUo0VnN4QmE4YklNdnhpdm9CU0FwTkYxME9WOTN1YUpfeTVVUUJqYlRjLUVaTThObFh3UmYwSmp2REVrbVRIMXh3aVRUQlRUVGxNQi05dXlBSmNlRE9FRW1nUkZPNmtTWTRIR3lZYWNWeGxnMjRxY3FU?oc=5",
+      "publishedAt": "2026-12-19T20:33:15+08:00"
+    },
+    {
+      "title": "Colombia Wants Ukraine’s Battle-Tested Technology to Build Its Own Drone Shield",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX0duUXF6cEZ4cGNJaGxpcEZUOEZCYzJlSWwyQ3htWEZjckFGZHhOcktQNC01QTl4d3RGRS16QVdwV1ExMmt6TVphRjE4RmFyWlMzTGI1d3FCVFFPYXVIQVpoeTVWLUVqb1pMTGpEUlVKRW85dUdXTjVBR1prTXpzWHV6U1pWYTd3ZHVWVWNtTS1wTloyYXc2VzRLOG1MUkRyeTZjUmlVeHhjNTNJd2V2bWl4SmNrUHc?oc=5",
+      "publishedAt": "2026-12-19T19:28:27+08:00"
+    },
+    {
       "title": "Colombia Turns to Ukraine for Help in Creating Anti-Drone Shield",
       "source": "Мілітарний",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQU5GdnJCbjBiM1V0c3pVUXBOT1h6d3pRODY5bDVvVGZmaGJZbEh3eGR2Y0VMMWlrc2dBWkxCeEtLbk9jME9fWUI2ajFMS2dzSWxrNVhIT3pCdHhWZ0I1eFIyME9BZVBSamhqZ3BMZjJ0VVc1enI0VnpoXzMxLVZTbVA5d3o4b1VRblhGR2xXNW53cjBZeGFEVUhVM0k?oc=5",
@@ -39,43 +69,13 @@
       "title": "Colombia is ready to welcome international travelers this year-end season",
       "source": "Breaking Travel News",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS05Oa2hSM1RTYkQwcTluTzFseXlBeHJlTmVpMjlnNmhoek4tTlNiNUJDSDZ6TEgtMGcxR0syc0VOd19Ib3UtaTFua1c3Y1RyMUFqX2pMUndUVmU2MHJHdnhQNVJ6TjE2REpoVU5pYWlmSEJRNmR1dHZpZlB0U253WnRaRVJod0JYeG41RWhncUloUmp4dmFNNGpMTzdfMXhEM2RUMVhmc18xUEVFb2JlLUJHbzVnZXdJQWFkSjhEaw?oc=5",
-      "publishedAt": "2026-12-19T16:38:06+08:00"
+      "publishedAt": "2026-12-19T16:41:08+08:00"
     },
     {
       "title": "U.S. and Colombia Announce Reciprocal Trade Agreement",
       "source": "The Presidential Prayer Team",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTGEzQTZuQXVRbUpwc0tIdUxqZFVwYjdSRm13RlhrRWhzMDVIdmlZR21Md1VSRUI3am1mOTZ3eVJzRm9pNDNRNmYwTW0weVlycUx1QTZZSlNZbURfR0JVWXdBYm5YakVKZWR3dW5Mb1JRZlhET01TM1hzYi15UkRqLU95TFdUanEtM25nZFEtSm90djNxTFk2bGZRUmpnam5hZVkwUFhB?oc=5",
       "publishedAt": "2026-12-19T16:00:00+08:00"
-    },
-    {
-      "title": "69 injured in Colombia drone attack as promised anti-drone defenses remain mostly on paper",
-      "source": "Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTk9OWU1nS3BIeHhxZ1ZnMlFiUW9RT2w1RzE1N29PcExZNG1TZGJOVUJhM25xSWVFc3kzSkhnV2lLQ3dwOGNEUjZFNUxCMEk2R3hSRWdxSzhneEIxbFAxMktEVGZVeGloXzRmQllocTBlTXJWWlhFbG9nbGt4SHk5ZUN6YkR3T0k?oc=5",
-      "publishedAt": "2026-12-19T12:09:37+08:00"
-    },
-    {
-      "title": "Air Canada Expands Direct Flights From Toronto and Montreal to Cartagena, Colombia",
-      "source": "ColombiaOne.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa2ZGVDI5bTJ4Mk5TdVM3WmJxdkhCVHp1b2pJbmNJQWdRMW1BN3NoYTQ2VzRrSElFbm5xU0h2Vk55d3Y3WDFncGExSGt5TTFBd1haQ1RuR2lGY1V4SFR3eEVneDFZMmhtRWRIZ0xsMlU1REJMbENNNzlxU2hmd1BMcjBtMm9wb3U2dTk5dXhUYWdGaTJ4NHNMYXp5QzFjMW1EamR5Z19BQnNhNG5RaVRDOVhLYmhvTC1D?oc=5",
-      "publishedAt": "2026-12-19T10:59:00+08:00"
-    },
-    {
-      "title": "Colombia stocks lower at close of trade; COLCAP down 2.42%",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZldkOHk5R2J5cWJla3hVX1VYX0NTdjVFd2xzS2dpcTVRUG9xOEN4ZjBkY2NWVmZwVWpMV2N1ZDJUVnZKNGRzOW4xeDNteXdiUFdmVlJHQk8zQng2cE1WV1l2a0hjelduajNTSVFBOV9hbnp4aFlKZFFhYV9YWDFHYlBHbmVzdld5UGJYM3JjS1FyLWNYRlVxTk53LVVET0lZeTNVdDJoVTBNdEpzZFVsYnBB?oc=5",
-      "publishedAt": "2026-12-19T10:40:46+08:00"
-    },
-    {
-      "title": "Colombia Pays the Highest Pensions in the Region, but Few Receive Them",
-      "source": "ColombiaOne.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ3ZMRnRJQmdHamRKMmp4dDdSckR6VkQyQjFLTzFIcGVxemg5UGRlTDB2UWV3eDVvTmlld0RDYmFGYzRWUGxVc2JPYlh4QWZaR18xUWRmalU1LU1SSExLdDdXYXV2ZFhZTjRZQnlSTEEyS3dmaTR4Z04tLUZKRkRsbDlQU05CcFVxWWZzaWZGRUl0WnlCTkxmWWp1ODhYaHVuSDl3cHpLTkc?oc=5",
-      "publishedAt": "2026-12-19T09:00:00+08:00"
-    },
-    {
-      "title": "Colombia bridge adds morning hour for crossings into Mexico",
-      "source": "KGNS",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0RzYXBIeDBCT1otS0p2NDl0b1Nub3QyODZnaXVkSFQ0d2tqbVA1dk5aQUphdGVlRVNpUGpiRkNiMkpyeWxlQzEyUVN5U1dOM0hGTHU5c3ppREJ3eGNoajBYRjRQZFV3TTMtUUNhQWxSdEozalM1OVVMdDJCbkdyeUZuc3pnNGpzcDI3eTFQdjXSAaQBQVVfeXFMT3lEYk9aYTE0eG82STlWdG1LckUwbE5yaFpKbkJaQlZmQzdDd0h6R0NXT1o3U2NIRWpyVVVmX01aQ2JqaEg4bHlLWWlxT0dmY2xDTTJYbmEycEFVazM2ejJhMldzeERvQnd2cGNHUXIydXhWNlZaWWUtRVg2N012OGdfa19EQ0Z4ZFFpYjJrTGtRWnBqSjVpd3dxOVZpX3ZqeURyTkY?oc=5",
-      "publishedAt": "2026-12-19T08:25:00+08:00"
     }
   ]
 }

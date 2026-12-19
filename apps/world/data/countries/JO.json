@@ -1,7 +1,7 @@
 {
   "iso2": "JO",
   "name": "Jordan",
-  "updatedAt": "2026-12-19T17:07:55+08:00",
+  "updatedAt": "2026-12-19T23:09:29+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,18 @@
   ],
   "headlines": [
     {
+      "title": "Jordan to execute convicts in Karak, Amman terrorist attacks",
+      "source": "Roya News English",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nb0NVSnJuNDRqUVdSYmxoX3N4cmRCZHlfVWpzbS1QbVQ0dHg2dmpfWWRHTFJMZXVJM1NxT3VrWHFWOUdkTjdCRw?oc=5",
+      "publishedAt": "2026-12-19T22:16:42+08:00"
+    },
+    {
+      "title": "Execution of Karak, Amman, and Rukban terrorists to take place tonight",
+      "source": "Ammon News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hNGpvWU81V21zbXRVU1dqMDlrUUs4X2F1czRQemg3cUpacGhUcXg4Ylp6VVpLUmRVRmR2cFk3c002M21BdjBlVW9fcTNndw?oc=5",
+      "publishedAt": "2026-12-19T21:24:38+08:00"
+    },
+    {
       "title": "Amman, Jordan: STJ Participates in ARIJ’s 19th Annual Forum",
       "source": "Syrians for Truth and Justice",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZEdyMnZmT1Etdm45MlY5Ykh0b2k0SHBUZGx5M1ZZNElldVFsQjdUbFlmb3B0YVJTajR0QldVVGJPUktVM1VfMF96T0dpdnNwdEd2S2ZIQVhCVVVXZUVoOUVnTVVsOTM5Vzg3dS1ibDViM01NWGhKRzl1TllmRTIyaURlNXlkUQ?oc=5",
@@ -40,6 +52,12 @@
       "source": "International Labour Organization",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ3ZSa1dXb0k2ZEN5dWl4enJmRGRleXhuZ3RQazBrYmJxbzVPclhoTHRSQktoUzJUQVpLRHAyMVNhTkZaajZoNkRoY0x6aVI3ZndWRnZfdlFVODlYU1RNc1IwSzBNeVQxYkp4cGtQOXFPMVY3d0I2TlU0SGRiQXYwb1ZXMXI1eFBGdGYxd195ak00WE9XWDdHajEwcEJJUl85cGc?oc=5",
       "publishedAt": "2026-12-17T22:21:53+08:00"
+    },
+    {
+      "title": "Roundtable Held in Amman to mark the 35th Anniversary of the Independence of the Republic of Kazakhstan",
+      "source": "GOV.KZ",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tZXBXRi10b19oZ0tkNWM0djZ5TFJ0dzRHWDNnNXI5azJtRXRGYU5YNHBhZGRXeEoweXJlMlA5aTEzS0xQY2NWWXZLQzBJYmRQRFV3MTJhS1NHbEJLOHFVZWFrTkxOeVlSRDZaSjIwekx4clE2M2c?oc=5",
+      "publishedAt": "2026-12-17T21:11:49+08:00"
     },
     {
       "title": "Jordan, Kazakhstan Elevate Ties to Broader Partnership in 2026, Ambassador Says - The Jordan News Agency",
@@ -54,28 +72,10 @@
       "publishedAt": "2026-12-17T07:00:06+08:00"
     },
     {
-      "title": "JORDAN-AMMAN-UNRWA-DONATION",
-      "source": "indiagazette.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02bEFYZmlfT0k2MFFxanJFUDdVLVZhZ29qWWs2ZHYwVWZ5akdzOW10X2htWXdCQ3F3NEJrc2ZuUmRNYmt2WjZVNzZSTFF0Vk4tQWZtWVhmVnQtVDZTbjhKS3o4YnV3Zm5lWHpMZjc0T2QzblRWSzNHYk5Gdw?oc=5",
-      "publishedAt": "2026-12-15T01:55:00+08:00"
-    },
-    {
-      "title": "Iran warns Amman after alleged US attack originating from Jordan",
-      "source": "The New Region",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QVGJ5UmNmZkFBMzFwM2cyVHQxMHI5YmFXeGIwcEVKTkpDLVJUbUhPWldjcC1udU9wVVRmekY2UmtNN0xXdTFnclhrNA?oc=5",
-      "publishedAt": "2026-12-14T04:14:16+08:00"
-    },
-    {
-      "title": "Jordan upholds death sentence over deadly Amman stabbing",
-      "source": "アラブニュース",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcVVVZzc0cGtiQ01oVlFsTUxZM2lxOGdqYW80M0laU19HdHMxbWxvT1VWLUtWcUpzRmpOQzI1aVo0S0Q4aVlJZHluZExTN0x6aGNRSjhINmgxQXU0ZHpLeFNPUVJhTUlzNnJNZ2JGWWRKbEZETjFCLTlLemNDRURaOGtCaGVRbzE5RVZmWFViT0loRVdhdXpXdVBvRXRObF9yVXo3d0ZB?oc=5",
-      "publishedAt": "2026-12-10T22:18:09+08:00"
-    },
-    {
-      "title": "Armenia, Jordan hold political consultations in Amman, sign diplomatic academy cooperation deal",
-      "source": "Armenpress",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SX2QwaEM4djVERV9IVmQ0amZmdmVMNzdFWlN0ZDBxNG9BRkFac2dFV05hVWF2aE5UdmRQODd6czNyWXIzQ09oeVl4a0VwbEIzWHfSAVdBVV95cUxNbjViN1FmSXo3aUt3S0xsWkFWVDNybGV2UlRzMGd1c0xwN1ZMQzdVUkhHNDJudzJ4YjVjQkxKbW9Rb21HajVUMGJWLVVwS0Jsd0M0SU9OR1k?oc=5",
-      "publishedAt": "2026-12-10T20:16:00+08:00"
+      "title": "UAE's CNTXT AI signs deal with Jordan targeting $500m in value",
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdkJYME9JYmZPZlJ0STdsckNaU1RLbjMwOFlXWGdId05IU0Q3OV94MHgzdmR2UW9nRDMyemdxcE1hS1hra2hMLUxwVTNGU0Jsa2Rha05MVk9WeEtmdjZudWJ5TjRtamdmS0JFYy1aeGh2alhtX1h2WEhXSEI5S2xsa0l4b0I5RkdzSlRLYllVcWxCbDN3MW9keWRCRldHUzdhcUxhWWIwNkY1OFYwbTRkWmFrMlVHUGRHcjFTeFQyVUxLNWF4UGdvTg?oc=5",
+      "publishedAt": "2026-12-16T04:52:57+08:00"
     }
   ]
 }
