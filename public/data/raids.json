@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2026-12-20",
-    "asOfLabel": "20 Dec 2026 ~10:30 PM HKT (Clone Special Raid Day ended worldwide; Ho-Oh 5★, Mega Skarmory, and Shadow Dialga back worldwide)",
+    "asOf": "2026-12-21",
+    "asOfLabel": "21 Dec 2026 ~6:30 AM HKT (Max Monday Dynamax Alolan Sandshrew live in UTC+8+; gym rotation unchanged)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
-      "urgent": false,
-      "text": "Evening refresh 20 Dec 2026 ~10:30 PM HKT: Clone Special Raid Day (Sat 19 Dec) has ENDED worldwide, including the Americas, Alaska, Hawaii, and remaining western time zones. The event day ran midnight–11:59 PM local Saturday; even UTC−12 is now past that, so Clone 1★ Pikachu, Clone 3★ Venusaur, Charizard, and Blastoise, and Armored Mewtwo 5★ are over everywhere. Seasonal Ho-Oh 5★, Mega Skarmory, and the Shadow Dialga package are back worldwide. The daily Remote Raid limit of 20 ended Sun 20 Dec 1:59 AM PST. No new current raid boss, egg pool, or Rocket lineup (Leek Duck current bosses still Ho-Oh, Mega Skarmory, and the Shadow Dialga package; eggs still Updated Dec 13; Rocket still Updated Oct 2; Giovanni still not confirmed active). Next: Max Monday Dynamax Alolan Sandshrew Mon 21 Dec 6:00 AM–9:00 PM local; Winter Holiday event 1★/3★ from Tue 22 Dec 10:00 AM; Lugia 5★ and Mega Glalie from Wed 23 Dec 6:00 AM local. Upcoming schedule also lists a Raid Day on Sat 13 Feb 2027 2:00–5:00 PM local (Leek Duck: stay tuned; boss not announced). Type: Null 5★ debut remains upcoming for Pokémon GO Tour: Alola (Feb 2027)."
+      "urgent": true,
+      "text": "Morning refresh 21 Dec 2026 ~6:30 AM HKT: Max Monday Dynamax Alolan Sandshrew (Mon 21 Dec 6:00 AM–9:00 PM local) is now LIVE in time zones that have passed 6:00 AM local Monday (Hong Kong, Japan, eastern Australia, and other zones at UTC+8 or ahead); it is still later today in UTC+7 and west. GO Hub also notes Dynamax Alolan Sandshrew can appear in the weekly Max Battle rotation through Sun 27 Dec. Gym rotation unchanged — Ho-Oh 5★ and Mega Skarmory stay LIVE worldwide through Tue 22 Dec 10:00 PM local; the current 1★/3★ pool (1★ Hisuian Growlithe, Bronzor, Helioptile, and Dedenne; 3★ Alolan Golem, Magneton, and Alolan Marowak) stays LIVE worldwide through Tue 22 Dec 10:00 AM local, when Winter Holiday event 1★/3★ start. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Clone Special Raid Day remains ended worldwide. Next: Winter Holiday event 1★ Holiday Attire Dedenne, Holiday Attire Wooloo, and Rolycoly and 3★ Winter Attire Sudowoodo, Tangrowth, Charjabug, and Clodsire from Tue 22 Dec 10:00 AM through Mon 28 Dec 8:00 PM local; Lugia 5★ and Mega Glalie from Wed 23 Dec 6:00 AM local, with Lugia Raid Hour Wed 23 Dec 6:00–7:00 PM local. Upcoming schedule still lists a Raid Day on Sat 13 Feb 2027 2:00–5:00 PM local (Leek Duck: stay tuned; boss not announced). Type: Null 5★ debut remains upcoming for Pokémon GO Tour: Alola (Feb 2027). Egg pools unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -9016,10 +9016,10 @@
     },
     {
       "id": "max-monday-alolan-sandshrew-dec21",
-      "when": "Mon 21 Dec 6:00 AM – 9:00 PM local (upcoming)",
-      "title": "Max Monday: Dynamax Alolan Sandshrew (upcoming)",
-      "impact": "Featured Dynamax Alolan Sandshrew in Max Battles Mon 21 Dec 6:00 AM–9:00 PM local (Leek Duck events).",
-      "urgent": false
+      "when": "Mon 21 Dec 6:00 AM – 9:00 PM local (LIVE in time zones past 6:00 AM local Monday, UTC+8 and ahead; later today in UTC+7 and west)",
+      "title": "Max Monday: Dynamax Alolan Sandshrew (LIVE in early time zones)",
+      "impact": "Featured Dynamax Alolan Sandshrew in Max Battles Mon 21 Dec 6:00 AM–9:00 PM local (Leek Duck events + GO Hub). As of this 21 Dec ~6:30 AM HKT refresh, the window is now LIVE in time zones that have passed 6:00 AM local Monday (Hong Kong, Japan, eastern Australia, and other Asia/Oceania zones at UTC+8 or ahead). It is still later today in UTC+7 and west, including the rest of Asia, Europe, and the Americas, as each timezone hits 6:00 AM local. GO Hub notes Dynamax Alolan Sandshrew can also appear in the weekly Max Battle rotation through Sun 27 Dec. Power Spots refresh more frequently, and additional Power Spots are active on Mondays.",
+      "urgent": true
     },
     {
       "id": "winter-holiday-2026",
