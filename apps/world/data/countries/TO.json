@@ -1,7 +1,7 @@
 {
   "iso2": "TO",
   "name": "Tonga",
-  "updatedAt": "2026-12-20T17:09:04+08:00",
+  "updatedAt": "2026-12-20T23:10:43+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,28 +30,22 @@
   ],
   "headlines": [
     {
+      "title": "Cruise ship makes Sunday emergency stop in Tonga as Tourism Ministry denies tours took place",
+      "source": "Kaniva Tonga News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODQza3hoUEJpUldFNzZJaFJ4Qms1X0R2aXhsYWw3YWtlTE5EcTMxWmZzeVA2MmhLVW1lQnRyR0JHSkdvQUZ2WGs4LXY0WTdFYUhXZzkwRHVMZ2lTUkl5dmh3b2JHWlpTbkNZa0tNRmpMVks1WTNjbEtJODRHTjgyOVhucjlnTTdsTmxmR2F4ZGRucDJfa3BzbEZCa2tpVUdZNGp1TkRMVWcwOU5KMG9mZ05UbDR5bTN1anl1aEFMN0NMYlE4RFE?oc=5",
+      "publishedAt": "2026-12-20T18:45:23+08:00"
+    },
+    {
       "title": "Christmas reunion: Tongan-American man freed after 18 years in prison with support of murder victim’s family",
       "source": "Kaniva Tonga News",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcGUxTFRZdU84cFVBdXQwbjRhc005eEhpT3loQ0pkNTcyc1FkSVRscXRuTkRXdzVCaFh6MncwcU5oT2FyZTlKdThKZnNQUlRETlFSLUtza0o5Q0hEb2FUeWU2QnB6VVFHQnRGenMyb2dCRno0UEdIZ2k5bG9tZVNPWkp1a1hXbXpDS09zOFJrQWZFc1NSYkptVFZ6OGUxeXFway0xUG9BWDNqSDI0a25yREFqamJaenFFVjh1ZjZTcG1PVXg1eE9GVWNtNS1qRENTUVI1aU9wZ3Y?oc=5",
       "publishedAt": "2026-12-20T03:30:14+08:00"
     },
     {
-      "title": "US, NZ and French Polynesian drug seizures highlight UN concerns over Tonga’s role as a transit point and rising meth use",
-      "source": "Kaniva Tonga News",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVUNWeUR6dGdmbl8zZUJmOUpVTmVGbGZ6Uk5qblo3QTAxVlg2bjR6a3BleGV5ODgzZTJpUW16QmhVUGE2OTM4ZERUckFkSjFjSEl1TWRqZnhIQXhhUVMwcUNzUGM1dVV6cnhlM0JjR2l0WGJrcWxsTi1UNVVRRm1zcDlyR2k2Z3NTbDFFRUl3NF9kZ042ZXZSQ1k3UEpUN2QxLVBuckVYR3dFQi1xYVNyVlRaTzhEUFBUaXE1SnI4X0pTcXJyWW94R1JxUTUwczRDVGtfcENlclVIRU9zME0wMWFGbklRX090YkE?oc=5",
-      "publishedAt": "2026-12-19T20:31:09+08:00"
-    },
-    {
       "title": "Track and field athletes shine at the Tonga Games",
       "source": "Matangi Tonga",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdnljVm15QVBQN0FJcE9RSGN1RUdkcENFeHllLTg3b1EtekozQkVtS01QaUw1WDhIVXVHOGJGaUVjUHNVRVFwZ1l3ZmZuSXh6SFhPSUJxem9icnRtUEQ4SUlWWHUwWHZiaC0zbFFteTI5d1lKLUhVQnpSa0c5U2drU0w2OA?oc=5",
       "publishedAt": "2026-12-19T14:30:57+08:00"
-    },
-    {
-      "title": "Tongan man arrested over disappearance of NZ woman",
-      "source": "RNZ",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEZ2Zlo4d3AzNy1ONlNhN1R6RnRmamx3M1Rfb0x6ZERvcEk2QTFHeC1OZjlnSmJHSG5xOHJac1pfNFlpY21SR2FhZkgwSk83VDRkQ2stLU9uT3luRmZDSzRVRjdqc0pxY19SYldNX2VaSEM0Z0hhUDNza3lOMFloQldfUWp3UFVUZ3kwa0hHWXJrQ3dQSmZNZQ?oc=5",
-      "publishedAt": "2026-12-18T08:26:46+08:00"
     },
     {
       "title": "Man arrested in Tonga in connection with NZ woman’s disappearance",
@@ -76,6 +70,12 @@
       "source": "ReliefWeb",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMWhiSzFRZ3RRdzJkWndfZ3FRZERqeW4wZzhKSnI2UF8xbjlSaFJiTkctWXFLRTVVT1lRaFhqVkttaDN6Yjh4N0syMDBIWkt4eXdXNlZkcmJCN1M1Vm1FcUtucDRfLXBwWk1UeHlzUkt4Ymw4UWlZNFF0TnltRHVZVVhmbTdqVG5tRzRJTmVfeW9Mbk9XRERXYkdfNnl3Q2JoM0h0QnlpVjJmNVlGQmh3S2ZxVWhxLXpLYWc?oc=5",
       "publishedAt": "2026-12-17T12:21:34+08:00"
+    },
+    {
+      "title": "Tonga's drought state of emergency extended until January",
+      "source": "RNZ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYzM0OUwxMzBSNTVEbzJnM1dwZlpNR0IxWl95Y2hlM1dMSjFMeV94bmhiRDRJQlY0bkFUMkVRQnpnVXBUNjZTMElSUEZRUnJockoxQ0xTS1RxQXBaTjEwZEJON290SlkwS3FNLU52T19uT1VjQXJjM2lyeThWeFFSLWlpTHJLNFFGaFFPRzJtUHVzRy0zLTlmT1phS2s0NjNQRHc?oc=5",
+      "publishedAt": "2026-12-17T10:37:55+08:00"
     }
   ]
 }
