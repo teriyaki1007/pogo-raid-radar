@@ -1,7 +1,7 @@
 {
   "iso2": "EC",
   "name": "Ecuador",
-  "updatedAt": "2026-12-20T05:04:39+08:00",
+  "updatedAt": "2026-12-20T11:03:57+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,40 @@
   ],
   "headlines": [
     {
+      "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño cause deadly flooding",
+      "source": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM19tdHN1emV6RW41YUFqck1BdnBtTkFjUHZEZlVIYjVwNzVObzZPWHMyZkhOTXRoVHBGaFdPc1NYZl9SQXBEWWNhUUhOT0h6T2pwQXVwN0dWUndjUDA5X1BKS0VyT0g1Sm9SbldYNXBWMF8zdHl3SmVYYmZORjQ5R29aakU4UXRBZk9jNDJTYk5LV0NtR1NKMVljb2k3LXdXZTVTN1c3RFk2dllvRjBaVHVZd2ZPUWxvQXNV?oc=5",
+      "publishedAt": "2026-12-20T08:35:00+08:00"
+    },
+    {
+      "title": "12 Killed in Severe Flooding in Ecuador",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE82cS14c2hWWUVtRGxjR1J3X0ZvOGVKU0ItWUVxVm5RNkpLNnF2aFFYdmtUWWk5QlFydmdveFozMEhQVUhUZ2RyTHFR?oc=5",
+      "publishedAt": "2026-12-20T07:27:31+08:00"
+    },
+    {
       "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
-      "source": "CTPost",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSEJoQURYMFhORUZMR2xsRFZsVkMyYnhjVjhPY3RmTE1VYndKUnlPRjJVVjBWRFZzay1jVHhVNEFWUm9ETVk0alI3WXlURFVyQ3RUcjhLTWdVRmFuUHgzSU9xQ0gwTk52UHdFbHlnZ2tMYzNtVi1CalNZUDNKcmZSWlJESU5RNXhrbEgyLU1raTRENXR1S0hVcnA4V0pSVnVy?oc=5",
-      "publishedAt": "2026-12-20T04:55:44+08:00"
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTElPVnVsdTNhZzZLbEhuNE9TM0xsX0dDcXZVUE1ObTNfNTFJSXZuTGFEMDhvdmtfSGxfR2FkcDNieXZwQ3VFWVZkS3VEdjItV0RDTjhCSWQybHBZMm1XSnAtN1pPcU5YOHF3bkdoX050aENIY3VfOXlnazJPUGg2RHZlM01hNnRUMF9LM0hSTExEWXpKbVhoVThoS21qRGJsSVRLU1dmV21kOTVZZy1VNUhud3NkaXM5T2I3ODZGeHZrb2V4d2Exa1JjcUxldw?oc=5",
+      "publishedAt": "2026-12-20T06:12:45+08:00"
+    },
+    {
+      "title": "El Nino Brings Deadly Flooding to Central Ecuador",
+      "source": "The Weekly Times",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUXZXb1kwQm1NUGRuRGhyVnUwWFJTVWg4eV9pbFVOMFF2bzFMajhzUFZtUDNOeUlNUTJINUdVRVVRV2t2ajZJSE56QjFVZnBzbkpzQXFrVnlRZi1FYWVPM2N0Q2VqSzFMd2FLVG5KRWlSU0E5LTdKcUs4Zm5ZVm52VThjWm8xQ0NobktHM0lmQmR5SC15eC1yQmZNN0hjVmpVdFl0UVdYb0h1UzFsWnVtQWtWMndzX2xWaXpJaTA2N3NsVWVVSE9Kc3JBc2xDX0NRZnc?oc=5",
+      "publishedAt": "2026-12-20T06:10:49+08:00"
+    },
+    {
+      "title": "Ecuador Extreme Weather",
+      "source": "TelegraphHerald.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUWFHUjNQVXZoR1JoNUl3TG1SREdzV0dMZkY0WlUwR3h6WHZ2ZTNQLVRyU09PQmVfa2Y3dGZoSzlHcGoyUDROb1QzTmZsNkhSOFFLZnliWF9kejVGbnd2cTRmUnYxZkJreC1YTFp4cmdhdlljVVVyLU9UOXdLR1QySzhBQWQzSnBxM253TE05dTBQOHNjeXRVUg?oc=5",
+      "publishedAt": "2026-12-20T06:05:17+08:00"
+    },
+    {
+      "title": "11 Killed, 12 Missing in Ecuador Floods",
+      "source": "Sada Elbalad English",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tMGJDZWIycHAyRHhoS1gzdU5iSmltVUN0M29FcklMTmNqOThiSy1ObGhTZFBzTWlaUjYwOU00UFV3bGxLQmxyc18zWDRSQUU1OERQcTdQTUwwdldVQUQ2akh0dkhqZw?oc=5",
+      "publishedAt": "2026-12-20T05:52:41+08:00"
     },
     {
       "title": "PHOTO GALLERY: El Niño drenches Ecuador!",
@@ -46,36 +76,6 @@
       "source": "All Israel News",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVGJvVXZBMlBGeDRYZC1LX1IyYkIwdU9HVlRCeVBVeXJDdVRJMk5hdDhHd0hGb0ItTEFsRUN4Qkc2QlVFbnpWaXIzT2ZfU05hTDV3aU4zd3NTQllIbDdCczdfSnFoSGZ4NWRKMjF5Vi1QbV9tVk5mSWYtNFpoNGdVY0xDX0RDMF94TWliMjFqYjZDRzNXdUI2ZWJPTHhVV0F2NDRBck5NeWJTOHlyRVZZd2s4UXpiNE1GWm1r?oc=5",
       "publishedAt": "2026-12-20T03:06:28+08:00"
-    },
-    {
-      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWEpCSEphOHpqbEpMc3N0XzNQUWszTkYyYzBaVFUweC1nYlZ1MkVQbS1xa1JlNFNHazRKUElUQ1BRbEJ6TzQzaWJCWEF1aFJNeFFkY0J6OG9VTTZycVhqd0F0eTNGbEZ2a2kzeUtKVGpyYkRjRlpIZ3hicW5iT0hLRzdwMWdKOUVIT1YzNWRQcmtiZXA3?oc=5",
-      "publishedAt": "2026-12-20T02:48:00+08:00"
-    },
-    {
-      "title": "Ecuador searches for the missing after heavy rains turbocharged by El Nino",
-      "source": "The Straits Times",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXFnRnhuV0xydW9SSkVRd292ajkzTXNPV2dXMm1hZEc3eTdwX253azRMbHpaUVZJV0JSLTlyRXJxZnNFZE5ZV1lCd0dzWEVnTmpPOXdfVy05M3ZqS3dVTUlWUEdGUFJPNlNrRHVYNGRzTWxFbElyV3lGa3UyRmk4d2dvWmh2cUljbnlraWRXaVVVOUtNSWxyNHB3OFl2cnRyNzNBMi1IQWpESWxmQkE?oc=5",
-      "publishedAt": "2026-12-20T02:22:00+08:00"
-    },
-    {
-      "title": "APTOPIX Ecuador Extreme Weather",
-      "source": "Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVhYb2J5ZC1NaDBvXzVQQ0RZWjBscTFKQkxzREZXLTR6RTBkYkhsUE03MkpRUzZ5QkJpTnotV256WTBxU3BhN19va2JqLXhzUy13VTJLZmtXT29BbVJfZUVtc0V6b3E1UTNSWGdNQ2ZMZjI4cVJoUG56bHk4Q2s1czdqa21nUjlhMk81U1NJcDA3WjZoTUJ3cnp3M1FYdDdKZ3E0aWRwcXBBOVZ4WVg3WUM3WTVqUEFLN2tpQU9NdUZRUQ?oc=5",
-      "publishedAt": "2026-12-20T01:51:52+08:00"
-    },
-    {
-      "title": "Ecuador, through Carga Segura, strengthens the security of its exports with logistics protocols from farm to Europe",
-      "source": "EEAS",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdjhOZWYybmV6amVfd1VKcFE2dnVHT2pla1QzeGpaSm81d09DMFRlRkdsQXh5ZWZVWGRYY2NiRkRLdlQyZ1BuVGhlWXJ5VGViRl9EdHcxRFN6VDBrWUtoc05XV25nblJwUFlIc0U4STNkUXhnYWdMTC10WXZ6bXJsbjM0QzVkSGl2LUY4OEo0eFhXSmZ1SEhOc1JBX0RtRHZFMUt4QXJXekUtVXdib0RZTXJSSjBnS1dLUUxmWXI2LVFBc0xKZVdOUW94Z3doaXFkU0FlajhqbmxyRWFjbGN6S2hvWQ?oc=5",
-      "publishedAt": "2026-12-20T01:15:00+08:00"
-    },
-    {
-      "title": "Ecuador declares national emergency as rains leave dozens dead",
-      "source": "International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vOWZ4blhXeEp2OEw5YXFuOXEzUDhkcjlISUhyc1JSYnBHQTltYWd3NHdMa1NzZmlkSTk2Q19VSUstMU1iTWxSTFlqcVVlYjM5VUp6TTA2RWVkbU1IeUMxZFoyMnFVelQ4NXc?oc=5",
-      "publishedAt": "2026-12-20T01:05:42+08:00"
     }
   ]
 }

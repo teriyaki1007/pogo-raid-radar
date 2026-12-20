@@ -1,7 +1,7 @@
 {
   "iso2": "SD",
   "name": "Sudan",
-  "updatedAt": "2026-12-20T05:04:39+08:00",
+  "updatedAt": "2026-12-20T11:03:57+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,42 @@
   ],
   "headlines": [
     {
+      "title": "Women farmers can change Sudan by UNDP Sudan on Exposure",
+      "source": "United Nations Development Programme",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OZkNnV2ZLU3RDdXJXclI5X25mRW5EbFlzUE04akxDWkhERUFES1ZxeDA1cjlocHdGUTVqdV9YMFJELU1OejJ2azNkNzFuYlRUMVNvOElxVnVhX1oydU1oUW80MGlMRG81My1NVlFRZVpWWElZT3hHejd0bw?oc=5",
+      "publishedAt": "2026-12-20T09:08:16+08:00"
+    },
+    {
+      "title": "Sudan’s Umma Party elects al-Amin interim leader, ousts senior officials",
+      "source": "Sudan Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmNkVXSjVERUFUZTFDUXdGTmtDY0REbkxvZzd0ZzhVR01GVWVRSjJWWE5PZnNHM0tCVjYza1MtcWpmeUJ5VEY1eHdGdVNfQW9L?oc=5",
+      "publishedAt": "2026-12-20T07:21:26+08:00"
+    },
+    {
+      "title": "Sudan says ending electricity subsidy is new condition for debt relief",
+      "source": "DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HdE9UeXVQUWZNZVhORUk4NnVwUHZ4Z3ZYNmM4cG0yYnZKdDJ5ZlJWNGlkUVdVX0VkS3dOWEtocVIwVlM4elFZWDFkTG9NVnZlNFBab0ZmY0t5aG0tZXBqUzdIbEV5MlZUdUo5UVRoN1NxNEMtRVZnTHRYdGc?oc=5",
+      "publishedAt": "2026-12-20T07:15:18+08:00"
+    },
+    {
+      "title": "WFP to Cut Food Aid Recipients in Sudan to 200,000 Amid Funding Shortfall",
+      "source": "DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVXhEOGctalMyN25KTm9yTkIyd0tXOUFlZ3NWVDB6eGQzSFZpdVVCZWV4a0VPOVZuWXJGdDk1NHZUZ1ZYMmJKVGxPX085SllIOUlCTzlDelhFeTRuRHJ5SG9rWXM0RlhRWVpyYUhtcjBlS1ZNMlVLZkI4RVZ3RHJWWExDNnp2WDA3MURIR0ZmOTNoZW5feVo3UnItRHBHbFV4QVV2WWhQdGZOZmM?oc=5",
+      "publishedAt": "2026-12-20T07:12:08+08:00"
+    },
+    {
+      "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSm1Lb2N3VnZHUjl3MWoxRnlJSTloRTFLWjR5MWJ6NDZEQU5YMWNnc0lYNEZUR1JJZ05zZmk2cmo0WkFqX3AtTXI0a1RVV1l5V3BncnNkYzFFLU9yS1pBVElzUWpxa0RYcUh6aF9HWkhUdmM3SlFJajFIMW8tMmxfeW1KQ2liTldPWXVHcEtLUE10SVZpNndJTk8tWE4zZzFMZnRxajIzNkhmMEk?oc=5",
+      "publishedAt": "2026-12-20T06:27:10+08:00"
+    },
+    {
+      "title": "Sudan doctors warn of worsening conditions for over 5,600 displaced in Blue Nile",
+      "source": "سانا",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zX1k1VW9VSUt4VGZRNlNKbnNnLWhydjNVQlZvcktCRU1hXzlCejdOZWFHU1dYMjZHYWZoV0JrdkFXemZHU3dwc0ZHWXh5QmRK?oc=5",
+      "publishedAt": "2026-12-20T05:19:19+08:00"
+    },
+    {
       "title": "Sudanese army sends Shield Forces reinforcements to Gedaref amid border tension",
       "source": "Sudan Tribune",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HWV9LOWk4RnM4U2k1clR5RjRHeEozeXRiUkUtcG90R2VUYXZGdTluQmNmTzcyZ3VyTzVVZUF1QUNUNGJyQURqUTZwZEZPM0c2?oc=5",
@@ -40,42 +76,6 @@
       "source": "The Tanzania Times",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa21ncm90LWcxX09GVnE3djFKSGlLcVlUS2pyS0NrTkx0Um1kQkhuZ0NidzVWVmNYSFJMcWJPQmo2Yk5IMmpydGg0M2RTSTVVWDBjZVNLMEtLY0dfRlRDcnNuTm5BQUw5Z3ZjcGM0c3JYME1TZEJmeFh2c2NZczdQanB2Y3VObXBzSUpjX3lQWC1zYlpCd2tRTUZtLTgwbFNBbnI5TUV1UFdXVlE3d3FBSy1HM2gtZw?oc=5",
       "publishedAt": "2026-12-20T02:32:33+08:00"
-    },
-    {
-      "title": "Sudan tops crisis watch list for fourth year as 34 million projected to need aid by 2027",
-      "source": "www.dukagjini.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjVLOHB0NHBKN3F6bTJVVC1BTFBla3hQSTNPcmJHZURTT18xQmtnenhnLU1rSVFfWTAwenEzeTNLeEdnUVRPYV9fcE1jaXVNeEh3S1RXQ0s5azlpeGIyb2JpM0xFUmtQTEluNjFtRVFrTUFWLWN5aERQREoyMHZrWHd3Q1VINmpXWXNySm5uM3pPSDFMc2JGemhWSQ?oc=5",
-      "publishedAt": "2026-12-20T02:20:27+08:00"
-    },
-    {
-      "title": "Sudan Seeks Automatic World Cup Qualification on Humanitarian Grounds",
-      "source": "Morocco World News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc3YwTk5kWnQ5Y3FfZDF6UV9nOE1YODRIUTZfbEY3YzFWdm9SNi1kdl8yaDh3Q2ZhaFJJRkItQTh6UzlSR1p5RVNRbzQzdDJCMVQ0NUxqS2dZY1ZwMGF3VTRHWHQ2T09TSjFOSllPYTJjN3R5ZG1jT2dBNFVWejBlZ2k1LTlHRWpiNWhCM1FZSzV3QUxUamQyTjNWejJESGVxRzEzLV9haXRnUElZT21NRlJMcnNTVS1CMlE?oc=5",
-      "publishedAt": "2026-12-20T01:31:34+08:00"
-    },
-    {
-      "title": "Sudan tops aid group's crisis watch list for fourth straight year as 34 million people need help",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVgwOFJqNmhFYzhFSGRiWFRpRDMydlE0eHp3Tk4zZThyeFpOTWF6YkZNU2tBWGpfTml4aUZTZDBKNmhOV1NqWWNJeTJTa192b2FDeFJ5Qi1PSy11ZVhMOEhzX1dCUlpzNEhtNXB3NDZkWlM3ZFUyc0E0M3pOSkxTOUVsOVhQOHdGeHdZ0gGLAUFVX3lxTE1yenlDcE9USzkzdHBqa1ZFRnVsMjNQYjNFZHhUMmZDOHZ2azNIbEdGaWlEYlk0TDJzUW56WklOLXVUNGNIOXVQZzRyN2NqUFRqOS1YNld5UU81QmhRbktpSzRKbDJtMk1fZkNSdjBoN0dPZzFNbEdoRDJqTHlNMnJSbXpkdTh1MTBvM3c?oc=5",
-      "publishedAt": "2026-12-20T01:03:08+08:00"
-    },
-    {
-      "title": "WFP to Cut Food Aid Recipients in Sudan to 200,000 Amid Funding Shortfall",
-      "source": "DNE Africa",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVXhEOGctalMyN25KTm9yTkIyd0tXOUFlZ3NWVDB6eGQzSFZpdVVCZWV4a0VPOVZuWXJGdDk1NHZUZ1ZYMmJKVGxPX085SllIOUlCTzlDelhFeTRuRHJ5SG9rWXM0RlhRWVpyYUhtcjBlS1ZNMlVLZkI4RVZ3RHJWWExDNnp2WDA3MURIR0ZmOTNoZW5feVo3UnItRHBHbFV4QVV2WWhQdGZOZmM?oc=5",
-      "publishedAt": "2026-12-20T00:42:33+08:00"
-    },
-    {
-      "title": "From Washington to Buenos Aires: The Expanding Terrorist Designation of Sudan’s Muslim Brotherhood",
-      "source": "EU Reporter",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUUFFUWpsYTR3d2Y2cTQyQTFrdFFUczlydzhJd09kVTF1S2dvQndfaUhud3Y2bld1c0lQMmpYNWljakViemJsSy1PRVpNZTRhZ05kUWNPQU5FbHh5NHctR2dNWHA3TGk1S3pRMDhHb05EYjNkaTk5U2U1alROSk9CTjFWczlrcXZoeEtYR3JXV0lkU3lwS1o3R3dOOUJOZ2FscmZqem1TcWpNOElUeTJuOUNMd0tseHJVdm8yV1c1cjYxYVlRblYxdVZiXzVlZkU0QnFlYVBxX1kzT3hfemVGLVVuZDI?oc=5",
-      "publishedAt": "2026-12-20T00:19:26+08:00"
-    },
-    {
-      "title": "Sudan’s FA requests automatic 2030 World Cup qualification to give hope to country at war - The Athletic",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGx6WFBJRHN6YWdkb3BLOV9MdWhxdFJJeGdENFVaTDBieF83UE04NHRsVjdpM3Vja1RDTTV3cFBLUXVzOElpWDF0aDZxMThiUGgyTndXcDJETWVyYU9KZG9XQnNxYURxMWRlcVFjS0ZiaWZXTDZKVFRIYkhTeUROaWR1YndPa2U2ekNiNjc0eTE4TVRaTkE?oc=5",
-      "publishedAt": "2026-12-19T21:46:13+08:00"
     }
   ]
 }

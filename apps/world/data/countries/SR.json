@@ -1,7 +1,7 @@
 {
   "iso2": "SR",
   "name": "Suriname",
-  "updatedAt": "2026-12-20T05:04:39+08:00",
+  "updatedAt": "2026-12-20T11:03:57+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,16 +30,22 @@
   ],
   "headlines": [
     {
+      "title": "Why did the Netherlands receive Suriname in exchange for New Amsterdam?",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2ZjTG55ZUVaQzhMYWxBTzRZeWJCUTFDbWN1V3pZNldmSUJmblNkQUJha3VXUllhdVRHZFQxSE1wNUczR3VpMHAxMkxYdnZ5SkxETmdIWVB4ODRUdmNIS3JzM3ZUdEptU21PZko3WmZwSTA5czdZejhqNUFVbEpQSExQQVhIbFRLb2pCZkI2dy1IR2lORTRmd1kwbGlwME1yWGlYY25B?oc=5",
+      "publishedAt": "2026-12-20T05:00:45+08:00"
+    },
+    {
       "title": "What role does rice farming play in Suriname’s agriculture?",
       "source": "Britannica",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnZwM0M0QXhlODk0U09lNDUyWjNrVnFyNDE5Z1JzZU0yb1h2SnVNOFNOTi1LaHhuZzdBVUEyb3FwUGJmTHNaY0haZDBHVGZsd2VWYVZLOWxFeWZqaUowNmp6VmZOb2RYVTBqRHZKX044UFBVcmpfZkxzc0RyemNPc1RYa21fSlNlYVBiLVdiNm1IS1Et?oc=5",
       "publishedAt": "2026-12-19T23:57:35+08:00"
     },
     {
-      "title": "Founders extends Suriname gold discoveries",
-      "source": "The Northern Miner",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYVFtdndWUTNsdmVQYi1ERnNrcHlsVGY2Qjk2emhYUk9BdWJ6dElXQ1lOR1FWOTAwMTJaU2MycEJtSEJOZXdlU3FOcW5EY1hmbTVlRENtTkI5T29tUzlWaURMV3JGNURaOHJkOEhvUkU5MkN0eXJnY29XM2gwbjROV1FNNG9qaWhENDkxWHFsMmM0LTg?oc=5",
-      "publishedAt": "2026-12-19T00:49:46+08:00"
+      "title": "Suriname Seizes 6,268 Kg Of Cocaine From Narco Submarine In Largest Drug Bust In Its History",
+      "source": "Marine Insight",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10R1RFYWhhbGlPTl82dUYtTDhyRUtucEQ0R2JzcVdfLXBkTEt3Z1RzRGhMWXVCaGpXNFFJTTFmMEIzaTdZWG5Kb3pPSXgwWnp0LVp4cURmUmxtdE1JTy1qbDdkTTlwbmoyQy1GdktFM1Q2N3N6Vl8xOGZRMjM?oc=5",
+      "publishedAt": "2026-12-18T19:44:52+08:00"
     },
     {
       "title": "Suriname backs US help to intercept drug flights, keeps command of its skies",
@@ -48,34 +54,28 @@
       "publishedAt": "2026-12-18T15:24:20+08:00"
     },
     {
-      "title": "Suriname says villages must consent to mining and logging across 2.4 million hectares",
-      "source": "Antigua News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFktN2xqSG9fckJ3S2YwUHcxRlFFZGYyZ0tJOWlDTUNfcnNEWE1mcWFqMGJzWE9LWkRROThfZUFWNWZwaENxcmdWYWNieUdtSGtCOWY4WDdZZTNIQzRxejMwSHlvSWxpZmZoYXdYZEJpQUtOSjNPcU5ocEtEYndMM19Yd3E3RU5nSGtUb2ZKeFNiUHBUOTVJMg?oc=5",
-      "publishedAt": "2026-12-18T15:24:20+08:00"
+      "title": "Suriname Seizes 6,268 Kilograms of Suspected Cocaine From Drifting Semi-Submersible",
+      "source": "International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpeGhHMlZvZXo1LUdHaGhNeVZGZDVWcGFQWlRKVHVUUXZXaTAzSGh2aUxyRHlJR0dXdy15ck85eUhxcC1RWnRTYWV3cGU2VUVDZGw2VEtFZ293MWsyU2U3em0wMEhGU2F4NWJmSm0wbW1iS2VucUlKNw?oc=5",
+      "publishedAt": "2026-12-17T19:56:38+08:00"
+    },
+    {
+      "title": "Suriname Coast Guard rescues three from drifting semi-submersible, seizes record 6.3 tonnes of cocaine",
+      "source": "Baird Maritime",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVJ3bDZ3VmFhOWsyWlZ2WERPN2UzWmRtdXB1Z0lMZ1FtSUNpRDVudHpTZFBSa3ZGRU5LOWtyalBVbmhKemJIMlNGUDJUUjhmQ2JYNDVEMXhzVUx0emg3Zkk5elBmbEkxblYtay1FajdXekFUUEoxcllNRjZpN0tBcXF5OC1kTDZYaE9XZTdTeDkzaXltR1RCekRSZ0ZSVUpHRGdKSEN0VdIBtAFBVV95cUxNRVNjTXFhNENsNVUzcEdvOGc3SHhMSDQ3aDFmSmc1LTJObVBBSkZ0MDdoOVB0cHJpQUhJSmt4QjRpNVlHR1lYR0VwODZ3ZkxvYXkzOWkzUDF0Y1AzSUtYX1BQLUlqWVZIcXpmREdMd0hVVHhoM0hhUm8xOFlBTFU0WUpiUXNNeWpRZjN0dWE2Uk1qbENpN3JYZ0xLbXVraDRQWHRvWU81a3F0V0lOcnk1LWhVVW4?oc=5",
+      "publishedAt": "2026-12-17T15:41:58+08:00"
+    },
+    {
+      "title": "Suriname Seizes 6,268 Kg of Suspected Cocaine From Drifting Narco-Sub",
+      "source": "Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGRXRnBkU2FvQWU2Nm9HOV9lR2pvVmdBeFNXSmdhc09kN0Z2aG04eHMzcnVMRUxXaUk2WkMtREJ0dWVhUl9IVndsU2VNLUJaQmpHR0c4WkF3eThOaUR1S0E3WWZWY1RXZU5DcDZmMkhBSlhTTndPd1lZN3JsNUtxeDFDNFUxSzBrNFczWg?oc=5",
+      "publishedAt": "2026-12-17T13:14:40+08:00"
     },
     {
       "title": "Suriname Coast Guard Rescues Drug Smugglers Left Adrift for 20 Days",
       "source": "The Maritime Executive",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlNsRzdHeGxTdWNGaUEtX1RUaDBJelAyZ3FtRlJpSEFPVm1FVklSUzFETm51eUJSb1ZLTHVDNlItMjk2ZmYzWkx0VFRMMWVhTjZJaXg4WVc5U2d3M3BpdHY0LXIwbHptSTFjT1Rud3dYNHhBTUQ1aWZuWU90d1BaSFNORjdlQ0RjODFnUFlWRWM2SjJrUTJZVGZoVEZ5S1V5N3QzMUxpZ0ViUQ?oc=5",
       "publishedAt": "2026-12-17T04:00:00+08:00"
-    },
-    {
-      "title": "Submarine drifting off Suriname found carrying 6,268 kg of cocaine; Record bust",
-      "source": "NL Times",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaER0VW5Jbmw3UjJZWnktcmVQWlhBNXhlTHJfZEtYX3hZeDVHQUh5UldfV3RSV2IteXM5QzFXbVRvcldNVXh6S1VtN2RpZHFPc2U5SkhWb3cyMFFJRGVhU0lSbXQ5ZGFod1d2WWhRY3NuSVFQR2ZTT2hDMWptTGtHcUxhUWM0U0FwTmZLV1NBMTFBSzJOWWZyNThnOEY1RVp4Rmc?oc=5",
-      "publishedAt": "2026-12-17T01:10:00+08:00"
-    },
-    {
-      "title": "U.S. selects Honduras, Suriname for new economic aid programs",
-      "source": "upi",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHFLTTdKS1ZlQXh4WWlkV04tXzhRb1VvWkRCMjVxSEl4TFFFdFZCelUxU0NIdVczWWc4VFRueVpPcnVLUjJlMzNWb2dFMHl0eXpUVVh3RXoyZ1F2THNRcDlINGRLVE5vM3lwYkI5M25Ga1p2UmxGV3BfdmtqVzkzQWNzSU8yRjhDU3k1YXZYRzZrQTdKU0NxNmhSQXrSAaIBQVVfeXFMTm9CQXlNRnRxRHhNZmhOVzIzcEVwTlRfRnk2SW5vV0JfdG5UblZMcFBzX2dPWjFtcG9ETThPb3ZYTGQxbWUzTWdiWTY3NXA1UjdySlp1N1dtc0tJZXBKeXJFOFJtbkh4LTR1Nk1NOFZXejkwTmdJSk90b0cyV0o1RHJtZWhRSTVlcENXQU1nT3AwU0hLSi1jN2lNQVdKOGpRTHlR?oc=5",
-      "publishedAt": "2026-12-11T00:14:35+08:00"
-    },
-    {
-      "title": "Tackling Non-Communicable Diseases in the Caribbean: Lessons from Suriname and Trinidad and Tobago",
-      "source": "IDB | Inter American Development Bank",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQThMT1ZQOWJGcGE2a2xGdW9hUG5wQnJabjlQb0wxWmZhN1M0b1NEWGQ1UV9GUmtsOWR0dmlOWkUxYlh6WXQteDlWV1pWblplaXkwWXZDeHA2R05BYVUzTDMtaElzang2OF9VdzV5RVFPWklHSUJzSzdYSnZTYjlpcGpqNHZZNnM0dU5WNXdoRzBsUFdYbGRieVp3d21WQ2xQZlUyQUJqVVlYOFRDNTdlLWJNc29xNlpTWGFVNnlPTks1cHpfaU9uWE9YMnR4eHdVUWYzdkc4aTdUWWd0UHJF?oc=5",
-      "publishedAt": "2026-12-09T11:48:25+08:00"
     }
   ]
 }

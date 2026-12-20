@@ -1,7 +1,7 @@
 {
   "iso2": "JM",
   "name": "Jamaica",
-  "updatedAt": "2026-12-20T05:04:39+08:00",
+  "updatedAt": "2026-12-20T11:03:57+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,22 @@
   ],
   "headlines": [
     {
+      "title": "Former Miss Jamaica Universe Wants to Change How Tourists Eat at Jamaica's New Luxury All-Inclusive Resort",
+      "source": "Men's Journal",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSV9ETFZteFQ5aW5zVTRKcXlxVGt4Q1I1bHN6WUE3REJLMkNFc2hjQ3d5ZGxhQXhFeVY2RzVybnEtNEhocGtUU1ZsXzBFWGY0R2VjSnFZbzJuUzlwTlJsS1JCQUtFMzVFMHZwN2IwaVZxcEtPS3licWNnS0dLWmpIbk9XelR2TTJNaTh1MFJvd2QyeDBLYUNjcy1ucEdjLVBIMmtQNy05OV9hdDRMTnhrd2ZKTGVUdDdVNWRqeXhIWktfTjNMY1VGRnhMaTkxeks2Y0xDSzU3Zw?oc=5",
+      "publishedAt": "2026-12-20T09:58:00+08:00"
+    },
+    {
+      "title": "At Jamaica’s GoldenEye Resort, You Can Kayak From Your Lagoon Cottage to the Spa",
+      "source": "Caribbean Journal",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oZXgtQTVia1hXV1R3VlJvMVZKOFNyRGZCQll5NVVZR3FNOUtVRGJTM1ItX3l3SS1zemIzVXR5TjdxU2RNOE9BRFk5Z3oyNHFCb25zUXljQURlNmdWM0o5ZUZzWS00TmF6SFdHaU5BbHZpU2s?oc=5",
+      "publishedAt": "2026-12-20T08:27:19+08:00"
+    },
+    {
       "title": "Jamaica – Received $20 Million To Rebuild Hurricane-Damaged Water Infrastructure",
       "source": "NY Carib News",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPemdZVndJSHRjbWRGeFdSUkpLN1hubWpDTGxJZk02VEQtLXp2c2xWTndvZ28teGZVd3dERENVRlJpbWxFdjJtUHpIMmRNODhkUVVTRU9zT3lIRUY1RGlBY3FZU25ydHRhZG8tbzFqTGswdlpSNFBQdWoyM0dYRHVUMFhMMlJGbXFqNFVNS3VsRFc2U0xITXN1YVRFcmJ5Qmg2Y2VzQQ?oc=5",
-      "publishedAt": "2026-12-20T04:03:45+08:00"
+      "publishedAt": "2026-12-20T04:08:55+08:00"
     },
     {
       "title": "Jamaica Targets Men’s 4x100m Revival as Wilson Sets February Start",
@@ -45,13 +57,13 @@
       "title": "Sandals® Resorts Marks a Major Milestone in Jamaica with the Reopening of Sandals South Coast",
       "source": "Breaking Travel News",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc3pQdGEzTzkySm5oY0NLR3dxdHQtWXF2NjA4NzRoaHRWeVVjWk9STUlFV0EybHBmTGZFVXVMbHptN2t1U3NkdnBrbmtPcFoyazcxWjQyVDU5MjFCU2o0UW1ZNWstUmNsUDVJNFBEamt1UjZwWVU0WmF0R2d6VXRkUUZuZFJsRlBpSXpYUzQwUWdCNHVJd0FuUUtnTkZvOVh0RUhyZEVJdmxLYlpkUXEyS3hHUTJxekRteEZBU1Bqand6Zw?oc=5",
-      "publishedAt": "2026-12-20T00:47:18+08:00"
+      "publishedAt": "2026-12-20T00:50:53+08:00"
     },
     {
       "title": "Jamaica: What’s New for 2027 and Beyond",
       "source": "Breaking Travel News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2lBaGZJOG5zVEtLWjNiQy0xc3plbWhBTENLQlBUaFRLUTRDV0QyTnY3Nm5wekFMejJPM0tNcjJsSnlrMmMxMVRQT2xjeWFBOU5kQ3hiX1VkN2NGNTFaMklRZVh1TExOdENSOGpSVFUwQVJVb3E4QTcwTm5HX1VfdTI3cnlTNlZFT0hsUmdodw?oc=5",
-      "publishedAt": "2026-12-19T23:04:38+08:00"
+      "publishedAt": "2026-12-19T23:10:39+08:00"
     },
     {
       "title": "World Travel Awards 2026: Jamaica Tops Family Travel",
@@ -64,18 +76,6 @@
       "source": "E Communications",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSC1ta05mRTdXamYzZ3ZGVGp4T2FYMzVLdG0zWEFMRHg2VnRaVkFiYnpjQlJlUkFuSWlZa0JteXE5VkJlbXdCWDBDb3cxcWZRbTBZN24zU3FadEJKaDRZMXFiVzFOZHV0QmpCcnZZSnZaWnRydEIyUDRaUV9oRXF2VDkxQWVhclBRa3NxbTBUaU5nWExjSklvZFpXbkpiaFNZUkpkYzdyNUQ4cGJjWlVxMg?oc=5",
       "publishedAt": "2026-12-19T19:49:32+08:00"
-    },
-    {
-      "title": "Government Relations Can Boost Jamaican Diaspora Policy Influence",
-      "source": "South Florida Caribbean News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kTG8tMHl2bTRaQlRNUDltdnNXc1BsRzc1aURrMjYyRUJiaDBhenBzN0tCSERWN05RYVVvekF1WWZfaUxER0FOb3dUX28xWnQ1SGNHWUhVOGFCanhwWWZHQWtNOU85bjRXMGxhUzRDTmhSOUlxM1NBS2QtSUwtTGM?oc=5",
-      "publishedAt": "2026-12-19T19:24:34+08:00"
-    },
-    {
-      "title": "Jamaica To Get Money From FRLD In January",
-      "source": "Jamaica Information Service (JIS)",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0S2FHMDdENG05Y3RlamdVUE9CVXY1YkVUa2t4UlpEbDhmbHladlhVTnRCWTZYUUNvbUtDZGdwTzhMT2RKVGdabmtNc1R2NTU4NXcwUkRva191S2VIeDdDeEFOc1o5Yk1EVXZxdU9n?oc=5",
-      "publishedAt": "2026-12-19T18:13:48+08:00"
     }
   ]
 }

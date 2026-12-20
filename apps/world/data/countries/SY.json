@@ -1,7 +1,7 @@
 {
   "iso2": "SY",
   "name": "Syria",
-  "updatedAt": "2026-12-20T05:04:39+08:00",
+  "updatedAt": "2026-12-20T11:03:57+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,40 @@
   ],
   "headlines": [
     {
+      "title": "Syria hails UN Security Council condemnation of Israeli attack on peacekeepers",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekJfNW9RRWNzSnNlbTBYbnYxRUZEODY1dVlLYWtKNFhQQXF5ZzkwdE9Fd05zVEVFY0tFaUlab3lrdElRaW55RUZlWlpORXJaS1YtYkdXRDBMWVJrZVNZcHVNSjVQcmlpN0hLRF9tOFV1RFBJcTR0SmpRRDJpWlNmVFdZM21jNlhaTDdpbDZxUm9sSGs1VExweGdCWWZBM1hDaGRfZURzY1lMN1A4U2lTUUp4V0FwV3IwMHRR?oc=5",
+      "publishedAt": "2026-12-20T10:15:46+08:00"
+    },
+    {
+      "title": "Syriac Language Foundation calls for official recognition in Syria's Constitution",
+      "source": "ANHA",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTzJoYnR3ZzBzWWt6M3JwdHBlYWdBa1VFTzJTQ0ZXaklDYTJrdEtzRGwweXRUZ1d1QjlEVHFQSlJQLWQwU1E5QVVqXzhjS1JmUmpXdTJmemZFNmJmY0hselFTSzRobFZVVXVRdVgxN2RyaVRLQU9PeTlwSWVocVkxcGkxQ0YxVTQ1TDNCaHdYQjAwNXY2MUJJM0NDZ2Y3V3k5cXVKNGJkVko?oc=5",
+      "publishedAt": "2026-12-20T08:16:44+08:00"
+    },
+    {
+      "title": "Donald Trump to press Gadi Eisenkot on Gaza, Lebanon, Syria, and Iran at Mar-a-Lago meeting",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aU3hjSzRxb2JUWHdQeS02MkJWUlF2QVJCbk1VREJmeFlPS2ZpLXhfNXJ6aUZOaWlJS0dYeEtpVEIwY0Z2T3h3S0JYaV9jR0JnbDVCWXhUYUR4ekx4ZFpkTkVWOEw?oc=5",
+      "publishedAt": "2026-12-20T07:50:04+08:00"
+    },
+    {
+      "title": "11 years of OSINT for accountability in Syria and Ukraine",
+      "source": "InformNapalm",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BVEcyREVCYzZkeWpzXzhnUVc5UnFWcDZiVUZkZ25IcFZGYkhfRmZROUhrQWxlUm5FLWUzOEhUN29DMl9raHJVbG16WDVLSFJXbTVUZkRCWmxwbC1KdVNvU0JyS3o2WG9rM3hwY2lwY1U?oc=5",
+      "publishedAt": "2026-12-20T07:12:49+08:00"
+    },
+    {
+      "title": "Shafaq News..Syrian pound rallies, but cheaper goods may take time",
+      "source": "شفق نيوز",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaGlyaTRmRXpuaF90dW5uamdtV2lUa0tybUJpSlRObHEya3l2Z1BDR0lYdWtVd1BLY3VEcmdYNEpjN0RkaGJSUHVpV25UbzFjX2NtWDNqQzdzMXJiNmUzMG85bGRJTnFCaTFCMnRhOTJ6Um9qU3ZadGNJTXk4emp1d0dsbVNGSzQ?oc=5",
+      "publishedAt": "2026-12-20T06:35:51+08:00"
+    },
+    {
       "title": "In post-Assad Syria, people are struggling to live day to day",
       "source": "DW.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdjNjQ0xEMUVZMTJaZFVhWWtFQm5GZVE0U0U3R0NFam1wdThUaHRfSTRpeXd0eUdqRXlQa1JuekFqQXNCZnFoRUFRN3QwNV8xVGdKa0RaNFB5cGJRU0l5U2FqYnFBWXJVQ0UwYnNUUHV4YjQ5YWxkTTNOVk5fZ2ptRzhpM3dJeE1BSVJ3WmZPU25YQXhzNGVGY2lmYkNUQQ?oc=5",
-      "publishedAt": "2026-12-20T03:57:41+08:00"
+      "publishedAt": "2026-12-20T04:11:15+08:00"
     },
     {
       "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
@@ -46,36 +76,6 @@
       "source": "Latest news from Azerbaijan",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR3NYODZVMTVKcEk5RU9oSVZiaWdBSDZnMXJ1N1p3MFhMZVVHR3RYQy12SU5ta2Q3WHBuelMwWG84RkJHb2FmMjhjb3NTMlMtVzVKZExBQjViRWY1d2ZXLTR6RDdUeWFSOHdYWGdsMWd6R25LRy12ZEZFbWhjdVVPVTBvbUxnVnJNSF83VTBsYVN6UmxndnJrcksxV0xWdlNwNkZB?oc=5",
       "publishedAt": "2026-12-20T02:46:36+08:00"
-    },
-    {
-      "title": "Syria and Nepal Call for Independent UN Investigation Into Israeli Strike That Killed 4",
-      "source": "The Media Line",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUHcteGd2ZjFZbGtjckdYdExNMGF1T191MzBWeFg4dFhxeHFvNkI2Q3g2TFZtNFVUblp6SDItUjdxVzdLdHJEWl9ITm0wYm5sSEs1VWg3TG5Ob1RQZTduTjVZcDlsdEp0V2dsX21XNzZrNjdNaldVdlZIcDNSVjlCd2I2ZGUyX1RFLTRGYUNhUklOaGVmWnBqeVpPX1pYTUZud0RtaGtWUHFDWFJIa3V5ZlI5V3pqbW0tUDA2ak82TW8?oc=5",
-      "publishedAt": "2026-12-20T02:36:29+08:00"
-    },
-    {
-      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
-      "publishedAt": "2026-12-20T02:13:58+08:00"
-    },
-    {
-      "title": "Syria, Nepal call for independent UN probe of Israeli fire that killed 4 peacekeepers",
-      "source": "The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUJ6ZGN4QXg1U05RV1p3eU1CdjJndWdEbWVtSXJqU0RuX29BdVN5Y21EdmZ4SElnWV9LUVFLNjVtX0xPLVJETWNidHpfTi0zLTRhWVJkZzBXaWRQMXlraEQ1YVBpODV5V0M1dFlkZHY5MUNFZWI5XzdjZW5UNXhCMlBvQmg5RnJ4cHRTMmJyNGhmbHV3cW5uVUVYa3JBN3FBM2tQT0JoX3Etd0czV1FrNXpIaVNWQQ?oc=5",
-      "publishedAt": "2026-12-20T01:26:15+08:00"
-    },
-    {
-      "title": "Deadly Israeli attack on UN peacekeepers in Syria sets ‘dangerous precedent’: Foreign minister",
-      "source": "Middle East Monitor",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWl8weFI0a3Q5S2wzdGNXOFhEbkVRM2JWOW9lNDVaYkFFTHlib1BxcmpaZGNfamNkbE5Qb0hZaDFiMm5HV3NjdWhOZzNlV3F2MkVSemlSVXBnLTdna2g4ZDRyRFdNRnNQRlJETW84eG1ONy1TNzlpaWdDUjcwRnVWR1hsaXZGdWxabEZJVmN0eFFqTFFzZXo3eklzSi1PZ1pBTlRQaDFYZkxJeHkxbnRKVmJrU0RmYlF0eVpybjRodmRlUHF6TVZyNzRCcExXN3I20gHWAUFVX3lxTFBzclozb2RWbmU5TlpUS04xME1FSFRNa0RqQnk1a2tYcWVqOF9tRjhscGFQQnpfZkwtdDdhTmVVR05kX1VvWnQ0VTVhQ2J2N0NVcXZiNmE5RFVhMGpSY3A2T1dhRWlkNHFkc2NuQ2phVzA1QXJIX1U1RGVtQTlXQUh6bWNQd3ZsX2VhNlg5eURraC0wM1VLME9TS1VPdFdwRHdCRUV4eUZWSG5HaW5jZlB2dXY5YXBqMlhyTGJ3M0F1bmdBMU1WbHNmbEhndU4xeTJVM0s3Z0E?oc=5",
-      "publishedAt": "2026-12-20T01:26:00+08:00"
-    },
-    {
-      "title": "Nepal, Syria call for UN-led investigation into Israeli artillery strike that killed four peacekeepers",
-      "source": "Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSC1NSnM1dklyM1pnRURpUGZzdnYwS01kTWxTSGR2TF9hc3dBNlREbGdnQm9DQTUtR0c5SFkxc0dYMkhKRENzYzZwVkVkQUw0YVBLQXVHQkZONEY1dGFTRjNWRkhDdGtoRmpuaEctenozWWk2aXpNS1pNdEVrRWFEbkNKV3FudGdFSF8xU3dBblB4cGRzS2Vka3dZX3d3a1o2YkZ6V09XcVNLQS1ic1MwN3ppRzMtOGFDaWtqMFZXb240N0hMUV95dENIZHVkeDF3TUE2SHd5Q0FjRmZQNWhlMdIB5gFBVV95cUxPMldlNjdBamFselZleURNaXRMcVdqLUFweEE4ZjRNV2hZemJYX1BnazlIUE1zcVJiVHVCYVRtOVBTb0I5b21kU1U4bGlwRk5lY09qNW5Iai1GdE1wSjVyZHp2d3VmZ0lRRG82eTJDTW45ekFRcEhOTTVmS1lIVTg4Z2FTMUlGWGlCX3lmXzBoTGVIUGtNaUZfOTRNS3laT01Mdl9iSllRLU5ScjVTOHN6ZmhpS1dKYlpaQWZQRlRDVWRrRXhUa05mMFJjUTl4cnFrdWZpWDdObkdzTEZFalg1ek13MWF4QQ?oc=5",
-      "publishedAt": "2026-12-20T01:24:27+08:00"
     }
   ]
 }
