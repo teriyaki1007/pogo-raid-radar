@@ -1,7 +1,7 @@
 {
   "iso2": "TG",
   "name": "Togo",
-  "updatedAt": "2026-12-23T11:12:02+08:00",
+  "updatedAt": "2026-12-23T17:05:12+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,12 +30,6 @@
   ],
   "headlines": [
     {
-      "title": "Electricity in Togo is cheaper than Ghana's, but only sometimes",
-      "source": "3News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ES2UydDY4VjJTckFsOVlZcHhld1lvWUlhUWVQNmFnNXpLZVlFYmZmSWZlZnpkQkluVEpwbnFVVnA4eFRSc0E1UE5jVnZmVWF2OUt1V2U4SE1UdE9JTzJCQnpPQUE5UnNxUUY3MmVDRk4zbWhyX1Bj?oc=5",
-      "publishedAt": "2026-12-23T01:43:41+08:00"
-    },
-    {
       "title": "Even Togo pays less for power than Ghana, AGI's Akpeloo says as tariffs rise",
       "source": "3News",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkcFpkakZLRGp0cFh3ZzdsdTBTc3NMQmI4a0E1N1k4Qm05S3FxaVFIMFl4NzVLeG1WSUtISE9pRDNNc3Y2bWNuV3JFeDR1VzVPUC1LbWNRRXNVTUZuSUZ1OWRFaVVjU2JOM2J0bzVncG5YWU8y?oc=5",
@@ -54,28 +48,34 @@
       "publishedAt": "2026-12-22T19:14:36+08:00"
     },
     {
-      "title": "Togo Expands Human Rights Cooperation and Maternal Health Efforts",
-      "source": "cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QZ3VtZUQ1aFFlcVc1TVlVYm5uU1MxbmNKdXpSeGcwWmxlV0N1LWhUNGwzZHYyck5tUlhEU2o2NFZ0Z2c5SG5CNmRiX2dYblZENkZwMEFFZ2NDT0hUN3NvZV9wUQ?oc=5",
-      "publishedAt": "2026-12-22T16:08:19+08:00"
-    },
-    {
       "title": "Togo opposition calls nationwide protests over Bolloré corruption case",
       "source": "Africanews",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMmpDSTNXXzhfdm5PRTVGcVlGOVp2MnBFMmpMYm54T3FtWlpRNjg1bVdBb0YxdzZPRDJkc0RTMEFrTWdFSjc1a3lPekVRSXZMejA4ei00andaejE0dC10QlpOVTdISnZ5X0tWRVk4YjY4cGQ3UFlINmNvbnUtNU5IaTlEWFlCdDVrUGhFeXFLVVVybldjQ085eWhwX2pCZjZwR05ZQXNwVzNlcUZ4eGfSAbMBQVVfeXFMUGRzWUd0ZGh3NVF4czJWaE1CRElvMkxGUTMxN2Y2RkdlUzAwS2VwY2gxX1JrTWZSQWl6TU5YY0g5QkdVUEhCdmNwSDZ6NW4yQjVlRnVTTEtXZzl3alR3WnpmYmFjVGMxcnE5NkpfaE9nNjBWR05QWkZPdHFBS2sxRktudV9yWG0xckdLT0M2YXZkanBlUWltOU5xSVhQRXlqbFlJUmlUV1dkNHNJdDg2N1phUWs?oc=5",
       "publishedAt": "2026-12-21T23:09:54+08:00"
     },
     {
-      "title": "Togo debt swap: up to 180mn euros, savings for power",
-      "source": "DNE Africa",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RdjIzS1lHeHVxYW8tRFkxQTFKQlpaQWtLbjcwQWpRa0tRaFBLWXA0OWYxU0lFUEk3eDR6VEF5SzI1SHNIeUJVRnExdll2aUQ0RzVBaFFSZi1LZ3g1QUE?oc=5",
-      "publishedAt": "2026-12-21T17:26:13+08:00"
+      "title": "How did the Union for the Republic become Togo’s ruling party?",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWFlVRi1ON1h4alA4ZVo3RVlSYUg4MnVWSkdDRWRZY24yQXVCT2J6VERKYnN5NUIzR3c2T1M2NGFqY2JIN0lFSnpiTml3c3FsUEtVNjR4eUpwbUhKLU11Q01qT2lDR3VmRTRhOFBXMWpTdm9RaFdfZm10dDhJZU1odU1VZThVcFE0ZlV4QWlMWjB6VV9ieTVRQQ?oc=5",
+      "publishedAt": "2026-12-19T21:58:53+08:00"
     },
     {
       "title": "In a -30°F Alaska blizzard, Togo led a 1925 serum-run team across 261 miles as Nome battled diphtheria, h",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOaXhmZ2tKQWctZlBqRENCbm1IY21qYlRlRHpvRHQ2UnZ0TGdrbnN2LWZGMHZvVFNEc2stdThTTFhhSURCaFl4QW9CVUhQV0NzSEtiazllazFBSTR5NXB5OTBMbWZfV0c0M2FxdUpjOUh2bXlnalppb0VmMDF1aDE1NS1ZWUp0YnpWQ0ctLWJqRUZ5NVlYQm1meVVQOHZ2YURLMlQ3dWZnUndScDh1RWNNV29ob3M5SHltZGZ2Z1JiSnFFbElFdUhkNGFxaWYzSUtaZ0sxM3IxYTllOGd2VFNJN210S2FKcVh1ZlNyQi1FSW5WR2JhRnkzQkM3RExuQlFCY0staXBfY0xCTjVFbWVKT0NQcGlNWkNVVWFndzJlQTl5SEVkeDFKS0ozQmdXMGJnVUVJMzhJYjlsTlRMdHFyX2lXYVVmRVFXWUJyQ1Q4TFJOS3UxTlHSAdsCQVVfeXFMTURtSzlCZXp5RllnWlR4VmZVLWdiMDIzdEpFdlYyMXJNV2ZTNlVYdGZrSGpoRWFqcVpmbFlNLTNFMzZIdW9yYnNEeGJVYXk3VXMtejVvaDFTYTVoc2c5X0tQaEJzWFZUNUhoMDRTTU12ZVp0dGRzUU9lMUNMQkZxQUNnWWY5X0JxU0xieGVRUE1Wc2FwQWhhNlZOeFEtNWVQNGVkNkxtUHQ0eDFNRlF4MzV0eWFkUng4cmpQWExFYkVFVEhVckYzcmh6bkNSeTNFS2pQcDNyc0dtUzA3WURDNWMzUWhkQ2h5WXh5anF2eGE5VE9EclRhLU9Ua3NTY0JXWTU1SGhhd2JONkNEc2YxZW9ScDZzSkYxS3Z3TURnRjFubnJqWUd3enh0MTNEVmcza0pfTWo5Qk1UQWV0aDh0LVVaaENCQmlCdlI3eXFXTjBJYlZqWnk2NUI2NTQ?oc=5",
       "publishedAt": "2026-12-18T02:20:00+08:00"
+    },
+    {
+      "title": "Togo and ECA champion geospatial information for smarter planning and sustainable development",
+      "source": "United Nations Economic Commission for Africa",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUm1sUFFnR3VpcW1WTXdKMjRIbnRjQ3BTaEdQRFB1TUJDeTB3bDZrUmVpcG14Umg4d1Z3R1prMEVYSzhmY2E1LXBTTVVhSGo5ZEs1SXpLRnlNUVF3dFAtX28wUUl5MVlseXF2anZPZ2gtNV9ybnE5dGJsbFVEMVNBUHlKc19mWEl4YzAzM3liY0dMZ3BJMF9UbGtsNm5YMlUtYjJsMDQxZllvOG9VS3Y0TnlFbEh1X3lZb3NJ?oc=5",
+      "publishedAt": "2026-12-17T13:56:26+08:00"
+    },
+    {
+      "title": "Bolloré faces up to 10 years in prison over alleged Togo corruption",
+      "source": "Africanews",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVnhHaDV5SGRzMU9GUi01Ry12RG9kdXhkTWZ6UUxYYzV5b0lwMnRfdnRrREduTWl5dlhEbHV0RUJKNE9jN2ZyM2FxamFsNHI3UWZVeS1jWHE3cFJqZTNEa3M5V3NaUmtRRHZMWVFWdkRyY3dEb3BnY3MwQW0xQkVEOFVGaGIzZk9pdXdWcGVGbWY3S2NfNXhPd0QxQUJ5V3h2YmNwdW9yczU0UdIBrwFBVV95cUxNMXZaVVY5ZldGXzIwc1dYUlVKcTVRcjBFenYtdEtUYUpwZ1ZHbWd1TVE3ZXl4Q3ZGQnRGeTZEVmVrR0lxVXU0OUxwZWtielluMXdsN3NrV0JndmhJRDlSRG1ySEt0TlJtTmNUODdfOXdNcExXY0RNakZZVndzQ3lfR3UxTVF1U2xfR3Jvb1R4Si0yUi1aTjNxcVdwWXJodkZWc3FoeHphaVVnVmktNGJB?oc=5",
+      "publishedAt": "2026-12-17T07:59:26+08:00"
     }
   ]
 }

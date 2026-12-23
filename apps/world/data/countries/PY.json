@@ -1,7 +1,7 @@
 {
   "iso2": "PY",
   "name": "Paraguay",
-  "updatedAt": "2026-12-23T11:12:02+08:00",
+  "updatedAt": "2026-12-23T17:05:12+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,7 +30,19 @@
   ],
   "headlines": [
     {
-      "title": "Paraguay Plans $2B Global Bond Sale",
+      "title": "ATOME project funding impacted as Paraguay dispute rolls on",
+      "source": "Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSWFSTjhPb2EwdDhvdk00NERyVy1PNEI3UDk3SnI1cUNiTzV4VXBWSHVNSUZfaFhmb09yajdwMHFTdFhDTEx1SVZhcks0dzh3OFdBMW5qUWZLWWxQTlU4UFVUZV91LTFMVUNQWkNqbUtLM2k0MkFMeXdxX2dRWDVsbnRFdHhmbnNxdllXTU9RYUhvdw?oc=5",
+      "publishedAt": "2026-12-23T15:27:00+08:00"
+    },
+    {
+      "title": "Paraguay: Heavy Rainfall and Flooding Linked to El Niño in Paraguay - Situational Report No. 4 (December 22nd, 2026)",
+      "source": "ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcmQwY1lDdlBpbHlvOGpUUmdHSGdtci16eDNvM2RLWDl4LUI4a19kX05lMTF3aFgxckFSbUxWSHV2X0pFWjQtc2VWa3JlaERhT2pSMWhfVkFfNzR5QWNEZEp4UnJkMTdTY3lsb3Y1TWFvYWI3cFJ1UjRadG9QNmxOemdqSnVOTmc5NHpFTGNKXzBPRkhWUGdfR1czS2o5UGJrRFZ4aFVSdnhPc2F1NjVMQTZodGVIa0lZQzFmY29pak5YTm1US1RhNFQ5dW9KbGxxOGR6MnE4b04?oc=5",
+      "publishedAt": "2026-12-23T10:27:47+08:00"
+    },
+    {
+      "title": "Paraguay Plans About $2 Billion Global Bond Sale Within Two Months",
       "source": "Briefs Finance",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWtHbnRVZTZJb3RyTW0teEpQZFBhQzM5bEF0VHA0YUQ1SUY1RGQtZ2NBa0FxV29tS1JFZktvb2FnZ3QyaXhoZDZ6dGkyY2V3ZTFRYzU4VzR6VGVvQ2hNbWFSOGNBN0Z3UG9UcVI0ZFA1ajlBUGh3bnVJMklxUWE4RjloS2I2bENqcmdydkw3cU80dw?oc=5",
       "publishedAt": "2026-12-23T06:22:00+08:00"
@@ -54,28 +66,16 @@
       "publishedAt": "2026-12-22T23:46:49+08:00"
     },
     {
+      "title": "Paraguay Prepares $2 Billion Global Bond Sale After Bank Scandal",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYlpBb1J0d0w4ckF0UVp2V05jcDZ4STZvRmM1WklwMnNBOTVHVGRfLXN5TG5pWURnUVhraFlveGdGZ0wtQzhleVFJNXotanc2VVpHNkNLVTlicVdzOTZTYzRDbGs5ZnBHMWFUUW56R0I4Qks0OW55SmNmYmp6MWt1VnZ4S2hRdmlQVnlva0RBTjBjWW04YkZOU0dyYjRGTmJha280ei0wUFo2YTB6QmVlRkU0cmhRamhSQnY1OUpBbHppc0RR?oc=5",
+      "publishedAt": "2026-12-22T22:36:55+08:00"
+    },
+    {
       "title": "Paraguay Plans $2 Billion Global Bond Sale in Post-Crisis Test",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSDRmcXlBOVdZVnh2bjh2aGhpRzlsa1NnZzIwVWdTOXpFNGlJdlpqV2pTZTFZMmVzZUtiVW9HcE1zMlgwTlA0WE5zQzZNQ1ZsRHNFX3RWZ2VWZVBpQWNCZ25GeEJuM2xIY0RKdzBBVXg3d2phanU2NXRLOHpuRVozdE1GM0VfSG5tdXFQT3o4dVhTNWpDRjJsb25RX2VEVXMyd3NQSE51M1Fval9OS01FZWlB?oc=5",
       "publishedAt": "2026-12-22T22:19:16+08:00"
-    },
-    {
-      "title": "CAF approves US$263mn to build Paraguay's 50...",
-      "source": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSDdHeGRtMDhNcHZlVDY3ODVLRUs1OG5yZEtKWnNTS3F2cUpSU0VJbDJLWmNwekhGZzdYclE0YXNXVmJibGxDdUFQelU0MFdURjZPRjhDdzk5WUJKSEJiRWFxMWRURUlmN1NwakNqU01EVDRXb2c2bnhtdmFhUkRIeHlTa2ZUWlhWajdrLUh0b2UyRVRJRm1obTV2UUlreHRWZXZGSjhOQl9lcERPclVXV3JUQk1qQ2pkVGxZVDhGclJHd3RqUjI1VV9YMUpWVkxBeFFVYm9hMjRicnN3?oc=5",
-      "publishedAt": "2026-12-22T20:28:49+08:00"
-    },
-    {
-      "title": "Samantha Adorno, The Paraguayan Bringing Guaraní To AI, Graduates Summa Cum Laude",
-      "source": "The Asunción Times",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1NDR1RDcmlad2pVSGp3YzhJT3M5WG1iNlpiWFhtVG5zaWp2WFlzN1IyWmhIM29wWE9FdWoxV2R0Q3dYdzdPdVFGTEZWOG1SbzhEdzlKa1Q5SWhiWEhmNmM5MkxDQkJvY0hoWnVJQmdVQy02MGswLW9nWG4xNHF5Qlo1dExPSlNKUWtKR3gwU1FiMDRMMG5ybjFYQ3E?oc=5",
-      "publishedAt": "2026-12-22T17:58:00+08:00"
-    },
-    {
-      "title": "Paraguay Expands Chicken Meat Exports With New Market In The Bahamas",
-      "source": "The Asunción Times",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeWVsemlMakhUZ2NUaVdIc0Y2MklfUWJKbU1WSGxiTnY4dkZsNFE0eUdoaXd6LThmQlNjVURTTEd6TG1ybGhMZEI0NEMtUzBsQ0U1ZmlCdWliN3lDVlphXzBqX1pJOVpMWTdNb05CSW5KbkIxTEVqUW9DcFp6UlVOZy1sbWhtanM4eFo1blZ5bGFJWmRVRlR2Rk42Q25PRndCbDFaQzNVTkEza1pENWtaTE5DZVRSUGRk?oc=5",
-      "publishedAt": "2026-12-22T17:52:00+08:00"
     }
   ]
 }

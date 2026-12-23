@@ -1,7 +1,7 @@
 {
   "iso2": "SD",
   "name": "Sudan",
-  "updatedAt": "2026-12-23T11:12:02+08:00",
+  "updatedAt": "2026-12-23T17:05:12+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,36 @@
   ],
   "headlines": [
     {
+      "title": "Displacement Rises to More Than 8 Million in Sudan",
+      "source": "allAfrica.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43Xy05MDV3dGpYZ1NIMGRrVGFNeTVQOHoyWjVMTEo2T1VXZmNtUGFOQkVhazFuV3dLUW5BODUtcGNKYVk2NXZDbVpyeVM4bEdQWGsyTk9uUU9YZlNBV3BQcXBsS2FFNnR4ZnpN?oc=5",
+      "publishedAt": "2026-12-23T16:33:39+08:00"
+    },
+    {
+      "title": "WHO Weekly Situation Update on Ongoing Health Emergency Events in South Sudan - Week #51, Date: 14 to 20 Dec 2026",
+      "source": "ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ1dhR25HelFvY3EzR2JzNzB5VmFFbEs3TTZTVmVJMkw4cGFvZUJxQ2ttTG9LMDl6NUdIMEMzby1FdDhIT2RmSmM3OGZveWoxM3ExMFVxYVFFTFFCMUNnQlBfMGJaSEZQQjkza05lTXh3eFcwWGpSOTVSTlJGd2xYZ0xRalUxSTU1eDdVXzRUMkpZSWpyekR2bXBHcGlTWWU4UUlZVWJGazdabVJPenh2b1lINjVXc1hOTFZRNmlMQ1Bhc0UybWF0R1l6U1VKc2hpWVcya2dOcw?oc=5",
+      "publishedAt": "2026-12-23T16:25:50+08:00"
+    },
+    {
+      "title": "Sudanese Army Vows to Retake Darfur as Tensions with Chad Escalate",
+      "source": "ASHARQ AL-AWSAT English",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzJ5eVdwYW9HM2taeGxRR1ZoWFF5TjhQQTVhV0gxdlJOZWlIQlphSFpCUWdaN3hyVzV6bVlubktVWkZvREt5dnZYS0VsYzUyV2E2RTVIZjZRMGhqOERSWmNOeWZ4RmlJUGpBcmxuaEJJUjhMVm1KS0g0RGQ4cUkxdUNqdGRPNWJaUWttc25mbmhxMGVjU1d5WW9YZkRMekx0bXlJ?oc=5",
+      "publishedAt": "2026-12-23T15:08:33+08:00"
+    },
+    {
+      "title": "Sudan Shelter and NFI Cluster Cash and Voucher Assistance Guidelines (Revision 1, November 2026. First published May 2025.)",
+      "source": "ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRTA4SUJsMUo4MExPczZSZ2FlbWZZUWNnN2pMckMzaXpUV3g2ZFFteDM1T281ZU9TTnVDWm02UFg3T20wbFBtTzZYd3JTU0R1UjBaTF9YNnRCaU01WHdUM0lydk5IbVlMUXVhbml3dzUtaHppa3lSeWxWbGIxd3NzQkJEd2N4MlVqRlRKZWYxRkxYT0ZTLXZMVy1pN0xJWjd6TTlPeVYzY09qV3lmdlE3SXZLanFLTkh3d3ptQjN5bjEzejQ2dVBRZVdPVkhBRTI3LWlsV2VhMDNGcWRMV0IyN2lXOUhPYk1v?oc=5",
+      "publishedAt": "2026-12-23T15:01:05+08:00"
+    },
+    {
+      "title": "Sudan • Divisions within Burhan's camp stall Kigali consultations",
+      "source": "Africa Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdmtWUTd2R3MteUJhYWtKVDB2dUlMY1dYcTBfbjh0NEJkVzdxYzlteEhUOTRHTWxFOHR5VlM0OXZIeEdHVm9FeUV1TmVMNW9XaGlRMWRUV3hXclBHOUpIOURnY193MUNxSnFQVFhURWQ2RFhRb01RQURHZlBocnJaa29RdHZQWWV1c0o4d1QyYWs1Rmt1cFVFZEtwcTJqWkx5RTVsX0MtUmxvQWY2dmN6UHJnbmpUVEs5LVNxTFJibFA4bVdmNzBqaDBjMTJ2TUppYkpaN2JGV0d2dl9YQnc?oc=5",
+      "publishedAt": "2026-12-23T13:45:11+08:00"
+    },
+    {
       "title": "Sudan’s Burhan sends message to Putin on strengthening bilateral ties",
       "source": "Anadolu Ajansı",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHFLWC03ZzhTYmhrSVhoWE83SkhnZ2xjM2dJRjBOMlZJdk5rX0dDbll3ZmZtN181SFVQUDhnUlFUdXdGdFBwSTc3cEhrSDIwNWxwTTNqOUI2NzExWFluQk56NkJaVzdmOGVINkx0Tk1ULUF5RU1MWHB5Z0lSMVZKakNuZVczVW1XUmxnaGJCbGVGaDNLVkJmbld1RHRsVk9yYXVtdUk2TktZVVFWRHc?oc=5",
@@ -39,43 +69,13 @@
       "title": "U.S. Pressure Needed To Prevent Expansion of War in Sudan",
       "source": "The Foundation for Defense of Democracies",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWJyRFVSVVBxazlrTElTUEE0YzdyUXoyckdGajB1RHl2eTZOajJvTVlTN0Rsb2lVZkVwdEFkbzQtVHZIUlJ5b29OSDRSNlkxeUg3VGFRVjJGTW5pZExVOGRHeHpWRjRLbGNYUmxxdGg5bmdQNDVuQkI5Y1YtQ2I4dnpDejdTaE9xTTdyQlFIQQ?oc=5",
-      "publishedAt": "2026-12-23T08:22:30+08:00"
+      "publishedAt": "2026-12-23T08:31:31+08:00"
     },
     {
-      "title": "Somoud coalition approves detailed plan for Sudan truce proposal",
-      "source": "Sudan Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mdm1XTml2MGtWUGtjM0N4MndBVTE3dDhRU0JaNVNBOTlkUnJGSTI2aHdzV1R5ODBwNzRoZTVsQUdSc25yaExyVUE3aUFkVl9h?oc=5",
-      "publishedAt": "2026-12-23T07:07:18+08:00"
-    },
-    {
-      "title": "View / Ending assistance without accountability in South Sudan",
-      "source": "Semafor",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjYxTHBlLXNUY050ekhSZ3B1WkRtU0dLZTlYT2tnUWtmV0czYXk0Zi1SQ0pVb2pFZ3Z0czVKWG1Fd2FSOUstdDJkc25CM1pCbVdZa3VTQWluS1RnQnZzd2lrTnViUFFxTDF3dWVuT0ctdVp3YkNta2N3dDNpaHl1c0xxbHVuOWlvNzVLZGYxZzV2OEhvVEdGRDBmbHNhWG8?oc=5",
-      "publishedAt": "2026-12-23T05:48:00+08:00"
-    },
-    {
-      "title": "The Limits of Gulf Unity: Saudi-Emirati Rivalry in Yemen and Sudan",
-      "source": "Arab Center Washington DC",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRm1OVE42MG5jZWpPalhDSF9SQ1VTQXN2WWxoYlRwODRkNHJDMkJnY1UyYVZ5bE96RHQ2bDlnQXBfellvNll2TnROMDlCbUlITFpMNWFUQXJYVC1IUmZNRTJ0bVZTcENWZ3phN1FvQW5IWEhoYzZQM3RrU2k5WTdHdm9WbV9hMm9zakFyLWkzcUM2ZVJtTzVtTGF4VkxKbHJxS1E?oc=5",
-      "publishedAt": "2026-12-23T05:33:45+08:00"
-    },
-    {
-      "title": "Sudan and Russia discuss Red Sea economic zone, mining and energy cooperation",
-      "source": "Sudan Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pYXBkaXc3UXNnOHprMWNCLVQ2NHd5SGZBdl9yamtnUlBxa0M0c2w5bnRTRlk3Y0VGOHdfbUFuSTRyVlRCSzlDdi1VQ2VUR3dS?oc=5",
-      "publishedAt": "2026-12-23T05:07:16+08:00"
-    },
-    {
-      "title": "Conflict, obstructions turning drought into famine in South Sudan, NRC warns",
-      "source": "Peoples Gazette Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd3ZoeEdBajRHYUMzTHg0WTVSaHZybFhHMG5WY2ZwLVhqaVZtdGpiSS1UX0ZiTkZGZ3BfWU1ja3ozWGljcE9LMDJhWVZsMlNPT0NuZFBZdzFfenR0U0pVWUJjQjBYeFBQZnVFbXFyZm5oT1JZSHBwNVJLc3pFNkxmN0JHaEZnd25JZnUtM2FRdzNIR3ZGVVU3YXVjd2hTSHc?oc=5",
-      "publishedAt": "2026-12-23T04:49:20+08:00"
-    },
-    {
-      "title": "Archbishop Kondo of Sudan urges agricultural, medical, and educational materials instead of drones",
-      "source": "Anglican Ink",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZV9mYVVvYk9sOVZkbVZ3R3VmOEhqYTZXaHZuZUZOMHRHZW5SVWJBaGxLYlJIQk1sZmlHTWcycmw5VkItQjlPMFU0ZzdXNm9JTDRIZ091a2VLekl5UDV2RXNHeHVPSkplNVRVYmRoYUNjRlI1b0lFOEdBS1BOZjJRMHI1ZVYzRmNqUlBrQVJEVDNoQWtxd3pVVE8zMV80TWUtVWd1VU9SZjltMU5sVUJPZXdmYnVJVjZGdS1lN0xTOTZ4NnB6OGR2NQ?oc=5",
-      "publishedAt": "2026-12-23T04:30:10+08:00"
+      "title": "Egypt, Sudan Discuss Bilateral Ties and Efforts to End Conflict",
+      "source": "DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMXh5WkxzY0JmTjZlYjBIbGhnOVVzb2xFeWZtRndaMER0RUx5cDhHd2FISDBhTjNNeVhaQWItUHB1anBFTm5DYUN6VFJVQjlTaTZ4clpJQy1zdEFubU54YUg1cjlZWG5ueWVGMnBGTm1ISmpuSm0wc3JKOUs4akRocE1oVHdNenZEbmxBU0o2dF9TaXUweUx0OWF2SUlzUQ?oc=5",
+      "publishedAt": "2026-12-23T07:55:28+08:00"
     }
   ]
 }

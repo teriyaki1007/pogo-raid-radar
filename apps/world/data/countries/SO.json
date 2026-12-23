@@ -1,7 +1,7 @@
 {
   "iso2": "SO",
   "name": "Somalia",
-  "updatedAt": "2026-12-23T11:12:02+08:00",
+  "updatedAt": "2026-12-23T17:05:12+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,7 +30,31 @@
   ],
   "headlines": [
     {
-      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "title": "FACT-CHECK: Did Somalia thrash Black Stars as President Mahama claimed?",
+      "source": "Ghana Fact",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXdnWXR1SGJ4VnVVbFpkZUM4Y0NMOHM5ZTdTaWM5WV9tZVRUaG9NR1k1U1I0U3RiUXhmN1RSUVV0aDNUNFExejU3YXR4andCVklJaGY5LVZVeE14RklDQ0ZxWjR3blY1X1E2RUtVQm5vZ3I1Q2E3QURPU2RXZlVIb1hIblktckV0R1hIcVZ2UDJtTDBIV1RN?oc=5",
+      "publishedAt": "2026-12-23T16:57:04+08:00"
+    },
+    {
+      "title": "Ministry of Industry signs deal to import live livestock from Somalia",
+      "source": "The Libya Observer",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRk45dTNfaW8wbWxBRGRtMFRIX1NQUlh5cWtrX3FMLS14UmpNaHdpMDRrd2NpdnpNVURGMjR3QWZSZ0VDcXZ6eFFNbUdpNWRTSEtWZVQ0enFYcU9JQWtuOWZ6TmU4MGxHT3hLWk1wMEYyNkY4NndpWXJ2LWhXNldrXzNRcElEYWtnWlBkNS1EY0JvY2Vva1E?oc=5",
+      "publishedAt": "2026-12-23T16:42:59+08:00"
+    },
+    {
+      "title": "Somalia Accuses UAE of Funding Fake Journalists to Spread False News",
+      "source": "Dawan Africa",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYzJabXZXVTlUWFpOaWtZQlozcWp3andYNUJaQ0E4bkNpd01JUGdCT29BZDNqMnIwbGVaeEFiRHpMM0J1clJiRThMSzVvSDBoV0pwTFVSSUdad29rby0tTGZRU2lsdW9VS0ViVUhkSXpmSlFoMzluYXRzMC1TNzI0SkZSVE4xZmFXTnpXSkFfWGxLVUx3SFR3RklQLTJ4X00?oc=5",
+      "publishedAt": "2026-12-23T15:32:14+08:00"
+    },
+    {
+      "title": "Gov. Walz responds to DHS Somali refugee deadline as groups sue to block deportations",
+      "source": "KTTC | Rochester, MN",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUmliOUh4VFM2YUNXaGxPa3hJRDNNRVhMdWpBdHVfb0tTMDJiaHVVa3N6V2xsamRGMjRJSUdlUGxORnpWUTVjQjZjMkNYNkx3eXBoY2RqLUJCa2dsQWR4YXpRM0xocGIwN3F4aHVTRVFNTnF5ZFFPUU5QREFBMXdLQ2dCU2tYT05ZV3RJcFJGdTVPWEdOQTMwRVA4ZlB3WmNGNmhMVGRHeVBPVzFBV2V1MUVES3NhTzE1amfSAc4BQVVfeXFMT2pqSkNXZ0tPNXAxWUhNa3I2Qldhd3pQa2s3R0dBME9GcFJzTEZCRzQxenVia25vNExvNENVX1FHVHd2UlV5amRuSW1JN1dTaGpHQXpKM1VUWU1zd2FualRFMDZQQnlhQTNVd2dYanh6S2t6UURNV0llX09qMm1PREszQk5xdkphcjVibEY2a1RRaUVJelQ5cU8yYkxwTzNuNW5wUEpZVEx6ZC1YVC05OE9ONmNDRFhPdEhONTVXUG4wZzRuNUo0cjVJRUxJbHc?oc=5",
+      "publishedAt": "2026-12-23T11:07:00+08:00"
+    },
+    {
+      "title": "Somali Airlines relaunch: The national carrier is back, but for how long can it stay airborne?",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OTHRsZG9MQmU3R3VnV0xCZW9XdTVqdlVycG5OTlM1UjFfMGNIVVdvRFFKcmZiWEswckdOcENoY0lsNUhORVdlZFN3c1FDcGZKRDRVV2hrdEtySXM?oc=5",
       "publishedAt": "2026-12-23T08:23:56+08:00"
@@ -52,30 +76,6 @@
       "source": "Somalia Today",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFFNZ3pGbXRhSGNaOVUzNWtGUWdfSWhmYk13RHhORWw1cjR6d0VaNmdQNmRINHlRNjlneWJIbzg3YTBKMm0tUmxrdmVkdlRRejJiVkszRGN4RzE1U3p4N2hlOUE0RkgwZlNRYVJ5eXJJQnFFb1dSdVpUUmhneWwzdzhSVklqV0RDRkt1X29Qdm1vVVVLdWtIUGhCa0RRcnpDblJlYw?oc=5",
       "publishedAt": "2026-12-23T05:34:02+08:00"
-    },
-    {
-      "title": "From Re-Vetting to Removal? Somali Refugees without Green Cards Could Face Deportation",
-      "source": "Center for Immigration Studies",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcEJsYS1Pb1BPOTZqVXMyU1JjOFFxNk5VN0U4cW1NMkxkSGJQbmdQV2FYNThxVVNFZ0d6X1BjNkc3RlBQVWU5b2JlWFJlRUtMREhmSG1qazVmX1d4ODFRRVlKMHYzcXhZdUl0a3EzM2d6Z3loX0lvaURUWXhxOUs2ZkE1OVhKOHlfRG5wM002ZXowVWlUWW55Y0hGclVLZw?oc=5",
-      "publishedAt": "2026-12-23T04:44:04+08:00"
-    },
-    {
-      "title": "Somalia Auditor General Unveils 2027 Audit Plan Covering 24 Institutions",
-      "source": "Dawan Africa",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWE1UOUxtdTZEeXI3eTBfeDVPem5HaDd1RWJHNkJ3M1M0NGExSXFfcEVmbVJuTnM2TnlQcVFjZGlSVnotdDlCTTRpUWpzMll5TEVIdFo4R19vLWZUOElNTEhPTzVsNzB6dzRBcktpYjFic1NNdE1WanZxREFfaGhzSndoazJJNG5qclpwbHRDNEVlQmlVYWo5Y0ZyQ2ltQmVmbEQzTw?oc=5",
-      "publishedAt": "2026-12-23T00:36:49+08:00"
-    },
-    {
-      "title": "Somalia’s Supreme Court Annuls Previous Ruling in Sharif Sheikh Ahmed Case",
-      "source": "Shabelle Media Network",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb1lWZmlxSWVtNkJKOTd3LWpfZDN6elQ4eEMxVkF4OWRaSU5COUpQOUV4ejNiX3kzVkpZaUNYdXV1NVlILWljSEY0RkVNUUZrT3pwNE9xMnhMS2x1Q2c5VlMxXzJqWnZ6WDJoZUh0QVRzODE2RGpzbTNlSmUwWTE0M3hoX1U0M3hpSnBMa3QtY1E0ZzNfZk1VcVVqTmJzcWFkLUE?oc=5",
-      "publishedAt": "2026-12-23T00:24:15+08:00"
-    },
-    {
-      "title": "Somalia Speaker questions trade ties, warns UAE against interference",
-      "source": "Hiiraan Online",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZzhBenpUUHR2OERGU2RKcExuOW93T3p1OGdUTEE2eThOMXZJdWxOeTdGY3ZENWh2U3BPdHdnM212bG1PZFZQX0xuaWl5UVM5XzhaUGVZTVE2d1h6QVVPcUw2dkZ3NkhtZDM2cXpJRFZ1emhJVnJadmNlc01CQi1NWVdTLVp4Q3ZkMG1mZk1WQ1ItUUlhdzJXRjNGeDltU2R6QzlSbUZmX2l6RS1BWVFHeGlKeTBubExuaE9Wd1lvTQ?oc=5",
-      "publishedAt": "2026-12-22T23:25:24+08:00"
     }
   ]
 }
