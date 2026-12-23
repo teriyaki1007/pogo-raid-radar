@@ -1,12 +1,12 @@
 {
   "meta": {
     "asOf": "2026-12-23",
-    "asOfLabel": "23 Dec 2026 ~6:30 AM HKT (Lugia 5★ and Mega Glalie live in UTC+7:30 and ahead, incl. Hong Kong; Ho-Oh and Mega Skarmory ended in UTC+0+; Winter Holiday 1★/3★ live worldwide)",
+    "asOfLabel": "23 Dec 2026 ~10:30 PM HKT (Lugia 5★ and Mega Glalie live in UTC−8 and east, incl. Hong Kong; still upcoming in UTC−9 and west; Ho-Oh and Mega Skarmory ended worldwide; Lugia Raid Hour ended in UTC+4:30 and east, live in UTC+3:30 and UTC+4, upcoming in UTC+3 and west)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
       "urgent": true,
-      "text": "Morning refresh 23 Dec 2026 ~6:30 AM HKT: Lugia 5★ and Mega Glalie (Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local) are now LIVE in time zones at UTC+7:30 and ahead, including Hong Kong, after 6:00 AM local Wednesday. They start later today at 6:00 AM local in UTC+7 and west. Lugia Raid Hour (Wed 23 Dec 6:00–7:00 PM local) is still upcoming worldwide. Ho-Oh 5★ and Mega Skarmory (Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local) have ENDED in time zones at UTC+0 and ahead, including Hong Kong, after 10:00 PM local Tuesday. They stay LIVE in UTC−1 and west until 10:00 PM local Tuesday. Winter Holiday event 1★/3★ (Tue 22 Dec 10:00 AM – Mon 28 Dec 8:00 PM local) are now LIVE worldwide: 1★ Holiday Attire Dedenne, Holiday Attire Wooloo, and Rolycoly, and 3★ Winter Attire Sudowoodo, Tangrowth, Charjabug, and Clodsire. The previous 1★/3★ pool (1★ Hisuian Growlithe, Bronzor, Helioptile, and Dedenne; 3★ Alolan Golem, Magneton, and Alolan Marowak) has ended worldwide after 10:00 AM local Tuesday. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Next after this window: Therian Tornadus, Thundurus, and Landorus 5★ and Mega Falinks from Wed 30 Dec 6:00 AM local. Egg pools unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
+      "text": "Evening refresh 23 Dec 2026 ~10:30 PM HKT: Lugia 5★ and Mega Glalie (Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local) are now LIVE in time zones at UTC−8 and east, including Hong Kong, after 6:00 AM local Wednesday. They start later today at 6:00 AM local in UTC−9 and west (Alaska, Hawaii, and remaining western time zones), which are still in the gap after Ho-Oh and Mega Skarmory ended. Lugia Raid Hour (Wed 23 Dec 6:00–7:00 PM local) has ENDED in UTC+4:30 and east, including Hong Kong, after 7:00 PM local Wednesday. It is LIVE in UTC+3:30 and UTC+4, and still upcoming in UTC+3 and west. Ho-Oh 5★ and Mega Skarmory (Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local) have now ENDED worldwide after 10:00 PM local Tuesday, including the Americas, Alaska, Hawaii, and remaining western time zones. Winter Holiday event 1★/3★ (Tue 22 Dec 10:00 AM – Mon 28 Dec 8:00 PM local) stay LIVE worldwide: 1★ Holiday Attire Dedenne, Holiday Attire Wooloo, and Rolycoly, and 3★ Winter Attire Sudowoodo, Tangrowth, Charjabug, and Clodsire. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Next after this window: Therian Tornadus, Thundurus, and Landorus 5★ and Mega Falinks from Wed 30 Dec 6:00 AM local. Egg pools unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -5565,7 +5565,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local (ENDED in UTC+0 and ahead, including Hong Kong, after 10:00 PM local Tue 22 Dec; still LIVE in UTC−1 and west until 10:00 PM local Tuesday)",
+      "window": "Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local (ENDED worldwide after 10:00 PM local Tue 22 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-12-16T06:00:00",
       "windowEnd": "2026-12-22T22:00:00",
       "shiny": true,
@@ -5583,7 +5583,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/250.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/250.png",
-      "notes": "Ho-Oh in five-star raids, Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local (Leek Duck event page + GO Hub). As of 23 Dec ~6:30 AM HKT, ENDED in UTC+0 and ahead, including Hong Kong, after 10:00 PM local Tue 22 Dec; still LIVE in UTC−1 and west until 10:00 PM local Tuesday. Shiny-eligible. Raid Hour Wed 16 Dec 6:00–7:00 PM local has now ended worldwide after 7:00 PM local Wed 16 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Fire/Flying — Rock is a double weakness; also weak to Water and Electric. Hundo 2207 (2759 Sunny/Windy) — Leek Duck + GO Hub. GO Hub: 2–3 trainers with proper counters.",
+      "notes": "Ho-Oh in five-star raids, Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local (Leek Duck event page + GO Hub). As of 23 Dec ~10:30 PM HKT, ENDED worldwide after 10:00 PM local Tue 22 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Shiny-eligible. Raid Hour Wed 16 Dec 6:00–7:00 PM local has now ended worldwide after 7:00 PM local Wed 16 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Fire/Flying — Rock is a double weakness; also weak to Water and Electric. Hundo 2207 (2759 Sunny/Windy) — Leek Duck + GO Hub. GO Hub: 2–3 trainers with proper counters.",
       "types": [
         "Fire",
         "Flying"
@@ -5620,7 +5620,7 @@
         }
       ],
       "countersSource": "GO Hub Ho-Oh raid guide + GO Hub Ho-Oh counters database",
-      "highlight": true
+      "highlight": false
     },
     {
       "id": "mega-skarmory-dec16",
@@ -5633,7 +5633,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": true,
-      "window": "Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local (ENDED in UTC+0 and ahead, including Hong Kong, after 10:00 PM local Tue 22 Dec; still LIVE in UTC−1 and west until 10:00 PM local Tuesday)",
+      "window": "Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local (ENDED worldwide after 10:00 PM local Tue 22 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
       "windowStart": "2026-12-16T06:00:00",
       "windowEnd": "2026-12-22T22:00:00",
       "shiny": true,
@@ -5651,7 +5651,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/227.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/227.png",
-      "notes": "Mega Skarmory in Mega Raids, Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local (Leek Duck event page + GO Hub). As of 23 Dec ~6:30 AM HKT, ENDED in UTC+0 and ahead, including Hong Kong, after 10:00 PM local Tue 22 Dec; still LIVE in UTC−1 and west until 10:00 PM local Tuesday. Catch form: Skarmory. Shiny-eligible. Steel/Flying — weak to Fire and Electric. Hundo 1204 (1506 Snow/Windy) — Leek Duck + GO Hub. Pokebattler: solo possible with level 40 counters in the best weather; otherwise 2+ trainers.",
+      "notes": "Mega Skarmory in Mega Raids, Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local (Leek Duck event page + GO Hub). As of 23 Dec ~10:30 PM HKT, ENDED worldwide after 10:00 PM local Tue 22 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Catch form: Skarmory. Shiny-eligible. Steel/Flying — weak to Fire and Electric. Hundo 1204 (1506 Snow/Windy) — Leek Duck + GO Hub. Pokebattler: solo possible with level 40 counters in the best weather; otherwise 2+ trainers.",
       "types": [
         "Steel",
         "Flying"
@@ -5687,7 +5687,7 @@
         }
       ],
       "countersSource": "GO Hub Mega Skarmory counters database + Pokebattler",
-      "highlight": true
+      "highlight": false
     },
     {
       "id": "dedenne-holiday-dec22",
@@ -6170,7 +6170,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": false,
-      "window": "Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (LIVE in UTC+7:30 and ahead, including Hong Kong, after 6:00 AM local Wednesday; starts later today in UTC+7 and west)",
+      "window": "Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (LIVE in UTC−8 and east, including Hong Kong, after 6:00 AM local Wednesday; starts later today at 6:00 AM local in UTC−9 and west)",
       "windowStart": "2026-12-23T06:00:00",
       "windowEnd": "2026-12-29T22:00:00",
       "shiny": true,
@@ -6187,7 +6187,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/249.png",
-      "notes": "Lugia in five-star raids, Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (Leek Duck event page + GO Hub December schedule). As of 23 Dec ~6:30 AM HKT, LIVE in UTC+7:30 and ahead, including Hong Kong, after 6:00 AM local Wednesday; starts later today at 6:00 AM local in UTC+7 and west. Shiny-eligible. Raid Hour Wed 23 Dec 6:00–7:00 PM local is still upcoming worldwide. Psychic/Flying — weak to Rock, Electric, Ice, Ghost, and Dark. Hundo 2115 (2645 Windy) — GO Hub. GO Hub: 3+ trainers with ideal counters; Lugia is fairly tanky.",
+      "notes": "Lugia in five-star raids, Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (Leek Duck event page + GO Hub December schedule). As of 23 Dec ~10:30 PM HKT, LIVE in UTC−8 and east, including Hong Kong, after 6:00 AM local Wednesday; starts later today at 6:00 AM local in UTC−9 and west. Shiny-eligible. Raid Hour Wed 23 Dec 6:00–7:00 PM local has ended in UTC+4:30 and east, including Hong Kong, is live in UTC+3:30 and UTC+4, and is still upcoming in UTC+3 and west. Psychic/Flying — weak to Rock, Electric, Ice, Ghost, and Dark. Hundo 2115 (2645 Windy) — GO Hub. GO Hub: 3+ trainers with ideal counters; Lugia is fairly tanky.",
       "types": [
         "Psychic",
         "Flying"
@@ -6239,7 +6239,7 @@
       "category": "current",
       "isShadow": false,
       "isMega": true,
-      "window": "Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (LIVE in UTC+7:30 and ahead, including Hong Kong, after 6:00 AM local Wednesday; starts later today in UTC+7 and west)",
+      "window": "Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (LIVE in UTC−8 and east, including Hong Kong, after 6:00 AM local Wednesday; starts later today at 6:00 AM local in UTC−9 and west)",
       "windowStart": "2026-12-23T06:00:00",
       "windowEnd": "2026-12-29T22:00:00",
       "shiny": true,
@@ -6256,7 +6256,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/362.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/362.png",
-      "notes": "Mega Glalie in Mega Raids, Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (Leek Duck event page + Winter Holiday raids section + GO Hub December schedule). As of 23 Dec ~6:30 AM HKT, LIVE in UTC+7:30 and ahead, including Hong Kong, after 6:00 AM local Wednesday; starts later today at 6:00 AM local in UTC+7 and west. Catch form: Glalie. Shiny-eligible. Pure Ice — weak to Fire, Fighting, Rock, and Steel. Hundo 1203 (1504 Snow) — Leek Duck Winter Holiday raid list. GO Hub: 3–5 high-level trainers recommended.",
+      "notes": "Mega Glalie in Mega Raids, Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (Leek Duck event page + Winter Holiday raids section + GO Hub December schedule). As of 23 Dec ~10:30 PM HKT, LIVE in UTC−8 and east, including Hong Kong, after 6:00 AM local Wednesday; starts later today at 6:00 AM local in UTC−9 and west. Catch form: Glalie. Shiny-eligible. Pure Ice — weak to Fire, Fighting, Rock, and Steel. Hundo 1203 (1504 Snow) — Leek Duck Winter Holiday raid list. GO Hub: 3–5 high-level trainers recommended.",
       "types": [
         "Ice"
       ],
@@ -9609,10 +9609,10 @@
     },
     {
       "id": "ho-oh-mega-skarmory-dec16",
-      "when": "Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local (ENDED in UTC+0 and ahead, incl. Hong Kong, after 10:00 PM local Tuesday; still LIVE in UTC−1 and west)",
-      "title": "Ho-Oh 5★ and Mega Skarmory (ended in UTC+0+; still live further west)",
-      "impact": "Ho-Oh in five-star raids and Mega Skarmory in Mega Raids, Wed 16 Dec 6:00 AM through Tue 22 Dec 10:00 PM local (Leek Duck event pages + GO Hub). As of this 23 Dec ~6:30 AM HKT refresh, both have ENDED in time zones at UTC+0 and ahead, including Hong Kong, after 10:00 PM local Tuesday. They stay LIVE in UTC−1 and west until 10:00 PM local Tuesday. Both shiny-eligible. Ho-Oh Raid Hour (Wed 16 Dec 6:00–7:00 PM local) ended worldwide earlier. The previous 1★/3★ pool listed with this lineup ended worldwide at 10:00 AM local Tuesday.",
-      "urgent": true
+      "when": "Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local (ENDED worldwide after 10:00 PM local Tue 22 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "title": "Ho-Oh 5★ and Mega Skarmory (ENDED worldwide)",
+      "impact": "Ho-Oh in five-star raids and Mega Skarmory in Mega Raids, Wed 16 Dec 6:00 AM through Tue 22 Dec 10:00 PM local (Leek Duck event pages + GO Hub). As of this 23 Dec ~10:30 PM HKT refresh, both have ENDED worldwide after 10:00 PM local Tuesday, including the Americas, Alaska, Hawaii, and remaining western time zones. Both shiny-eligible. Ho-Oh Raid Hour (Wed 16 Dec 6:00–7:00 PM local) ended worldwide earlier. The previous 1★/3★ pool listed with this lineup ended worldwide at 10:00 AM local Tuesday.",
+      "urgent": false
     },
     {
       "id": "raid-hour-ho-oh-dec16",
@@ -9644,17 +9644,17 @@
     },
     {
       "id": "lugia-mega-glalie-dec23",
-      "when": "Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (LIVE in UTC+7:30 and ahead, incl. Hong Kong, after 6:00 AM local Wednesday; starts later today in UTC+7 and west)",
-      "title": "Lugia 5★ and Mega Glalie (live in UTC+7:30+; upcoming further west)",
-      "impact": "Lugia in five-star raids and Mega Glalie in Mega Raids, Wed 23 Dec 6:00 AM through Tue 29 Dec 10:00 PM local (Leek Duck event pages + GO Hub December schedule). As of this 23 Dec ~6:30 AM HKT refresh, both are now LIVE in time zones at UTC+7:30 and ahead, including Hong Kong, after 6:00 AM local Wednesday. They start later today at 6:00 AM local in UTC+7 and west. Both shiny-eligible. Lugia Raid Hour is Wed 23 Dec 6:00–7:00 PM local and is still upcoming worldwide. Ho-Oh 5★ and Mega Skarmory remain LIVE only in UTC−1 and west until 10:00 PM local Tuesday, so zones from UTC+0 through UTC+7 are in the gap with no regular 5★/Mega until Lugia and Mega Glalie start.",
+      "when": "Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (LIVE in UTC−8 and east, incl. Hong Kong, after 6:00 AM local Wednesday; starts later today in UTC−9 and west)",
+      "title": "Lugia 5★ and Mega Glalie (live in UTC−8 and east; upcoming further west)",
+      "impact": "Lugia in five-star raids and Mega Glalie in Mega Raids, Wed 23 Dec 6:00 AM through Tue 29 Dec 10:00 PM local (Leek Duck event pages + GO Hub December schedule). As of this 23 Dec ~10:30 PM HKT refresh, both are now LIVE in time zones at UTC−8 and east, including Hong Kong, after 6:00 AM local Wednesday. They start later today at 6:00 AM local in UTC−9 and west. Both shiny-eligible. Lugia Raid Hour (Wed 23 Dec 6:00–7:00 PM local) has ended in UTC+4:30 and east, including Hong Kong, is live in UTC+3:30 and UTC+4, and is still upcoming in UTC+3 and west. Ho-Oh 5★ and Mega Skarmory have ended worldwide, so UTC−9 and west are in the gap with no regular 5★/Mega until Lugia and Mega Glalie start at 6:00 AM local Wednesday.",
       "urgent": true
     },
     {
       "id": "raid-hour-lugia-dec23",
-      "when": "Wed 23 Dec 6:00–7:00 PM local (upcoming worldwide)",
-      "title": "Raid Hour: Lugia (upcoming)",
-      "impact": "Denser 5★ Lugia raids Wed 23 Dec 6:00–7:00 PM local (Leek Duck). Still upcoming worldwide as of 23 Dec ~6:30 AM HKT. Lugia remains in five-star raids through Tue 29 Dec 10:00 PM local.",
-      "urgent": false
+      "when": "Wed 23 Dec 6:00–7:00 PM local (ENDED in UTC+4:30 and east, incl. Hong Kong, after 7:00 PM local Wednesday; LIVE in UTC+3:30 and UTC+4; upcoming in UTC+3 and west)",
+      "title": "Raid Hour: Lugia (ended in UTC+4:30+; live in UTC+3:30 and UTC+4; upcoming further west)",
+      "impact": "Denser 5★ Lugia raids Wed 23 Dec 6:00–7:00 PM local (Leek Duck). As of this 23 Dec ~10:30 PM HKT refresh, Raid Hour has ENDED in UTC+4:30 and east, including Hong Kong, after 7:00 PM local Wednesday. It is LIVE in UTC+3:30 and UTC+4, and still upcoming in UTC+3 and west. Lugia remains in five-star raids through Tue 29 Dec 10:00 PM local.",
+      "urgent": true
     },
     {
       "id": "max-monday-magikarp-dec28",
