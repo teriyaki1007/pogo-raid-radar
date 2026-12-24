@@ -1,12 +1,12 @@
 {
   "meta": {
     "asOf": "2026-12-24",
-    "asOfLabel": "24 Dec 2026 ~6:30 AM HKT (Lugia 5★ and Mega Glalie live worldwide; Lugia Raid Hour ended in UTC−3:30 and east, live in UTC−4:30 and UTC−4, upcoming in UTC−5 and west)",
+    "asOfLabel": "24 Dec 2026 ~10:30 PM HKT (Lugia Raid Hour ended worldwide; Lugia 5★ and Mega Glalie still live worldwide)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
       "urgent": true,
-      "text": "Morning refresh 24 Dec 2026 ~6:30 AM HKT: Lugia 5★ and Mega Glalie (Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local) are now LIVE worldwide after 6:00 AM local Wednesday, including Alaska, Hawaii, and remaining western time zones. Lugia Raid Hour (Wed 23 Dec 6:00–7:00 PM local) has ENDED in UTC−3:30 and east, including Hong Kong, after 7:00 PM local Wednesday. It is LIVE in UTC−4:30 and UTC−4, and still upcoming in UTC−5 and west. Ho-Oh 5★ and Mega Skarmory (Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local) have now ENDED worldwide after 10:00 PM local Tuesday, including the Americas, Alaska, Hawaii, and remaining western time zones. Winter Holiday event 1★/3★ (Tue 22 Dec 10:00 AM – Mon 28 Dec 8:00 PM local) stay LIVE worldwide: 1★ Holiday Attire Dedenne, Holiday Attire Wooloo, and Rolycoly, and 3★ Winter Attire Sudowoodo, Tangrowth, Charjabug, and Clodsire. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Next after this window: Therian Tornadus, Thundurus, and Landorus 5★ and Mega Falinks from Wed 30 Dec 6:00 AM local. Egg pools unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
+      "text": "Evening refresh 24 Dec 2026 ~10:30 PM HKT: Lugia 5★ and Mega Glalie (Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local) are now LIVE worldwide after 6:00 AM local Wednesday, including Alaska, Hawaii, and remaining western time zones. Lugia Raid Hour (Wed 23 Dec 6:00–7:00 PM local) has now ENDED worldwide after 7:00 PM local Wednesday, including the Americas, Alaska, Hawaii, and remaining western time zones. Ho-Oh 5★ and Mega Skarmory (Wed 16 Dec 6:00 AM – Tue 22 Dec 10:00 PM local) have now ENDED worldwide after 10:00 PM local Tuesday, including the Americas, Alaska, Hawaii, and remaining western time zones. Winter Holiday event 1★/3★ (Tue 22 Dec 10:00 AM – Mon 28 Dec 8:00 PM local) stay LIVE worldwide: 1★ Holiday Attire Dedenne, Holiday Attire Wooloo, and Rolycoly, and 3★ Winter Attire Sudowoodo, Tangrowth, Charjabug, and Clodsire. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Next after this window: Therian Tornadus, Thundurus, and Landorus 5★ and Mega Falinks from Wed 30 Dec 6:00 AM local. Egg pools unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -6187,7 +6187,7 @@
         "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png"
       },
       "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/249.png",
-      "notes": "Lugia in five-star raids, Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (Leek Duck event page + GO Hub December schedule). As of 24 Dec ~6:30 AM HKT, LIVE worldwide after 6:00 AM local Wednesday, including Alaska, Hawaii, and remaining western time zones. Shiny-eligible. Raid Hour Wed 23 Dec 6:00–7:00 PM local has ended in UTC−3:30 and east, including Hong Kong, is live in UTC−4:30 and UTC−4, and is still upcoming in UTC−5 and west. Psychic/Flying — weak to Rock, Electric, Ice, Ghost, and Dark. Hundo 2115 (2645 Windy) — GO Hub. GO Hub: 3+ trainers with ideal counters; Lugia is fairly tanky.",
+      "notes": "Lugia in five-star raids, Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (Leek Duck event page + GO Hub December schedule). As of 24 Dec ~10:30 PM HKT, LIVE worldwide after 6:00 AM local Wednesday, including Alaska, Hawaii, and remaining western time zones. Shiny-eligible. Raid Hour Wed 23 Dec 6:00–7:00 PM local has now ended worldwide after 7:00 PM local Wed 23 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Psychic/Flying — weak to Rock, Electric, Ice, Ghost, and Dark. Hundo 2115 (2645 Windy) — GO Hub. GO Hub: 3+ trainers with ideal counters; Lugia is fairly tanky.",
       "types": [
         "Psychic",
         "Flying"
@@ -9646,15 +9646,15 @@
       "id": "lugia-mega-glalie-dec23",
       "when": "Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local (LIVE worldwide after 6:00 AM local Wednesday, including Alaska, Hawaii, and remaining western time zones)",
       "title": "Lugia 5★ and Mega Glalie (LIVE worldwide)",
-      "impact": "Lugia in five-star raids and Mega Glalie in Mega Raids, Wed 23 Dec 6:00 AM through Tue 29 Dec 10:00 PM local (Leek Duck event pages + GO Hub December schedule). As of this 24 Dec ~6:30 AM HKT refresh, both are now LIVE worldwide after 6:00 AM local Wednesday, including Alaska, Hawaii, and remaining western time zones. Both shiny-eligible. Lugia Raid Hour (Wed 23 Dec 6:00–7:00 PM local) has ended in UTC−3:30 and east, including Hong Kong, is live in UTC−4:30 and UTC−4, and is still upcoming in UTC−5 and west.",
+      "impact": "Lugia in five-star raids and Mega Glalie in Mega Raids, Wed 23 Dec 6:00 AM through Tue 29 Dec 10:00 PM local (Leek Duck event pages + GO Hub December schedule). As of this 24 Dec ~10:30 PM HKT refresh, both are now LIVE worldwide after 6:00 AM local Wednesday, including Alaska, Hawaii, and remaining western time zones. Both shiny-eligible. Lugia Raid Hour (Wed 23 Dec 6:00–7:00 PM local) has now ended worldwide after 7:00 PM local Wed 23 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones.",
       "urgent": true
     },
     {
       "id": "raid-hour-lugia-dec23",
-      "when": "Wed 23 Dec 6:00–7:00 PM local (ENDED in UTC−3:30 and east, incl. Hong Kong, after 7:00 PM local Wednesday; LIVE in UTC−4:30 and UTC−4; upcoming in UTC−5 and west)",
-      "title": "Raid Hour: Lugia (ended in UTC−3:30 and east; live in UTC−4:30 and UTC−4; upcoming further west)",
-      "impact": "Denser 5★ Lugia raids Wed 23 Dec 6:00–7:00 PM local (Leek Duck). As of this 24 Dec ~6:30 AM HKT refresh, Raid Hour has ENDED in UTC−3:30 and east, including Hong Kong, after 7:00 PM local Wednesday. It is LIVE in UTC−4:30 and UTC−4, and still upcoming in UTC−5 and west. Lugia remains in five-star raids through Tue 29 Dec 10:00 PM local.",
-      "urgent": true
+      "when": "Wed 23 Dec 6:00–7:00 PM local (ENDED worldwide after 7:00 PM local Wed 23 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "title": "Raid Hour: Lugia (ENDED worldwide)",
+      "impact": "Denser 5★ Lugia raids Wed 23 Dec 6:00–7:00 PM local (Leek Duck). As of this 24 Dec ~10:30 PM HKT refresh, Raid Hour has now ended worldwide after 7:00 PM local Wed 23 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. Lugia remains in five-star raids through Tue 29 Dec 10:00 PM local.",
+      "urgent": false
     },
     {
       "id": "max-monday-magikarp-dec28",
