@@ -1,12 +1,12 @@
 {
   "meta": {
     "asOf": "2026-12-26",
-    "asOfLabel": "26 Dec 2026 ~6:30 AM HKT (Chingling Hatch Day today; Lugia 5★ and Mega Glalie still live worldwide)",
+    "asOfLabel": "26 Dec 2026 ~10:30 PM HKT (Chingling Hatch Day ended in UTC+3+, incl. Hong Kong; still live UTC−3:30 to UTC+2; Lugia 5★ and Mega Glalie still live worldwide)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
       "urgent": true,
-      "text": "Morning refresh 26 Dec 2026 ~6:30 AM HKT: Chingling Hatch Day is TODAY, Sat 26 Dec 11:00 AM–5:00 PM local. It is LIVE in UTC+13 and east after 11:00 AM local Saturday, and starts later today in UTC+12 and west, including Hong Kong, at 11:00 AM local. 2 km Eggs collected during the window hatch Chingling much more frequently, with an increased chance of Shiny Chingling, 2× Candy from hatching Eggs, 1/2 Egg Hatch Distance (1/4 with the paid ticket), and more 2 km Eggs from PokéStops. Egg-focused — not a raid rotation change. Lugia 5★ and Mega Glalie (Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local) stay LIVE worldwide. Winter Holiday event 1★/3★ (Tue 22 Dec 10:00 AM – Mon 28 Dec 8:00 PM local) stay LIVE worldwide: 1★ Holiday Attire Dedenne, Holiday Attire Wooloo, and Rolycoly, and 3★ Winter Attire Sudowoodo, Tangrowth, Charjabug, and Clodsire. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Next after this window: Therian Tornadus, Thundurus, and Landorus 5★ and Mega Falinks from Wed 30 Dec 6:00 AM local. Seasonal egg pools unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
+      "text": "Evening refresh 26 Dec 2026 ~10:30 PM HKT: Chingling Hatch Day (Sat 26 Dec 11:00 AM–5:00 PM local) has ENDED in UTC+3 and east, including Hong Kong, after 5:00 PM local Saturday. It is still LIVE in UTC−3:30 through UTC+2, and has not started yet in UTC−4 and west, where it begins at 11:00 AM local Saturday. 2 km Eggs collected during the window hatch Chingling much more frequently, with an increased chance of Shiny Chingling, 2× Candy from hatching Eggs, 1/2 Egg Hatch Distance (1/4 with the paid ticket), and more 2 km Eggs from PokéStops. Egg-focused — not a raid rotation change. Lugia 5★ and Mega Glalie (Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local) stay LIVE worldwide. Winter Holiday event 1★/3★ (Tue 22 Dec 10:00 AM – Mon 28 Dec 8:00 PM local) stay LIVE worldwide: 1★ Holiday Attire Dedenne, Holiday Attire Wooloo, and Rolycoly, and 3★ Winter Attire Sudowoodo, Tangrowth, Charjabug, and Clodsire. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay LIVE worldwide through Tue 5 Jan 2027 10:00 PM local. Next after this window: Therian Tornadus, Thundurus, and Landorus 5★ and Mega Falinks from Wed 30 Dec 6:00 AM local. Seasonal egg pools unchanged (Leek Duck still Updated Dec 13). Rocket lineups unchanged (Leek Duck still Updated Oct 2; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -9658,9 +9658,9 @@
     },
     {
       "id": "chingling-hatch-day-dec26",
-      "when": "Sat 26 Dec 11:00 AM – 5:00 PM local (TODAY; LIVE in UTC+13 and east after 11:00 AM local, later today in UTC+12 and west including Hong Kong)",
-      "title": "Chingling Hatch Day (today)",
-      "impact": "Today 11:00 AM–5:00 PM local: 2 km Eggs collected during the window hatch Chingling much more frequently, with an increased chance of Shiny Chingling; 2× Candy from hatching Eggs; 1/2 Egg Hatch Distance (1/4 with the paid Timed Research ticket); increased chance of receiving 2 km Eggs from PokéStops (official + Leek Duck + GO Hub). Hatch bonuses do not stack with Winter Holiday. Egg-focused — not a raid rotation change. As of this 26 Dec ~6:30 AM HKT refresh, the window is LIVE in UTC+13 and east and starts later today in UTC+12 and west, including Hong Kong.",
+      "when": "Sat 26 Dec 11:00 AM – 5:00 PM local (ENDED in UTC+3 and east, including Hong Kong, after 5:00 PM local Saturday; still LIVE in UTC−3:30 through UTC+2; not started yet in UTC−4 and west)",
+      "title": "Chingling Hatch Day (ended in UTC+3+; still live further west)",
+      "impact": "Today 11:00 AM–5:00 PM local: 2 km Eggs collected during the window hatch Chingling much more frequently, with an increased chance of Shiny Chingling; 2× Candy from hatching Eggs; 1/2 Egg Hatch Distance (1/4 with the paid Timed Research ticket); increased chance of receiving 2 km Eggs from PokéStops (official + Leek Duck + GO Hub). Hatch bonuses do not stack with Winter Holiday. Egg-focused — not a raid rotation change. As of this 26 Dec ~10:30 PM HKT refresh, the window has ENDED in UTC+3 and east, including Hong Kong, after 5:00 PM local Saturday. It is still LIVE in UTC−3:30 through UTC+2, and has not started yet in UTC−4 and west, where it begins at 11:00 AM local Saturday.",
       "urgent": true
     },
     {
