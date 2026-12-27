@@ -7,6 +7,7 @@
     <meta name="theme-color" content="#0b1020" />
     <title>Card Research · Pokémon 30th Celebration &amp; Topps Chrome Marvel</title>
     <link rel="stylesheet" href="styles.css" />
+    <script src="currency.js" defer></script>
   </head>
   <body>
     <div class="page">
@@ -15,6 +16,18 @@
         <h1>Card Research</h1>
         <p class="subtitle">Pokémon 30th Celebration and Topps Chrome Marvel Studios (Avengers: Doomsday era)</p>
         <p class="asof">Prices as of <strong>27 December 2026 (HKT)</strong>. Prices move quickly; treat every figure as a snapshot.</p>
+        <div class="currency" id="currency-switch" hidden>
+          <div class="currency-row">
+            <span class="currency-label" id="currency-label">Show prices in</span>
+            <div class="currency-options" role="group" aria-labelledby="currency-label">
+              <button type="button" data-currency="original" aria-pressed="true">Original</button>
+              <button type="button" data-currency="USD" aria-pressed="false">USD</button>
+              <button type="button" data-currency="JPY" aria-pressed="false">Yen</button>
+              <button type="button" data-currency="HKD" aria-pressed="false">HKD</button>
+            </div>
+          </div>
+          <p class="currency-rate" id="currency-rate">Rates as of 27 Dec 2026: 1 USD = HK$7.8440 = ¥161.97. Original shows each price in the currency it was researched in.</p>
+        </div>
         <nav class="jump" aria-label="Sections">
           <a href="#pokemon">Pokémon 30th Celebration</a>
           <a href="#topps">Topps Chrome Marvel Studios</a>
@@ -47,36 +60,36 @@
             <tbody>
               <tr>
                 <th scope="row">English ETB (9 packs)</th>
-                <td data-label="Retail"><span class="nw">$49.99</span> <span class="hk"><span class="nw">about HK$392</span></span></td>
-                <td data-label="Resale"><span class="nw">$127.36</span> <span class="hk"><span class="nw">about HK$999</span></span></td>
+                <td data-label="Retail"><span class="nw money">$49.99</span> <span class="hk"><span class="nw money">about HK$392</span></span></td>
+                <td data-label="Resale"><span class="nw money">$127.36</span> <span class="hk"><span class="nw money">about HK$999</span></span></td>
               </tr>
               <tr>
                 <th scope="row">English Booster Bundle (6 packs)</th>
-                <td data-label="Retail"><span class="nw">$26.94</span> <span class="hk"><span class="nw">about HK$211</span></span></td>
-                <td data-label="Resale"><span class="nw">$63.96</span> <span class="hk"><span class="nw">about HK$502</span></span></td>
+                <td data-label="Retail"><span class="nw money">$26.94</span> <span class="hk"><span class="nw money">about HK$211</span></span></td>
+                <td data-label="Resale"><span class="nw money">$63.96</span> <span class="hk"><span class="nw money">about HK$502</span></span></td>
               </tr>
               <tr>
                 <th scope="row">English loose pack</th>
                 <td data-label="Retail">Not sold singly at retail</td>
-                <td data-label="Resale"><span class="nw">$8.86</span> <span class="hk"><span class="nw">about HK$69</span></span></td>
+                <td data-label="Resale"><span class="nw money">$8.86</span> <span class="hk"><span class="nw money">about HK$69</span></span></td>
               </tr>
               <tr>
                 <th scope="row">Japanese pack</th>
-                <td data-label="Retail"><span class="nw">¥360</span> <span class="hk"><span class="nw">about HK$17</span></span></td>
-                <td data-label="Resale"><span class="nw">about ¥1,000</span> <span class="hk"><span class="nw">about HK$48</span></span> <span class="note">November figure</span></td>
+                <td data-label="Retail"><span class="nw money">¥360</span> <span class="hk"><span class="nw money">about HK$17</span></span></td>
+                <td data-label="Resale"><span class="nw money">about ¥1,000</span> <span class="hk"><span class="nw money">about HK$48</span></span> <span class="note">November figure</span></td>
               </tr>
               <tr>
                 <th scope="row">Japanese box (20 packs)</th>
-                <td data-label="Retail"><span class="nw">¥7,200</span> <span class="hk"><span class="nw">about HK$349</span></span></td>
+                <td data-label="Retail"><span class="nw money">¥7,200</span> <span class="hk"><span class="nw money">about HK$349</span></span></td>
                 <td data-label="Resale">
-                  Shop buyback <span class="nw">¥16,800–17,200</span> <span class="hk"><span class="nw">about HK$814–833</span></span><br />
-                  Shop selling <span class="nw">about ¥19,500</span> <span class="hk"><span class="nw">about HK$944</span></span>
+                  Shop buyback <span class="nw money">¥16,800–17,200</span> <span class="hk"><span class="nw money">about HK$814–833</span></span><br />
+                  Shop selling <span class="nw money">about ¥19,500</span> <span class="hk"><span class="nw money">about HK$944</span></span>
                 </td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p class="caveat">Hong Kong, 27 Dec: a Japanese box was listed at <strong>HK$970 with shrink wrap</strong> and <strong>HK$940 without</strong>. English ETB Hong Kong listings at HK$1,225 and HK$1,800 were sold out and undated.</p>
+        <p class="caveat">Hong Kong, 27 Dec: a Japanese box was listed at <strong><span class="money">HK$970</span> with shrink wrap</strong> and <strong><span class="money">HK$940</span> without</strong>. English ETB Hong Kong listings at <span class="money">HK$1,225</span> and <span class="money">HK$1,800</span> were sold out and undated.</p>
 
         <h3>English chase cards</h3>
         <div class="table-wrap" tabindex="0" role="region">
@@ -86,25 +99,25 @@
               <tr><th scope="col">Card</th><th scope="col">Price</th><th scope="col">Pull odds</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Mew B/RGB</th><td data-label="Price"><span class="nw">$3,913</span></td>
+              <tr><th scope="row">Mew B/RGB</th><td data-label="Price"><span class="nw money">$3,913</span></td>
                 <td data-label="Pull odds">Unknown. None found in 3,000+ packs.</td></tr>
-              <tr><th scope="row">Mew R/RGB</th><td data-label="Price"><span class="nw">$3,800</span></td>  <td data-label="Pull odds">Unknown. None found in 3,000+ packs.</td>
+              <tr><th scope="row">Mew R/RGB</th><td data-label="Price"><span class="nw money">$3,800</span></td>  <td data-label="Pull odds">Unknown. None found in 3,000+ packs.</td>
               </tr>
-              <tr><th scope="row">Mew G/RGB</th><td data-label="Price"><span class="nw">about $2,950</span></td>  <td data-label="Pull odds">Unknown. None found in 3,000+ packs.</td>
+              <tr><th scope="row">Mew G/RGB</th><td data-label="Price"><span class="nw money">about $2,950</span></td>  <td data-label="Pull odds">Unknown. None found in 3,000+ packs.</td>
               </tr>
-              <tr><th scope="row">Charizard, Classic Collection</th><td data-label="Price"><span class="nw">$114–120</span></td>
+              <tr><th scope="row">Charizard, Classic Collection</th><td data-label="Price"><span class="nw money">$114–120</span></td>
                 <td data-label="Pull odds">Any Classic Collection card: 1 in 10 packs. One specific card: 1 in 295.</td></tr>
-              <tr><th scope="row">Lugia, Classic Collection</th><td data-label="Price"><span class="nw">$110–116</span></td>  <td data-label="Pull odds">Any Classic Collection card: 1 in 10 packs. One specific card: 1 in 295.</td>
+              <tr><th scope="row">Lugia, Classic Collection</th><td data-label="Price"><span class="nw money">$110–116</span></td>  <td data-label="Pull odds">Any Classic Collection card: 1 in 10 packs. One specific card: 1 in 295.</td>
               </tr>
-              <tr><th scope="row">Magikarp, Classic Collection</th><td data-label="Price"><span class="nw">$55–58</span></td>  <td data-label="Pull odds">Any Classic Collection card: 1 in 10 packs. One specific card: 1 in 295.</td>
+              <tr><th scope="row">Magikarp, Classic Collection</th><td data-label="Price"><span class="nw money">$55–58</span></td>  <td data-label="Pull odds">Any Classic Collection card: 1 in 10 packs. One specific card: 1 in 295.</td>
               </tr>
-              <tr><th scope="row">Mew ex, Special Illustration Rare</th><td data-label="Price"><span class="nw">$55–57</span></td>
+              <tr><th scope="row">Mew ex, Special Illustration Rare</th><td data-label="Price"><span class="nw money">$55–57</span></td>
                 <td data-label="Pull odds">Any Special Illustration Rare: 1 in 21 packs. One specific card: 1 in 205.</td></tr>
-              <tr><th scope="row">Gengar ex, Special Illustration Rare</th><td data-label="Price"><span class="nw">$40–42</span></td>  <td data-label="Pull odds">Any Special Illustration Rare: 1 in 21 packs. One specific card: 1 in 205.</td>
+              <tr><th scope="row">Gengar ex, Special Illustration Rare</th><td data-label="Price"><span class="nw money">$40–42</span></td>  <td data-label="Pull odds">Any Special Illustration Rare: 1 in 21 packs. One specific card: 1 in 205.</td>
               </tr>
-              <tr><th scope="row">Mew ex, Futuristic Rare</th><td data-label="Price"><span class="nw">$25–27</span></td>
+              <tr><th scope="row">Mew ex, Futuristic Rare</th><td data-label="Price"><span class="nw money">$25–27</span></td>
                 <td data-label="Pull odds">Any Futuristic Rare: 1 in 120 packs.</td></tr>
-              <tr><th scope="row">Mewtwo ex, Futuristic Rare</th><td data-label="Price"><span class="nw">$20–21</span></td>  <td data-label="Pull odds">Any Futuristic Rare: 1 in 120 packs.</td>
+              <tr><th scope="row">Mewtwo ex, Futuristic Rare</th><td data-label="Price"><span class="nw money">$20–21</span></td>  <td data-label="Pull odds">Any Futuristic Rare: 1 in 120 packs.</td>
               </tr>
             </tbody>
           </table>
@@ -119,25 +132,25 @@
               <tr><th scope="col">Card</th><th scope="col">Price</th><th scope="col">Estimated odds</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Mew R/RGB</th><td data-label="Price"><span class="nw">¥578,000</span></td>
+              <tr><th scope="row">Mew R/RGB</th><td data-label="Price"><span class="nw money">¥578,000</span></td>
                 <td data-label="Estimated odds">One specific RGB: about 1 in 463 boxes <span class="tag est">estimate</span></td></tr>
-              <tr><th scope="row">Mew G/RGB</th><td data-label="Price"><span class="nw">¥433,000</span></td>  <td data-label="Estimated odds">One specific RGB: about 1 in 463 boxes <span class="tag est">estimate</span></td>
+              <tr><th scope="row">Mew G/RGB</th><td data-label="Price"><span class="nw money">¥433,000</span></td>  <td data-label="Estimated odds">One specific RGB: about 1 in 463 boxes <span class="tag est">estimate</span></td>
               </tr>
-              <tr><th scope="row">Mew B/RGB</th><td data-label="Price"><span class="nw">¥423,000</span></td>  <td data-label="Estimated odds">One specific RGB: about 1 in 463 boxes <span class="tag est">estimate</span></td>
+              <tr><th scope="row">Mew B/RGB</th><td data-label="Price"><span class="nw money">¥423,000</span></td>  <td data-label="Estimated odds">One specific RGB: about 1 in 463 boxes <span class="tag est">estimate</span></td>
               </tr>
-              <tr><th scope="row">Lugia 142</th><td data-label="Price"><span class="nw">¥18,800</span></td>
+              <tr><th scope="row">Lugia 142</th><td data-label="Price"><span class="nw money">¥18,800</span></td>
                 <td data-label="Estimated odds">About 2 reprints per box. One specific reprint: about 1 in 15 boxes. <span class="tag est">estimate</span></td></tr>
-              <tr><th scope="row">Charizard 137</th><td data-label="Price"><span class="nw">¥14,800</span></td>  <td data-label="Estimated odds">About 2 reprints per box. One specific reprint: about 1 in 15 boxes. <span class="tag est">estimate</span></td>
+              <tr><th scope="row">Charizard 137</th><td data-label="Price"><span class="nw money">¥14,800</span></td>  <td data-label="Estimated odds">About 2 reprints per box. One specific reprint: about 1 in 15 boxes. <span class="tag est">estimate</span></td>
               </tr>
-              <tr><th scope="row">Magikarp 165</th><td data-label="Price"><span class="nw">¥5,130</span></td>  <td data-label="Estimated odds">About 2 reprints per box. One specific reprint: about 1 in 15 boxes. <span class="tag est">estimate</span></td>
+              <tr><th scope="row">Magikarp 165</th><td data-label="Price"><span class="nw money">¥5,130</span></td>  <td data-label="Estimated odds">About 2 reprints per box. One specific reprint: about 1 in 15 boxes. <span class="tag est">estimate</span></td>
               </tr>
-              <tr><th scope="row">Pikachu ex 127, Special Art Rare</th><td data-label="Price"><span class="nw">¥5,480</span></td>
+              <tr><th scope="row">Pikachu ex 127, Special Art Rare</th><td data-label="Price"><span class="nw money">¥5,480</span></td>
                 <td data-label="Estimated odds">About 1 Special Art Rare per box <span class="tag est">estimate</span></td></tr>
-              <tr><th scope="row">Mew ex 129, Special Art Rare</th><td data-label="Price"><span class="nw">¥4,980</span></td>  <td data-label="Estimated odds">About 1 Special Art Rare per box <span class="tag est">estimate</span></td>
+              <tr><th scope="row">Mew ex 129, Special Art Rare</th><td data-label="Price"><span class="nw money">¥4,980</span></td>  <td data-label="Estimated odds">About 1 Special Art Rare per box <span class="tag est">estimate</span></td>
               </tr>
-              <tr><th scope="row">Mew ex 135, Futuristic Rare</th><td data-label="Price"><span class="nw">¥4,730</span></td>
+              <tr><th scope="row">Mew ex 135, Futuristic Rare</th><td data-label="Price"><span class="nw money">¥4,730</span></td>
                 <td data-label="Estimated odds">About 1 in 5.4 boxes <span class="tag est">estimate</span></td></tr>
-              <tr><th scope="row">Mewtwo ex 134, Futuristic Rare</th><td data-label="Price"><span class="nw">¥3,830</span></td>  <td data-label="Estimated odds">About 1 in 5.4 boxes <span class="tag est">estimate</span></td>
+              <tr><th scope="row">Mewtwo ex 134, Futuristic Rare</th><td data-label="Price"><span class="nw money">¥3,830</span></td>  <td data-label="Estimated odds">About 1 in 5.4 boxes <span class="tag est">estimate</span></td>
               </tr>
             </tbody>
           </table>
@@ -152,13 +165,13 @@
               <tr><th scope="col">Product</th><th scope="col">Bought at</th><th scope="col">Break-even chance</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">ETB</th><td data-label="Bought at"><span class="nw">$49.99</span> retail</td><td data-label="Break-even chance">about 19%</td></tr>
-              <tr><th scope="row">ETB</th><td data-label="Bought at"><span class="nw">about $125</span> market</td><td data-label="Break-even chance">about 3%</td></tr>
+              <tr><th scope="row">ETB</th><td data-label="Bought at"><span class="nw money">$49.99</span> retail</td><td data-label="Break-even chance">about 19%</td></tr>
+              <tr><th scope="row">ETB</th><td data-label="Bought at"><span class="nw money">about $125</span> market</td><td data-label="Break-even chance">about 3%</td></tr>
               <tr><th scope="row">Booster Bundle</th><td data-label="Bought at">resale price</td><td data-label="Break-even chance">about 7%</td></tr>
             </tbody>
           </table>
         </div>
-        <p>On average, an opened ETB returns about <strong>$28</strong> after selling costs, and the median is only <strong>$14.75</strong>.</p>
+        <p>On average, an opened ETB returns about <strong><span class="money">$28</span></strong> after selling costs, and the median is only <strong><span class="money">$14.75</span></strong>.</p>
 
         <h4>Japanese</h4>
         <div class="table-wrap" tabindex="0" role="region">
@@ -168,9 +181,9 @@
               <tr><th scope="col">Box bought at</th><th scope="col">Beats cost at shop selling prices</th><th scope="col">Beats cost at shop buyback prices</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row"><span class="nw">¥7,200</span> retail</th><td data-label="Beats cost at shop selling prices">about 99.9%</td><td data-label="Beats cost at shop buyback prices">about 27%</td></tr>
-              <tr><th scope="row">Sealed resale <span class="nw">about ¥16,850</span></th><td data-label="Beats cost at shop selling prices">about 18%</td><td data-label="Beats cost at shop buyback prices">about 4%</td></tr>
-              <tr><th scope="row"><span class="nw">HK$970</span> (Hong Kong)</th><td data-label="Beats cost at shop selling prices">about 14%</td><td data-label="Beats cost at shop buyback prices">about 1.5%</td></tr>
+              <tr><th scope="row"><span class="nw money">¥7,200</span> retail</th><td data-label="Beats cost at shop selling prices">about 99.9%</td><td data-label="Beats cost at shop buyback prices">about 27%</td></tr>
+              <tr><th scope="row">Sealed resale <span class="nw money">about ¥16,850</span></th><td data-label="Beats cost at shop selling prices">about 18%</td><td data-label="Beats cost at shop buyback prices">about 4%</td></tr>
+              <tr><th scope="row"><span class="nw money">HK$970</span> (Hong Kong)</th><td data-label="Beats cost at shop selling prices">about 14%</td><td data-label="Beats cost at shop buyback prices">about 1.5%</td></tr>
             </tbody>
           </table>
         </div>
@@ -178,8 +191,8 @@
 
         <h3>Sealed vs opening</h3>
         <ul class="points">
-          <li>A Japanese box bought at ¥7,200 sells sealed for about ¥17,000, while opening it returns about ¥8,330 on average at buyback prices.</li>
-          <li>An English ETB bought at $49.99 resells sealed for about $120–127.</li>
+          <li>A Japanese box bought at <span class="money">¥7,200</span> sells sealed for about <span class="money">¥17,000</span>, while opening it returns about <span class="money">¥8,330</span> on average at buyback prices.</li>
+          <li>An English ETB bought at <span class="money">$49.99</span> resells sealed for about <span class="money">$120–127</span>.</li>
           <li>Sealed prices have been falling since September.</li>
         </ul>
       </section>
@@ -189,7 +202,7 @@
         <h2 id="topps-h">2. Topps Chrome Avengers Doomsday</h2>
         <p class="verdict">There is <strong>no product officially called "Topps Chrome Avengers Doomsday"</strong>. The Chrome set built around the movie is <strong>2026 Topps Chrome Marvel Studios</strong>, released <strong>23 December 2026</strong>.</p>
         <p>It comes in three formats: <strong>Hobby</strong>, <strong>Breaker's Delight</strong>, and <strong>Value/Blaster</strong>. No mega, hanger, or jumbo box was found.</p>
-        <p class="caveat">Don't mix it up with the <strong>2026 Marvel Topps NOW Avengers: Doomsday Pack</strong>, a separate 2-card pack at $19.99 that is not Chrome.</p>
+        <p class="caveat">Don't mix it up with the <strong>2026 Marvel Topps NOW Avengers: Doomsday Pack</strong>, a separate 2-card pack at <span class="money">$19.99</span> that is not Chrome.</p>
 
         <h3>Boxes: retail and resale</h3>
         <div class="table-wrap" tabindex="0" role="region">
@@ -202,21 +215,21 @@
               <tr>
                 <th scope="row">Hobby</th>
                 <td data-label="Contents">10 packs of 8 cards</td>
-                <td data-label="Retail"><span class="nw">$339.99</span> preorder<br /><span class="nw">$349.99</span> release day</td>
+                <td data-label="Retail"><span class="nw money">$339.99</span> preorder<br /><span class="nw money">$349.99</span> release day</td>
                 <td data-label="Resale">
-                  eBay sold median <span class="nw">about $689</span> (24–25 Dec) <span class="tag sold">sold</span><br />
-                  Asking <span class="nw">about $700–$755</span> (27 Dec) <span class="tag ask">asking</span><br />
-                  Hong Kong <span class="nw">HK$4,900–5,600</span> <span class="tag ask">asking</span>
+                  eBay sold median <span class="nw money">about $689</span> (24–25 Dec) <span class="tag sold">sold</span><br />
+                  Asking <span class="nw money">about $700–$755</span> (27 Dec) <span class="tag ask">asking</span><br />
+                  Hong Kong <span class="nw money">HK$4,900–5,600</span> <span class="tag ask">asking</span>
                 </td>
               </tr>
               <tr>
                 <th scope="row">Value/Blaster</th>
                 <td data-label="Contents">8 packs of 4 cards</td>
-                <td data-label="Retail"><span class="nw">$39.99</span></td>
+                <td data-label="Retail"><span class="nw money">$39.99</span></td>
                 <td data-label="Resale">
-                  eBay sold median <span class="nw">about $68</span> (24–25 Dec) <span class="tag sold">sold</span><br />
-                  Asking <span class="nw">about $58–$62</span> (27 Dec) <span class="tag ask">asking</span><br />
-                  Hong Kong <span class="nw">HK$530–550</span> <span class="tag ask">asking</span>
+                  eBay sold median <span class="nw money">about $68</span> (24–25 Dec) <span class="tag sold">sold</span><br />
+                  Asking <span class="nw money">about $58–$62</span> (27 Dec) <span class="tag ask">asking</span><br />
+                  Hong Kong <span class="nw money">HK$530–550</span> <span class="tag ask">asking</span>
                 </td>
               </tr>
               <tr>
@@ -224,8 +237,8 @@
                 <td data-label="Contents">1 pack of 15 cards</td>
                 <td data-label="Retail">No published Topps price</td>
                 <td data-label="Resale">
-                  One listing at <span class="nw">$1,499</span><br />
-                  Dealer asking <span class="nw">$949.95–$1,095</span>, sold out <span class="tag ask">asking</span>
+                  One listing at <span class="nw money">$1,499</span><br />
+                  Dealer asking <span class="nw money">$949.95–$1,095</span>, sold out <span class="tag ask">asking</span>
                 </td>
               </tr>
             </tbody>
@@ -285,17 +298,17 @@
               <tr><th scope="col">Card</th><th scope="col">Price</th><th scope="col">Type</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Drax On Your Left Red Refractor /5</th><td data-label="Price"><span class="nw">$355</span></td><td data-label="Type"><span class="tag bid">bid</span></td></tr>
-              <tr><th scope="row">Iron Man On Your Left acetate</th><td data-label="Price"><span class="nw">$236.50</span></td><td data-label="Type"><span class="tag bid">bid</span></td></tr>
-              <tr><th scope="row">Yelena Belova Shield-Tek</th><td data-label="Price"><span class="nw">$176</span></td><td data-label="Type"><span class="tag bid">bid</span></td></tr>
-              <tr><th scope="row">Mantis Red Geometric /5</th><td data-label="Price"><span class="nw">$103.50</span></td><td data-label="Type"><span class="tag bid">bid</span></td></tr>
-              <tr><th scope="row">Spider-Man Aqua Refractor /199</th><td data-label="Price"><span class="nw">$102.50</span></td><td data-label="Type"><span class="tag bid">bid</span></td></tr>
-              <tr><th scope="row">Sentry Gold Refractor /50</th><td data-label="Price"><span class="nw">$76</span></td><td data-label="Type"><span class="tag bid">bid</span></td></tr>
-              <tr><th scope="row">Death Gambit X-Men '97 Season 2 SSP</th><td data-label="Price"><span class="nw">HK$1,300</span></td><td data-label="Type"><span class="tag ask">asking</span> Carousell</td></tr>
-              <tr><th scope="row">Doctor Doom debut Sky Blue RayWave</th><td data-label="Price"><span class="nw">HK$500</span></td><td data-label="Type"><span class="tag ask">asking</span> Carousell</td></tr>
-              <tr><th scope="row">Other Sky Blue RayWave cards</th><td data-label="Price"><span class="nw">HK$50</span></td><td data-label="Type"><span class="tag ask">asking</span> Carousell</td></tr>
-              <tr><th scope="row">Base cards</th><td data-label="Price"><span class="nw">about HK$4–5</span></td><td data-label="Type"><span class="tag ask">asking</span> Carousell</td></tr>
-              <tr><th scope="row">Tom Holland Power Cosmic autograph /5</th><td data-label="Price"><span class="nw">$100,000</span></td><td data-label="Type"><span class="tag ask">asking</span> not a sale</td></tr>
+              <tr><th scope="row">Drax On Your Left Red Refractor /5</th><td data-label="Price"><span class="nw money">$355</span></td><td data-label="Type"><span class="tag bid">bid</span></td></tr>
+              <tr><th scope="row">Iron Man On Your Left acetate</th><td data-label="Price"><span class="nw money">$236.50</span></td><td data-label="Type"><span class="tag bid">bid</span></td></tr>
+              <tr><th scope="row">Yelena Belova Shield-Tek</th><td data-label="Price"><span class="nw money">$176</span></td><td data-label="Type"><span class="tag bid">bid</span></td></tr>
+              <tr><th scope="row">Mantis Red Geometric /5</th><td data-label="Price"><span class="nw money">$103.50</span></td><td data-label="Type"><span class="tag bid">bid</span></td></tr>
+              <tr><th scope="row">Spider-Man Aqua Refractor /199</th><td data-label="Price"><span class="nw money">$102.50</span></td><td data-label="Type"><span class="tag bid">bid</span></td></tr>
+              <tr><th scope="row">Sentry Gold Refractor /50</th><td data-label="Price"><span class="nw money">$76</span></td><td data-label="Type"><span class="tag bid">bid</span></td></tr>
+              <tr><th scope="row">Death Gambit X-Men '97 Season 2 SSP</th><td data-label="Price"><span class="nw money">HK$1,300</span></td><td data-label="Type"><span class="tag ask">asking</span> Carousell</td></tr>
+              <tr><th scope="row">Doctor Doom debut Sky Blue RayWave</th><td data-label="Price"><span class="nw money">HK$500</span></td><td data-label="Type"><span class="tag ask">asking</span> Carousell</td></tr>
+              <tr><th scope="row">Other Sky Blue RayWave cards</th><td data-label="Price"><span class="nw money">HK$50</span></td><td data-label="Type"><span class="tag ask">asking</span> Carousell</td></tr>
+              <tr><th scope="row">Base cards</th><td data-label="Price"><span class="nw money">about HK$4–5</span></td><td data-label="Type"><span class="tag ask">asking</span> Carousell</td></tr>
+              <tr><th scope="row">Tom Holland Power Cosmic autograph /5</th><td data-label="Price"><span class="nw money">$100,000</span></td><td data-label="Type"><span class="tag ask">asking</span> not a sale</td></tr>
             </tbody>
           </table>
         </div>
@@ -308,12 +321,12 @@
               <tr><th scope="col">Card type</th><th scope="col">Median raw price</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Base</th><td data-label="Median raw price"><span class="nw">about $2.50</span></td></tr>
-              <tr><th scope="row">Gold</th><td data-label="Median raw price"><span class="nw">$60</span></td></tr>
-              <tr><th scope="row">Black</th><td data-label="Median raw price"><span class="nw">$87</span></td></tr>
-              <tr><th scope="row">Red</th><td data-label="Median raw price"><span class="nw">$125</span></td></tr>
-              <tr><th scope="row">Base SuperFractor</th><td data-label="Median raw price"><span class="nw">$583</span></td></tr>
-              <tr><th scope="row">Base autographs</th><td data-label="Median raw price"><span class="nw">$57</span></td></tr>
+              <tr><th scope="row">Base</th><td data-label="Median raw price"><span class="nw money">about $2.50</span></td></tr>
+              <tr><th scope="row">Gold</th><td data-label="Median raw price"><span class="nw money">$60</span></td></tr>
+              <tr><th scope="row">Black</th><td data-label="Median raw price"><span class="nw money">$87</span></td></tr>
+              <tr><th scope="row">Red</th><td data-label="Median raw price"><span class="nw money">$125</span></td></tr>
+              <tr><th scope="row">Base SuperFractor</th><td data-label="Median raw price"><span class="nw money">$583</span></td></tr>
+              <tr><th scope="row">Base autographs</th><td data-label="Median raw price"><span class="nw money">$57</span></td></tr>
             </tbody>
           </table>
         </div>
@@ -323,7 +336,7 @@
         <p class="verdict"><strong>A profit percentage cannot be computed for any box type</strong>, because there aren't enough sold prices for the single cards yet.</p>
         <ul class="points">
           <li>On the odds alone, opening is a poor bet: about half of Hobby boxes have no autograph, and Value boxes almost never do.</li>
-          <li>Selling sealed is different. A Hobby box bought at $349.99 resold for about $689, and a Value box bought at $39.99 resold for about $68. Both still clear retail after fees.</li>
+          <li>Selling sealed is different. A Hobby box bought at <span class="money">$349.99</span> resold for about <span class="money">$689</span>, and a Value box bought at <span class="money">$39.99</span> resold for about <span class="money">$68</span>. Both still clear retail after fees.</li>
           <li>Delight can't be compared because it has no confirmed retail price.</li>
         </ul>
       </section>
