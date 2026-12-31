@@ -1,7 +1,7 @@
 {
   "iso2": "IM",
   "name": "Isle of Man",
-  "updatedAt": "2026-12-31T05:02:32+08:00",
+  "updatedAt": "2026-12-31T23:10:18+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,28 +30,40 @@
   ],
   "headlines": [
     {
-      "title": "Washer-dryer and dishwasher dumped at Isle of Man beauty spot",
+      "title": "Manx athletics 'as busy as ever' in 2026",
+      "source": "Manx Radio",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHhENTFmNjhuWGFjVy1hR1NrRE9OY3ptTDB2UVJxVjZobVFDQmo2MTRoMzVXcGlkTTZRWEc3bnU4QnFEcHBOZHRRc1ptX3dBWVVJNEJzQnFnTGtyal9rZWI4Ym9mRTh5RVJFY3ZLem43Y28xQ3FiQXVrZGRvLTJOU1NjRFVUekg4N1JVQVB2d3g5QQ?oc=5",
+      "publishedAt": "2026-12-31T22:01:04+08:00"
+    },
+    {
+      "title": "Fishing vessel towed to safety after mechanical breakdown off Isle of Man coast",
       "source": "Isle of Man Today",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFJWQnV6ZW9rdE4wSzltVGtjY3FQWGxzMDRwb3ZneEVPV3hHRmp3VnNhSVBoY2xGSGhHY29WRjVUOFpicWJOZHl6LWExYUxNbVRkUFY4UVo5dmdDMExaMzFqaExFdE1EVkd3eUh6aHpTelhOSWZ2TnJfV2N1SXZYSWpoYmd4dnVHOWx0Z0VPWlZGUGhxekFWN1daN3ZROFRFRk1r?oc=5",
-      "publishedAt": "2026-12-30T23:34:51+08:00"
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZHZTQmFHekJ3RXZfc0xsUzdSM3A5UG81Y0ZmWHczaG9lN05lbFlvLUs3eWtkR2lOWWRrWk13dVEydjFOX3hKcU5MVjU3RFdQOVZsUUxjcG1fOFV0cnhpbF84MW5YcWNmN3RzZ3ZJVDBHZXpRdTdqTVFZMnRRNXlLcXRxSzltZXNUa2d1NkhXcjVNbzg3Y3VkV1Y5cS1kckI2WlMtUVRBX0pFQkpoc2lxVHhUaTR4NWQ4TTlN?oc=5",
+      "publishedAt": "2026-12-31T21:30:51+08:00"
+    },
+    {
+      "title": "Isle of Man economy shrinks by 0.6% as government pledges growth plane",
+      "source": "Isle of Man Today",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOTA0SmpzcFF5SUF2X1Y1SlpMTjg1a1VtVW1hVmVWZjJ1a1h4Tk1hRVpKb2w5WFRoaHNWbUJzaDhWb0Qyc25yY3J2NnZZVHZueGh4T2F0UFB6ampmSjhDVFJEQk13TmNKZGhzaTdpLWtUcEYwR0w0NXZoTl9uZTFhRWFTUkZBNUJ5bWswaHBIdzE3dlJOdmJqN0NnczRWRTAwbmQwUlJ2VEpQTEk?oc=5",
+      "publishedAt": "2026-12-31T21:11:26+08:00"
+    },
+    {
+      "title": "Year of the Manx Language deemed a success as it comes to a close",
+      "source": "Manx Radio",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR3lFcHVTZjRSbTM1M1dfeDd2cDJBbU1FNUZvQmswamhjTWRfLWpsaE9jX1ZYSTRjRlRmdVZpdzk3d2g0c2ZWdHhFRzBSZ3dwUzZjRnNPb1ZBV1U0cEl2Yjh0ckxmM01ZbVRoM0tCcmhsUTBZamw2Y1BZT0R1cl80ek9VZUhKM0ZmX2tuSG14TVlLZi1LVnlNVGQxOU1INnpuYWUxdF81SzVJYXZTSGpneG1iMF8?oc=5",
+      "publishedAt": "2026-12-31T18:17:00+08:00"
+    },
+    {
+      "title": "Where are the New Year's sea dips happening on the Isle of Man?",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04YXVOQ0ZrVE0tYUswdlBOdVlEQzRnYnFicjdPa2pBUkNiR3JXLVg1a3FGVXgtVllDeHVZeFNEU1hWVERmcHNPcU55MDRtVXBMLVl1OHhJdU1KVms?oc=5",
+      "publishedAt": "2026-12-31T14:11:34+08:00"
     },
     {
       "title": "Maria Costello shares incredible training footage following Isle of Man TT accident",
       "source": "Visordown",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTB2R0J2V0VRZFJHLWd0WE1MdklSdGpUcFh3OEZYcnRmQWxjOFFreXJkZXc0T2tDN0tINVE4eWY0dWREc3hWNjhteVp0dDZtejY1RHNhcFhMODlTcGF0Z1dEX3lSTXBnRGpydkQ3a2JrNFN2UTgwOE5hNzI3Z3EtWXZpT0R6YlR0LXJCYWdLZVFhaVRCRWhMNnNIR2F3WkI0SDdzMVZCRFlrdFczbGRjRw?oc=5",
       "publishedAt": "2026-12-30T20:01:46+08:00"
-    },
-    {
-      "title": "Tributes paid to Manx passengers’ champion",
-      "source": "Isle of Man Today",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN29DSTBQRTdLa2xjUHRjbVF6TGVEVlJSeGVRN2duX1RzNXFvOVhsZy1yRFdma1Rwd3ZJdHNwVURyOTVnWTJDVjZNTmgxWXFsQlVBMFZnSkRZQTJkMVQtRWZ2YmhXSjViSXFOc19UekZvcnVfYmtPSHBnZllWeXNQUW12Q3VDNGJB?oc=5",
-      "publishedAt": "2026-12-30T17:40:45+08:00"
-    },
-    {
-      "title": "El Niño could mean cold end to winter for Isle of Man",
-      "source": "Manx Radio",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTFoa3dOTU51Qzh3cXFVRjBjRGRUNTVBTTZUdFQ4Rk5DNlEtV3VpZXRmbkZ5dzBIY1h4NVlWeDlLeFRwSU1LOE1iMGZGbEFLTHlWVkJvNkdOY2hlRGpZS1VRNlB4QWwwY0FoQjNqQ2pLdldtUEdEOWJZZ1ZxV1NnSG1yUG9YRHRFTEFXQU8zRnhsRDRGZG54dThLZjNDUDhsR1VQSA?oc=5",
-      "publishedAt": "2026-12-29T16:10:00+08:00"
     },
     {
       "title": "Isle of Man: Man who sofa surfed for two years calls for housing action",
@@ -64,18 +76,6 @@
       "source": "Legacy | Obituary",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ3RIX2JxVDNxRFlzTjlsZzFvaVlxaG1vRE4wUWlPekt5YWJ6am96RDdSbkF5emFmc2tZREFyRXZITHg4TWJnOEwwNFowSmhlRUtXRC00enY1NWJlVDFYX21fNVdJVFZzODVzX2p2d3h2Y1BVQnlIYnlMdkRDaFF1ZjlaOHA3elZpWTZ5RTh0RWdwd1FvUHBhSQ?oc=5",
       "publishedAt": "2026-12-29T10:00:03+08:00"
-    },
-    {
-      "title": "Isle of Man (IOM) (EGNS) live arrivals",
-      "source": "Flightradar24",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUDd0R2dDblNiSzY0c1dpWFpfajdkZ3FFOGROdWs2Ukw3bUJDQVNXZWhlVmh6bUNxRm1WQXRJNURMQncyXzdpVmx3YnZ2b2tJZTUzampHbzE5SkR3cTltQi1zQS0yaUZIdmp4Wkt6T04tNXpfRlR0VHNEX0pjaXJzQVpBcXlWMkh4MU05czVCeGpyb29vRnhEdWZhQU5KWUJqd2ZJ?oc=5",
-      "publishedAt": "2026-12-29T08:19:03+08:00"
-    },
-    {
-      "title": "FC Isle of Man sign off 2026 with a victory",
-      "source": "Manx Radio",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0hfelJQMVJ5NDNDWXBlNVhlLTRPWTlRaWFyYmcyekoyWFZFeVhzX09ZVWNvWG9hMHUzTXhRbzdjNWY2LUhBby00SmRKM2lKQjY0ajBySDVtam5CVTdWaW1JUjJFaUVsNUZieVYwc19IeWlnbWNTWkllbFJmRlhzVHFYY2s2enBjZjBzbzltY3dTZl8xcFR1bw?oc=5",
-      "publishedAt": "2026-12-28T23:59:00+08:00"
     }
   ]
 }

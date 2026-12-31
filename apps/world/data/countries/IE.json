@@ -1,7 +1,7 @@
 {
   "iso2": "IE",
   "name": "Ireland",
-  "updatedAt": "2026-12-31T05:02:32+08:00",
+  "updatedAt": "2026-12-31T23:10:18+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,36 @@
   ],
   "headlines": [
     {
+      "title": "Ghana is set to open missions in Ireland, Singapore and Barbados in 2027",
+      "source": "3News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzg3eFk3QWt2SGpNXzZzQ2NuVzYxTDVCd2VNUmlSb2lZV1RaY3hxaG40X1VqeUNSX0xkLTFzNFZyNFlyalQzWVl1b2NHVm0wRnFreTZMZWJuZVdnRUpYZ2NrWExNYW9MUE51ZFR3X19tS2N1RDJPcnkyX2FWRzdlTUQwdUJsQnpLNUE?oc=5",
+      "publishedAt": "2026-12-31T21:53:00+08:00"
+    },
+    {
+      "title": "Snowfall on Irish peaks ahead of risk of rain and snow from Storm Eric on New Year’s Eve",
+      "source": "BreakingNews.ie",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWjBaT2dHZjZyOWc4SDRNMFVObkRIcVEycXlZX016OWpWTERIZ2F5bTBuQ2NJWDJpTlpBLThvMnI0WW1xcU5odXNqSnE1Ul9Ibmk1TnJRNjNyQkxhWTdVNDcyZEdkRVFUOXFIcVZJdEt2YUVBdG5PN01TYkh2c0VEWFNIUUpWQXdNeFdOQTJPZjE5cVozUmdIODdZZHItbTdoblN2OHRnS2lVc19iV3dFSFFlZ0JNVXNSQ0hxd1czQXdhc0NfeG4xY0JzbGZMQ2ZtcXFKX1VB?oc=5",
+      "publishedAt": "2026-12-31T18:54:02+08:00"
+    },
+    {
+      "title": "Dublin family lawyers’ action from Friday to affect new domestic violence, access cases",
+      "source": "The Irish Times",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLVZBZU9vaUhUXzlEUjhHY2tid2JIMG1vdnNjZHlra29lc2w2YjNWVWtfd2ZkOVpCcnBPRGc5MGpwR2RIaGJ2MWFZLXoyZGNsT2RzYVJzWm8yVC1aOFcwQ1daVlQ2Tmk4ZzlMUGpQNjVCU1ZveUJaNmhETDB0cFdmYlM0RmJHQ1IzMXZncjd6TDJGNG5WYnlXamQ5WVZDelNlV1dBYUJZb1NQWUVoT1JmenllNWJUbkd6QjhHdnlTcU9WVHk2ZGdMSTlDQUo?oc=5",
+      "publishedAt": "2026-12-31T16:02:19+08:00"
+    },
+    {
+      "title": "Dublin was once proposed as site of world’s second SkyDome",
+      "source": "Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWmVoaHV4S3JkSkQyak4wSVlUR19xYTh1Zmh1aV9BTUtWRjFiYnZuQXQ5eU94eGs0X2hsS3lJQXhLYnJSdXJXU3otZ3BQanM4SXF1X2VBRlA5TE1HS0w1SzFGRGR6N2lVZkVrdU5KQTJaSnE4VnRYMWd4OEFENjNaakQxTlVlVHdybHhPOG4yRjMtNzVyWU5YaVJ0MlRKbkgxVmFTZUluTU5jb1hzUHpwRWdR?oc=5",
+      "publishedAt": "2026-12-31T13:30:00+08:00"
+    },
+    {
+      "title": "Carducci Quartet in Dublin",
+      "source": "The Journal of Music in Ireland",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LWlFSRkRWV05ueThUT3ZseFUwN0pPa2ttM2JhV1dWNWxkUnZPMm5NQl81VVBhdEhWdUp3SVZ2bGFrUGxGaHFCckpDR21WOGxJUDlWYlhSVGhucWRpRFdmVklfOEFWajV3Wms0aXNfcHhpYTZXblE?oc=5",
+      "publishedAt": "2026-12-31T07:03:03+08:00"
+    },
+    {
       "title": "Dublin | European Boxing Ringside Doctor Course",
       "source": "Boxing Ireland",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yN0Zac3AtSm80RmhEcTZxb0NQTmVUbXItSGpaVVNuV09YMWVBOE9NVmFYYmtURFdQMTlRYWN4QXhLYW1HSVZiUnVUZnZIYlB2ZHRwR2VlbVFZcEhnM1NwQlFpcE80ZnNVakJHWjZycmVCY3dvSDlBaXVQZw?oc=5",
@@ -46,36 +76,6 @@
       "source": "Irish Mirror",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44N1VnUzNPblFobjkwZzlCQ2h3QUlOMVF6cGlSRHpMTUFybjBQcmw2dXkxa1hEdHB2WHJ2UlRVanNiSmkxWkNBRWpxQmF5TlN3SHlSUk93bmlfaUlzVGhINVdRSHlfVUtNNG9mRFZHcHNJbXVZOTlfUWpDNk9KQdIBgwFBVV95cUxNZnZSdVdGYlFpV01STlQ5eVJ4cjhnOUVwWmFoRGF5aXVmRDRveW9HQUs0LXFRbnlBRTM4X0ZPRGNWVVRqSmVueDNRcWtvcFVqV241cHhrdWxuWXdqb3lLMjJSTTlfS2MxOTdjTGVYcHRiSExmbHN2MUxmYk53UWM1VmluMA?oc=5",
       "publishedAt": "2026-12-30T23:04:21+08:00"
-    },
-    {
-      "title": "Where to eat in 2027: Ireland's hot new openings",
-      "source": "RTE.ie",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVDRGVWx0a09nTGtlOEl0QjM0Z1owMVFna3JlWFhFMlQtTnZxVHN6alNDMzNNLVYwcThqWkcwWDBscGZnS2JOVm5zenJyTEMxV0xSSHNGMzliNHlqQkM0SnliNXFxV0RyOEx2YjVlNXZHLTR6SlB2WE5QelJ0a0hDZHR1THp6NVotZ1U2YURzb0FxeV9Oc3JVa2JXOEtSWEJM?oc=5",
-      "publishedAt": "2026-12-30T20:13:45+08:00"
-    },
-    {
-      "title": "Wesco Dublin Earns First Great Place To Work Certification",
-      "source": "StockTitan",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSjh5T3U1Tm1iNldvRmNZV19pWEcxbldBdE5QanNTSVJxdHM5QUVPTk9YSG1kVUV3Sk1WdzkzX3BlTWdiUlZNVFlKWHZmbjlzdlpod1gwV0k3ZGxCWjNZTGdjRW82Njc5SjUySzhSMVkzSnhRTGprNG5UYm95OURnVjFydVpKNTFRYjhDQ2haOVBwMzBXbGpNYVNrWmZxZnJud3lCNw?oc=5",
-      "publishedAt": "2026-12-30T19:00:00+08:00"
-    },
-    {
-      "title": "Bohemians Laya Arena Fixtures 2027: Five Dublin Derbies",
-      "source": "SportsNewsIreland",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMlpfZEJSc3dyNkVBZjlmTWtrdUMyQS1pNFNXRkJxbnp2bEhwZ0t4ZVkyZUNZY09ER1hvTThrVGxMQnpJYVpTdGcxWFhwS1pmVkhYRmZ6al9VRm01OWlfSVJRYm0yeU1NYWlqUktVSHE2Mk1OUDY5dnV6T3dIVEF4dzcwSk53S3lzdTF2WDViRkNHVllFeGl6QVRTWkU3VmtZaGpOQ0V3aw?oc=5",
-      "publishedAt": "2026-12-30T18:21:08+08:00"
-    },
-    {
-      "title": "Border bust-up: Gardaí demand passports on Belfast-Dublin buses despite admitting UK and Irish citizens don’t need ID",
-      "source": "Belfast Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNVURVVFloRFZvTEJzZ3hnZXM4TjNZc3J3bWZmbTRmVTNsSlA1emREd1FZMURaRWtlYWFOTUxSRXI3UThWQTUtd0ZNcjdWMm5SWXdXWWlrVEpnME5WbGNrbUZyTF9xdWViMTJrR2xNMWpEcDFXYmdCZXNOOThTYUs2V0VSOTc0QkZ2RzhaTFBseUtSMUJTTWhuTW10OHkzcXlUTF9Lc2JYVWZuSV9VYlFRWmFuVWdqMGZxd181Ti1ZVDEwMW14ZU5NTmVXWnczbnRFUWhUcXJyZllkdVF1NFJ6YV9vNmhMcUpVNzJ5eGlQZVJFUFowWHlOa2k3c1F6c29jT05yWUF3UlNCa0N3ZFZmaTA2OXk4ZzFY?oc=5",
-      "publishedAt": "2026-12-30T15:38:00+08:00"
-    },
-    {
-      "title": "State Papers: Fifa accused of ‘scandalous’ interference in Northern Ireland players’ passport rights",
-      "source": "Belfast Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYkJSQk9JbE0xVUp3WllwcVFPTWpERWxKdVdVVU0wZTZkQVo3TDFWeU5TM2l1eUV1cXNPNlBuamx2SlVIbGcwZVJ0VHoxS2R2T1dFWDhtempRTVdaMW5XcVlqY1MxNTdRUHhHUkRNendVMklXVDFQYmxIR0xyM3RhWTY5dXFWd296eUlBVjhQSUNXdlFFVF8tYi1yRkI3bmJ1RUxPVENHWFdpQWlLUkNINWJGTmlhcjhVQWhuYmxENkpvTFZCLUNqczRyT0FHdUxKMF82UHhSb2p2REtYRjl1bHIycm9idEViUUNZWE5QYTJyaVF0bTdwN0xUQWlmOTg?oc=5",
-      "publishedAt": "2026-12-30T15:21:00+08:00"
     }
   ]
 }
