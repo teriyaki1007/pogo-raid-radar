@@ -1,12 +1,12 @@
 {
   "meta": {
     "asOf": "2026-12-31",
-    "asOfLabel": "31 Dec 2026 ~6:30 AM HKT (Therian 5★, Mega Falinks, and new 3★ live worldwide; Lugia 5★ and Mega Glalie ended worldwide; Therian Raid Hour ended in UTC−3:30+, live UTC−4, upcoming UTC−5 and west)",
+    "asOfLabel": "31 Dec 2026 ~10:30 PM HKT (Therian Raid Hour ended worldwide; Therian 5★, Mega Falinks, and new 3★ still live worldwide)",
     "timezoneNote": "All times are local to the player unless noted.",
     "tagline": "Raids, eggs & Team GO Rocket — CPs, shinies, and lineups at a glance.",
     "callout": {
       "urgent": true,
-      "text": "Morning refresh 31 Dec 2026 ~6:30 AM HKT: Therian Tornadus, Thundurus, and Landorus 5★ and Mega Falinks (Wed 30 Dec 6:00 AM – Tue 5 Jan 2027 10:00 PM local) are LIVE worldwide after 6:00 AM local Wednesday, including UTC−12 and remaining western time zones. New 3★ Galarian Mr. Mime, Aggron, and Hisuian Avalugg follow the same start (Leek Duck), replacing Primeape, Alolan Raichu, and Absol, which have now ENDED worldwide after 6:00 AM local Wednesday, including UTC−12 and remaining western time zones. Lugia 5★ and Mega Glalie (Wed 23 Dec 6:00 AM – Tue 29 Dec 10:00 PM local) have ENDED worldwide after 10:00 PM local Tuesday, including the Americas, Alaska, Hawaii, and remaining western time zones. Therian Raid Hour (Wed 30 Dec 6:00–7:00 PM local) has ended in UTC−3:30 and east, including Hong Kong, after 7:00 PM local Wednesday; it is LIVE in UTC−4, and upcoming in UTC−5 and west, where it begins at 6:00 PM local Wednesday. New Year's 2027 (Tue 29 Dec 10:00 AM – Mon 4 Jan 2027 8:00 PM local) 1★ Party Top Hat Pikachu, Ribbon Jigglypuff, and New Year's Hat Hoothoot and the New Year's 2 km baby Pokémon Eggs stay LIVE worldwide. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay listed through Tue 5 Jan 2027 10:00 PM local (Leek Duck event page). Eggs and Rocket lineups unchanged (Leek Duck eggs still Updated Dec 13; Rocket still Updated Oct 2; Giovanni still not confirmed active)."
+      "text": "Evening refresh 31 Dec 2026 ~10:30 PM HKT: Therian Raid Hour (Wed 30 Dec 6:00–7:00 PM local) has now ENDED worldwide after 7:00 PM local Wednesday, including the Americas, Alaska, Hawaii, and remaining western time zones. Therian Tornadus, Thundurus, and Landorus 5★ and Mega Falinks (Wed 30 Dec 6:00 AM – Tue 5 Jan 2027 10:00 PM local) stay LIVE worldwide. New 3★ Galarian Mr. Mime, Aggron, and Hisuian Avalugg stay LIVE worldwide (Leek Duck + GO Hub). New Year's 2027 (Tue 29 Dec 10:00 AM – Mon 4 Jan 2027 8:00 PM local) 1★ Party Top Hat Pikachu, Ribbon Jigglypuff, and New Year's Hat Hoothoot and the New Year's 2 km baby Pokémon Eggs stay LIVE worldwide. Shadow Dialga 5★ and Shadow 1★ Dratini, Cacnea, and Inkay and Shadow 3★ Onix, Lapras, and Stantler stay listed through Tue 5 Jan 2027 10:00 PM local (Leek Duck event page). Eggs and Rocket lineups unchanged (Leek Duck eggs still Updated Dec 13; Rocket still Updated Oct 2; Giovanni still not confirmed active)."
     },
     "legend": {
       "standard": {
@@ -10580,10 +10580,10 @@
     },
     {
       "id": "raid-hour-therians-dec30",
-      "when": "Wed 30 Dec 6:00–7:00 PM local (ENDED in UTC−3:30 and east, including Hong Kong, after 7:00 PM local Wednesday; LIVE in UTC−4; upcoming in UTC−5 and west, where it begins at 6:00 PM local Wednesday)",
-      "title": "Raid Hour: Therian Tornadus, Thundurus, and Landorus (ended in UTC−3:30+; live UTC−4; upcoming further west)",
-      "impact": "Denser 5★ Therian Tornadus, Thundurus, and Landorus raids Wed 30 Dec 6:00–7:00 PM local (Leek Duck). As of this 31 Dec ~6:30 AM HKT refresh, Raid Hour has ENDED in UTC−3:30 and east, including Hong Kong, after 7:00 PM local Wednesday; LIVE in UTC−4; upcoming in UTC−5 and west, where it begins at 6:00 PM local Wednesday. The Therian 5★ window runs through Tue 5 Jan 2027 10:00 PM local.",
-      "urgent": true
+      "when": "Wed 30 Dec 6:00–7:00 PM local (ENDED worldwide after 7:00 PM local Wed 30 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones)",
+      "title": "Raid Hour: Therian Tornadus, Thundurus, and Landorus (ENDED worldwide)",
+      "impact": "Denser 5★ Therian Tornadus, Thundurus, and Landorus raids Wed 30 Dec 6:00–7:00 PM local (Leek Duck). As of this 31 Dec ~10:30 PM HKT refresh, Raid Hour has now ended worldwide after 7:00 PM local Wed 30 Dec, including the Americas, Alaska, Hawaii, and remaining western time zones. The Therian 5★ window runs through Tue 5 Jan 2027 10:00 PM local.",
+      "urgent": false
     },
     {
       "id": "mega-latios-jan6",
