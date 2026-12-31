@@ -1,7 +1,7 @@
 {
   "meta": {
-    "asOf": "2026-12-30",
-    "asOfLabel": "30 Dec 2026 ~6:30 AM HKT (New Year's 2027 2 km baby pool live worldwide; seasonal pools otherwise unchanged, Leek Duck still Updated Dec 13)",
+    "asOf": "2027-01-01",
+    "asOfLabel": "1 Jan 2027 ~6:30 AM HKT (New Year's Day Daily Adventure Egg live in UTC+2 and east, including Hong Kong; not started yet in UTC+1 and west; New Year's 2 km baby pool still live worldwide; seasonal pools unchanged, Leek Duck still Updated Dec 13)",
     "season": "Daydream Destinations",
     "seasonWindow": "Tue 1 Dec 2026 10:00 AM – Mon 1 Mar 2027 10:00 AM local",
     "sources": [
@@ -59,7 +59,8 @@
       "14 Dec 2026 ~10:30 PM HKT: Adventure Sync egg pools updated from the Leek Duck chart dated Dec 13. Other distance pools unchanged. Upcoming New Year's 2027 2 km baby pool still noted, not live.",
       "26 Dec 2026 ~6:30 AM HKT refresh: seasonal pools still match Leek Duck (Updated Dec 13, 2026) and ScrapedDuck. Chingling Hatch Day is TODAY Sat 26 Dec 11:00 AM–5:00 PM local — live in UTC+13 and east, later today in UTC+12 and west including Hong Kong. Not a seasonal pool species change.",
       "26 Dec 2026 ~10:30 PM HKT refresh: seasonal pools still match Leek Duck (Updated Dec 13, 2026) and ScrapedDuck. Chingling Hatch Day (Sat 26 Dec 11:00 AM–5:00 PM local) has ended in UTC+3 and east, including Hong Kong, after 5:00 PM local Saturday; still live in UTC−3:30 through UTC+2; not started yet in UTC−4 and west. Not a seasonal pool species change.",
-      "27 Dec 2026 ~6:30 AM HKT refresh: seasonal pools still match Leek Duck (Updated Dec 13, 2026) and ScrapedDuck. Chingling Hatch Day (Sat 26 Dec 11:00 AM–5:00 PM local) has ended in UTC−5 and east, including Hong Kong, after 5:00 PM local Saturday; still live in UTC−11 through UTC−6; not started yet in UTC−12. Not a seasonal pool species change."
+      "27 Dec 2026 ~6:30 AM HKT refresh: seasonal pools still match Leek Duck (Updated Dec 13, 2026) and ScrapedDuck. Chingling Hatch Day (Sat 26 Dec 11:00 AM–5:00 PM local) has ended in UTC−5 and east, including Hong Kong, after 5:00 PM local Saturday; still live in UTC−11 through UTC−6; not started yet in UTC−12. Not a seasonal pool species change.",
+      "1 Jan 2027 ~6:30 AM HKT refresh: New Year's Day Daily Adventure Egg starts Fri 1 Jan 2027 12:00 AM local (Leek Duck New Year's 2027 + GO Hub). LIVE in UTC+2 and east, including Hong Kong; not started yet in UTC+1 and west. Common tier Larvesta and Snom; rare tier the usual First Partner Pokémon (GO Hub). Seasonal distance pools unchanged."
     ]
   },
   "eggs": [
@@ -918,6 +919,335 @@
           "shiny": true
         }
       ]
+    },
+    {
+      "id": "1km-daily-adventure-new-years-2027",
+      "distanceKm": 1,
+      "label": "New Year's Day Daily Adventure Egg — 1 km",
+      "source": "Daily Adventure Egg, granted on first login on Fri 1 Jan 2027 (Level 15+), in its own incubator",
+      "window": "Fri 1 Jan 2027 12:00 AM – 11:59 PM local (LIVE in UTC+2 and east, including Hong Kong, after 12:00 AM local Friday; not started yet in UTC+1 and west, where it begins at 12:00 AM local Friday; GO Hub lists the end as 11:59 PM local Friday; Leek Duck says it may only be available for one day)",
+      "incomplete": false,
+      "pokemon": [
+        {
+          "name": "Larvesta",
+          "pokeapiId": 636,
+          "sprite": {
+            "pokeapiId": 636,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/636.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/636.png",
+          "shiny": true,
+          "notes": "Common tier (GO Hub)"
+        },
+        {
+          "name": "Snom",
+          "pokeapiId": 872,
+          "sprite": {
+            "pokeapiId": 872,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/872.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/872.png",
+          "shiny": true,
+          "notes": "Common tier (GO Hub)"
+        },
+        {
+          "name": "Bulbasaur",
+          "pokeapiId": 1,
+          "sprite": {
+            "pokeapiId": 1,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Charmander",
+          "pokeapiId": 4,
+          "sprite": {
+            "pokeapiId": 4,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Squirtle",
+          "pokeapiId": 7,
+          "sprite": {
+            "pokeapiId": 7,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Chikorita",
+          "pokeapiId": 152,
+          "sprite": {
+            "pokeapiId": 152,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/152.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Cyndaquil",
+          "pokeapiId": 155,
+          "sprite": {
+            "pokeapiId": 155,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/155.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Totodile",
+          "pokeapiId": 158,
+          "sprite": {
+            "pokeapiId": 158,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/158.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Treecko",
+          "pokeapiId": 252,
+          "sprite": {
+            "pokeapiId": 252,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/252.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Torchic",
+          "pokeapiId": 255,
+          "sprite": {
+            "pokeapiId": 255,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/255.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/255.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Mudkip",
+          "pokeapiId": 258,
+          "sprite": {
+            "pokeapiId": 258,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/258.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Turtwig",
+          "pokeapiId": 387,
+          "sprite": {
+            "pokeapiId": 387,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/387.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Chimchar",
+          "pokeapiId": 390,
+          "sprite": {
+            "pokeapiId": 390,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/390.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Piplup",
+          "pokeapiId": 393,
+          "sprite": {
+            "pokeapiId": 393,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/393.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Snivy",
+          "pokeapiId": 495,
+          "sprite": {
+            "pokeapiId": 495,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/495.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/495.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Tepig",
+          "pokeapiId": 498,
+          "sprite": {
+            "pokeapiId": 498,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/498.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/498.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Oshawott",
+          "pokeapiId": 501,
+          "sprite": {
+            "pokeapiId": 501,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/501.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/501.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Chespin",
+          "pokeapiId": 650,
+          "sprite": {
+            "pokeapiId": 650,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/650.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Fennekin",
+          "pokeapiId": 653,
+          "sprite": {
+            "pokeapiId": 653,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/653.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/653.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Froakie",
+          "pokeapiId": 656,
+          "sprite": {
+            "pokeapiId": 656,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/656.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/656.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Rowlet",
+          "pokeapiId": 722,
+          "sprite": {
+            "pokeapiId": 722,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/722.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Litten",
+          "pokeapiId": 725,
+          "sprite": {
+            "pokeapiId": 725,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/725.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/725.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Popplio",
+          "pokeapiId": 728,
+          "sprite": {
+            "pokeapiId": 728,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/728.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/728.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Grookey",
+          "pokeapiId": 810,
+          "sprite": {
+            "pokeapiId": 810,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/810.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/810.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Scorbunny",
+          "pokeapiId": 813,
+          "sprite": {
+            "pokeapiId": 813,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/813.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/813.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Sobble",
+          "pokeapiId": 816,
+          "sprite": {
+            "pokeapiId": 816,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/816.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/816.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Sprigatito",
+          "pokeapiId": 906,
+          "sprite": {
+            "pokeapiId": 906,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/906.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Fuecoco",
+          "pokeapiId": 909,
+          "sprite": {
+            "pokeapiId": 909,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/909.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/909.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        },
+        {
+          "name": "Quaxly",
+          "pokeapiId": 912,
+          "sprite": {
+            "pokeapiId": 912,
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/912.png"
+          },
+          "fallbackSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/912.png",
+          "shiny": true,
+          "notes": "Rare tier — usual First Partner Pokémon (GO Hub)"
+        }
+      ]
     }
   ],
   "eventEggs": [
@@ -983,7 +1313,103 @@
           "name": "Toxel"
         }
       ]
+    },
+    {
+      "id": "new-years-2027-daily-adventure-egg",
+      "label": "New Year's Day Daily Adventure Egg — 1 km",
+      "distanceKm": 1,
+      "window": "Fri 1 Jan 2027 12:00 AM – 11:59 PM local (LIVE in UTC+2 and east, including Hong Kong, after 12:00 AM local Friday; not started yet in UTC+1 and west, where it begins at 12:00 AM local Friday; GO Hub lists the end as 11:59 PM local Friday; Leek Duck says it may only be available for one day)",
+      "source": "Leek Duck New Year's 2027 + GO Hub (31 Dec 2026)",
+      "pokemon": [
+        {
+          "name": "Larvesta"
+        },
+        {
+          "name": "Snom"
+        },
+        {
+          "name": "Bulbasaur"
+        },
+        {
+          "name": "Charmander"
+        },
+        {
+          "name": "Squirtle"
+        },
+        {
+          "name": "Chikorita"
+        },
+        {
+          "name": "Cyndaquil"
+        },
+        {
+          "name": "Totodile"
+        },
+        {
+          "name": "Treecko"
+        },
+        {
+          "name": "Torchic"
+        },
+        {
+          "name": "Mudkip"
+        },
+        {
+          "name": "Turtwig"
+        },
+        {
+          "name": "Chimchar"
+        },
+        {
+          "name": "Piplup"
+        },
+        {
+          "name": "Snivy"
+        },
+        {
+          "name": "Tepig"
+        },
+        {
+          "name": "Oshawott"
+        },
+        {
+          "name": "Chespin"
+        },
+        {
+          "name": "Fennekin"
+        },
+        {
+          "name": "Froakie"
+        },
+        {
+          "name": "Rowlet"
+        },
+        {
+          "name": "Litten"
+        },
+        {
+          "name": "Popplio"
+        },
+        {
+          "name": "Grookey"
+        },
+        {
+          "name": "Scorbunny"
+        },
+        {
+          "name": "Sobble"
+        },
+        {
+          "name": "Sprigatito"
+        },
+        {
+          "name": "Fuecoco"
+        },
+        {
+          "name": "Quaxly"
+        }
+      ]
     }
   ],
-  "eventEggsNote": "No event egg override is published for Tropical Paradise (official event page + Leek Duck). Daydream Destinations seasonal distance pools apply to eggs obtained after 10:00 AM local Tue 1 Dec and are now live worldwide. Egg contents are fixed at pickup — eggs obtained before the season start still hatch the previous Twilight Trails pool. New Year's 2027 (Tue 29 Dec 10:00 AM – Mon 4 Jan 2027 8:00 PM local; official published 7 Dec + Leek Duck) — LIVE worldwide after 10:00 AM local Tue 29 Dec, including UTC−12 and remaining western time zones. During the event, 2 km Eggs list these Pokémon: Pichu, Cleffa, Igglybuff, Togepi, Tyrogue, Smoochum, Elekid, Magby, Azurill, Wynaut, Budew, Chingling, Bonsly, Happiny, Munchlax, Riolu, Mantyke, and Toxel. Other Daydream Destinations seasonal distance pools are unchanged; egg contents are fixed at pickup. Chingling Hatch Day (Sat 26 Dec 2026 11:00 AM – 5:00 PM local; official + Leek Duck) — ENDED worldwide after 5:00 PM local Saturday, including the Americas, Alaska, Hawaii, and remaining western time zones. Chingling hatches much more frequently from 2 km Eggs collected during the event, with an increased chance of hatching Shiny Chingling, 2× Candy from hatching Eggs, 1/2 Egg Hatch Distance (1/4 with the paid Timed Research ticket), and an increased chance of receiving 2 km Eggs from PokéStops. These hatch bonuses do not stack with Winter Holiday. Seasonal distance pools are otherwise unchanged; egg contents are fixed at pickup. Upcoming: Winter Marathon: Warming Up (Tue 5 Jan 10:00 AM – Mon 11 Jan 2027 8:00 PM local; official published 16 Dec) lists these Pokémon from 5 km Eggs: Galarian Farfetch’d, Tyrogue, Riolu, and Clobbopus (Shiny Clobbopus debut). Egg contents are fixed at pickup. Upcoming: Pokémon GO Tour: Alola (Leek Duck event pages) — in-person Kaohsiung and Los Angeles (Fri 19–Sun 21 Feb 2027, venue only) and Global (Sat 27–Sun 28 Feb 2027, all Trainers): 2 km Eggs Alolan Sandshrew, Alolan Vulpix, Alolan Diglett, Alolan Meowth, Alolan Geodude, Alolan Grimer, Exeggcute, Cubone, and Pichu; 5 km Eggs Rockruff, Salandit, Turtonator, Drampa, and Dhelmise; 10 km Eggs Oricorio (Baile, Pom-Pom, Pa’u, and Sensu Styles) and Comfey (Shiny Comfey debut)."
+  "eventEggsNote": "No event egg override is published for Tropical Paradise (official event page + Leek Duck). Daydream Destinations seasonal distance pools apply to eggs obtained after 10:00 AM local Tue 1 Dec and are now live worldwide. Egg contents are fixed at pickup — eggs obtained before the season start still hatch the previous Twilight Trails pool. New Year's 2027 (Tue 29 Dec 10:00 AM – Mon 4 Jan 2027 8:00 PM local; official published 7 Dec + Leek Duck) — LIVE worldwide after 10:00 AM local Tue 29 Dec, including UTC−12 and remaining western time zones. During the event, 2 km Eggs list these Pokémon: Pichu, Cleffa, Igglybuff, Togepi, Tyrogue, Smoochum, Elekid, Magby, Azurill, Wynaut, Budew, Chingling, Bonsly, Happiny, Munchlax, Riolu, Mantyke, and Toxel. Other Daydream Destinations seasonal distance pools are unchanged; egg contents are fixed at pickup. Chingling Hatch Day (Sat 26 Dec 2026 11:00 AM – 5:00 PM local; official + Leek Duck) — ENDED worldwide after 5:00 PM local Saturday, including the Americas, Alaska, Hawaii, and remaining western time zones. Chingling hatches much more frequently from 2 km Eggs collected during the event, with an increased chance of hatching Shiny Chingling, 2× Candy from hatching Eggs, 1/2 Egg Hatch Distance (1/4 with the paid Timed Research ticket), and an increased chance of receiving 2 km Eggs from PokéStops. These hatch bonuses do not stack with Winter Holiday. Seasonal distance pools are otherwise unchanged; egg contents are fixed at pickup. Upcoming: Winter Marathon: Warming Up (Tue 5 Jan 10:00 AM – Mon 11 Jan 2027 8:00 PM local; official published 16 Dec) lists these Pokémon from 5 km Eggs: Galarian Farfetch’d, Tyrogue, Riolu, and Clobbopus (Shiny Clobbopus debut). Egg contents are fixed at pickup. Upcoming: Pokémon GO Tour: Alola (Leek Duck event pages) — in-person Kaohsiung and Los Angeles (Fri 19–Sun 21 Feb 2027, venue only) and Global (Sat 27–Sun 28 Feb 2027, all Trainers): 2 km Eggs Alolan Sandshrew, Alolan Vulpix, Alolan Diglett, Alolan Meowth, Alolan Geodude, Alolan Grimer, Exeggcute, Cubone, and Pichu; 5 km Eggs Rockruff, Salandit, Turtonator, Drampa, and Dhelmise; 10 km Eggs Oricorio (Baile, Pom-Pom, Pa’u, and Sensu Styles) and Comfey (Shiny Comfey debut). New Year's Day Daily Adventure Egg (Fri 1 Jan 2027 12:00 AM – 11:59 PM local; Leek Duck + GO Hub) — LIVE in UTC+2 and east, including Hong Kong, after 12:00 AM local Friday; not started yet in UTC+1 and west, where it begins at 12:00 AM local Friday. This is a separate 1 km Daily Adventure Egg, not a change to the seasonal 1 km PokéStop pool. GO Hub: common tier Larvesta and Snom; rare tier the usual First Partner Pokémon (Bulbasaur, Charmander, Squirtle, Chikorita, Cyndaquil, Totodile, Treecko, Torchic, Mudkip, Turtwig, Chimchar, Piplup, Snivy, Tepig, Oshawott, Chespin, Fennekin, Froakie, Rowlet, Litten, Popplio, Grookey, Scorbunny, Sobble, Sprigatito, Fuecoco, Quaxly). Hatching it awards 20,270 XP. Leek Duck says it may only be available for one day. Both Larvesta and Snom can be shiny (GO Hub); no shiny rate published."
 }
