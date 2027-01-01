@@ -1,7 +1,7 @@
 {
   "iso2": "KE",
   "name": "Kenya",
-  "updatedAt": "2027-01-01T11:08:43+08:00",
+  "updatedAt": "2027-01-01T17:11:18+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,52 +30,52 @@
   ],
   "headlines": [
     {
-      "title": "The nurse on the frontline of Kenya’s Ebola and Mpox response",
+      "title": "Major Road Accidents That Happened in Kenya in 2026",
+      "source": "Nairobi Leo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGJaUnlhOWU0eWkyVE1xTFRFSG5MNWZmV19ZTDA2VWRTNTAyN0NVNzVvM1lzUlBVUDV4Z2dWd1ZEMWdDYnRJWklHVG0tRlRwTHFjWE5tdzhVNkk2VmR0V3ZpTnYzVFpXQ0xrM1I2aFhKRDdHZjRjanhNR09ockNfT0ZtRVdVWGV1bjlVNWIyRFFtMjdBbjRMelhma29XNm9X?oc=5",
+      "publishedAt": "2027-01-01T17:00:00+08:00"
+    },
+    {
+      "title": "Kenya Police shootings: When can officers open fire?",
+      "source": "Pulse Kenya",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdjUxWEpVaGt1a3lGMEg5SFhLTzAtZEhNNWVKOGJSZklnTTN5QkVsTmV6d1RhMnJJLXA2Z19vUjlwN1M2YndCMDJzOWNaNnhRVkYtOURQQk5wZ2pKNkF4dDdjOV85emVLNEJweGRDWVJRN2hlRmJFZXViUlNRS1JDS2swMFFaR0VjREpYM1F4Um5KMUt2OFU3SWtNbnJhNGczYnc?oc=5",
+      "publishedAt": "2027-01-01T16:58:33+08:00"
+    },
+    {
+      "title": "Kenya to host 2028 Commonwealth summit",
+      "source": "Pulse Kenya",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOG83QWl2SVlFaUhNcE9JTEtJeG1WQmVZX09tdlNsUWQ4bzdJbmgzekFPQ2JQR2l1SUREUDctOTkxZkhrV1JTTzJ6anZvMHowLUZsZWhNOTZaSEtVc04wSWZpSTV2RmxuLWx1ekhEUTlqbWJYSkVDODhXNnhadDIzTkRBZjRqSHV0cHV5MDNEbnN3QQ?oc=5",
+      "publishedAt": "2027-01-01T16:48:45+08:00"
+    },
+    {
+      "title": "Kenya selected to host 2028 Commonwealth Heads of Government Meeting",
+      "source": "KBC Digital",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2VfYWxWelg5UW41c2R5XzhmdHI2Q3dxd1BXYlh0YkxGVTBQMDNTVW5hay12Qm5VdFY2djBYS1R3cEdodlVhcVpGV0tjRlcxaERRYzl1YUQyVE5aSmtiOUV4d1RaSzN3VGtVZDNJNlRMTF9BX2MxUFlpdDNBdE5iQWJPUmRNNml3aUQxUW10SWFXOXhOMVE?oc=5",
+      "publishedAt": "2027-01-01T16:28:02+08:00"
+    },
+    {
+      "title": "Kenya selected to host CHOGM in 2028",
+      "source": "igihe",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92TmREd2p2amJvQTlaS1JOODBhNURrVk5UYjd5ZUJ3OVdhZHgtdmY4TFpOWFkxVGJtZG40dU9ReVZ2V2NPOVhlS3RZMS1LeXlXbjNkRTUwT2JuWXV4ZjJUNUtCeWpPdXpoYVhFNnhOTHQwaEVySEhmOU5B?oc=5",
+      "publishedAt": "2027-01-01T16:27:13+08:00"
+    },
+    {
+      "title": "Speaker Wetang’ula calls for national unity as Kenya ushers in 2027",
+      "source": "KBC Digital",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYmdiR2ZTWnRFbmFRZWVkaTJQY28xREhFMGFHNl9rdzFmTDJSNllZVG1MZzl1cGJLS0hYV0FNZEJfZVg4U0ZDLUJtOWZ1Q0JGV1JLVXJPRkdqZXo4WkhFd0RTc00xZklSYVRMczV6SjNOUWFfUDh5R2s3clBaVTNzSEVIcWRHWGl3MUlmRW43WlNpek0?oc=5",
+      "publishedAt": "2027-01-01T16:25:45+08:00"
+    },
+    {
+      "title": "Former Attorney-General Muturi urges ICC, UN to monitor Kenya over alleged rights violations",
       "source": "Daily Nation",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWkh3dlRRaWgxeDBfeGxsYnZ1SGtoNnZEMldhTkxkMmxVam9iOVhudUtIaTNPNFlrZ3VIQ2JiYi1PUW55emNKcjlqVDV3cUR5Vko4YlFjMU5iZkhaeklHQ0FaVGttZXF0X2JiUnRjTzRtX1lqRUltVmw5LXBXeXMxUlVtMFF5cEZWR01mb3JrZ1VNN0hCLUMwdmxhNkVPR1NBRENYaW5TZDg?oc=5",
-      "publishedAt": "2027-01-01T11:00:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNalZxZzgxVVl3Z21FNllqWDRUYnVyX0IzYlhBeWpjTU1CNVlCbUdCVnNWOVRxTTFWMV95VjhQeTI3dGdqNWVBc0hVRmhLZ3Qza3lrTWhJWlh2bHV5TksyZU1xVzlTb2c0aHNWckp5M2lRYmtkbkZ3RUdsTlk4VHFxOHBtcUxwYXlzMVhZaTFqdHpNXzIxc2dmdVA5MDFvSDdUYlA4N3ljM21zV1hidV9vTDdqdGg2bl8zUVVKZlF3UzROQ3MxeTBjdGlBN2o4dU5EVTBYTngxRGRZUQ?oc=5",
+      "publishedAt": "2027-01-01T16:00:00+08:00"
     },
     {
-      "title": "Afcon, World Athletics Championships headline a busy sports year for Kenya",
+      "title": "Kenya’s eucalyptus dilemma: Why the fight is more complicated than cutting down trees",
       "source": "Daily Nation",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYm5TZkwyQUw0OWFMT2FGT1MyX294SWdFbnR4UUtUWmYxN0xZNmpUYXpDa0ZfOEc1bmRRSjFxeVNJeVhEUXBjN1RuTzdYb3dQejMzNnZQeUdEREkzclZRNDFjamlzTUxNV0tiZGJnakYwOU1QMTlLRkFva1JFb3N6NW9HYUpwVnctWkZmVUV3U05LUURyUTR6YjQyWUpzOFZHUUt3ZFlMLVlNT2s1enFVOUdPa0hScHM1c2RtLURvTl92ekt1SEE2cHBBMA?oc=5",
-      "publishedAt": "2027-01-01T11:00:00+08:00"
-    },
-    {
-      "title": "Kenya aid cuts deepen refugee hunger",
-      "source": "GhanaWeb",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTHd4T0xIOWhLOS1lY0EzY0lMWFNRTFpNbzU4TGFKS1VhTmRUVFRpbURvcVNhNDZLLWo5N3JvRm9DbnBudlRhdXU3QXRHSFowTGpkbjJkaC1RelNONTZmZ3dKMDEyZlhMQlJVbll4ODFuU0NZb1I5Vl9iamY4ZmlTV0RiVGprNWdfamlpMkkyQjNvMllX?oc=5",
-      "publishedAt": "2027-01-01T10:54:26+08:00"
-    },
-    {
-      "title": "Kenya Approves Co-operative Bank Restructuring, Clearing the Way for a Regional Holding Company",
-      "source": "The Voice of Africa",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU3o2eWxUSHpLWllNanpRN2FZWDl1VjhBSm1SSUxUWHBwQ0xuSHJTRUJFSVF0dVNuZFlWYjdRQjJlWXJzdXEzelFXaDBxVFNUWGVwdEhDNWNmV096YWJaSVZ2cDBLZUFoWDdIS3F2RUZBbXlRMVF4N1NhUHhsYkxlOUYyXzFFdTdSVkVybC1hNW9Wc0JqRzEyclZFVkc?oc=5",
-      "publishedAt": "2027-01-01T09:56:19+08:00"
-    },
-    {
-      "title": "New Year celebrations in Kenya",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR0V1NVdZc2V5ZFY1ZVVQNDNvNGxpWXdWNklWcDhERklXM2w3RkJ3bm5vRlpNdTVxQ1hYNHNKdW1UVmFwampGNHRGRU5PYXRxOHVfLXRVeTRUYkNTRE93RVVWbUp2QzY2TkwwTEJ0OTBob3UxRXh0bDREUzZnOVRSRTAwSDlPZw?oc=5",
-      "publishedAt": "2027-01-01T09:49:22+08:00"
-    },
-    {
-      "title": "Video: Fireworks light up Nairobi’s skyline as Kenya welcomes 2027",
-      "source": "livetube.tv",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUGJ1VVRNVU1Jd1VOUmJqNGs0ZkYtSUh0bU9BclNIa0c3S3NPaUhxZ2pNWDkyUkg3M0d3VzBjOXBGQVFnczhVdTVRdkR0aU5lX2JSZzRRcWZSMDQ3RW9ObHItM1p0VndhVlNUbUhSTXFmMDFaa0RQRmJPWmVOdmJtOHgyT1RMTW5VZEtXTkFHa0I4UzN3SmNDWA?oc=5",
-      "publishedAt": "2027-01-01T09:46:06+08:00"
-    },
-    {
-      "title": "Fireworks light up Nairobi’s skyline as Kenya welcomes 2027",
-      "source": "Shoreline Media Group",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYXcyVW45NllzMElVaXhiVzBLSnJhY2ZIOHdINTR5TDJmMGJtQ1lOb1V2VXFfY1Zma2FEY2ZxVmtWLVh6LXlXeVBGbldLVkNNNndaSUJJV3piTXBjX0pPeGVjdkR5WnRjUEVrdi1WVHpFUHZjZzAyOEhlQVZ5ak5IZWlaYjhYTUNnMUdmV2ZESFRKaEk5VUR0ampKZktqQ0liUm9DdXBHeWJVZTFRZ0tDcGpjRmoxWGhMaEtTZ2c5aTg4dlhpQS1DRXp6N01obTBtR3N1aU11dFdIek1GY1pTSTlyTHVPUGM3Rmd6MkZqcndiNWJoVVRMRkFR?oc=5",
-      "publishedAt": "2027-01-01T09:36:30+08:00"
-    },
-    {
-      "title": "United States: Department of Justice Secures Denaturalization of Kenya-Born Former Marine Discharged for Possessing Indecent Images of Minors",
-      "source": "The St Kitts Nevis Observer",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcUxRY09qb2Y2VjhNc2JUTXFfdmhWNERLdWV0SWxCM1VwcHdkcE1vT1hCaDJNQlREWVB4cFN3T0dESlJqaEI1NHI2M2VDVm1XWFZ0N2duQVRwOFBTdzBZaGZFYV9HUHJMOXN1NUNSWHUwb0VpTjN3dGNPVy1RclNwbjd3NURnUEI2dkN2MTFKczdWSzdxTkVsSDRHSkpQeExtd2FDbEt6SzF4S29TZXp1UndMSkgyWWlPX3d3SkN5RlFFOUQtb0ZwTUN3ZGUxMFVwODlSY0U0MFotN3BLT2RwdzBtWTRjcHpQOFFyTWlKcE5JM2RFY0N3MEU3VXBpSjFic3M5RElyYlJWMDk4eWc?oc=5",
-      "publishedAt": "2027-01-01T09:32:36+08:00"
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanZXd0YzZDMtWHZLZEFFaG1acEtEVjV5alNaQWRqSVM5UzhxQ1RjN1FvX0dNdTZjTWxiYl91aWlBSG8tZ05hV1N2eC1yUU05cTlTNW9PMC16OFFmak5wTGRfUkptUlViVE80R2UtQi1XTy12bFBaV3QzSkx0MnhXX1dfUUoyX3hUcG41T0JNVFMwNUNlMW9lMmFfYmI4aU0wZ2pGcXNneDdCblF6MVJGSHBULVVtVUhzRUhaSVhGbjktZEdUcFBxaA?oc=5",
+      "publishedAt": "2027-01-01T16:00:00+08:00"
     }
   ]
 }

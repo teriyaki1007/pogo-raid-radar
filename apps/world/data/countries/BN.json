@@ -1,7 +1,7 @@
 {
   "iso2": "BN",
   "name": "Brunei",
-  "updatedAt": "2027-01-01T11:08:43+08:00",
+  "updatedAt": "2027-01-01T17:11:18+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,18 @@
   ],
   "headlines": [
     {
+      "title": "Unique Bruneian communication culture highlighted at public speaking workshop",
+      "source": "The Star",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0hzTXpMc2NfWDV5aVBVZlAwaVlsbXRmTGpOUDZ1NjZuTjU0c3ZMdmFabWljNzJKdnRvNEpCeEZlSDZwcjBCM0xzSVN6THJsMUw3Z3F1RTRFZ3hCZ1V1bVJJa1h2YTdJU0dMekN4QjFvb2h2SEFsYmZ5bVNrd3QxMTI1TjBXeEV5QzllNDBtTm5fTHdsbXYyRW43UDBQczVEY0xzWkk5VEotc3hqOUJlRU03Ym1BLUVXWHZ6VjRJcmtZTVBwQ0FaVU90NEpGUHUzN0tHVjJXbw?oc=5",
+      "publishedAt": "2027-01-01T15:50:00+08:00"
+    },
+    {
+      "title": "Brunei issues 27 compound fines for telecommunications offences in 2026",
+      "source": "The Star",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQUYwaFVnTW53LXdhYXdYMmM3VURVZ1ZIUndfQm91akpjUDFZaFJKRXQxRUtTemRNTGFKQUFJdmtIbF92WF9vd0hqWGJPeHNlSzllZ2NtQmFua1NkazM0Z0ZvOW1fQVRiVW10S1o0QUd5RkQwY1o5V0ZoZ0ZyQ055NU5BVHhoQmpiMUoxdE5xeXp6eFl1ZWl1V0tGMy1vQW0xTWdLdUNzZHBkNTNrTXEtWXVyd1Frb2FEWUNUQkdKUlBMS3l4TEhiN2hoRW1SaUU?oc=5",
+      "publishedAt": "2027-01-01T13:29:00+08:00"
+    },
+    {
       "title": "Youth to promote Brunei’s culture on international stage",
       "source": "Borneo Bulletin",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWmkzaGNJeVgxaDJ3QVFQWkNqWmx3NVd0QTZmVVBJQnNVNzZQTGZCTF9WRHhCaVZPWjNmMHc2b1NLQm1CV2o4cDJjeHk3azExZTdGdGNGYzNlYjVianRDd0FSQzN3c2dvZG4yMWFBQlVmNWxkQVVjT2pnczBrb3d1Yk9uNFo0LUxwWkM3eDduWQ?oc=5",
@@ -48,34 +60,22 @@
       "publishedAt": "2026-12-31T20:10:19+08:00"
     },
     {
-      "title": "Brunei updates currency and amends its remittance law to cover virtual asset exchanges",
-      "source": "The Star",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdTFIZUtXUTV3c215RVlPS2xUQ2Vva3VfejVEZ0czbVROZ3kwZ3ZORnBwbWYwS1QzbW13cl9uVzFpdnNRaXlaQnNMRVU2X195QkVJWXdKQTBlMnoxeFluYkNvU3ByRkx1TFRGSjdsOHZUWnEwNkkxc3p4UTZIVEFyeExQOExXZFdjeWtVNDZ5RFBobXJuOXJxMGxxSU5PYmtFSjNCdUJ2eWY0RHg5NGhlSU5Sb3VFbUR0N2VGOGFmcDhlZFQ3NnE5ajRUQnhzRGZod0d3bWdDcUNUMU5mV1JabV9Xbw?oc=5",
-      "publishedAt": "2026-12-31T18:37:00+08:00"
-    },
-    {
       "title": "Foreign woman gets 11 months' jail for overstaying in Brunei",
       "source": "The Peninsula Qatar",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT1N0dWh6cGtCNXJWQkNFWC1LOWNrdTVoenVPTE80bTZaUG9vU2tyZWE5Ty1xZURha3hfcnlnR1Y0YllDR0VtYnNMeWJmaFBVLXd1cDB1dmpfU1JfU2VpQTVkUmNfckVWUFA0MFRUbHNFSV84MmdMWGthd0tLOU1KR2pLNGhDZ1dDMTJ3MElZdDVxYVNaa2tiTTYwRGRpRnBfMW5TYlhwUy0wZEt3?oc=5",
       "publishedAt": "2026-12-31T16:27:58+08:00"
     },
     {
-      "title": "Brunei man fined over BND47,000 for cigarette possession in violation of Excise Order",
-      "source": "The Star",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM2psOEhTX2ROSmJOT1ZZbFZuSDcyR3ZTQnlOWXlTZS1ScFZBSlZ6TldSMXB1a0s4Wm5aM09UWExzZ0FDVnZvMzA2VmtuNFh5X2NNODZ5QTVWb0VqZ3Yta3BudXNVZ0JqSEhRZUQtSmM1aUQ2WC1hdXh6dndPX09rQ0pET3VidFVOTEpDYVYwYWhKNFhFY3NrN09QMlNjRXVILTY1OENKZzRmR0FZcDVUc2J0b2hiM0pRck1iSjV1QnZIc2NkbTJ2SW1WTGJ5V3BwellybUZTc1lYNjJ2Z3lUOQ?oc=5",
-      "publishedAt": "2026-12-31T15:33:00+08:00"
-    },
-    {
-      "title": "Brunei Run Enters Its Seventh Edition, To Flag Off on January 23",
-      "source": "联合日报",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIcjlIdTFjTlVDd05mY05WZ2JYTWNnUTd4RGVYY0U0T3RRSGJiTkJHUE5Bc1R2SUxaMHlFUWk1LXA5OGNIaC1NalprdE5iOFlNT3FlUGZkaVg5NW0zVThSMVNjTGJoUnNUWmZWZkY5Zw?oc=5",
-      "publishedAt": "2026-12-31T12:53:22+08:00"
-    },
-    {
       "title": "Indera SC Futsal edge Kota Ranger BK FC in Brunei Futsal Challenge League 2026/27",
       "source": "ASEAN Football Federation",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPenNRUlFDVGI5WkhSd0szQmEzZktia190d2Y5dGFyMmViMFRteEdPQUt2YUUwMFZYNHVDX05rcTVZd3FZX0ttMmh1TV82dG1FYlU2NFdYT0lTMEtjYkh5a29EQXVibWd3am8zRFk4NjUwZnVfNVVMRHk2aWFJUWVTNWRJUHl5ZFJSZllCQ3VvaEFlbzM5eDFoU211em42eUlsMVByZEllRGZrdlhrc2I3VWJYYlJ4Zw?oc=5",
       "publishedAt": "2026-12-30T22:45:45+08:00"
+    },
+    {
+      "title": "Brunei's Q3 Economic Growth: Strong Performance in Non-Oil & Gas Sectors",
+      "source": "联合日报",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KeWhJWnVGTThTdWhRbER3dnZyNFFVRmdaS1JOSG1sWXdiWG1aNG9NZ3ZSbDRtYmx3cjR1clk2NW5yUC1XdFR5SHltTEV2VWQ5NzlVVFBiWFlWSlUzQV83N1o2TEZxNVdRemtHdjNoSQ?oc=5",
+      "publishedAt": "2026-12-30T12:21:50+08:00"
     }
   ]
 }

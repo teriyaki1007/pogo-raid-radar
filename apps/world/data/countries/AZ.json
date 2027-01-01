@@ -1,7 +1,7 @@
 {
   "iso2": "AZ",
   "name": "Azerbaijan",
-  "updatedAt": "2027-01-01T11:08:43+08:00",
+  "updatedAt": "2027-01-01T17:11:18+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,42 @@
   ],
   "headlines": [
     {
+      "title": "Azerbaijani Athlete Earns Top European Boxing Honour",
+      "source": "Caspian Post",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS2hINHpjNkpPX0U0YmQ3V0VfT3RwaGt1ZzJ3UkdXR09CRWtxVGFnek5Ob3RXQmF0VThQemc3YkFYNFpRUk1OSFV1VGpReUlQVlRKTGV0QkhFS25OOWR4X19PVlNYOWJYVEVDYjNjZTV1SDhtUTZYdlhrOGs1ZU9MUFhHYl91bm5scEhjUHVxekM?oc=5",
+      "publishedAt": "2027-01-01T16:07:33+08:00"
+    },
+    {
+      "title": "Police Detain 30 Wanted Individuals Across Azerbaijan",
+      "source": "MenaFN",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQTN0WkxnMkFCTWs0ckoxNXJIbVZEQzNfZExSZ3RGUk50bjJFSWU5dGtlTDhURlZ4RUpQYzJDZ2wwVWRWT0tFLVc2WFlrLUhpR0JOTnZLSWE0QmoxUlIwSGJHR0xQY29Dd3lvd1ZiQk1kdW9zOXJ6WTE4TWMxOHVzZnVlWmx0TjFzcGpR?oc=5",
+      "publishedAt": "2027-01-01T16:02:53+08:00"
+    },
+    {
+      "title": "Azerbaijan's Subhan Mamedov named Europe's best male boxer of 2026",
+      "source": "Report.az",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2xvZlNoTkhfQWlKQTB1bVZyT2xheTNfWC1aUk15UndEcnEtdGM1OTktaEdPMXZWV2NvWEZyNlBFSS1DVER1UHUyM1RoTmhjLVlza0REd0hReF9yYUE2NERldWNPQmdKekUxNVA3SHFLMm9lTGp0SnV5eUNDcjdJRGEzbTZBYWNjbE84aU81bHY3TTdCNWNrZGVLWXlObmM?oc=5",
+      "publishedAt": "2027-01-01T15:45:06+08:00"
+    },
+    {
+      "title": "Mauricio Medinaceli: Azerbaijan has an important strategic advantage through the Southern Gas Corridor – EXCLUSIVE INTERVIEW",
+      "source": "Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdExxNGhfTm5iMzJfaDJRN2JJUnRLbHI5cnJ4WlB1OG5fVUNETGFfbVNlcTVBU3hKdW1BZ1k5SG4tRXlabmxHYjVSeTFSblh5bGJDb2JkZzJXNVhTTkVFRG1fV1JVSWlmZG5BUDQ5S0NyVDJyamRxOXBzS3RXeERlTUNXb3c0ZmdhMm04QTdFdEkxVnI4emVrYXFmSDVvZmF4Z0xMSHJHdWxTbTBTNmN4MHNLR2NRQ3lNQmkwVjZSRlZvSmZSVFFzLWJIVFhZLTZpNEk2SlFuaXEyUQ?oc=5",
+      "publishedAt": "2027-01-01T14:00:52+08:00"
+    },
+    {
+      "title": "New Year Greetings: Wishing Azerbaijan Health, Happiness and Success",
+      "source": "Caspian Post",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlNEaDNTay1rUEJ6ZS1kN2QweENmbmdtWGZTV0hscU96STVCQlBFNFB3cWhsanhHVnpYbnFGSWd3MjBJRGo3Rl95WGhBV0dwMkxXTU9QVlg0Q2o5TnZOazhFN3ZLUTR0Qzd6SVFlWkdBdGJ4N2FOZWtqNXI2aTh4MWtXbFBDSTI5b1NZRzhIdnFDVmdvM3hZNjlfUmtuQVZMM0Zv?oc=5",
+      "publishedAt": "2027-01-01T13:07:00+08:00"
+    },
+    {
+      "title": "Azerbaijan enters 2027 with greater global weight and stronger strategic position",
+      "source": "AzerNews",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CNVRzd3c5NTJVeFhXZnNlV3RRblk2QmFSZEo0TEVtTmhkZXJ2Vi1XSDRISURrSm1nUGRUN25oQ0k3WXhiZWtyS1BaZE1TcktYRko0eGo0QQ?oc=5",
+      "publishedAt": "2027-01-01T12:30:00+08:00"
+    },
+    {
       "title": "From Azerbaijan to Rome, Dilrube’s journey to freedom through cooking",
       "source": "la Repubblica",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZU9wSEIwdk5EZ3Ffazc1UjZabHdLd1NHTjFiem96dUVjVm5YdGl4cGptenRiOVVubmZuN2JVT3NfX1prcm9UeHM2ZVdxcVQzZWlOU2czanNSZy1YY1BSNWRlYjdReDVsaE1YUmdYNDFjN0x1VUpxLTFkbjRPVGp5NlJuVTdlcnkyMndKYXhKRkZaZnBVV3FXZUczZUhuOFBPUmhJVlB5X29WMHVPb2c2N1Mtekd6Yk1OS2JacGxCTnZZeGJVYlBHSU54S29FOC1ybE1kcTZ3RTlHdFk?oc=5",
@@ -40,42 +76,6 @@
       "source": "Latest news from Azerbaijan",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFd5V1lGQlh5dy1pZ3RWV19ZX2x5WTNiX2s2UE1KeWVDYnUwT3FvZlVacDJ0OS1PYVlaNFVIVFJCNlAwZEVIRVdtdVNnSm0zSW11anhrWVhMZzNKU3RiRWliNURUM0tfSWFFSFVyT0FEWkVxMXRycUtEUGN0Yjlwd2o2TmMxQ3FpOERVTWg5YjFzY0g1UUtJaEY1OGJ5ZTg?oc=5",
       "publishedAt": "2027-01-01T07:55:48+08:00"
-    },
-    {
-      "title": "Sites of Memory of Western Azerbaijan: Silenced memory of Angirsak",
-      "source": "Report.az",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmR6UHV6VkVjV0JaekxyQWJTRHdPMHVvdXRwSXhZUVBaU0FmY2tZd2lMaWNPTHZXSm8xa1BaUjJod1BrUmd2QzRTMmhfWWpZdmc2WnlGUVlVSWZNTlluRnVrd2xuZWNZdXBTSEtyNHVRa3ZJVUJQMDlJd0VoelFXTXNaZ2FtVHJNd1JnNUMxZkdOelVLYktqdHY1QTBuSlUyQno3bklHWQ?oc=5",
-      "publishedAt": "2027-01-01T04:46:24+08:00"
-    },
-    {
-      "title": "We are becoming so strong that the thought of harming Azerbaijan does not even cross anyone's mind - President Ilham Aliyev",
-      "source": "Trend News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zOEE4OTI5NEFkQU0xMDVETlVFZUszc2RJcG5VVGhoZzMtR1ZyTEFoM2VZc2NEbld1alNxT1pvaWJUN1lNczR4djRyZGxPckVzLVRZT1ZoWQ?oc=5",
-      "publishedAt": "2027-01-01T04:24:00+08:00"
-    },
-    {
-      "title": "Invitation of Azerbaijan to the G20 Summit as a guest of honor is a sign of great respect shown to our country - President Ilham Aliyev",
-      "source": "Trend News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CQVBnUGZsbHVzV2N3SVNsRjlDa3E3Ty0wck9sbFZHY1phUDBfODRDWE1xR1Q1Y2o1Ui13VGNiUUZIbHU0d0VkT1JwXy1weUZCNC00Sjg2NA?oc=5",
-      "publishedAt": "2027-01-01T04:20:15+08:00"
-    },
-    {
-      "title": "Georgia, Armenia, Azerbaijan, and the UAE welcomed the new year 2027",
-      "source": "Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWWsyUERHQUNUWTVvbkViUWhHSG5zcVBhRHJVVUVEYmF0b19Xak1ONlBRSzZ0V0hMT1dOWnoyQWp5X0V1LXkwemNFbVlrSVBkSUE0UFVadnl3Yk9VMDZBUTloTW1RaWtfSXNrZmxmX3dNUkFYZ1lCLVAzeFlJeGpXVkg4WFBvTnJUazN6MGd2aThmd9IBkAFBVV95cUxQOU1NZmN6SUc2OWN4OXFBV0JvWnRrVG9HMlY1cGY0TFgxLTRKYlN2b1ZBNDk1WHJjWmRIRU1BbWlEaTZhRWs0ak1yQ2wyemstNTVLbTNuNVRPWlRZRzJCTWVxZ1U0MENEWmtOVEFKTVhrX1NlSHpjbWswMWFBaXBIdXNGODRNVEdaa2hNWEJTd2Y?oc=5",
-      "publishedAt": "2027-01-01T04:02:47+08:00"
-    },
-    {
-      "title": "President Ilham Aliyev: Azerbaijan is highly regarded by the world’s leading countries",
-      "source": "Apa.az",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY0dTaExUOGhTM3RnN1JveTMtVXF3Q2xJVW9RY0NyNGlhLWotUkFEMXFGdzVxYmJoS21tVHFWS09MWXhrRGgxOEZzRGlyLWFKY2RHaDJqUXJTbUlSRFNiRmZBLTNZOENoZnllRm9GY3V5Y3FrQW5mS1lVOVh6YVBJeVlTM2JfX0lWSmZ0NFBOVk5zVXVWdW1XNnlZZjBUN0NMSm9kVUp4eEZPSTY0ZV92TTgyYmNOVy1rNTh2Z09Wdjc?oc=5",
-      "publishedAt": "2027-01-01T03:54:00+08:00"
-    },
-    {
-      "title": "Families of Two Armenian Captives Describe Surprise Visits in Azerbaijan",
-      "source": "Oragark",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlQ5eWZhM1FrSTdMSnZOUHRyd0h2WVpONzNDblY4UlkyTkpfVGQ0SVhEQVVfQmN5enVJOVV0TnRXWkEtQWJqYlpfcW1KSDBSeW85S1lJUHNWZVdWTm1QbnhUYUFaYWZPUVRqTW5nTXlpTFBNeG9OQUhCcm9jVC1WU1RHLWlDMS1Jd1Z1YzNkU2R1T0syNkZPLWZKWW42dw?oc=5",
-      "publishedAt": "2026-12-31T21:47:27+08:00"
     }
   ]
 }
