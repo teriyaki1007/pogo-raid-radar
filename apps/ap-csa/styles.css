@@ -827,6 +827,10 @@ main.page > section.card {
   font-size: 0.88em;
 }
 
+.progress-card.progress-course {
+  grid-column: 1 / -1;
+}
+
 @media (max-width: 1000px) {
   .progress-grid {
     grid-template-columns: repeat(2, 1fr);
