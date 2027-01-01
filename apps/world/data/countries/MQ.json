@@ -1,7 +1,7 @@
 {
   "iso2": "MQ",
   "name": "Martinique",
-  "updatedAt": "2027-01-01T05:09:50+08:00",
+  "updatedAt": "2027-01-01T11:08:43+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -32,18 +32,6 @@
       "publishedAt": "2026-12-31T11:35:06+08:00"
     },
     {
-      "title": "Martinique: gendarmes seize 1.7 tonnes of contraband lambi",
-      "source": "Entrevue.fr",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdUdxYjRoWVVOSWtIMUdJbTU0aS1XazM5TEU4Yzl3aXllYUEtNDk3SHdWZkNDV0pNN0NhYWdaMFBlN0RWeWhic2Q4bm1lZ0c4YV81ak0zX1BiS2l5N1BSNUZEek1fMFN2WVB4cXZNbmRHaWlvRi1pZnEtaVpZb1hyOUVhaU8xUzVVbEtZRVJLOEdkcEZrMGk0SVVqSlRJUGRwWld6M1YzVjhBeXNuSjRMRU9qZlgzZUg2?oc=5",
-      "publishedAt": "2026-12-30T16:28:00+08:00"
-    },
-    {
-      "title": "Martinique police find about 30 shell casings where a cook was killed on Christmas night",
-      "source": "Antigua News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUdHS29DV3lCR2wzYUg4MEtydnpzbnNkS2RNSXBoYml1WDA0akNTSDd5OXBsV0J0VE1rTTQyM0xHdDM2eGpyazBrTlRpRDM3SGd5aG91X0g4Q2o4bm5zNGZBX0RLSXJ3LWRMcU5jLVpyOHB3aVJ2TE5PVl9lWnJpUVh1a3k0NXZxYU5GQUZ5UFlUWHQwc3c?oc=5",
-      "publishedAt": "2026-12-29T18:10:39+08:00"
-    },
-    {
       "title": "Martinique’s Tourist Arrivals Fell 1.8 Percent Through September",
       "source": "Caribbean Journal",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYcW1yNWhGcGtQZ05HeTYzSjZ0ZTlGM1hPLVY0NkpJTjFJOGYwZTZIMlhjNThNNUJPU2wxRlVmaExqcVN2RktRUmtnTEx4eHdCUG1Ma0MzR3RHODNPRm5RaXZENW1LVldMWTRQbDlrd1llakI4RnJN?oc=5",
@@ -62,16 +50,28 @@
       "publishedAt": "2026-12-28T16:00:00+08:00"
     },
     {
-      "title": "Christmas night shooting in Le Lamentin brings Martinique’s homicide toll to 34",
-      "source": "Antigua News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRHFhREJ2Ny1tdm9FTGQ1emp4QVpTWjUyd3NwS0d0Sm02d2JQNWU3eG96cEJNZTh2UDRCLXpOTE1hT1U4eG03S2lPSkZ4cHlUcUFTWmZQay1GMmR4TWdjbm1lTUt2MG4zZVptTkZyeFhna2RkOU9LeDNXN3R6TFpDZTJNOU02aWM1V2dacUloRQ?oc=5",
-      "publishedAt": "2026-12-26T19:37:17+08:00"
-    },
-    {
       "title": "Air Transat’s new Toronto route opens the door to Martinique’s villa life",
       "source": "Pax News",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYTYtRl84ZDQzbW5OTG0zR3E0VXJ6RnpXdlB3bU1wd3FpMzlzbjRWT1FOZklyODZQeWVXa0UteG1haHMtSVFEdjNwTWJxdDU3cW5YdVB0TEdZbEdvUzJHWjFVbFVLV2tfMkxwTGxlemVpdUpoelNqLXVFSFlYNVBaekRSVGhOVE01RnI1TVk1cGxNaGdTVzhvek81MGRETmpPRGxncGdn?oc=5",
       "publishedAt": "2026-12-24T05:51:53+08:00"
+    },
+    {
+      "title": "“High-risk zones”, a tool for coastal risk management in Martinique and Guadeloupe",
+      "source": "OpenEdition Journals",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nMGhqckxiZE1mXzRmYWtKVVc4ZHJjOGJjZXBxXzdpekZ5UGw1bEx4ekZuQzIzM1NHamhtdGpxdHdIYnM1dEtpYWRQQnJXNXRWemRUV1l4MnNwZw?oc=5",
+      "publishedAt": "2026-12-23T02:09:34+08:00"
+    },
+    {
+      "title": "“More Canadians will be coming to Martinique”: Air Transat launches Toronto–Fort-de-France route against the backdrop of the financial crisis",
+      "source": "Air Journal",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOT2pNbWYtc2NvamxnOEF2LTBaVkloc1RQczdSRlhlcEpxQllTZF9qQ0VHWGdidlh5ejVkb0VaYXlwQ0N3VW8tdlJxSVFhT1BVMGNNMDExNlI0QTZJZFI1VFhUTkZnUlp4aWFLdUFwZWg5VVpNd3dBTVB3U0dpQzl4VHVPR2F2eG5tWkpiQ0JIcXlrWlBTMHhjdGdCRDNyMTNMQ3gwQWxYOExBOGJ1RVhzYjFaajdjSEJyZnZ0enh1R2daQU1Vb0JoTmlSck1pbDNxX0NLNF9BRjFfT055MS05dkF0WmN3NjFmQlVMdDJKeEVWd0IxbklvZ0JIV0lWQXdmVmRrbEhQSGQzWGJtLWU1dXlad29kVlFHTGhydA?oc=5",
+      "publishedAt": "2026-12-20T17:00:16+08:00"
+    },
+    {
+      "title": "Martinique Aime Cesaire International (FDF) (TFFF) live arrivals",
+      "source": "Flightradar24",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSnExeGZXa2JUY0xUZGVTVHlWYm1zNGlwalh3cjExWkhaU3c0ZWJkUUlDYmwzQ19zMXVaNUVpSHQ4T3J6OFlfSmphNk5TOGVoWDBGWVBqTDhpS2UxNUhHWjhnRWtkSl9UZy00SDVmWFlQdzVnVmlsaE96bmMycnVpWUNhLTFMcm0tSlA4S2VMd2RpYUQ4b3dENDdZb3NfZU1GcjZFam5pWTNLYXZRd1pjN2JuMWdTUkp2V2dMbnV6LTR6am9pNlE?oc=5",
+      "publishedAt": "2026-12-19T16:00:00+08:00"
     }
   ]
 }

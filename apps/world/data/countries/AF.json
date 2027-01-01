@@ -1,7 +1,7 @@
 {
   "iso2": "AF",
   "name": "Afghanistan",
-  "updatedAt": "2027-01-01T05:09:50+08:00",
+  "updatedAt": "2027-01-01T11:08:43+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,12 @@
   ],
   "headlines": [
     {
+      "title": "Why is militant violence intensifying in Pakistan’s provinces bordering Afghanistan?",
+      "source": "Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYXY4RVpzQmNjVDlfX29fYXNEWmJ4UU53blRXRE1FUFZmTUlIaFI3ejVaenBKV0lSbUZHa29UQUx0a0FZLVVLM1R6dHJrMHdvT1ZUNllKdGJfQVpCRC1LSDlFMVBQQ051UVN2UDVuMFkxRUZsNXZCVWxVbjJmRlVlcDdOY2VrdlVETkVHS1hVYkF6aXJkcVhxdG4tZHBOb0tUcnFfMVdB?oc=5",
+      "publishedAt": "2027-01-01T10:25:09+08:00"
+    },
+    {
       "title": "UN Provides Assistance to More Than 16,000 Women and Girls Affected by Earthquake in Afghanistan",
       "source": "8AM Media",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaXZWRXhTeERpSFZ1VDc0MkczVW15S2F2NGdRYUo5MEFXdy01TFZHSzNSSzJvazl1X2NVdXhzNFNEeGM2d3l4TDJ4MlJjUEl2WGl0SG92ZjY1bEo1bENYWXFxNk9IOW5sc0NrZDJJUGtBUkNDWGwzTWdmYWNWbmR5dFdQbUI3cjZTS3NuTDNPSkI4MzdXcHZtOGR4SkFid3RyWFlIMExDTkt2dFVVazNFSFlVQWZjQ0FaVXc?oc=5",
@@ -42,16 +48,16 @@
       "publishedAt": "2027-01-01T03:25:00+08:00"
     },
     {
-      "title": "Pakistan Says It Carried Out 163 Counterterrorism Strikes in Afghanistan in 2026",
+      "title": "Pakistan Claims 871 Militants Killed in 163 Strikes Inside Afghanistan in 2026",
       "source": "KabulNow",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPclVnbm1jYlJTNjZDaElyei13WHl2bElwc3ZzdDJmVlAxV1VOTG5PRlVETlhKU3YtaTJTelZOVWdVdDQ4S3NXS0hiM1BNTndDWXg3RHh2ZFRWZ2VIX3ZnTGhDVHRiVVJYNnNwSnVVT241OHBOeElEaXFacndNVFpMUXNpOHFuVHNOQzdVWUNrSGNWUmVONENVTmFmWEhDS1ZGRFVfa2xXZ2FMRjZxYllj?oc=5",
       "publishedAt": "2027-01-01T03:00:33+08:00"
     },
     {
-      "title": "Taliban Turns Remaining Afghan Media Outlets into Propaganda Tools, NAI Says",
-      "source": "KabulNow",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOHhPM19Ja01xQnBRRXliZDdvNTJ3bUFVMHBBdVVNemFmYWJiMWpCMWU2TjlKdGV0YjZIVDhQYkFFSXM4XzNMQ3NlTmVhMXQxME1UR1RtTEg2RnJLS0J2bDNZYmVZekNteGNBTTVwc1BNa3ExbTJPRjNYdllFaUw2MUNnNWtDaWM1MUViODhiVVE3RVA1elIyOTBQWTdoeENKb1lOdzl6dw?oc=5",
-      "publishedAt": "2027-01-01T01:22:49+08:00"
+      "title": "Afghan Taliban Minister: Afghanistan Jihad Is Over",
+      "source": "MEMRI | Middle East Media Research Institute",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU1B4X0E4TVZqV01UcG1BZWZBajFHOHFINEdlbkhPekQ5TTZpSVRvLVNaUmZWRFpZejlZaGRGbGlWVkN0YzdwSmRWRDlIZ0VBWjNUUkpUUTBDM2l1T2FpSTJHM2hMRW1YcVl2TlhFTmduM1h3NDBOMmdhcmlrLW5DcWlkTjNkaVBSZW02S19VWWl3MXlieXotU3FIdGZmTGVsRG45MlpGcWo1WGM2V2swNWcxU1NNc1dsOG5n?oc=5",
+      "publishedAt": "2027-01-01T01:42:10+08:00"
     },
     {
       "title": "Explosive ordnance continues to threaten Afghan civilians, UN says",
@@ -66,16 +72,10 @@
       "publishedAt": "2027-01-01T01:08:37+08:00"
     },
     {
-      "title": "James Smith to talk about his combat experiences in Afghanistan",
-      "source": "Columbia Star",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ3N1cGV4NnhyY1FMZU5JU1FuUE1fWFlHc0ZzNi1YQXRnSkxjWURfUzZRcDE5QTk4eGtMOC1ydTI1RGpXTE8yWXA3dmdKNC1hTnc4M3ZWcFBWRmZaTjdXN3BFWDF5UHBwREM3YUFPUVlEeDIza0hKejE5ZWxvX3F0S1lIN3JfdWR1YzZJcVh5NEtoMVd5ZWZzdnNVeUZWU195RXhlaTBwa2s?oc=5",
-      "publishedAt": "2027-01-01T00:04:49+08:00"
-    },
-    {
-      "title": "What defined Afghanistan’s security in 2026?",
-      "source": "Amu TV",
-      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE50WjY1eGxYdURGVThaQTFGc1l0WWhOWTdvaktBV2xEUzdPVi1LN0V6SG9QajJYdEpZeEE?oc=5",
-      "publishedAt": "2026-12-31T21:34:36+08:00"
+      "title": "Pakistan Army Says 22 Militants, Five Soldiers Killed in Operations Near Afghanistan Border",
+      "source": "KabulNow",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb3RUVG80RERJdnNGODF3aVhLdFlCZXN5N3NRWXI4Y3hSMGtYRXVZeVdGX2FvcnBud1ZIakMtSm9OYTV6UmdVRTVZd05sbWRJdDgzak05WkxOZlEtX1Y3QzZMRlYtQW5LWkFVTnNvZmM5SVlLOGRaSS1oSkVGM1czWnB3Ujg0b3JpbXo0Mk9oYkdvM29vUVRXTHNUbWRvN1VSWHY5ODZHeUVieGpfbzZKYmYta1lhYnpwRU5fTA?oc=5",
+      "publishedAt": "2027-01-01T00:03:30+08:00"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "iso2": "OM",
   "name": "Oman",
-  "updatedAt": "2027-01-01T05:09:50+08:00",
+  "updatedAt": "2027-01-01T11:08:43+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,10 +30,34 @@
   ],
   "headlines": [
     {
-      "title": "CENTCOM says tanker disabled in Gulf of Oman — UK Defence Journal",
-      "source": "UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaGNnX3FTbUtsTFQ1TGx4UjVZa3hBTllHbzBfUHlwNVZfaDdKZ2J0VkxNMGNFMHFOVjdqRWZjZ0UwQzN6WFdtUmRzQzJHV2RCZU1Bd0hLc3FPVUdidFBhSU9XZWRiMmoxUmUtV2xOM3BSemNubUR0eVh2WUxIQktWMm1KNUw5SEpoSE5wSldVaTc1UXBMS08xcEEwcXAtUFlVZ1k5bjJSZzdUbGE0WHRqRUc0MGxyUTk1?oc=5",
-      "publishedAt": "2027-01-01T04:19:54+08:00"
+      "title": "Tanker hit by unidentified projectile off Oman: UKMTO",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEZTb3I2Z0ZHbzljVkZack92SFpFbzRTb2RyUEU1aDRIVnI0UklIYl9kaGZiLTM2TlVtWnNkUWVCSklzSnZxRm1XMDBqZ0lCYlZudGJBZWJpOXZKRFFTZGU0X3FlTHJtMWwyZ3FqV0JsLXhIQWhmYnlDbk1IVDdsTXJDb1pSS05fck9KSlYzWVc1bENoMzBVZnRhZ1JTZw?oc=5",
+      "publishedAt": "2027-01-01T10:43:07+08:00"
+    },
+    {
+      "title": "UK: Tanker struck by projectile near Oman",
+      "source": "Breakingthenews.net",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGhVSkd2RWM5MHlMTENLT2gyeGh5Y1g0ZlNyM2MxbkZwaXFreTdnbHQxcDFjUjlDVzVGUEYwazVWaGZOWnVJVmFJaFZHYXBSTlV2RXZKdkk1SjVqemdiN3dNTmltTkFmSFRVUFUtSTgzZTlEekd5bUdmalg4bjBldGU2UnBGSnRmQXZ2bV9PRQ?oc=5",
+      "publishedAt": "2027-01-01T09:55:00+08:00"
+    },
+    {
+      "title": "Tanker reports explosion off Oman's Sohar, UKMTO says",
+      "source": "Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcXE0REdFSkc1Z0cweW0xZWtCZjNOTUxDUnJCWFBPeV9EVlFnUlpySEN0eWNaZWU3VXgwSmFScVAwRmFraFE3eUtMVXpFV2sxMTRCN0tsdDVleTR6bEpURzc5cUlkNTJhTjNrSVFnSVBYSmRETGhOejFneFRjRTBZUDFrNi12VV8tXzJBN1VnZ01RQUpGc3NJZEduTXhLTjBFdTVBbmtjbw?oc=5",
+      "publishedAt": "2027-01-01T09:37:54+08:00"
+    },
+    {
+      "title": "Tanker reports explosion casued by unknown projectile off Oman’s Sohar",
+      "source": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS0VIRTlhQzhWbHlwN0hRYnMtdTJYLTVTbGZjbFhfdjVNSi1TNGNFRGNvNDI4cHI1V0dGSTR5UFZQOUM4TjVTQ1Y3NF9IQ1ZOZjF3REZfd1BtWng5RUwwcUhvTkIwV1pBUkRiX003bUVzdTlGMVlvUkVqZG1ZZUZsNnBOdVpOYWZVLXRpay1aN1BZanhUbkdMbXFUbEdXUUMwZWpWanBvU3BsQzdqU21uZHY1LXZXUQ?oc=5",
+      "publishedAt": "2027-01-01T09:01:29+08:00"
+    },
+    {
+      "title": "\"No Decision Yet\" on Resuming Iran Bombings... Qatar and Oman Step in for Urgent Mediation",
+      "source": "news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xaWFKOEJaeGtMLXdWbVNtbnk5MWlaVUMzVTJYYkpacEJraE0tSE9GVXd1Q0hvTXVsRUZVZm1iZDhuYjlud05OMmxVdWhwZlRJZ2pVWk5jWFV5NWl1bGpQMnJTbnVmZlFqU2JSQW1B?oc=5",
+      "publishedAt": "2027-01-01T05:34:59+08:00"
     },
     {
       "title": "Mediators Qatar and Oman Busy Amid Reports of Possible US Airstrikes on Iran",
@@ -52,30 +76,6 @@
       "source": "NewsCord",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbVZSdnFSUnhaU0plc1lpRkc4YlVBSjNrSUh5QTVLVExmUk5TV2tkWEp3Mk9YOHdsU0R0aEZpaVpvWUNBUk5kT0R2b3F5TVpfSnVUeEdGaDVZaE1zZEctYjhYaUl5Y3N2emdGTW1UeXBONVdzOWdabWw1SU5yWW1FMmh3SDctVThxR241azQxQTg3Q1JzbmlmRVA5OWkxQnk5cExzRG16QkVFRy1OUlBxQzdGN3htejR6WDBDUUlsQUktZ2F5NW9HVEdsMUVyWU1XdGM1aWREMU53dw?oc=5",
       "publishedAt": "2027-01-01T02:22:07+08:00"
-    },
-    {
-      "title": "Ten economic milestones to watch in Oman in 2027",
-      "source": "Oman Observer",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2h5QmZteXhja0hoVzlpYUE4VXRQM2FJSXhfLV9HTXh4R2lOS293UGNyVmdBdXUzMmtOTE9ESzRFSDllQWNOR2VrTWlEN2ZJZEQ2ZWRBZlJ0RFB0aUVEQWV3aWpnNEpGblN3dlF3Q2tPZ0lFVGloVVpVZUd2WktDQUtUelVSY1ozSW1vYTcwLW9TNTVfYTFNYVB5WVlJajdLY2JPVXJ1RW9PQVJxUWfSAVpBVV95cUxOVm5JRU1UazRjNWxXa0JRY3FLZFAwVlZKVFQzMGNfRXl4OG9oN21yR3dvQTl2RG9BQWpxNUNVa3dkSW5Fdk41Mm9Xclg3eTBOS2ZSc0lrbkN1anc?oc=5",
-      "publishedAt": "2027-01-01T02:11:15+08:00"
-    },
-    {
-      "title": "Diesel price reaches 330 baisas per litre for January 2027 in Oman",
-      "source": "Times of Oman",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMjBpV0RnYkRPbzI5Z2Z6NEZyLUx6eTlrbEZ2bkhSaWdTcUM0dE1YeUlwUlUxbmx4R2Qtc1A1Uzd5VHF2UHlmUkstRENiUlNwMXlKNDdnRnhXMkFYUURBWVdjNXpYMXpFU3NpVzBpaXNBYk1zZWI4SFNqQTMtYWhEa0V5RGRMS0pEb1R3TnYwbzBtb1JfeXF6LVVZUDl1TE9jYlZKY1VoT3A?oc=5",
-      "publishedAt": "2027-01-01T02:01:00+08:00"
-    },
-    {
-      "title": "King Salman Invites Sultan of Oman to 47th GCC Summit",
-      "source": "ASHARQ AL-AWSAT English",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMnJYaXVvMjNYTTNtOVhVeWFvSTltX2JfVkdfQW9penlKUUR0RTRCY3pqM2pxWTVlMkNCd285S1JlM0U5c1ptZTRLTlFJeE5VdXo3UEVkRjNOdDNFc19wR3pUTXhMSllUbV82b1VmenllbW1OVXgzX1B4RlhlTVNUV0EwYnlobkQzeDVLLWhsNUs?oc=5",
-      "publishedAt": "2027-01-01T01:30:52+08:00"
-    },
-    {
-      "title": "From Circuits to Cardamom: How an Engineer Built Oman's Favourite Khabeesa Brand",
-      "source": "Oman Observer",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUVBCMjZ0ZjlOY0x3WWdnTVU0RXBUUFVkX3VqZTZnSXhna3BVSGRTM2JaQmpWdnB0Y3pSem90Qk9ndTg5TXRCY3FtVllraVZGZVdEdzc3Sjk5bXlIbDJvaXpuc1hVc3pYRm1qR3FnYmp6dFBZU1FNNnQwOHJ4aHZVdTlsM3pmTXpySnpDYjBWc1h0R1ZObXJId2JLVXkyVmcyQWZWeWl0dFBEUHNtejI3azY1LWcwcmNQUjJaRWNmNWNHajdsSFBIUjZ3Q1M4aXJIT2fSAVpBVV95cUxQV2xnTXVqQ1lsR0FlamVQcDBEU1oxT1JUM1RkVWgyWU9WZ2ROM0VYOURwOTI0WWlUVjNhYkRkNDJYTENTd0hjVnloN3BnOWw3MHl0b2xsSHQ4VEE?oc=5",
-      "publishedAt": "2027-01-01T01:07:56+08:00"
     }
   ]
 }

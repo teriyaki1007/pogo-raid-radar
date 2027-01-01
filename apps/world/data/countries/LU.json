@@ -1,7 +1,7 @@
 {
   "iso2": "LU",
   "name": "Luxembourg",
-  "updatedAt": "2027-01-01T05:09:50+08:00",
+  "updatedAt": "2027-01-01T11:08:43+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,28 +30,40 @@
   ],
   "headlines": [
     {
+      "title": "Why are cemetery crosses being stolen across Luxembourg?",
+      "source": "Luxembourg Times",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSUJEd2pFUXc2QThfV3ZTdWM2QXFrXzFDQnlscEpzRnVUNXJEaWZoNGtyMnY4TkM5RnBfamxJRFFHbWlkdFlWc1BYOG9WSF81bzFNWWUwRHc2NHZRZEZFdUdZN2thbmduY3FlLXRSX0Z4TUliQ1VnY2VPQkxIdGtfN2FHSFBsZWgxRm9WTGNlMGRxRWplU2ZFOTFMUGpTbF9LbHVoSjk0U2c?oc=5",
+      "publishedAt": "2027-01-01T08:00:00+08:00"
+    },
+    {
+      "title": "Bird flu makes comeback in Luxembourg",
+      "source": "Luxembourg Times",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZl9jakpvWkw4Qk1XWnlqTU9ObEhDMWpkUE91anJSVW9QMFlIWHhtUUZaWklWVWdRcTlpSVF6TzQ3MkREcGVkN3ZRZWJVd1ZpOTV3OWg2aU8wSDI2NjJ0MlJHc3ZwdVFfa2ctRWNfcmZjR3FyWFdXT1BCMHFCSE5XVmVjb0hwQlk1eUt5dnZZcm0?oc=5",
+      "publishedAt": "2027-01-01T07:15:00+08:00"
+    },
+    {
+      "title": "Amid rising contributions: ALOSS president defends Luxembourg’s social security model",
+      "source": "RTL Today",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNFZSSVJ4ZU1URkszRDdJa3pnX24wUVdneWVRd3p6RF9WcDN2aGF0SjdtY0pHR1Y4VWhBWFlYUGhGM3lMTFhlMU5vaF9TcEgwOTA1NXd6NE1nWDlPZVNFUURmWGRicW95SlJDdE1JUWZGTmphYndjLXlDeHVFU1hhbzg5dGxWZzVTbHBNa3dxLTdtVHdYeXhaZ1U5SDRpNUFPakJiYjFDVQ?oc=5",
+      "publishedAt": "2027-01-01T05:25:31+08:00"
+    },
+    {
+      "title": "Investigation ongoing: Luxembourg's open data portal taken offline following cyberattack",
+      "source": "RTL Today",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGhXcW1UeElTT0cyWVU3NFprWXd2T2lhRHprTjlscW42WG16eGZ1VDBFREotZThLZWhIU0laZ1k1LWZCR1h4VmpwTlBLcFFZREpqOU5RU1dWVzdVQ0huY1lvRTBDcHlPb09HMlNsR1dOa0tzVG96V0piZWdiNEE5U3NyX2xYMGhpalRDd0pSMGV5UG1MQi1GYmtUOWZJamdpOWJOMU5aU2phbTRzcFdHR2Jn?oc=5",
+      "publishedAt": "2027-01-01T05:23:34+08:00"
+    },
+    {
+      "title": "IFRS 18: A strategic turning point for Luxembourg’s Alternative Investment Ecosystem",
+      "source": "Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQTRNcTAyTkVaYXpKdVhndWZWUTVqdDBVMGN3TlUwUGJkclpNaU5jNzI3OWwyaHBBQUZ3UldYNnRJVWY5RXN4V2tsUllSM0h1LXZhdE42cDJNbUV4NUtGR0pPV1M0VWJDZXZfQXM3d2RYbVU3R09uREhwMmRsNVNXempCMlZQOW1VOEUwX3d6T0dHZ2VP?oc=5",
+      "publishedAt": "2027-01-01T04:54:19+08:00"
+    },
+    {
       "title": "Cyberattacks: Luxembourg ends the year under pressure",
       "source": "Paperjam.lu",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVEJQZnpSdEFSV2R2OFlxRGJrZW1kZE5fQkVOS0t2TDBIMlBnZnFBLVliQ0VZZEF1WHg0Zm5keUgzMy1JdElYVmwtbFJJOGJMbXVCeHVTeUtSUjRWWW5mYjlNaFNHMG5VYU5CdVd1RXBKUVpLWmxfellkZW5KYUR4SjBNMTM?oc=5",
       "publishedAt": "2027-01-01T00:13:28+08:00"
-    },
-    {
-      "title": "Cyberattacks disrupt Luxembourg’s data portal and Spuerkeess services",
-      "source": "Luxembourg Times",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZE5pY01mZWh0OVliNzdPYXBuTWhWQnU5QXF0VTBsZWJReXBwNUZzYnA0Y2s3U0J4RU1YZDNETEJiVDhKeGY2QU5RMmZOOWEtN1l2bHFTV0JjVk04LXpXVzRhd3FmUGc0Wkczd19jNlNLc3hsOXowcHFJdGtVbWNVT294Umtwck1xNlY1MkJIQjQ1N3A0UFR6dEtoWWh1UnBWZ2tkclRqR0lJSTNOQVpwd0VZcHV5S2wyYUE?oc=5",
-      "publishedAt": "2027-01-01T00:07:05+08:00"
-    },
-    {
-      "title": "Why are cemetery crosses being stolen across Luxembourg?",
-      "source": "Luxembourg Times",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSUJEd2pFUXc2QThfV3ZTdWM2QXFrXzFDQnlscEpzRnVUNXJEaWZoNGtyMnY4TkM5RnBfamxJRFFHbWlkdFlWc1BYOG9WSF81bzFNWWUwRHc2NHZRZEZFdUdZN2thbmduY3FlLXRSX0Z4TUliQ1VnY2VPQkxIdGtfN2FHSFBsZWgxRm9WTGNlMGRxRWplU2ZFOTFMUGpTbF9LbHVoSjk0U2c?oc=5",
-      "publishedAt": "2027-01-01T00:00:00+08:00"
-    },
-    {
-      "title": "New Year's message: Luxembourg 'is and remains a country of stability', says PM Luc Frieden",
-      "source": "RTL Today",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVHlxRFhRaHJ2MDQtVUNFS29mdHNpQjJrUjJfbENzVTNtMWpfT2s3TzM1VUFWRk5tSEVrY3FhcXFtVFBkbGM5NFZPNXJvT3VRaE9UQTZQTldUMWdsUXBTeEU1ZDdVSkNMVmFfSWNMb3lIcm5MSVVfRVlURThyNTBHWVp0U0NrdnVzTkp1dlpsbG9TeWlJbGpJQzVpNU5vYXd6YUtySzJfRmV0X3dyMjc0X2E4dENpUUU?oc=5",
-      "publishedAt": "2026-12-31T22:37:48+08:00"
     },
     {
       "title": "Princes Charles, 6, and Francois, 3, have grown so much in Luxembourg's picture-perfect family portraits",
@@ -64,18 +76,6 @@
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORGJucFZZdDdBLUt2UFhvS3VWd3lGbFlGS3JPdTNGLTRLLUxsMU1XaFEwSEVmZEtrQUxEQWF3SUxoX0p3SlZSa21lM0VZY2IyS19pZjczd2F6U1pUNjJqdmk3X3hHa0JiREt6bjR3cnlZc3BGc05ZdnpLbFp6MVZnMk9heVlCMmk2dzVQYVpVWXdKU0JRdklNRmVkM1lYa3dtUEVPa0ZoSm9hOFBRX3lNTzM1bzVUVkRxQWpseVlleFYwc21TMkdjazg2Rm4zTWY1M0NHeW13eXpfZ2pibjRXZlFhMHpjMURVQzQ1MlAtM2pqVGtKREpGZm1qM0dkUlJETWMzVWk2dUZfREF2M0F1Y19hd0tVNzQ0WEhyS3NKdGoxc2FpSVZmZlN1TdIBsAJBVV95cUxPV1NRcl9kY01uZVVmSGtQOFZ4ZXRZMkUzak1EMExJRVB5MFc5WjdJR2xCNVk4cFdYUVRzZF96dTB6RXpPRjNLbG56NTl0T3U4QWJubFdfODQ2c041R09VYUdZNjdYby1HVHFFQ2NzZGdScVZ6dE1PWExXVzZRZG9BRXNKTk9FU21kOXhxb0o0cUNMMFhDaVZTWDVrbG5pR0g2dzVOZjhvbUhEaFQyd292TlFnYkppT2NOaEFiMXE5TmJTUDNqdnA0WVlaZGRkZkw0a2Q0cllsM2gwS3NRWXpkWGlvQ05nM0Y5bmYyTzl4M1czcUNmNXh2OTdVeWR3M2U1Mlh0RS1mSXE2R004Z2lnRjNVRThWQmtlQ3B0czBJOS1GVGJINjhsRXByWUxEdDBq?oc=5",
       "publishedAt": "2026-12-31T18:23:00+08:00"
-    },
-    {
-      "title": "Festive food choices: What’s on New Year’s Eve menu in Luxembourg?",
-      "source": "RTL Today",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSlNKT1ZfRlhDMW05WnV6d0o3R0g3TGZ0d2RnZFhhZFkzc0k5cUowb1g3Q1NHcDdMTjhtZW9KaHpBMFVBSllIVGpxM3gtQnE1OFowTUNBYV92NkRlTTJOeHlRR3dfYlhxWHJKM19fS24xa0FJLXFhUzdYcGRqNTBNUkFvd1JvZWdzeEJBcktZN3JMQQ?oc=5",
-      "publishedAt": "2026-12-31T14:32:48+08:00"
-    },
-    {
-      "title": "TV5Monde+ Launches on VIDAA Smart TVs Worldwide, With Three FAST Channels in France, Luxembourg",
-      "source": "Media Play News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV1prM0hyZ1dOdEhtNWdVdEFTRDVKTVdYR2oxa18xS0lOWmxMSk1qdHhrTl9vUGRMcmhMVkEyZmpFMGRKRVhBUGhkamJIY1hnNnd3c1JlSldDcTVHaEF6bjk1X1RVY0dJNVBZQjN5RmdOTnlRWlJGX3BRZ1UyZEJwSDJlb25DMGhETXdoVXhMeXNJWFRWNnA0Tm9WYjZSY0JBdG9jTFlPUjBYbnJFaXotcmJWVkxtT1lZR29UcUZmLVdGS1FTVW9YQ0ZCa2U?oc=5",
-      "publishedAt": "2026-12-31T01:02:12+08:00"
     }
   ]
 }

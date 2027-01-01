@@ -1,7 +1,7 @@
 {
   "iso2": "YE",
   "name": "Yemen",
-  "updatedAt": "2027-01-01T05:09:50+08:00",
+  "updatedAt": "2027-01-01T11:08:43+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,9 +30,33 @@
   ],
   "headlines": [
     {
+      "title": "Yemeni forces say they repelled Houthi attack in Taiz, report 764 strikes",
+      "source": "アラブニュース",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeEhZd0pEZG9tSUJJT1RBVXp4NjlUZFpUcmNMWllrRFBQYUJTdEM2Nlc2Sl9LNmVRQUx0bWM1bDlUSWJnWDBjVkctNEVlem01bGV3alVQS2JUZVhGZk9xaDhuVzNUZnpXeER4Nkt0cW1YTkVmMDZRWkRnRDZJenZIbEhMdU1KWDU2S2YyR2xueUZxSnc3bE9NQjNkMnlGdWFzYmxob2RHSk1mUE4zZjY3WndaVzQyZVNmcUxJ?oc=5",
+      "publishedAt": "2027-01-01T10:53:43+08:00"
+    },
+    {
+      "title": "Houthi attacks kill or injure over 1,000 civilians in Yemen’s Taiz over nearly 5 months",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbDFmZ3Y5TTRtOUNxZVZXeTlYRmlDTy1xRjhWaUhWSVU0WlllMU4xal8xa1RQS2NCdW5DQTQtTTViczRGVDhoZ3NMdXJ3S3NxM3lNSllMLUJmM0taRXRUNFoybFAzUThRMXNoY3lzT2N5MDF2c1RFNS1qV1FQZHh3VG0yWHlFLTNPZzA4SWVmWHFSYlFwQVRzdUFiWjVCUUtLSWI2UVpsN1Zfd1VKV2dVSEpJcVlpSm1oaFM1dG9velBabU1YNnZMa1lnckY?oc=5",
+      "publishedAt": "2027-01-01T10:47:06+08:00"
+    },
+    {
+      "title": "Yemeni government forces renew amnesty offer for Houthi defectors",
+      "source": "Middle East Eye",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa2ZtUHJZMGFuM3QwQkt4QTNwVlpQcW9jLUNzWU5mNW5fRnNXOGluTWFsRU0yV3dsZWE0aU9jdk5PY0lWUC01bUZPbklGZFVORm9lelZlSkQxN1dueEU3dTFuX1hjc0ItU2tkVlZRRHVjWU1rcnhVQkNyOU9RVUpNeXBBMWhKUnRLbWZFVlFwOXcwOXRxdHB1cWNoSkdNVlNLZHptMmlfREY4eTVvelE0T3FkcWdrYzFfTWc?oc=5",
+      "publishedAt": "2027-01-01T07:58:00+08:00"
+    },
+    {
+      "title": "Guns to Somalia, Fighters to Yemen — Where Piracy Meets Arms Smuggling in the Gulf of Aden",
+      "source": "Yemen Online",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51TXZ2VUUtWmdFUl9JeXNaSHZVYUdKa2hVMWdPdUlTNE5aMnNCbWZTaEdpS2MtN2xyM3Y3MHQ1d09mTWM5S21EM2ZQaVhRczdrcDF0ZnZKaVB6ZG8?oc=5",
+      "publishedAt": "2027-01-01T06:26:49+08:00"
+    },
+    {
       "title": "Yemeni army claims 498 Houthis 'neutralized' in 764 operations",
       "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVNOSjczdHpES1dzeFBIR2ZvV2VsTDZlUF95MjdtSm01QlF4Y3RjOTh6MmZYV25UeFNXeGdFY3hCWklIWHBva1Rhc1F1UUV3RFNYUV9QbU1GZ0pGUW1weEF4TENlYURuNkJDOUNMVjZZME96T0YyOEk5bndCeUVDdlRKSEszYXM2ajdfRXkxSnpmMzZZNGU5dHNwSVhORUdHRkpPTUltNGs?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ1FrN1ZzcXFQdnM4aFMyWjctZk1LSmNvVkFhLXpfU1dzMWNiV19WbDFTYmtNTDhGZmdRLTRDWm0ta2xQWEg2WFVGRVJfMjdwSnFpcXNKWEppWFNTVlF4TjNGYmM1c192c2stZEo2VTJtSlBlbTVYZnp5WHhrYTlyOWhFejlKVXQxY1dMeEtzUHA1RWVrOV9pcFFEdmQ3NW4wRGFF?oc=5",
       "publishedAt": "2027-01-01T05:05:47+08:00"
     },
     {
@@ -52,30 +76,6 @@
       "source": "Modern Ghana",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TVjJtbVplVlU0QzJ2NHA2MXlJcXVtLThfT21CUzhleHpvN3BLS2hxYWJQSzBjQ1lNNEFWVDFHREhNLUM1U0xOdzZoZXhHVTh5bWFiUzBkbkZ5cmMtdFhXWtIBXEFVX3lxTE5jV3d3ZmlYSjFXMnR2MkZLUVMwbU50aHZUZXFBaWNoMG0zWWFaX0c2dmpfYVQ1RzEtZHhhZDRaN1ZwbEJNZXVOc3pzc2dTWWE4OUdvU3Z1TlVWTzJj?oc=5",
       "publishedAt": "2027-01-01T04:00:00+08:00"
-    },
-    {
-      "title": "Iran’s Foreign Minister Holds Talks with Houthi Official Amid Escalating Tensions Between Yemen , Saudi Arabia",
-      "source": "Yemen Online",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tTmpJa2FWUVRtTHhGS0NZN0ZvcUdoMXFjcHdPS2xGRUk4U0lNU0dmdUx1NkhTZTd5LWNVX3o1azF3UHRSUEVfa2xfaUZLN3hjS1BFaHVOU0pMQQ?oc=5",
-      "publishedAt": "2027-01-01T03:30:00+08:00"
-    },
-    {
-      "title": "Oman Threatens Deportation Of 11 Former Guantánamo Prisoners To Yemen: 6 outlets compared",
-      "source": "NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbVZSdnFSUnhaU0plc1lpRkc4YlVBSjNrSUh5QTVLVExmUk5TV2tkWEp3Mk9YOHdsU0R0aEZpaVpvWUNBUk5kT0R2b3F5TVpfSnVUeEdGaDVZaE1zZEctYjhYaUl5Y3N2emdGTW1UeXBONVdzOWdabWw1SU5yWW1FMmh3SDctVThxR241azQxQTg3Q1JzbmlmRVA5OWkxQnk5cExzRG16QkVFRy1OUlBxQzdGN3htejR6WDBDUUlsQUktZ2F5NW9HVEdsMUVyWU1XdGM1aWREMU53dw?oc=5",
-      "publishedAt": "2027-01-01T02:22:07+08:00"
-    },
-    {
-      "title": "UN: 217,000 Children Displaced in Yemen in 100 Days, Taiz Accounts for 60% of New Displacement",
-      "source": "Yemen Online",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pTGhDd3JCWkNkMW9pRHZCV3J3WC15T0EzWjFvU3MwRWIwR0xXdFUyWk51NnJoQ0QyWFl0OXJEeUNPRWJwNlhncXhHaTR0TWRGbW1VcDRqbmNuZw?oc=5",
-      "publishedAt": "2027-01-01T01:10:59+08:00"
-    },
-    {
-      "title": "In Yemen, Taiz residents tormented by fear of snipers",
-      "source": "Al-Monitor",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdXJwdkV4WWdFXzNoa2xPT0JBN3ItUXQyTGNpeHZ3ck9ELUxsb015cVdYZ2R2Y2xxOW9UaUtXRmZyMlFKMXgwbllnYWxzMVRlSWVpSVVRaEdZc21kZm05MkxYaUJvZE5DNG1LLVVsZlpLWnJtbzhSQk9hc00tU3E5WlNxSzJsZG43R1o3aUhUZHpKZw?oc=5",
-      "publishedAt": "2027-01-01T00:59:11+08:00"
     }
   ]
 }
