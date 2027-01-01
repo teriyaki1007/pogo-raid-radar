@@ -1,7 +1,7 @@
 {
   "iso2": "AL",
   "name": "Albania",
-  "updatedAt": "2027-01-01T17:11:18+08:00",
+  "updatedAt": "2027-01-01T23:05:53+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,8 +30,38 @@
   ],
   "headlines": [
     {
+      "title": "18 Injured by Fireworks During New Year Celebrations, One Arrested After Tirana Protest",
+      "source": "albania daily news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORS1yUGNIT2FlTWRWY1UwWF9yNEVUNWk0QTlYRVh2OHdGTEtWQmhtSmlfVlV1alN6R1FGeWt0OGMzQm9RejZLLW1qYzRIUzdtb3VNdS1BYzlZX01ib2VoeW44b2thNVBmRXM1UzFsbmRWMWI5MFRid1ktX1RSVHV4MmxFZ0swcGFkcGJFZGI1dF9Ra0QtdjNRNzhLMHRDeWxPSUJXWkZWMjE0OHV0REtvSXprblMtOThmdkpDRkN3?oc=5",
+      "publishedAt": "2027-01-01T20:49:09+08:00"
+    },
+    {
+      "title": "Albania to Join International Stabilization Force in Gaza, President Begaj Announces",
+      "source": "albania daily news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMlNVTjUtZ3lHcGNuUjVLOFJ6VzI5SUZRMUVkN0pjckhOQmY2WTlZWVhXVXR4QU1kT0ZlelJEci16TV9YS0djbkIxaHRnWFk2UUM2cmVEOGVSalFvNmVUcEJLMEhKaWRuSS0tR25zbS1tMWVVR3BhSjl2VnZIVm9ZOGZCTkdLcHpPR0ZWYTJXNGRXODY1WHptbUIxZWhwbUhNSU9CckhBOER3VW5ibjVGXzdEMEQ0Wm5lekE?oc=5",
+      "publishedAt": "2027-01-01T20:49:09+08:00"
+    },
+    {
+      "title": "Albania cuts VAT to 6% on 54 food products, removes fuel circulation tax",
+      "source": "Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZG1ZX0xtSmc0R1Z2MzBBVXRSSDhiR1lGRU1TR24tbG9jMVpXTF9NWWN0ZEltLUNmVDZkYnM2TEg3NmJiMUQwR29kQTh4Y1dKaG83S3JFZTJIWV84WTBnNmpYZjd6eUphNTVQOENHOGdHWUNldjVXV2pmb3FQa2MtbUtyR0NwRlRqMHZEclktZlc5NmdfU0NEQlJxam0yS0NfMWc?oc=5",
+      "publishedAt": "2027-01-01T20:44:34+08:00"
+    },
+    {
+      "title": "Albania Costs 47 Percent Less Than EU Average Despite Advisory",
+      "source": "https://deeparrival.com/",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOGMtMHhJakJTb2hHcjFnRkctaFo3ZEFzSGZ3ZEI2Q1dfQ1ZVUl9mcGRjMXMtZEx0ZERRWmE4dVEzT05DMHA3R1ByeEFsWVVrc3JDeTlpQUdlOUNNNHdtRjhIV1NwVU5xM0lVYUF1TmdoV0U1a2t5UFd0MXdsNWhIdlZ3?oc=5",
+      "publishedAt": "2027-01-01T20:44:24+08:00"
+    },
+    {
+      "title": "From bread to meat and dairy: List of products that will cost less in Albania starting today",
+      "source": "dukagjini.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEc3Zm9IOWJhWVJaZDlLQ1BDdGliWEJMbFRXdDJxQi1SeHJWQTMxUWZfbXFyN1VjTHViYnB3N2Y4bDBsbmVNLWxvMkF5OHdrYXBMWlFmXzhWdE5RU1l3dU8tSnV1LXVQanRmWVVKdy03UEtKMk01X2ZXbHgtQ3FhelpTdHBIMzZ5MkNPMzVPWGtLVk0?oc=5",
+      "publishedAt": "2027-01-01T17:40:08+08:00"
+    },
+    {
       "title": "Albania welcomed 11.9 million international visitors in 2025",
-      "source": "tippahnews.com",
+      "source": "Tippah News",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUVVb1NvTlpuLTVqazV1X1c4TDZfTkdybGJfTU9TXzdRb3ctYkl5VlJ6bXdtX0dUWV8yZ0xLSngweXpsNmRyVEZLRnVaTXNPSmI0Q3hYZ2hTY0tyMjN2NUJTY0F1X1JEZ0Ryam4zX1dFWEtEM1pDdW9UNm1ab2JfY29XUDE2OEExOWMzRzZBODQ5WGs0dFFHTThkS1MxRjg?oc=5",
       "publishedAt": "2027-01-01T15:21:43+08:00"
     },
@@ -46,36 +76,6 @@
       "source": "www.dukagjini.com",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHprM3RhclFsbDZwcEVkaTZWMkkwNzkwVFNSYmNid2YxcHFLZW5qU0otb0V0STkxeXdyNlhSOXo5NkJ3c3dMQnI1WmZJU3pBcm9vVHBDU0pNRHdBTVc0Y3c2YjFEZVNCclJGTzFrMjBtV3BUOWVZMnM4UFlsMVZZQ1FmT0RUNHpUTWEtVWg2Yw?oc=5",
       "publishedAt": "2027-01-01T04:42:12+08:00"
-    },
-    {
-      "title": "Montenegro on the Brink of EU Membership, Albania Could Follow, Says Enlargement Commissioner Marta Kos",
-      "source": "Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1CeUl0OHNaTzl2SGN2MUdlcE5WWVBPM1V2V2w2STdWMWVERlBudmVRd2o4VzlCS0lhM01v?oc=5",
-      "publishedAt": "2026-12-31T23:49:37+08:00"
-    },
-    {
-      "title": "“Turning partnership into progress”: US Embassy highlights ties with Albania",
-      "source": "Euronews Albania",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUE5hLVNidHpxZ3Y5Xy1iODZRSTAzUE1YMmJTZjMwWnJWaFNmdkZFelBtZnRJRHZabVB6d3N6amdDOVZSU2EwTm5DVkxyb3dsLVpvY2ZUSjlCMTMxendxMjdyandJVHpWb1prc0xzNWNnNGdhdWpOV3VuX2JmRnZib1l6Nk1DeVpDQWJGMjREZWszajZUQTBVX3NqSWg5UQ?oc=5",
-      "publishedAt": "2026-12-31T23:45:05+08:00"
-    },
-    {
-      "title": "The Year Flamingos Stalked the Streets of Albania’s Capital",
-      "source": "Balkan Insight",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVUpiZHZqVnZuN2syVEZnRFEzeFVXWVVPNnpucVNYNVdUdjUxNU1Xbkl5RngtX1g1MHNRNnE1UC1zSmhjdlFxNGhjMXdVVXJxOGktM2xlMWFTSzdGWXRvMl9SdWQ2WjhGUlBqNHM5QTlaZUVQVUVXcU05cTdhb1diRXo3dmRiazdqNUh0X3BpWXZvZ0NQTWxLWlA2ODJrNWxK?oc=5",
-      "publishedAt": "2026-12-31T18:08:24+08:00"
-    },
-    {
-      "title": "Albania to offer 86.7 mln euro of T-bills on Jan 5",
-      "source": "SeeNews",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ1Jsb1ZYeXpONlAyZmc5VEkyaG9ES1NmeWx6MU9PV05jSjBSaWJHT045NmxHOXljQkN2OHM5RWRfV2c0dmFMMUNOd0RfcFl5a25QdHE1d182YzRHOVBTTmRUUGRaRURHNFFwS3VCN1JLeVFENnRJejFsLS1OT092U3dZOXF1RXgwNEFR?oc=5",
-      "publishedAt": "2026-12-31T16:48:22+08:00"
-    },
-    {
-      "title": "Albania’s c-bank FX reserves expand 20% y/y in Nov",
-      "source": "SeeNews",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzZVYnlNSmcxVDdYd1NoZUNMSkVNQ3FKa1Vtd0hzQVlBU0RNbFkxcTNocTJ1VG1MVnZtOWh3ZlN2enZtT2RORHctbC01WUF3X3RWOEZaYjNpSDFpS0tQY2tqa2otemhOWVdBUmNaZ1FpY0lGUFYwVDJ6cUE2ejFERDJSSUlPR280aVI5UktydHRrUQ?oc=5",
-      "publishedAt": "2026-12-31T16:35:26+08:00"
     }
   ]
 }

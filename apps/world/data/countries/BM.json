@@ -1,7 +1,7 @@
 {
   "iso2": "BM",
   "name": "Bermuda",
-  "updatedAt": "2027-01-01T17:11:18+08:00",
+  "updatedAt": "2027-01-01T23:05:53+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -30,6 +30,30 @@
   ],
   "headlines": [
     {
+      "title": "Alexa Lightbourne enters crowded race for deputy leader of Bermuda’s PLP",
+      "source": "Antigua News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSFBXakUtQXRrR20yMGpkTy1oU0ZWX0k0R3FZZlUwM0R0ZmcwWURmOENaX1F3YWpnTExuUG03c0NlblI5ME8wVWthT2ZZcnd2dWJCYkF6QVE5NFlZTEdLazl5ekdLNHlPNk9MS0U2R2VGR2lFQnVsUUZlVktLeGphemphYVNHMDg?oc=5",
+      "publishedAt": "2027-01-01T21:48:05+08:00"
+    },
+    {
+      "title": "Storm Eric drags 'river in the sky' from Bermuda to Spain as Costa Blanca goes on orange alert for ferocious winds",
+      "source": "Olive Press News Spain",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV3VISjNZSmJZU1FtNVUyVFQzTkVVdWxSVUxsZXJHUlVJUE5qTGk2NlRqN0lBRXJmU3hDRUpkNHp5RGE2bG9QZWVTMkh2cERKWjlTdkp1SEpjVzMtbzltNThvYXhZV1Z6Xy10cmxkeFplRHp4ZkVvTEpKTUo2OWN0SHBlcnJnTVhPUzNwbTFReHVWdVZNOUdRdUJMTlNvRjRZbko1cmpYMjg?oc=5",
+      "publishedAt": "2027-01-01T21:10:00+08:00"
+    },
+    {
+      "title": "David Wingate Spent a Lifetime Bringing Bermuda’s Cahow Back From the Brink",
+      "source": "Shockya",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQmVpbml4QW1qc0t0OHhxNE5mZkJpaXlHSW4yVnVJSm1qckhOLUhVN21MSGd4dUY0V0J4Q2x5U3ZPR2NBMjBYbVJZVVlXak9KbXJ3a2xUSDhGM0RmbjZibHhFbkxsRnlJeTZFNDZQZ2hScmZGUU85MGh6dnJKT1ZZYU9YWXFHOXNUNXpWQS1QbXRpUDlGcGdBQUgtSmVPalVlVzlHeWVRb3QxVk9uNE9tOTdzYkM2dw?oc=5",
+      "publishedAt": "2027-01-01T20:34:14+08:00"
+    },
+    {
+      "title": "Charlotte (CLT) to Bermuda (BDA) January 2028 Flight Schedule",
+      "source": "FlyTeam",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VeTB5SHFYU2NKUW42MnJiYW54UWtiWXJ3ZVY4aUNiMFFmQm13ZnZ1SHpHU0pBai0tUzkwUDNKVEIwbE5JaVFDeDJla3oyVUxFZS1EalZUakJzSUUwUDkzcUhuQlRoT3ZtdkFkUlhBX3ktWUZNTkE?oc=5",
+      "publishedAt": "2027-01-01T17:36:05+08:00"
+    },
+    {
       "title": "Leicestershire's own 'Bermuda Triangle' where communities vanished over time",
       "source": "Leicester Mercury",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWNzMUFRYzk2bVhvbk1BRVpNNGRVMGdhSU9ibGJYUEVncFNMZXpSbVlZVXRDbS11el9VbEtXdVRaQ3I3eHdJVXljbU4ycVNCVEN1S1U3ejdteWpCVC1YbVhlVlhvcVJHWWx4YjZYVnprYmNDY1VaaklyOEZxeVROOWJkeXNRZU9CR1VjZGJFV1ZSV1BqWGppeTZBR2tHNVkxU0cyUS13UzQxbldQc25VcTNFWdIBuAFBVV95cUxQSGZueDZyb3RVVWhhTzNiOHBDd3dWMzA1SEExb3JEV3VEU2dTOGNIWkRacXNrN1BRTmdUTzBTNXNsR2JfWVM0RmZXc2lYckFLVDBGZ0lURG9mVlhIY2ZsWTl0UnNVX2syclY3aXNRM25PdW1zc2tqS2ZxdWZrZ2RuZGFkLW9NT29ReEJFNjI5QjVUSzJLZ1lmVHNnNUFfWDdTVTk4SlVNR1NHZWkxUUpsakhKLTQtU3NG?oc=5",
@@ -37,15 +61,9 @@
     },
     {
       "title": "Premier Backs Bermuda Plan to Become a Sustainable Finance Hub",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2J3QkFWQTdtMnI2X01OSXJhWHB0azFoVkxtQTA2VnRrOEpyZU8tVUw1dGpodUwwUlJwQ042ZHVvMURWZ2ZkMWFWblZVWUgzdjhJLTRGeEZuRDJ6c1QwTXQyWVZrVnBZRGkyYWdHNVFKbEtZQVBxQ0dtSExLVzFMb1JjbXNUOGhrMnZiYmdlZ2pPRS15TXhJWUpkTEpoamlKMlNvZXdvZWlmcFU5YzJFdmhtSQ?oc=5",
       "publishedAt": "2027-01-01T13:00:00+08:00"
-    },
-    {
-      "title": "Bermuda Tonight – December 31",
-      "source": "Bermuda Broadcasting Company",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISWVYSXUwZndQYjRXSm5ZR1VfXzl6UFh6QjVlQzBhR3Q3UFAzd19EcE40Vkg3OEdRNXFHTUNBaFBKR2U3OWJVaHJxSmtXZzg4eEZLQw?oc=5",
-      "publishedAt": "2027-01-01T08:06:52+08:00"
     },
     {
       "title": "Video: Bermuda Treefrogs Sing ‘Auld Lang Syne’",
@@ -58,24 +76,6 @@
       "source": "Intelligent Insurer",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYkhjMi1wRkdGdUZQV002S3FoYXNtU1pVc2JLaGc5ZzAwMlFLX1BVYllzOEVCLW1ORFR4MEVZRDdtRXNrS3NWV2JGRU9WYWhnSGhQeW1xNHZOSlh6Z0pYSVVicFRlSkFfcUVRdzhGSTE3RzAya3k0aVNSbm1ibmp6QS1sY3V2QmdJdk1OS0ZuV2NPeFJGWDdrMWo4U2JncEhySUdZ?oc=5",
       "publishedAt": "2026-12-31T21:30:45+08:00"
-    },
-    {
-      "title": "Video: Looking Back At Bermuda In 2026",
-      "source": "Bernews",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sdWhhbTFwNkNIWXFfZ091SzZsTmNsVkNMZzZZcFlEdXlTSXd2Q25JWlRNamZLSlFLMzVfTnRoRldEc3NWcmdNU2J1Q2puX0l0X1lnMXRzbzlMVGN3cmQ5UVlJTVlXTmk4WWhoT1BR?oc=5",
-      "publishedAt": "2026-12-31T20:26:47+08:00"
-    },
-    {
-      "title": "Riker climbs to lead Bermuda sailors",
-      "source": "Bermuda Broadcasting Company",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1acG02YzExLWZuRTBWeFpnc1E3LXh1TzdhbjNSYjg3T1htRWR0eFdLd2pnc1hhb2tieUxTRjlOdjRFbW5FcWZaZnlxM2hzbkdrRlFoQ2ZHNkpBVkFUSE9BVQ?oc=5",
-      "publishedAt": "2026-12-31T19:38:23+08:00"
-    },
-    {
-      "title": "A King came calling: Bermuda’s epochal visit by King Charles III",
-      "source": "Royal Gazette | Bermuda",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaVVJNVhva0pnUnhmTlJ5cy13Sk9nMUNEUFZFWmNDakk3dlBYTkFXQ0RLZm5XWWc4dk5CcU55SjlCLUMxU2Z5c0pxa3RsWEFuUXJNakhNdGg4d0FCUlpBbHk2RTVZMzN6ZWhCbjlMel9uaWR3czRGYWJfN2RJOTJmMDBIYkYtcUR1allVTUVDc2FKV0M0NVJGYmdCTU44QjI1TzF5bnFiS3l4eTZjLW5jdFpheUdfNXNTazl4UmYyQ0hKZw?oc=5",
-      "publishedAt": "2026-12-31T18:46:00+08:00"
     }
   ]
 }
