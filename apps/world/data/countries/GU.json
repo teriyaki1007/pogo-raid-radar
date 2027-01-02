@@ -1,7 +1,7 @@
 {
   "iso2": "GU",
   "name": "Guam",
-  "updatedAt": "2027-01-02T05:11:41+08:00",
+  "updatedAt": "2027-01-02T23:03:17+08:00",
   "facts": [
     {
       "label": "Capital",
@@ -29,6 +29,12 @@
     }
   ],
   "headlines": [
+    {
+      "title": "Hagåtña Weather – Hourly & 15 Days",
+      "source": "SpaceRef",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11d29yWWlDNE0waGp1YURiZnJGNG92SDVOMWhJeVlNeUJIMTVxS2FLZnVRTi1DYTNuQm51SG1RX3ViLVRzb0xDVzd5TjFWLVpvY3Q2TUdERkI0SXhjbG9pZlZiSUlZSjg?oc=5",
+      "publishedAt": "2027-01-02T08:28:26+08:00"
+    },
     {
       "title": "Hagåtña Heritage Walking Trail receives an interactive refresh",
       "source": "The Guam Daily Post",
@@ -58,12 +64,6 @@
       "source": "KarloBag.eu",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ0xqWU42eXlEeVczSTNMY3dZMnk2Y3ZNY09hanc3MHJ5Rm9jSE9ZWlZMTHBubmROOWpCdVJ6ZTVTT0lzbzNLVHA5d1BNQUJQZlhQVGZSeUIyY0ZrTDNYazUxMWtmbUQwMUxCMDFYOTV5SVF6TzkxUElxeHNkeHhXeTloaGxzZ2djWEhJZTdOa0ZlOTIzZ3ppWXpjTThnbzdaZ1VHd095anF1eGZxTXhsdHA0UkpPNEE?oc=5",
       "publishedAt": "2026-12-22T08:52:26+08:00"
-    },
-    {
-      "title": "Hagåtña Weather – Hourly, Live Satellite & 15 Days",
-      "source": "SpaceRef",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11d29yWWlDNE0waGp1YURiZnJGNG92SDVOMWhJeVlNeUJIMTVxS2FLZnVRTi1DYTNuQm51SG1RX3ViLVRzb0xDVzd5TjFWLVpvY3Q2TUdERkI0SXhjbG9pZlZiSUlZSjg?oc=5",
-      "publishedAt": "2026-12-21T07:04:10+08:00"
     },
     {
       "title": "US Navy transfers Agana Power Plant to Guam Power Authority",
